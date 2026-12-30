@@ -4,3 +4,7 @@
 # Keep presentation exports byte-identical and out of text diffs.
 report/presentations/*.pdf binary
 report/presentations/*.pptx binary
+
+# Preserve course PDFs and presentation archives byte-for-byte.
+study/**/*.pdf binary
+study/**/*.pptx binary

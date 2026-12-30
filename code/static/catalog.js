@@ -83,14 +83,18 @@ function explore(panel){
       ],{duration:430,easing:'cubic-bezier(.16,.78,.24,1)'});
     }
   }
-  function refresh(){
+  const requestNew=get('.generate-prompt');
+  requestNew?.addEventListener('click',()=>refresh(true));
+  function refresh(requested=false){
     if(!panel.isConnected)return;
     const run=++cycle;
     const history=historyForBrowser();
     const revision=revisionOf(history);
     touched=false;
-    mode=revision?'精選 · Terra 產題中…':'';
-    panel.dataset.state=revision?'loading':'library';
+    const runAI=requested===true && revision && requestNew;
+    if(requestNew)requestNew.hidden=!revision||!!runAI;
+    mode=runAI?'精選 · Terra 產題中…':'';
+    panel.dataset.state=runAI?'loading':'library';
     generation=info.textContent='';
     entries=recommend(history||[]);
     active=0;
@@ -113,7 +117,7 @@ function explore(panel){
       get('.translation').textContent='已讀完本輪';
       get('.reason').textContent='已探索所有題目';
     }
-    if(!revision)return;
+    if(!runAI)return;
     suggested(panel,history).then(result=>{
       if(!result||run!==cycle||!panel.isConnected||revisionOf(historyForBrowser())!==revision)return;
       const dynamic=result.items;
@@ -189,7 +193,7 @@ function explore(panel){
     swiped=false;
   });
 
-  subscribe(refresh);
+  subscribe(()=>refresh());
   refresh();
 }
 const panel=document.querySelector('.catalog');

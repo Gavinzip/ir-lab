@@ -24,10 +24,11 @@
       <div class="interest-sheet">
         <b>這台裝置上的探索記憶</b>
         <p class="interest-count"></p>
-        <p class="privacy">本機保留最近 30 筆主題線索。新搜尋後，Terra 會根據去識別化興趣摘要和公開文件摘錄產題。清除不影響回答策略。</p>
+        <p class="privacy">本機保留最近 30 筆主題線索。按下產題後，Terra 會根據去識別化興趣摘要和公開文件摘錄產題。清除不影響回答策略。</p>
         <p class="generation-detail"></p>
         <button type="button" class="forget">清除探索記憶</button>
       </div>
     </details>
   </div>
+  {% if not keyword %}<button type="button" class="generate-prompt" hidden>請 Terra 推薦新題 · 使用 API 額度</button>{% endif %}
 </aside>

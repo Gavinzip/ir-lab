@@ -1,10 +1,15 @@
-# 現行搜尋介面實錄
+# IR Lab 演練
 
-兩支影片取自本專案 2026-12-30 的實際 Flask 操作，保留原速。桌機錄影可見游標，手機為 Chromium 觸控模擬。操作依據見 [058](../docs/changes/058-terra-explore.md)。
+[完整演練 15:49](rehearsal.mp4) 包含第 1–12 頁及四分鐘網站操作。10:49 切入操作，14:49 回結論。備用頁放在[簡報](https://canva.link/la882s9a991ktuy)。[操作片 04:00](walkthrough.mp4) 可單獨播放。兩支影片使用繁體中文合成旁白，網站片段為本機原站實錄。逐句提示見[講稿](../study/presentation/講稿.md)。
 
-| 交付錄影 | 先看這裡 | 操作事件 |
-|---|---|---|
-| [桌機](questions.mp4) | 00:17 D280、00:44 D557、00:55 實際引用 | [記錄](../review/terra/capture/questions.json) |
-| [手機](questions-mobile.mp4) | 00:13 D285、回查及清除 | [記錄](../review/terra/capture/questions-mobile.json) |
+| 操作片 | 驗證 |
+|---|---|
+| 00:11、00:35 | 期中排名與零筆結果 |
+| 00:51 | A04 一般技能與 D354，取自正式紀錄 |
+| 01:25 | Terra 即時比較與原文 D259 |
+| 02:09、02:21 | 產生提案、確認保存並重讀 |
+| 02:43 | 第二題使用剛保存的策略 |
+| 03:03、03:25 | 切回正式 Astra 紀錄，追 A01 → H03 並比較 M2 與 M3 |
+| 03:39 | 離線接受 D285、拒絕 D999 |
 
-原始錄影由 review/terra/capture/record.cjs 操作，原始 WebM 保留於本機。交付 MP4 與 output/final-project/terra 下同名檔逐位元相符。review/terra 中 home、quote、interest、ranking 四張 PNG 取自桌機影片第 5、20、45、55 秒。首張與末兩張用在簡報第 2、57、58 張，原句畫面供核對，皆未裁切。保留理由是能重現查詢、來源及引用，不用前一版介面冒充最新錄影。
+[上版探索推薦實錄](https://github.com/Gavinzip/ir-lab/tree/d5e2b34dac4166b960568db95c9534728e9ea177/demo) 供研究沿革核對。新版改由使用者主動請 Terra 推薦新題。

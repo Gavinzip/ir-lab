@@ -1,0 +1,22 @@
+{% set comparison = skill and skill.endswith('comparison') %}
+<details class="trace" id="trace" {% if lesson or example and case=='A01' %}open{% endif %}>
+ <summary><span class="index-mark" aria-hidden="true"></span><strong>{{'比較分析' if comparison else '一般問答'}}</strong>
+ <span class="trace-state">{{'用了 '+lesson.id if lesson else '本題未用記憶'}}</span>
+ <span class="trace-action">回答依據</span></summary>
+ <div class="strategy-path">
+  <div><b>選擇技能</b><p>{% if comparison %}從「{{result.matched}}」判斷要比較，分別找出兩邊的證據。{% else %}從手冊核對事實、條件與例外，資料不足就保留答案。{% endif %}</p></div>
+  <div><b>{{'取用策略' if lesson else '作答時'}}</b>
+   {% if lesson %}<p>由 {{result.memory_cues|join('、')}} 觸發，來自 {% if example %}<a href="{{url_for('home',example=lesson.source)}}#trace">{{lesson.source}} · 查看當時的問題 ↗</a>{% else %}先前的回饋（{{lesson.source}}）{% endif %}</p>
+    <blockquote lang="en">{{lesson.lesson}}</blockquote>
+   {% else %}<p>{{'從空白記憶開始。' if case=='A01' else '這次沒有帶入先前的策略。'}}</p>{% endif %}
+  </div>
+  {% if example and case=='H03' %}
+   <div><b>重用效果</b><p>這題在比較統計報表，沒有可編輯欄位。{{'兩次回答逐字相同' if same else '兩次回答有差異'}}，多用了 {{delta}} 個輸入 token。</p>
+   <details class="control"><summary>核對沒用記憶的回答 · M2</summary><p lang="en">{{control.text}}</p></details></div>
+  {% elif example and case=='A01' %}
+   <div><b>評分之後</b><p>新增 {{learned.id}} · 比較控制項時，核對已生效的設定與編輯欄是否都會改變。</p>
+   <a href="{{url_for('home',example='H03')}}#trace">追蹤 {{learned.id}} 在下一道比較題的效果 →</a></div>
+  {% elif example %}<div><b>評分之後</b><p>這則建議未通過儲存檢查，策略保持不變。</p></div>
+  {% elif learning %}<div><b>本次練習</b><p>已保存 {{rows|length}} / 3 條策略。每次最多取用一條，與首頁探索偏好分開。</p></div>{% endif %}
+ </div>
+</details>

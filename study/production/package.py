@@ -11,10 +11,13 @@ if target.name!="A1125525.zip" or target.exists():
     raise FileExistsError("Choose a new output directory")
 target.parent.mkdir(parents=True,exist_ok=True)
 files={}
-# One source list for the standalone team ZIP and private Git snapshot.
+# One source list for the standalone team ZIP and public Git snapshot.
 # Keep the frozen research evidence, plus only the two current demo recordings.
 for prefix in ("README.md","AGENTS.md",".gitignore",".gitattributes","A1125525.command",
-               "docs/changes","docs/references.md","docs/ITERATIONS.md","demo/README.md","demo/questions.mp4","demo/questions-mobile.mp4",
+               "docs/changes","docs/references.md","docs/ITERATIONS.md","demo/README.md","demo/walkthrough.mp4","demo/rehearsal.mp4",
+               "review/defense/test.cjs","review/defense/cover.png","review/defense/desktop-home.png",
+               "review/defense/desktop-answer.png","review/defense/desktop-memory.png","review/defense/desktop-quote.png",
+               "review/defense/desktop-checks.png","review/defense/mobile-memory.png","review/defense/live-reuse.png",
                "review/terra/verify.mjs","review/terra/check.py","review/terra/capture/questions.json",
                "review/terra/capture/questions-mobile.json","review/terra/capture/record.cjs",
                "review/terra/home.png","review/terra/interest.png","review/terra/ranking.png","review/terra/quote.png",
@@ -37,7 +40,7 @@ for prefix in ("README.md","AGENTS.md",".gitignore",".gitattributes","A1125525.c
         if not f.is_file() or (len(n.parts)>1 and any(a.startswith(".") or a=="__pycache__" for a in n.parts)) or n.parts[:3]==("docs","changes","evidence"):
             continue
         if f.suffix in {".pyc",".env",".tmp",".log"} or str(n) in {
-            "code/README.md","study/production/historical.py","study/records/slides-validation.json",
+            "code/README.md","study/production/historical.py","study/production/deck.mjs","study/records/slides-validation.json",
             "code/templates/ask.html","code/templates/sphere.html","code/static/ask.js","code/launch_final.py"}:
             continue
         if f.is_symlink() or re.search(rb"sk-(?:proj-)?[a-zA-Z0-9_-]{30,}",f.read_bytes()):

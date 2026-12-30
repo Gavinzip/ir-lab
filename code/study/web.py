@@ -15,7 +15,7 @@ from .provider import OpenAI,PRICES,Unavailable
 
 qa=Blueprint("qa",__name__)
 HOME=Path.home()/".local"/"state"/"nuk-ir-1151"/"practice"
-SAMPLES={"A01":"Clear 和 Apply 有什麼不同？","A04":"Wireshark 支援哪些壓縮格式？"}
+SAMPLES={"A01":"Clear 和 Apply 有什麼不同？","A04":"Wireshark 支援哪些壓縮格式？","H03":"重用記憶後，回答有變好嗎？"}
 
 
 def landing(checks=False):
@@ -27,7 +27,11 @@ def landing(checks=False):
     if case:
         record=read(ROOT/'runs'/'official'/(case+'.json'))
         answer=record['answers']['M3']
-        data=dict(q=record['question'],docs=record['docs'],result=answer,skill=answer['skill'],
+        control=record['answers']['M2']
+        data=dict(case=case, control=control, same=control['text']==answer['text'],
+                  delta=answer['usage']['input']-control['usage']['input'],
+                  learned=next((r for r in Store(ROOT/'runs'/'official').read() if r['source']==case),None),
+                  q=record['question'],docs=record['docs'],result=answer,skill=answer['skill'],
                   lesson=answer.get('lesson'),example=True)
     return render_template('finder.html',model=model,missing=missing,samples=SAMPLES,
                            checks=offline_checks() if checks else [],**data)

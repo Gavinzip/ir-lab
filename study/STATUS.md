@@ -1,18 +1,18 @@
 # 研究結果與評分對照　2026-12-30
 
-[現行介面與交接](../README.md) 見報告第 59–60 頁、簡報第 57–58 張。下方列示研究當時的各批計數，新增的推薦測試未併入正式八題。
+[現行介面與交接](../README.md) 見報告、簡報第 11 頁。歷史版頁碼請對照[研究附錄](report/appendix/A1125525.pdf)及[舊簡報](https://github.com/Gavinzip/ir-lab/blob/d5e2b34dac4166b960568db95c9534728e9ea177/study/presentation/A1125525.pdf)。上台請用[現行操作卡](presentation/DEMO.md)。下方列示研究當時的各批計數，新增的推薦測試未併入正式八題。
 
 [事前研究計畫](PLAN.md) 與 [評分原則](SCORING.md) 保持原樣。正式八題、歷史八題分開，正文以 GPT 實驗為主。AI 初判和核算已完成。驗收與組員確認尚未完成，不自估課程分數。
 
 | 配分與方向 | 實作與核對證據 | 驗收時應看什麼 |
 |---|---|---|
-| 25 搜尋整合 | [搜尋](../code/search.py)、[摘錄](../code/study/evidence.py)、[比較題](../review/study/comparison.jpg)。980 頁、十筆與五篇 | 原站兩模式及無匹配。即時問答已測，重啟須重新載入金鑰 |
+| 25 搜尋整合 | [搜尋](../code/search.py)、[摘錄](../code/study/evidence.py)、[比較題](../review/defense/desktop-answer.png)。980 頁、十筆與五篇 | 原站兩模式及無匹配。即時問答已測，重啟須重新載入金鑰 |
 | 15 脈絡 | [共用規則](../code/study/context.md)、[組裝](../code/study/agent.py)、[開發歷程](DEVLOG.md) | E1、E2 都答對 33/40，E2 用量增加 |
 | 20 記憶 | [寫入與凍結](../code/study/memory.py)、[正式策略](runs/official/memory.json) | 1 新增、3 略過。保留命中 3 次皆不適用。練習目錄獨立 |
 | 10 技能 | [一般](../code/study/skills/evidence-based-answering/SKILL.md)、[比較](../code/study/skills/evidence-based-comparison/SKILL.md)、[路由](../code/study/skill_router.py) | 開發 36 → 40，獨立 24/24、正式 8/8。例 H02、A01 |
 | 10 安全 | [本機合成](records/v4.json)、[中斷測試](../code/study/test_recovery.py) | 42 項，D005 通過、D999 拒絕。語意另核對 |
 | 15 實驗 | [配對結果](records/paired.json)、[用量](records/results.json)、[正式複核表](runs/official/review.csv) | 868 次成功。正式三組各 6/8，檢索各 4/6 有據。24 答待人工確認 |
-| 5 報告與展示 | [60 頁報告](report/A1125525.pdf)、[58 張簡報](presentation/A1125525.pptx)、[講稿](presentation/講稿.md)、[展示](presentation/DEMO.md)、[心得](reflection/A1125525.md)、[分工](reflection/分工.md) | 真人演練、組員姓名與實際分工、個人心得確認 |
+| 5 報告與展示 | [12 頁報告](report/A1125525.pdf)、[12＋3 頁簡報](presentation/A1125525.pptx)、[講稿](presentation/講稿.md)、[展示](presentation/DEMO.md)、[心得](reflection/A1125525.md)、[分工](reflection/分工.md) | 真人演練、組員姓名與實際分工、個人心得確認 |
 
 ## 正式成績如何核讀
 

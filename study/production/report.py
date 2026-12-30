@@ -10,7 +10,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 ROOT=Path(__file__).resolve().parents[1]
 fm.registerFont(TTFont("TC",os.environ.get("IR_FONT","/Library/Fonts/Arial Unicode.ttf")))
 W,H=A4
-ink="#13382D"; muted="#4F685C"; green="#186247"; hair="#D3DED6"
+ink="#211F2E"; muted="#625F71"; green="#5142BC"; hair="#DDD9F3"
 def write(c,x,y,s,z=11,color=ink):
     c.setFillColor(HexColor(color))
     c.setFont("TC",z)
@@ -82,7 +82,7 @@ def render(kind):
                 widths={3:[139,173,195],4:[164,133,88,122],6:[69,62,65,74,120,117]}[len(cells)]
                 x=44
                 height=29
-                c.setFillColor(HexColor(ink if row==0 else ("#F1F6EF" if row%2 else "#FBFCF9")))
+                c.setFillColor(HexColor(ink if row==0 else ("#F1EEFF" if row%2 else "#FBFCF9")))
                 c.rect(x,y-height+7,sum(widths),height,stroke=0,fill=1)
                 for cell,width in zip(cells,widths):
                     size=min(10.6,10*(width-12)/max(1,fm.stringWidth(cell,"TC",10)))

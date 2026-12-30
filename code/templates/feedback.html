@@ -1,8 +1,8 @@
 <form method="post" action="{{url_for('qa.learn')}}" class="study-review">{{csrf()}}<input type="hidden" name="id" value="{{log.id}}">
 {% if not log.get('update') %}
 <fieldset class="rating"><legend>這個回答正確嗎？</legend>{% for value,label in [('1','正確'),('0','錯誤')] %}<label><input type="radio" name="score" value="{{value}}" required>{{label}}</label>{% endfor %}</fieldset>
-<label>給模型的回饋<textarea name="feedback" rows="2" required maxlength="400" placeholder="指出哪個主張缺少證據，請勿填入個資"></textarea></label>
-<button class="study-button" name="action" value="reflect" {% if missing %}disabled{% endif %}>送出回饋</button>
+<label>給模型的回饋 · 送出會使用 API 額度，確認後才保存策略<textarea name="feedback" rows="2" required maxlength="400" placeholder="指出哪個主張缺少證據，請勿填入個資"></textarea></label>
+<button class="study-button" name="action" value="reflect" {% if missing %}disabled{% endif %}>產生策略建議</button>
 {% else %}
 {% set change=log.get('update').text %}
 {% set lesson=change|lesson_text %}

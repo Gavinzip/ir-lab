@@ -30,10 +30,10 @@
   </div>
   <div id="pending" role="status">{% if not keyword %}{{'GPT 離線，可查來源或看已儲存的範例。' if missing else '提問會使用 API 額度。'}}{% endif %}</div>
   {% if not active and not keyword %}
-  <details class="saved-examples"><summary>查看已儲存的回答</summary>
+  <details class="saved-examples"><summary>查看已儲存的回答與學習歷程</summary>
   <div class="examples saved" aria-label="已儲存的實答範例">
   {% for id,label in samples.items() %}<a href="{{url_for('home',example=id)}}"><i></i>{{label}}<span>→</span></a>{% endfor %}
-  </div></details>
+  </div><a class="demo-link" href="{{url_for('evaluation')}}#check">測試有效與無效引用 ↗</a></details>
   {% elif not active %}<div class="examples">{% for term in ['packet','display filter'] %}<a href="{{url_for('home',q=term)}}"><i></i>{{term}}<span>→</span></a>{% endfor %}</div>{% endif %}
   <div class="workbench" hidden>
     <div class="activity"><i></i><span role="status"></span></div>
@@ -60,21 +60,23 @@
 {% else %}<h2>相關來源</h2><p>以下是這次找到的文件，尚未產生 AI 回答。</p>{% endif %}
 </div>
 {% if docs %}
-  {% include 'ranking.html' %}
-  <div class="answer-tools">
+  {% if result %}{% include 'trace.html' %}{% endif %}
   {% if learning and result and log and not example %}
-  <details id="feedback" {% if log.get('update') or log.get('decision') or error %}open{% endif %}><summary>{{'回饋結果' if log.get('update') else '提供回饋'}}</summary>
+  <details id="feedback" {% if log.get('update') or log.get('decision') or error %}open{% endif %}><summary>{{'回饋結果' if log.get('update') else '評分，讓 AI 學習這次的經驗'}}</summary>
    {% include 'feedback.html' %}
   </details>
   {% endif %}
-  <details id="basis" {% if not result %}open{% endif %}><summary>檢索設定與原始連結</summary>
+  {% include 'ranking.html' %}
+  <div class="answer-tools">
+  <details id="basis"  {% if not result %}open{% endif %}><summary>檢索設定與原始連結</summary>
    <div class="originals">{% for d in docs %}<a data-paper="{{loop.index}}" href="{{d.url}}" rel="noopener noreferrer" target="_blank">{{d.id}} 原網站 ↗</a>{% endfor %}</div>
    <p class="technical">系統依問題選擇「{{'比較異同' if skill and skill.endswith('comparison') else '一般問答'}}」。{% if lesson %}{{'本次使用' if result else '可用'}}的提醒來自 {{lesson.source}}　{{lesson.lesson}}{% else %}未使用記憶。{% endif %}</p>
    <small>{{skill}}{% if result %} · {{result.model}} · {{cost(result)}}{% endif %}</small>
   </details>
+  {% if example %}<div class="sample-nav">{% for k,label in samples.items() if k!=case %}<a href="{{url_for('home',example=k)}}">{{label}}</a>{% endfor %}<a href="{{url_for('evaluation')}}#check">引用檢查 ↗</a></div>{% endif %}
   </div>
 {% endif %}
 </section>
 {% endif %}
-{% if checks %}<section class="response"><h2>引用檢查</h2><p>這組離線測試只取回 D285。來自其他文件的引用必須擋下。</p>{% for c in checks %}<p>{{c.sample}}　{{'接受' if c.actual=='valid' else '拒絕'}}</p>{% endfor %}</section>{% endif %}
+{% if checks %}<section class="response checks" id="check"><h2>引用檢查</h2><p>這組離線測試只取回 D285。來自其他文件的引用必須擋下。</p>{% for c in checks %}<p><b>{{c.sample}}</b>　預期{{"接受" if c.expected=="valid" else "拒絕"}} · 實際{{'接受' if c.actual=='valid' else '拒絕'}}</p>{% endfor %}<p>編號正確仍須核讀內容，確認原文支持主張。</p><a href="/">回到搜尋 →</a></section>{% endif %}
 {% endblock %}

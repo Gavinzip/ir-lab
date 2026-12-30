@@ -2,11 +2,15 @@
 
 GPT 實驗核讀版。請先讀 study/report/A1125525.pdf。可編輯文字在同目錄的 Markdown，逐輪問題、假設、改動、失敗、數據與決策見 study/DEVLOG.md。study/presentation 內有簡報、逐頁講稿、技術附錄及展示腳本。study/reflection 是個人心得草稿，需作者自行確認。評分對照與來源在 study/PLAN.md。歷史模型實測為 Gemma 4。四款 GPT 已完成初期十批實驗與後續研究。正式八題使用 gpt-6.3-astra。先核對 study/runs/official/review.csv 的 24 答。組員人工複核、實際分工、個人心得與現場演練仍需確認。
 
-新版實測見報告第 21 頁、簡報第 16 和 20 頁。解壓後從 release-review/live-gpt/INDEX.md 開啟 12 張實拍與原始紀錄。組員核對事項集中在 study/確認清單.md。
+現行流程見主報告第 11 頁與簡報第 11 頁。歷史版頁碼請對照[研究附錄](report/appendix/A1125525.pdf)及[舊簡報](https://github.com/Gavinzip/ir-lab/blob/d5e2b34dac4166b960568db95c9534728e9ea177/study/presentation/A1125525.pdf)。上台請用[現行操作卡](presentation/DEMO.md)。早期實測見研究附錄第 21 頁。解壓後從 release-review/live-gpt/INDEX.md 開啟 12 張實拍與原始紀錄。組員核對事項集中在 study/確認清單.md。
 
 ## 目前使用方式
 
 [組員首頁](../README.md) 收錄 Canva、報告、錄影、啟動方式與離線重現。現行首頁只保留「問 AI」「找文件」及個人化探索。請看[操作卡](presentation/DEMO.md)和[逐次變更](../docs/ITERATIONS.md)。下文的舊選單、實驗指令、模型選擇與費用屬於當時的研究環境。避免將歷史批次指令當成啟動方式。
+
+## 歷史研究環境與舊頁碼
+
+歷史版頁碼請對照[研究附錄](report/appendix/A1125525.pdf)及[舊簡報](https://github.com/Gavinzip/ir-lab/blob/d5e2b34dac4166b960568db95c9534728e9ea177/study/presentation/A1125525.pdf)。上台請用[現行操作卡](presentation/DEMO.md)。
 
 ## V38　核對同一題的兩份回答
 

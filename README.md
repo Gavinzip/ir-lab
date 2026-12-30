@@ -1,6 +1,8 @@
 # IR Lab｜資安文件 AI 搜尋與外部記憶
 
-**[期末報告 PDF](study/report/A1125525.pdf) · [給 AI 讀的報告全文](study/report/A1125525.md) · [Canva 簡報](https://www.canva.com/d/EBu3wN8VP0iw6WJ) · [簡報 PDF](study/presentation/A1125525.pdf) · [可編輯簡報](study/presentation/A1125525.pptx)**
+**[期末報告 PDF](study/report/A1125525.pdf) · [給 AI 讀的報告全文](study/report/A1125525.md) · [Canva 簡報](https://canva.link/la882s9a991ktuy) · [簡報 PDF](study/presentation/A1125525.pdf) · [可編輯簡報](study/presentation/A1125525.pptx)**
+
+**[看四分鐘互動](demo/walkthrough.mp4) · [看完整演練 15:49](demo/rehearsal.mp4) · [研究附錄 60 頁](study/report/appendix/A1125525.pdf)**
 
 期中完成了 980 頁資安技術手冊的搜尋引擎。期末讓使用者用英文提問，從回答點回引用的原句，並研究一件事：把上一題的回饋寫成策略，下一題能不能答得更好？
 
@@ -8,13 +10,13 @@
 
 | 想做什麼 | 直接開這裡 | 建議先看 |
 |---|---|---|
-| 看實際操作 | [桌機 63 秒](demo/questions.mp4) · [手機模擬 24 秒](demo/questions-mobile.mp4) | 桌機 00:17 封包圖，00:44 Zenmap，00:55 核對 D557 |
-| 理解研究 | [60 頁報告](study/report/A1125525.pdf) | 第 1 頁結論，14–17 頁正式實驗，52–58 頁 V6，59–60 頁目前產品 |
-| 準備上台 | [逐頁講稿](study/presentation/講稿.md) · [現場操作卡](study/presentation/DEMO.md) | 主講 1–17，16 示範，57–58 補充個人化探索。其餘供答辯 |
-| 了解每次修改 | [逐次索引](docs/ITERATIONS.md) · [研究日誌](study/DEVLOG.md) | 從最近的 052–059 看起。保留失敗實驗、修正與限制 |
+| 看實際操作 | [操作時間軸](demo/README.md) | 01:25 即時比較、02:21 寫入、02:43 跨題取用、03:25 正式對照，兩片均為合成旁白 |
+| 理解研究 | [12 頁報告](study/report/A1125525.pdf) | 第 1 頁結論，6–9 頁正式實驗，第 11 頁現行產品，第 12 頁分工與重現 |
+| 準備上台 | [逐頁講稿](study/presentation/講稿.md) · [現場操作卡](study/presentation/DEMO.md) | 主講 1–12，第 11 頁操作，13–15 備答排名、V6、推薦 |
+| 了解每次修改 | [逐次索引](docs/ITERATIONS.md) · [研究日誌](study/DEVLOG.md) | 從最近的 060 看起。保留失敗實驗、修正與限制 |
 | 分工與核讀 | [小組確認單](study/確認清單.md) · [分工](study/reflection/分工.md) · [八題證據](study/review/official/A1125525.pdf) | 先看原文，另存[正式 24 答](study/runs/official/review.csv)再填。每人確認自己的心得 |
 
-這是 **2026-12-30 組內核讀版**。GitHub 與 Canva 有各自的存取權限。ZIP 解壓後即可讀報告、看錄影和簡報，不需要金鑰。若 GitHub 無法直接預覽影片，請下載後播放。
+這是 **2026-12-30 公開核讀版**。Canva 連結免登入，僅限檢視。ZIP 解壓後即可讀報告、看錄影和簡報，不需要金鑰。若 GitHub 無法直接預覽影片，請下載後播放。
 
 ## 研究結論與展示界線
 
@@ -23,7 +25,7 @@
 - **Terra 研究版 V6**記錄不同檢索方法的成敗。終驗 20 份可答回答中，固定整句摘錄有 18 份有據，自動選法與原版各 16 份。個別題會改善，也會退步。詳見[原始摘要](study/memory_v6/summary.json)。
 - **目前的探索推薦**記住同一瀏覽器最近 30 筆興趣線索。具備授權與合適來源時，Terra 根據去識別化摘要和公開摘錄產題，本機重新檢索核對。三輪實測有 12 個通過後端查核的候選，前端收錄 3、2、3 次。此結果只證明推薦隨內容改變，無法推論模型愈用愈準。[查核細節](docs/changes/058-terra-explore.md)
 
-## 從解壓目錄或私人庫啟動
+## 從解壓目錄或 GitHub 啟動
 
 使用 Python 3.13、uv 與 macOS 或 Linux。先切換到有 `code` 和 `study` 的根目錄。第一次安裝套件需連網。macOS 可用 `zsh A1125525.command`，或在終端機執行下列指令。
 
@@ -33,7 +35,9 @@ PYTHONPATH=code uv run --python 3.13 --with-requirements requirements.txt python
 
 打開 <http://127.0.0.1:5098/>，按 Ctrl+C 停止。選「找文件」搜尋 `packet diagram`，開第一篇、回首頁，再搜 `Zenmap translations`。在「探索記憶」檢視或清除紀錄。選「問 AI」可查來源，展開已儲存回答看 Clear 和 Apply 的比較，點五色排名和引用核對原文。顏色對應這次排名，相似度用於排序。
 
-預設不啟用付費功能。無金鑰、額度不足或證據未通過時，推薦使用 27 題精選，無法即時生成新題。現場使用的型號是 `gpt-6.1-terra`。僅限有獨立授權者透過本機憑證管理器提供 `OPENAI_API_KEY`、`IR_MODEL` 與 `IR_USD_LIMIT`。啟用後搜尋也可能觸發付費產題。不同電腦不共用帳本，專題原先的總額不會自動同步。請勿把金鑰寫入檔案或貼給組員。
+預設不啟用付費功能。無金鑰、額度不足或證據未通過時，推薦使用 27 題精選，無法即時生成新題。現場使用的型號是 `gpt-6.1-terra`。僅限有獨立授權者透過本機憑證管理器提供 `OPENAI_API_KEY`、`IR_MODEL` 與 `IR_USD_LIMIT`。文件搜尋不扣額度。另按「請 Terra 推薦新題」才發起產題。即時提問及產生策略建議均會使用額度。不同電腦不共用帳本，專題原先的總額不會自動同步。請勿把金鑰寫入檔案或貼給組員。
+
+展開已儲存回答，從 A01 的「回答依據」追到 H03，展開未用記憶的答案。兩份答案相同，帶記憶多 25 個輸入 token。選「引用檢查」看 D285 通過、D999 被拒。這些步驟不扣款。
 
 ## 給接手的 AI
 
@@ -53,4 +57,4 @@ node review/interests/order.mjs
 node review/terra/verify.mjs
 ```
 
-來源為[期中專案](https://github.com/AnnaHung306/search_engine/tree/a6f3b76b85965f1785b09abac0e1af3a8fe8c17a)及後續本機研究。依[作業](https://elearningv4.nuk.edu.tw/mod/assign/view.php?id=126789)與[教材](https://elearningv4.nuk.edu.tw/mod/resource/view.php?id=127256)整理，課程連結需要校內帳號。保留核讀所需文件快照與原始網址，請限組內使用。
+來源為[期中專案](https://github.com/AnnaHung306/search_engine/tree/a6f3b76b85965f1785b09abac0e1af3a8fe8c17a)及後續本機研究。依[作業](https://elearningv4.nuk.edu.tw/mod/assign/view.php?id=126789)與[教材](https://elearningv4.nuk.edu.tw/mod/resource/view.php?id=127256)整理，課程連結需要校內帳號。保留核讀所需文件快照與原始網址，人工複核請另存私人副本。
