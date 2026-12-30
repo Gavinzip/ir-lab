@@ -1,0 +1,37 @@
+{
+  "request": "92f58e5aa17885df106136ab423d5f1c41bf7b6f75572bff22c6e40bfcffcbec",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly states that Reset coloring clears all temporary coloring rules.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1366,
+      "output": 30,
+      "total": 1396,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1516000,
+    "ms": 1580,
+    "attempts": [
+      {
+        "id": "cb3d372f01a54c1b879ac91135ecc633",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1366,
+          "output": 30,
+          "total": 1396,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11611000,
+        "nanousd": 1516000,
+        "ms": 1548
+      }
+    ],
+    "request": "92f58e5aa17885df106136ab423d5f1c41bf7b6f75572bff22c6e40bfcffcbec"
+  }
+}

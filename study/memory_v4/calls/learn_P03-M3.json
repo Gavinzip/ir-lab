@@ -1,0 +1,37 @@
+{
+  "request": "a6f79532e4f6a93af4c56b6bed57d61b00ea20d755b4c3d794377e349aa504cc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Mark a packet to find it later in a large capture or control which packets are saved, exported, or printed. It appears with a black background [D438].\n\nIgnore a packet to have Wireshark treat it as though it does not exist in the capture. It remains visible with a white background and grey text [D443].\n\nBoth states are lost when the capture file is closed [D438] [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1371,
+      "output": 89,
+      "total": 1460,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1816000,
+    "ms": 2197,
+    "attempts": [
+      {
+        "id": "13f422f0ab9b45d78e78d61ef4efa3c5",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1371,
+          "output": 89,
+          "total": 1460,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11767000,
+        "nanousd": 1816000,
+        "ms": 2185
+      }
+    ],
+    "request": "a6f79532e4f6a93af4c56b6bed57d61b00ea20d755b4c3d794377e349aa504cc"
+  }
+}

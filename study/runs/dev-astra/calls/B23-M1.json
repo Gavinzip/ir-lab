@@ -1,0 +1,37 @@
+{
+  "request": "24248b18cf4f2fd547d56dc48741e914929d01cb525e1f643b7779fc44a86d88",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The screenshots in Start Wireshark may have been taken using a different version of Wireshark, operating system, or display configuration. Your available network interfaces, settings, and captured network traffic may also differ.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 46,
+      "total": 103,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2296000,
+    "ms": 2083,
+    "attempts": [
+      {
+        "id": "a8b37562874f43b889737efd1ceccb72",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 46,
+          "total": 103,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58160000,
+        "nanousd": 2296000,
+        "ms": 2080
+      }
+    ],
+    "request": "24248b18cf4f2fd547d56dc48741e914929d01cb525e1f643b7779fc44a86d88"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "94ba5b7ddfcca2747e1499aab0df705c2f9a477413ba5adc1d0ee734438b3f3c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A red background means the display filter string is incomplete or invalid; a green background means it is valid. Wireshark checks the syntax as you type. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1342,
+      "output": 39,
+      "total": 1381,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1537000,
+    "ms": 2544,
+    "attempts": [
+      {
+        "id": "c3b8d13ff74b42079cf7b88f574fc9d9",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1342,
+          "output": 39,
+          "total": 1381,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11861000,
+        "nanousd": 1537000,
+        "ms": 2513
+      }
+    ],
+    "request": "94ba5b7ddfcca2747e1499aab0df705c2f9a477413ba5adc1d0ee734438b3f3c"
+  }
+}

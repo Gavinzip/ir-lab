@@ -1,0 +1,37 @@
+{
+  "request": "1fec8a4be873ab37fa657b19cf2039e934b6aadef2f323adf134148fcd99c934",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A temporary pcapng capture file.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 97,
+      "total": 153,
+      "cached": 0,
+      "reasoning": 83
+    },
+    "nanousd": 541000,
+    "ms": 2550,
+    "attempts": [
+      {
+        "id": "26c00eca0ab942cd9a5bd53dbdd48d93",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 97,
+          "total": 153,
+          "cached": 0,
+          "reasoning": 83
+        },
+        "held": 0,
+        "delta": -7014000,
+        "nanousd": 541000,
+        "ms": 2546
+      }
+    ],
+    "request": "1fec8a4be873ab37fa657b19cf2039e934b6aadef2f323adf134148fcd99c934"
+  }
+}

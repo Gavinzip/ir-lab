@@ -1,0 +1,37 @@
+{
+  "request": "a2ca147c81034e211612b11c6aade6903fdf36e13cf7927b4bab1fb966f22b3c",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "You can launch Wireshark from your shell or window manager [D161].",
+    "finished": true,
+    "usage": {
+      "input": 1419,
+      "output": 20,
+      "total": 1439,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3038000,
+    "ms": 1162,
+    "attempts": [
+      {
+        "id": "fc2250550b7c44f994c386a31d9563da",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1419,
+          "output": 20,
+          "total": 1439,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24390000,
+        "nanousd": 3038000,
+        "ms": 1160
+      }
+    ],
+    "request": "a2ca147c81034e211612b11c6aade6903fdf36e13cf7927b4bab1fb966f22b3c"
+  }
+}

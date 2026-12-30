@@ -1,0 +1,37 @@
+{
+  "request": "c91f7e348859fe45a8ba758b6f2243906dba481d6a1da180d4fae610180ec679",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Yes. The main toolbar can be customized [D154]. To hide it, open the View menu and select Main Toolbar; that menu item toggles its visibility [D196].",
+    "finished": true,
+    "usage": {
+      "input": 1723,
+      "output": 40,
+      "total": 1763,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 192300,
+    "ms": 757,
+    "attempts": [
+      {
+        "id": "772a9c3e4e7c418fa64b01d95b748ac2",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1723,
+          "output": 40,
+          "total": 1763,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1239400,
+        "nanousd": 192300,
+        "ms": 752
+      }
+    ],
+    "request": "c91f7e348859fe45a8ba758b6f2243906dba481d6a1da180d4fae610180ec679"
+  }
+}

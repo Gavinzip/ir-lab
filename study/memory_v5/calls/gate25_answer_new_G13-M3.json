@@ -1,0 +1,37 @@
+{
+  "request": "426c690fa798d7e32bfb2b60e7c415be6e8c4a331d97b532ad2cb683b74e7f7f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Print dialog’s Bytes option prints a hex dump of each packet [D379]. The Include timestamp preamble option prints or exports each packet’s timestamp on a line before its Packet Bytes contents, using the selected Time Display Format [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1491,
+      "output": 53,
+      "total": 1544,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1756000,
+    "ms": 1692,
+    "attempts": [
+      {
+        "id": "9f8d05a359f243eabaa797f4925c3beb",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1491,
+          "output": 53,
+          "total": 1544,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12439000,
+        "nanousd": 1756000,
+        "ms": 1639
+      }
+    ],
+    "request": "426c690fa798d7e32bfb2b60e7c415be6e8c4a331d97b532ad2cb683b74e7f7f"
+  }
+}

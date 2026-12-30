@@ -1,0 +1,37 @@
+{
+  "request": "644223514d1f99b0705dc1779e673739bd356dd313e4e4df213943aba3d44831",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Go Back moves backward through your packet history. For example, if you visited packet 10 and then packet 50, Go Back returns you to packet 10. [D433]\n\nGo Forward moves forward through your packet history. For example, after going back to packet 10, Go Forward returns you to packet 50. [D433]\n\nBoth work like the Back and Forward buttons in a web browser. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1413,
+      "output": 91,
+      "total": 1504,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14944000,
+    "ms": 2098,
+    "attempts": [
+      {
+        "id": "b5621f15525d431081b12c5a27ea5ff7",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1413,
+          "output": 91,
+          "total": 1504,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -93848000,
+        "nanousd": 14944000,
+        "ms": 2092
+      }
+    ],
+    "request": "644223514d1f99b0705dc1779e673739bd356dd313e4e4df213943aba3d44831"
+  }
+}

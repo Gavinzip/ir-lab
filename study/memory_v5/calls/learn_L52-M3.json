@@ -1,0 +1,37 @@
+{
+  "request": "4da9efbfdda33689e0424202975480d069b5f714242c288e3c6e94c2fc4cde16",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File → Merge opens a dialog to select a capture file to merge into the currently loaded capture [D359].\n\nView → Colorize Conversation → New Coloring Rule opens a dialog to create a permanent coloring rule [D196].",
+    "finished": true,
+    "usage": {
+      "input": 1530,
+      "output": 48,
+      "total": 1578,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1770000,
+    "ms": 1914,
+    "attempts": [
+      {
+        "id": "fdbb5fc7b0d443e4bc9e55e39b8bcd07",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1530,
+          "output": 48,
+          "total": 1578,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12530000,
+        "nanousd": 1770000,
+        "ms": 1898
+      }
+    ],
+    "request": "4da9efbfdda33689e0424202975480d069b5f714242c288e3c6e94c2fc4cde16"
+  }
+}

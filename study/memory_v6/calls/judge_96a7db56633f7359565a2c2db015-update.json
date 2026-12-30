@@ -1,0 +1,37 @@
+{
+  "request": "59072569456442693052c642ba8ce4c3fe4c9eadc1954598fbc8abbfe1d77362",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes exporting packets from navigating file sets and states that the current file closes.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1305,
+      "output": 34,
+      "total": 1339,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1475000,
+    "ms": 1692,
+    "attempts": [
+      {
+        "id": "93acdd498d52418fa67ba174cf156481",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1305,
+          "output": 34,
+          "total": 1339,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11512000,
+        "nanousd": 1475000,
+        "ms": 1666
+      }
+    ],
+    "request": "59072569456442693052c642ba8ce4c3fe4c9eadc1954598fbc8abbfe1d77362"
+  }
+}

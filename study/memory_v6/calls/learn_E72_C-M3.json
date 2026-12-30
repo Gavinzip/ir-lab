@@ -1,0 +1,37 @@
+{
+  "request": "ac008d630ff02ddf41ad724ef31ef2fe97d2db104b7ad34197fb03c483204022",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Save Capture File As: Cancel returns to Wireshark without saving any packets. [D354]\n\nDisplay Filters: Cancel closes the dialog without saving any changes. [D418]",
+    "finished": true,
+    "usage": {
+      "input": 1476,
+      "output": 40,
+      "total": 1516,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1676000,
+    "ms": 1701,
+    "attempts": [
+      {
+        "id": "15ae4c623da64ed39752586bf1e4ef1c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1476,
+          "output": 40,
+          "total": 1516,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12277000,
+        "nanousd": 1676000,
+        "ms": 1672
+      }
+    ],
+    "request": "ac008d630ff02ddf41ad724ef31ef2fe97d2db104b7ad34197fb03c483204022"
+  }
+}

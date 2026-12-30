@@ -1,0 +1,37 @@
+{
+  "request": "32d52ce26ac523a07f1cb748ed1d2171ca71780a84970060e2f1c0c68e0287fa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go → Next Packet moves to the next packet in the list, even when the packet list doesn’t have keyboard focus. [D203]",
+    "finished": true,
+    "usage": {
+      "input": 1533,
+      "output": 32,
+      "total": 1565,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1693000,
+    "ms": 1578,
+    "attempts": [
+      {
+        "id": "7c3b2aed904d42cd92c0d614b81b458d",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1533,
+          "output": 32,
+          "total": 1565,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11997000,
+        "nanousd": 1693000,
+        "ms": 1565
+      }
+    ],
+    "request": "32d52ce26ac523a07f1cb748ed1d2171ca71780a84970060e2f1c0c68e0287fa"
+  }
+}

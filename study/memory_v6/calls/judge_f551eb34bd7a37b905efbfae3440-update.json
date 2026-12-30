@@ -1,0 +1,37 @@
+{
+  "request": "d472ea359478ee4086fb5c074f96e4edf2d6ca0c2b353628bed6813bb6e8937d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both tab data sources and capture-file conversion, with support from the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1458,
+      "output": 58,
+      "total": 1516,
+      "cached": 0,
+      "reasoning": 20
+    },
+    "nanousd": 1748000,
+    "ms": 1637,
+    "attempts": [
+      {
+        "id": "6a08674c2c484c30b020de633827b2d6",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1458,
+          "output": 58,
+          "total": 1516,
+          "cached": 0,
+          "reasoning": 20
+        },
+        "held": 0,
+        "delta": -12267000,
+        "nanousd": 1748000,
+        "ms": 1617
+      }
+    ],
+    "request": "d472ea359478ee4086fb5c074f96e4edf2d6ca0c2b353628bed6813bb6e8937d"
+  }
+}

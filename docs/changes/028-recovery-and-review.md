@@ -1,0 +1,2 @@
+# 028 中斷計費與逐題複核
+2026-12-26。[規格 §§6–7、教材 17–19、25、31–35](../../study/PLAN.md) 及 [V9、V10](../../study/DEVLOG.md)。新增 code/study/journal.py、test_recovery.py、baseline_review.py 和 study/data/baseline-review.tsv。provider.py、runner.py、metrics.py 保留失敗請求，改為先看歷史再接續。合成的空答後重跑從少記一半修正為帳本與逐題均 260 tokens；5 項新測試通過。歷史 24 個回答加 4 筆更新重算為 28,689 tokens。[逐題表](../../study/review/A1125525.csv) 僅含 AI 判定，A4 的版本臨界仍待人工確認。正式 GPT 成績未產生。

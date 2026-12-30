@@ -1,0 +1,37 @@
+{
+  "request": "eef413b8c9908791f629913c1f067f3207571b4d335507f938f5d482d8877caa",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "With a capture loaded, dropping one file onto Wireshark’s main window replaces the existing capture [D359]. Dropping multiple files merges their packets in chronological order into a newly created temporary file [D359]. File → Merge is disabled when no capture file is loaded [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1614,
+      "output": 62,
+      "total": 1676,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 192400,
+    "ms": 1347,
+    "attempts": [
+      {
+        "id": "b74902c8ad644d278d85917a82fcda7c",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1614,
+          "output": 62,
+          "total": 1676,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1258100,
+        "nanousd": 192400,
+        "ms": 1330
+      }
+    ],
+    "request": "eef413b8c9908791f629913c1f067f3207571b4d335507f938f5d482d8877caa"
+  }
+}

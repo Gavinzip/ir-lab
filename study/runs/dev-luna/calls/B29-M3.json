@@ -1,0 +1,37 @@
+{
+  "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The two people were @oleavr and @hsorbo. [D255]",
+    "finished": true,
+    "usage": {
+      "input": 1013,
+      "output": 21,
+      "total": 1034,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 111800,
+    "ms": 831,
+    "attempts": [
+      {
+        "id": "467d37c496934d9685bd340f0388fb8d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1013,
+          "output": 21,
+          "total": 1034,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1098500,
+        "nanousd": 111800,
+        "ms": 826
+      }
+    ],
+    "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68"
+  }
+}

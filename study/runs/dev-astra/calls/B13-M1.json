@@ -1,0 +1,37 @@
+{
+  "request": "996544d606f09f584d59ea175a6157aeeca27ef8dc2cc9db7667629900997037",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The default view shows a live, scrolling list of intercepted HTTP requests and responses, called flows. Each entry displays details such as the request method, URL, response status code, response size, and duration.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 45,
+      "total": 103,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2264000,
+    "ms": 2196,
+    "attempts": [
+      {
+        "id": "24b416d3bd9347e0822c53279994b344",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 45,
+          "total": 103,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58192000,
+        "nanousd": 2264000,
+        "ms": 2194
+      }
+    ],
+    "request": "996544d606f09f584d59ea175a6157aeeca27ef8dc2cc9db7667629900997037"
+  }
+}

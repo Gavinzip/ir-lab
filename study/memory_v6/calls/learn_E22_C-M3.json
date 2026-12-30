@@ -1,0 +1,37 @@
+{
+  "request": "c583f0347eb732064702f899f98159c30980009b75dcc621ef148aafd581ab8b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The “Open Capture File” dialog can preview a selected capture file’s size and number of packets. [D349]",
+    "finished": true,
+    "usage": {
+      "input": 1447,
+      "output": 28,
+      "total": 1475,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1587000,
+    "ms": 1455,
+    "attempts": [
+      {
+        "id": "28db7df1746a4312a4f1a1d7383255d1",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1447,
+          "output": 28,
+          "total": 1475,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11942000,
+        "nanousd": 1587000,
+        "ms": 1436
+      }
+    ],
+    "request": "c583f0347eb732064702f899f98159c30980009b75dcc621ef148aafd581ab8b"
+  }
+}

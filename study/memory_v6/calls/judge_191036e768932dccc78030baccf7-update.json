@@ -1,0 +1,37 @@
+{
+  "request": "cf29c081b8c11698269a477eba706e2fa4acf83fcb831d1a16f562749d9a8c02",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes toggling with Return from opening with the right arrow, and both claims are supported.\"}",
+    "finished": true,
+    "usage": {
+      "input": 904,
+      "output": 37,
+      "total": 941,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1089000,
+    "ms": 1739,
+    "attempts": [
+      {
+        "id": "4169a99e54be440195cd3a225a12fe60",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 904,
+          "output": 37,
+          "total": 941,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10435000,
+        "nanousd": 1089000,
+        "ms": 1654
+      }
+    ],
+    "request": "cf29c081b8c11698269a477eba706e2fa4acf83fcb831d1a16f562749d9a8c02"
+  }
+}

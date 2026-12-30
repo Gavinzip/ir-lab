@@ -1,0 +1,37 @@
+{
+  "request": "cac3c70f51c2397339f1c37818300dad2b3dcbfc41ef274ece49e00b315e0c63",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The “Seconds Since Epoch” time display format indicates time relative to the epoch, which the guide defines as midnight UTC on January 1, 1970 (1970-01-01 00:00:00). [D448] [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1677,
+      "output": 57,
+      "total": 1734,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1962000,
+    "ms": 1953,
+    "attempts": [
+      {
+        "id": "2d92f22fcad343b78dcd4c7b6abc7aaf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1677,
+          "output": 57,
+          "total": 1734,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12509000,
+        "nanousd": 1962000,
+        "ms": 1927
+      }
+    ],
+    "request": "cac3c70f51c2397339f1c37818300dad2b3dcbfc41ef274ece49e00b315e0c63"
+  }
+}

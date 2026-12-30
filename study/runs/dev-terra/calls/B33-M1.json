@@ -1,0 +1,37 @@
+{
+  "request": "281b23a1aab5e745aeafee956a9aa3ff4f1055691d0c4744e4398f026cb5b330",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Use the Up and Down arrow keys to change the focused flow. Use the Left and Right arrow keys to switch between panes.",
+    "finished": true,
+    "usage": {
+      "input": 64,
+      "output": 153,
+      "total": 217,
+      "cached": 0,
+      "reasoning": 122
+    },
+    "nanousd": 829000,
+    "ms": 3485,
+    "attempts": [
+      {
+        "id": "fb9cedf74185432b851dcab4f15a2ade",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 64,
+          "output": 153,
+          "total": 217,
+          "cached": 0,
+          "reasoning": 122
+        },
+        "held": 0,
+        "delta": -6755000,
+        "nanousd": 829000,
+        "ms": 3481
+      }
+    ],
+    "request": "281b23a1aab5e745aeafee956a9aa3ff4f1055691d0c4744e4398f026cb5b330"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "319444b12cac93dfc18248328d3d53c8037a8c04fd88e03f89bdaa50e0a17882",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The statusbar’s middle section shows “Packets” for the number captured and “Displayed” for the number currently shown [D285].\n\n“Marked” appears only if any packets have been marked; “Dropped” appears only if Wireshark was unable to capture all packets [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1709,
+      "output": 62,
+      "total": 1771,
+      "cached": 1706,
+      "reasoning": 0
+    },
+    "nanousd": 398300,
+    "ms": 1890,
+    "attempts": [
+      {
+        "id": "031e091c49484b13b5def09c4977a83b",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1709,
+          "output": 62,
+          "total": 1771,
+          "cached": 1706,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14430700,
+        "nanousd": 398300,
+        "ms": 1847
+      }
+    ],
+    "request": "319444b12cac93dfc18248328d3d53c8037a8c04fd88e03f89bdaa50e0a17882"
+  }
+}

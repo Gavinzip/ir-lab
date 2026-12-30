@@ -1,0 +1,37 @@
+{
+  "request": "fdeb73bd85260b1cb75b0cc26dd9dd9996a1e2c520f1cd7fd36722376e5e2cdc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The packet remains visible in the packet list despite the display filter. It is marked *REF* in the Time column. [D448]",
+    "finished": true,
+    "usage": {
+      "input": 1323,
+      "output": 32,
+      "total": 1355,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1483000,
+    "ms": 1291,
+    "attempts": [
+      {
+        "id": "fda04f6613414952a77ac87dba81ad46",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1323,
+          "output": 32,
+          "total": 1355,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12143000,
+        "nanousd": 1483000,
+        "ms": 1278
+      }
+    ],
+    "request": "fdeb73bd85260b1cb75b0cc26dd9dd9996a1e2c520f1cd7fd36722376e5e2cdc"
+  }
+}

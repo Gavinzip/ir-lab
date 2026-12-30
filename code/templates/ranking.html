@@ -1,0 +1,20 @@
+{% from 'reader.html' import paper_url %}
+<section class="ranking" aria-label="檢索排名">
+  <header>
+    <h3>檢索排名</h3>
+    <span>候選 {{docs|length}} 篇{% if result %} · 引用 {{result.cited|length}} 篇{% endif %}</span>
+  </header>
+  <div class="rank-head" aria-hidden="true"><span>排名</span><span>文件</span><span>相似度</span><span>回答引用</span></div>
+  <ol>
+  {% for d in docs %}
+    {% set used = result and d.id in result.cited %}
+    <li class="rank-line {{'cited' if used}}" data-paper="{{loop.index}}" data-doc="{{d.id}}" data-url="{{d.url}}" data-score="{{d.score}}">
+      <span class="rank-no">{{'%02d'|format(loop.index)}}</span>
+      <a data-read href="{{paper_url(source_link(d,result.text if used else q),loop.index)}}" title="核對 {{d.title}}"><b>{{d.id}}</b><span>{{d.title or d.url}}</span></a>
+      <span class="similarity" aria-label="餘弦相似度 {{'%.4f'|format(d.score)}}">{{'%.4f'|format(d.score)}}<meter min="0" max="1" value="{{d.score}}" aria-hidden="true"></meter></span>
+      <span class="usage">{{'✓ 已引用' if used else ('未引用' if result else '—')}}</span>
+    </li>
+  {% endfor %}
+  </ol>
+  <p>分數越高，用詞越相近。這是 TF-IDF 餘弦相似度，無法代表答案正確率。</p>
+</section>

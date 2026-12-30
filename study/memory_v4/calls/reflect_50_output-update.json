@@ -1,0 +1,37 @@
+{
+  "request": "aa69d4c28173781de3cc9184b91fe29fb86107c90ccd792fc692896f673f6804",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Check that each compared role, direction, reference point, or exception matches its cited source, and abstain from unsupported distinctions.",
+    "finished": true,
+    "usage": {
+      "input": 584,
+      "output": 54,
+      "total": 638,
+      "cached": 0,
+      "reasoning": 23
+    },
+    "nanousd": 854000,
+    "ms": 1887,
+    "attempts": [
+      {
+        "id": "9bb7e2bff48c47f8b9c1d923f24cd9bd",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 584,
+          "output": 54,
+          "total": 638,
+          "cached": 0,
+          "reasoning": 23
+        },
+        "held": 0,
+        "delta": -9378000,
+        "nanousd": 854000,
+        "ms": 1876
+      }
+    ],
+    "request": "aa69d4c28173781de3cc9184b91fe29fb86107c90ccd792fc692896f673f6804"
+  }
+}

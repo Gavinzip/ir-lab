@@ -1,0 +1,37 @@
+{
+  "request": "0da9881e1f467c34791e819decf18e8cb1d59adb4b8ad7813d1d3c7788ad79ad",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Three.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 6,
+      "total": 62,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 172000,
+    "ms": 1495,
+    "attempts": [
+      {
+        "id": "3a5a08c81e1644fe9d5d3eac63c28268",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 6,
+          "total": 62,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14922000,
+        "nanousd": 172000,
+        "ms": 1491
+      }
+    ],
+    "request": "0da9881e1f467c34791e819decf18e8cb1d59adb4b8ad7813d1d3c7788ad79ad"
+  }
+}

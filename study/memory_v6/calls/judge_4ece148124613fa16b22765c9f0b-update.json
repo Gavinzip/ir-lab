@@ -1,0 +1,37 @@
+{
+  "request": "72357334d3dd7cb0dceb959713ddd3085efd1c58e4cc40ba6dee5e738f120883",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the disk image, current default format, and earlier default, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1305,
+      "output": 36,
+      "total": 1341,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1485000,
+    "ms": 1957,
+    "attempts": [
+      {
+        "id": "66b1f4fe7b1c445490abeed09365f3ac",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1305,
+          "output": 36,
+          "total": 1341,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11289000,
+        "nanousd": 1485000,
+        "ms": 1932
+      }
+    ],
+    "request": "72357334d3dd7cb0dceb959713ddd3085efd1c58e4cc40ba6dee5e738f120883"
+  }
+}

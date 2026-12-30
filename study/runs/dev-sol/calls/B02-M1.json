@@ -1,0 +1,37 @@
+{
+  "request": "a459a56c92f02715c5b6ff08b09b555fa9868dea8537703a05304858da5ecde1",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The Packet Range frame controls which packets are printed, such as all packets, displayed packets, or a specified range. The Packet Format frame controls what is printed for each of those packets: the summary line, protocol details, and/or raw packet bytes.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 54,
+      "total": 113,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 658000,
+    "ms": 1704,
+    "attempts": [
+      {
+        "id": "d2ca31ed7ee04783a6f31bac0e3b9268",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 54,
+          "total": 113,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14474000,
+        "nanousd": 658000,
+        "ms": 1703
+      }
+    ],
+    "request": "a459a56c92f02715c5b6ff08b09b555fa9868dea8537703a05304858da5ecde1"
+  }
+}

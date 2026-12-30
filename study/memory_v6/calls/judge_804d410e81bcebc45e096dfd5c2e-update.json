@@ -1,0 +1,37 @@
+{
+  "request": "937fd2e4c907c82e94bc89a27f8a3fa25d79575e3778c0de05e2baac63764cfb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the temporary control, persistent context-menu setting, and storage location, all supported by D274.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1308,
+      "output": 39,
+      "total": 1347,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1503000,
+    "ms": 1681,
+    "attempts": [
+      {
+        "id": "9ba9f9435605458dae23e9097670cdbf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1308,
+          "output": 39,
+          "total": 1347,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11790000,
+        "nanousd": 1503000,
+        "ms": 1624
+      }
+    ],
+    "request": "937fd2e4c907c82e94bc89a27f8a3fa25d79575e3778c0de05e2baac63764cfb"
+  }
+}

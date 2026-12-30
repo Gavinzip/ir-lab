@@ -1,0 +1,37 @@
+{
+  "request": "dfd686a2a55dea2a33ee67065b5055fcdc2073437230853ba4b36072ba593fbe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the bullet, hovering, and clicking, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 961,
+      "output": 35,
+      "total": 996,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1136000,
+    "ms": 1619,
+    "attempts": [
+      {
+        "id": "8c3116a0efc34d5ca9ac1c25dbd70e5e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 961,
+          "output": 35,
+          "total": 996,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10772000,
+        "nanousd": 1136000,
+        "ms": 1599
+      }
+    ],
+    "request": "dfd686a2a55dea2a33ee67065b5055fcdc2073437230853ba4b36072ba593fbe"
+  }
+}

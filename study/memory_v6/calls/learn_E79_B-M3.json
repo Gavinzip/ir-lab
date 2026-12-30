@@ -1,0 +1,37 @@
+{
+  "request": "0a043c8c80d61eb644279f8d90be238ec96df0047c3e203c9831342d998659d4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "- Print preview: Shows the result of changes to packet format settings. [D379]\n- Tab and Shift + Tab: Move between screen elements, such as the toolbars, packet list, and packet detail. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1199,
+      "output": 51,
+      "total": 1250,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1454000,
+    "ms": 1741,
+    "attempts": [
+      {
+        "id": "b3a5d100e17642daa6350b515c22372b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1199,
+          "output": 51,
+          "total": 1250,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11177000,
+        "nanousd": 1454000,
+        "ms": 1682
+      }
+    ],
+    "request": "0a043c8c80d61eb644279f8d90be238ec96df0047c3e203c9831342d998659d4"
+  }
+}

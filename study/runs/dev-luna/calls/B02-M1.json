@@ -1,0 +1,37 @@
+{
+  "request": "bd17cc2b4bde420643a9518e3323bd4f232731cfbf14233f3431a9293bcfdf21",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Packet Range frame selects which packets to print; the Packet Format frame controls what information and level of detail to include for those packets, such as summaries, packet details, or bytes.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 162,
+      "total": 221,
+      "cached": 0,
+      "reasoning": 119
+    },
+    "nanousd": 86900,
+    "ms": 1392,
+    "attempts": [
+      {
+        "id": "75f09770d29340c6ae8afe876cbdb985",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 162,
+          "total": 221,
+          "cached": 0,
+          "reasoning": 119
+        },
+        "held": 0,
+        "delta": -669600,
+        "nanousd": 86900,
+        "ms": 1390
+      }
+    ],
+    "request": "bd17cc2b4bde420643a9518e3323bd4f232731cfbf14233f3431a9293bcfdf21"
+  }
+}

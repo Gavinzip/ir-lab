@@ -1,0 +1,37 @@
+{
+  "request": "488e34bd6517db0d2406f25d00d38d6dd56bcc8dda12b36450eaafb93325087d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes the unary presence relation from binary equality, as supported by D413.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1230,
+      "output": 34,
+      "total": 1264,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1400000,
+    "ms": 1745,
+    "attempts": [
+      {
+        "id": "b74df665434c4911b8e9676c0c37e47c",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1230,
+          "output": 34,
+          "total": 1264,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11847000,
+        "nanousd": 1400000,
+        "ms": 1700
+      }
+    ],
+    "request": "488e34bd6517db0d2406f25d00d38d6dd56bcc8dda12b36450eaafb93325087d"
+  }
+}

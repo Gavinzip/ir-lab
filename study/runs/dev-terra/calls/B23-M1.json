@@ -1,0 +1,37 @@
+{
+  "request": "44e023a3d2b6f550d8bf3ca245e9dd72a7223e00eabb6642df2b21dd896c7050",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The screenshots may show a different Wireshark version, operating system, or display configuration. Available network interfaces and captured traffic also vary by computer and network.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 66,
+      "total": 123,
+      "cached": 0,
+      "reasoning": 29
+    },
+    "nanousd": 387000,
+    "ms": 1790,
+    "attempts": [
+      {
+        "id": "5b6bf85696944e3a814d1ffb49568a4f",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 66,
+          "total": 123,
+          "cached": 0,
+          "reasoning": 29
+        },
+        "held": 0,
+        "delta": -7170000,
+        "nanousd": 387000,
+        "ms": 1788
+      }
+    ],
+    "request": "44e023a3d2b6f550d8bf3ca245e9dd72a7223e00eabb6642df2b21dd896c7050"
+  }
+}

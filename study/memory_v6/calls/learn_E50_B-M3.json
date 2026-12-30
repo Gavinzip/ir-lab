@@ -1,0 +1,37 @@
+{
+  "request": "aae46e3c7521a7816de10367237155f234f3a61a2180cba9898dd8507c7957e6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "- Typing anywhere in the main window starts filling in a display filter. [D168]\n- In the Packet Details pop-up menu, Filter Field Reference opens the selected protocol’s filter field reference web page in your browser. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1454,
+      "output": 53,
+      "total": 1507,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1719000,
+    "ms": 1745,
+    "attempts": [
+      {
+        "id": "43fbbae01a2d4b7ab9bd2f0006ea7dbc",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1454,
+          "output": 53,
+          "total": 1507,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11747000,
+        "nanousd": 1719000,
+        "ms": 1727
+      }
+    ],
+    "request": "aae46e3c7521a7816de10367237155f234f3a61a2180cba9898dd8507c7957e6"
+  }
+}

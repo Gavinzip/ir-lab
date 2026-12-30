@@ -1,0 +1,256 @@
+{
+  "id": "B01",
+  "phase": "adapt",
+  "question": "Who converted the Wireshark guide from DocBook/XML to AsciiDoc?",
+  "docs": [
+    {
+      "id": "D029",
+      "title": "4. About this document",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAbout.html",
+      "excerpt": "4. About this document Prev Preface Next 4. About this document This book was originally developed by Richard Sharpe with funds provided by the Wireshark Fund. It was updated by Ed Warnicke and more recently redesigned and updated by Ulf Lamping . It was originally written in DocBook/XML and converted to AsciiDoc by Gerald Combs. Prev Up Next 3. Acknowledgements Home 5. Where to get the latest copy of this document?",
+      "score": 0.4556351345852905
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.08878068548532253
+    },
+    {
+      "id": "D010",
+      "title": "Preface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/Preface.html",
+      "excerpt": "Preface Prev Next Preface 1. Foreword 2. Who should read this document? 3. Acknowledgements 4. About this document 5. Where to get the latest copy of this document? 6. Providing feedback about this document 7. Typographic Conventions 7.1. Admonitions 7.2. Shell Prompt and Source Code Examples 1. Foreword Wireshark is the world’s foremost network protocol analyzer, but the rich feature set can be daunting for the unfamiliar. This document is part of an effort by the Wireshark team to improve Wireshark’s usability. We hope that you find it useful and look forward to your comments. Prev Next Wireshark User’s Guide Home 2. Who should read this document?",
+      "score": 0.07865927222291556
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.06324611335705
+    },
+    {
+      "id": "D071",
+      "title": "Acknowledgements | Nmap Network Scanning",
+      "url": "https://nmap.org/book/acknowledgements.html",
+      "excerpt": "Acknowledgements When I first floated the idea of writing an Nmap book to the nmap-hackers mailing list, I was inundated with suggestions and offers to help. This outpouring of enthusiasm convinced me to proceed. My complete naivety about how much work was involved also contributed to my decision. It has been quite an undertaking, but what kept me going chapter by chapter was a private review group called the nmap-writers . They provided invaluable feedback, advice, and detailed review notes throughout the process. In particular, I would like to thank the following people: David Fifield is listed first (everyone else is alphabetical) because he was a tremendous help during the book writing process. He solved a number of technical DocBook problems, created many of the final illustrations from my terrible drafts, dramatically improved the index, helped with proofreading, and even wrote Chapter 12, Zenmap GUI Users' Guide . Matt Baxter",
+      "score": 0.0580599014275252
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Gerald Combs.",
+      "finished": true,
+      "usage": {
+        "input": 57,
+        "output": 9,
+        "total": 66,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 204000,
+      "ms": 2488,
+      "attempts": [
+        {
+          "id": "69407f0f189c4b428087e575008fb34c",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 57,
+            "output": 9,
+            "total": 66,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -14874000,
+          "nanousd": 204000,
+          "ms": 2487
+        }
+      ],
+      "request": "4fbc51222c4642ad489f5265fb5a19f11b38b113cb668d402510102dee2368d5",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Gerald Combs converted the Wireshark guide from DocBook/XML to AsciiDoc [D029].",
+      "finished": true,
+      "usage": {
+        "input": 1315,
+        "output": 26,
+        "total": 1341,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2890000,
+      "ms": 1321,
+      "attempts": [
+        {
+          "id": "3e58749bfe554d259ed1ef9bb4dd243b",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1315,
+            "output": 26,
+            "total": 1341,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -23764000,
+          "nanousd": 2890000,
+          "ms": 1320
+        }
+      ],
+      "request": "ca66012ae7bbea020503f70455d4bfd3ddaf023875585a33d2be74da4a55d56d",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D029"
+      ],
+      "documents": [
+        "D029",
+        "D017",
+        "D010",
+        "D296",
+        "D071"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Gerald Combs converted the Wireshark User’s Guide from DocBook/XML to AsciiDoc [D029].",
+      "finished": true,
+      "usage": {
+        "input": 1315,
+        "output": 28,
+        "total": 1343,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2910000,
+      "ms": 1377,
+      "attempts": [
+        {
+          "id": "c964aa9cd62542099e67f9cf4506d71d",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1315,
+            "output": 28,
+            "total": 1343,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -23744000,
+          "nanousd": 2910000,
+          "ms": 1376
+        }
+      ],
+      "request": "ca66012ae7bbea020503f70455d4bfd3ddaf023875585a33d2be74da4a55d56d",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D029"
+      ],
+      "documents": [
+        "D029",
+        "D017",
+        "D010",
+        "D296",
+        "D071"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "Correct. The cited conversion clause identifies the requested role despite nearby names for other tasks.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.2-sol",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"names\",\"format\"],\"lesson\":\"Match the requested action to the person credited in the same clause, rather than choosing from nearby names.\"}",
+    "finished": true,
+    "usage": {
+      "input": 402,
+      "output": 39,
+      "total": 441,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1194000,
+    "ms": 1342,
+    "attempts": [
+      {
+        "id": "1f30fffc9c11477a9218379bfdfcf33f",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 402,
+          "output": 39,
+          "total": 441,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -16892000,
+        "nanousd": 1194000,
+        "ms": 1341
+      }
+    ],
+    "request": "13d537185c5b3d6c1d096d01c4a3112cfbde618fd5c591edc3fbe9b0dd76d815"
+  },
+  "decision": {
+    "action": "SKIP",
+    "reason": "unsafe_or_invalid"
+  },
+  "done": true
+}

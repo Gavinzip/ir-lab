@@ -1,0 +1,382 @@
+{
+  "base": {
+    "complete": 8,
+    "missing": [
+      "N03",
+      "N06"
+    ],
+    "matches": {
+      "N01": {
+        "Find Next Ctrl + N": [
+          "D189"
+        ],
+        "Find Previous Ctrl + B": [
+          "D189"
+        ],
+        "matching the settings from “Find Packet": [
+          "D189"
+        ]
+      },
+      "N02": {
+        "higher-level protocols might overwrite information": [
+          "D264"
+        ],
+        "isn’t present in the captured data": [
+          "D269"
+        ],
+        "enclosed in square brackets": [
+          "D269"
+        ]
+      },
+      "N03": {
+        "detect them as a single file set": [],
+        "spread over several directories the mechanism will fail": []
+      },
+      "N04": {
+        "or F8": [
+          "D264"
+        ],
+        "or F7": [
+          "D264"
+        ],
+        "even if the packet list is not in focus": [
+          "D264"
+        ]
+      },
+      "N05": {
+        "Analyze → Display Filters": [
+          "D418"
+        ],
+        "Analyze → Display Filter Macros": [
+          "D423"
+        ]
+      },
+      "N06": {
+        "is present is a unary relation": [
+          "D413"
+        ],
+        "binary relations which require additional data": [],
+        "equality relation": []
+      },
+      "N07": {
+        "currently selected subtree": [
+          "D196",
+          "D398"
+        ],
+        "collapses the tree view of all packets in the capture list": [
+          "D196",
+          "D398"
+        ]
+      },
+      "N08": {
+        "limits the search type to String and Regular Expression": [
+          "D428"
+        ],
+        "searches only the packet details of the currently selected packet": [
+          "D428"
+        ]
+      },
+      "N09": {
+        "pcapng supports comments, pcap does not": [
+          "D189"
+        ]
+      },
+      "N11": {
+        "Links are underlined and displayed in blue": [
+          "D269"
+        ],
+        "double-click on a link, Wireshark will jump": [
+          "D269"
+        ]
+      }
+    }
+  },
+  "rank": {
+    "complete": 8,
+    "missing": [
+      "N03",
+      "N06"
+    ],
+    "matches": {
+      "N01": {
+        "Find Next Ctrl + N": [
+          "D189"
+        ],
+        "Find Previous Ctrl + B": [
+          "D189"
+        ],
+        "matching the settings from “Find Packet": [
+          "D189"
+        ]
+      },
+      "N02": {
+        "higher-level protocols might overwrite information": [
+          "D264"
+        ],
+        "isn’t present in the captured data": [
+          "D269"
+        ],
+        "enclosed in square brackets": [
+          "D269"
+        ]
+      },
+      "N03": {
+        "detect them as a single file set": [],
+        "spread over several directories the mechanism will fail": []
+      },
+      "N04": {
+        "or F8": [
+          "D264"
+        ],
+        "or F7": [
+          "D264"
+        ],
+        "even if the packet list is not in focus": [
+          "D264"
+        ]
+      },
+      "N05": {
+        "Analyze → Display Filters": [
+          "D418"
+        ],
+        "Analyze → Display Filter Macros": [
+          "D423"
+        ]
+      },
+      "N06": {
+        "is present is a unary relation": [
+          "D413"
+        ],
+        "binary relations which require additional data": [],
+        "equality relation": []
+      },
+      "N07": {
+        "currently selected subtree": [
+          "D196",
+          "D398"
+        ],
+        "collapses the tree view of all packets in the capture list": [
+          "D196",
+          "D398"
+        ]
+      },
+      "N08": {
+        "limits the search type to String and Regular Expression": [
+          "D428"
+        ],
+        "searches only the packet details of the currently selected packet": [
+          "D428"
+        ]
+      },
+      "N09": {
+        "pcapng supports comments, pcap does not": [
+          "D189"
+        ]
+      },
+      "N11": {
+        "Links are underlined and displayed in blue": [
+          "D269"
+        ],
+        "double-click on a link, Wireshark will jump": [
+          "D269"
+        ]
+      }
+    }
+  },
+  "span": {
+    "complete": 9,
+    "missing": [
+      "N06"
+    ],
+    "matches": {
+      "N01": {
+        "Find Next Ctrl + N": [
+          "D189"
+        ],
+        "Find Previous Ctrl + B": [
+          "D189"
+        ],
+        "matching the settings from “Find Packet": [
+          "D189"
+        ]
+      },
+      "N02": {
+        "higher-level protocols might overwrite information": [
+          "D264"
+        ],
+        "isn’t present in the captured data": [
+          "D269"
+        ],
+        "enclosed in square brackets": [
+          "D269"
+        ]
+      },
+      "N03": {
+        "detect them as a single file set": [
+          "D369"
+        ],
+        "spread over several directories the mechanism will fail": [
+          "D369"
+        ]
+      },
+      "N04": {
+        "or F8": [
+          "D168",
+          "D264"
+        ],
+        "or F7": [
+          "D168",
+          "D264"
+        ],
+        "even if the packet list is not in focus": [
+          "D264"
+        ]
+      },
+      "N05": {
+        "Analyze → Display Filters": [
+          "D418"
+        ],
+        "Analyze → Display Filter Macros": [
+          "D423"
+        ]
+      },
+      "N06": {
+        "is present is a unary relation": [],
+        "binary relations which require additional data": [
+          "D413"
+        ],
+        "equality relation": [
+          "D413"
+        ]
+      },
+      "N07": {
+        "currently selected subtree": [
+          "D196",
+          "D398"
+        ],
+        "collapses the tree view of all packets in the capture list": [
+          "D398"
+        ]
+      },
+      "N08": {
+        "limits the search type to String and Regular Expression": [
+          "D428"
+        ],
+        "searches only the packet details of the currently selected packet": [
+          "D428"
+        ]
+      },
+      "N09": {
+        "pcapng supports comments, pcap does not": [
+          "D189"
+        ]
+      },
+      "N11": {
+        "Links are underlined and displayed in blue": [
+          "D269"
+        ],
+        "double-click on a link, Wireshark will jump": [
+          "D269"
+        ]
+      }
+    }
+  },
+  "both": {
+    "complete": 9,
+    "missing": [
+      "N06"
+    ],
+    "matches": {
+      "N01": {
+        "Find Next Ctrl + N": [
+          "D189"
+        ],
+        "Find Previous Ctrl + B": [
+          "D189"
+        ],
+        "matching the settings from “Find Packet": [
+          "D189"
+        ]
+      },
+      "N02": {
+        "higher-level protocols might overwrite information": [
+          "D264"
+        ],
+        "isn’t present in the captured data": [
+          "D269"
+        ],
+        "enclosed in square brackets": [
+          "D269"
+        ]
+      },
+      "N03": {
+        "detect them as a single file set": [
+          "D369"
+        ],
+        "spread over several directories the mechanism will fail": [
+          "D369"
+        ]
+      },
+      "N04": {
+        "or F8": [
+          "D168",
+          "D264"
+        ],
+        "or F7": [
+          "D168",
+          "D264"
+        ],
+        "even if the packet list is not in focus": [
+          "D264"
+        ]
+      },
+      "N05": {
+        "Analyze → Display Filters": [
+          "D418"
+        ],
+        "Analyze → Display Filter Macros": [
+          "D423"
+        ]
+      },
+      "N06": {
+        "is present is a unary relation": [],
+        "binary relations which require additional data": [
+          "D413"
+        ],
+        "equality relation": [
+          "D413"
+        ]
+      },
+      "N07": {
+        "currently selected subtree": [
+          "D196",
+          "D398"
+        ],
+        "collapses the tree view of all packets in the capture list": [
+          "D398"
+        ]
+      },
+      "N08": {
+        "limits the search type to String and Regular Expression": [
+          "D428"
+        ],
+        "searches only the packet details of the currently selected packet": [
+          "D428"
+        ]
+      },
+      "N09": {
+        "pcapng supports comments, pcap does not": [
+          "D189"
+        ]
+      },
+      "N11": {
+        "Links are underlined and displayed in blue": [
+          "D269"
+        ],
+        "double-click on a link, Wireshark will jump": [
+          "D269"
+        ]
+      }
+    }
+  }
+}

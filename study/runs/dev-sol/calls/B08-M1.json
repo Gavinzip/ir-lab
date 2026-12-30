@@ -1,0 +1,37 @@
+{
+  "request": "28594713c5190701cdbc9010cdec2498b46d850e4e40c96b75c5de05398932a3",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Gerald Combs originally developed Wireshark, then called Ethereal. Laura Chappell wrote the book “Wireshark Network Analysis.”",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 33,
+      "total": 89,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 442000,
+    "ms": 1740,
+    "attempts": [
+      {
+        "id": "43a6221f728140fea8f0791ffc5137f2",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 33,
+          "total": 89,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14672000,
+        "nanousd": 442000,
+        "ms": 1737
+      }
+    ],
+    "request": "28594713c5190701cdbc9010cdec2498b46d850e4e40c96b75c5de05398932a3"
+  }
+}

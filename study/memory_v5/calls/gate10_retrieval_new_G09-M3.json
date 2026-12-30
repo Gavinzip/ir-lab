@@ -1,0 +1,37 @@
+{
+  "request": "c8df85ed8cf9810ead2de3485d95dd0916896e6e36201a88dadb2cbc075e4530",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Next Packet in History uses Alt + → to move forward to the next visited packet. Previous Packet in History uses Alt + ← to move backward to a previously visited packet [D203]. On macOS, the corresponding shortcuts are Option + → and Option + ← [D168].",
+    "finished": true,
+    "usage": {
+      "input": 1502,
+      "output": 60,
+      "total": 1562,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1802000,
+    "ms": 1840,
+    "attempts": [
+      {
+        "id": "492038e2a4d84478aa246cd8b9355ebc",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1502,
+          "output": 60,
+          "total": 1562,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12207000,
+        "nanousd": 1802000,
+        "ms": 1829
+      }
+    ],
+    "request": "c8df85ed8cf9810ead2de3485d95dd0916896e6e36201a88dadb2cbc075e4530"
+  }
+}

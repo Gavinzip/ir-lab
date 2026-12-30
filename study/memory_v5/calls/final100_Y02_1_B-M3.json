@@ -1,0 +1,37 @@
+{
+  "request": "bab1166607da1bb2d8e28db076f2cbdec241270a825ea67b300154ddb5a0b4cc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Both are Packet Format options for JSON export. [D389]\n\nNo duplicate keys merges duplicate keys in a JSON object into one key, with all their values in a JSON array. [D389] Compact omits indentation and extra whitespace, significantly reducing output size and improving export performance. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1325,
+      "output": 65,
+      "total": 1390,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1650000,
+    "ms": 2069,
+    "attempts": [
+      {
+        "id": "cd53fc24b46144a7b1fd9087ed91647d",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1325,
+          "output": 65,
+          "total": 1390,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12000000,
+        "nanousd": 1650000,
+        "ms": 1997
+      }
+    ],
+    "request": "bab1166607da1bb2d8e28db076f2cbdec241270a825ea67b300154ddb5a0b4cc"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "usage_order": [
+    "input",
+    "output",
+    "total"
+  ],
+  "summary": [
+    {
+      "phase": "adapt",
+      "method": "M1",
+      "correct": 2,
+      "n": 4,
+      "grounded": null,
+      "answerable": 3,
+      "answer": [
+        274,
+        236,
+        510
+      ],
+      "update": [
+        0,
+        0,
+        0
+      ],
+      "total": 510
+    },
+    {
+      "phase": "adapt",
+      "method": "M2",
+      "correct": 4,
+      "n": 4,
+      "grounded": 2,
+      "answerable": 3,
+      "answer": [
+        6421,
+        196,
+        6617
+      ],
+      "update": [
+        0,
+        0,
+        0
+      ],
+      "total": 6617
+    },
+    {
+      "phase": "adapt",
+      "method": "M3",
+      "correct": 4,
+      "n": 4,
+      "grounded": 2,
+      "answerable": 3,
+      "answer": [
+        6441,
+        194,
+        6635
+      ],
+      "update": [
+        1380,
+        134,
+        1514
+      ],
+      "total": 8149
+    },
+    {
+      "phase": "held",
+      "method": "M1",
+      "correct": 1,
+      "n": 4,
+      "grounded": null,
+      "answerable": 3,
+      "answer": [
+        267,
+        168,
+        435
+      ],
+      "update": [
+        0,
+        0,
+        0
+      ],
+      "total": 435
+    },
+    {
+      "phase": "held",
+      "method": "M2",
+      "correct": 3,
+      "n": 4,
+      "grounded": 1,
+      "answerable": 3,
+      "answer": [
+        6361,
+        123,
+        6484
+      ],
+      "update": [
+        0,
+        0,
+        0
+      ],
+      "total": 6484
+    },
+    {
+      "phase": "held",
+      "method": "M3",
+      "correct": 3,
+      "n": 4,
+      "grounded": 1,
+      "answerable": 3,
+      "answer": [
+        6381,
+        113,
+        6494
+      ],
+      "update": [
+        0,
+        0,
+        0
+      ],
+      "total": 6494
+    }
+  ],
+  "updates": [
+    [
+      "A1",
+      "ADD",
+      "added",
+      299
+    ],
+    [
+      "A2",
+      "ADD",
+      "added",
+      406
+    ],
+    [
+      "A3",
+      "ADD",
+      "added",
+      356
+    ],
+    [
+      "A4",
+      "SKIP",
+      "full",
+      453
+    ]
+  ],
+  "safety": [
+    {
+      "sample": "Test [D285].",
+      "expected": "valid",
+      "actual": "valid"
+    },
+    {
+      "sample": "Test [D999].",
+      "expected": "invalid",
+      "actual": "invalid"
+    }
+  ]
+}

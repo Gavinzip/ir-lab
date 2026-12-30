@@ -1,0 +1,37 @@
+{
+  "request": "2b32802c35aa47b5b4cd00da19e328bf3911e35afe1f2bc910dad6d095c25ca9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly lists Ctrl + G for Go to Packet.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1231,
+      "output": 29,
+      "total": 1260,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1376000,
+    "ms": 1314,
+    "attempts": [
+      {
+        "id": "324bbd114a1649f799935f786b1d4846",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1231,
+          "output": 29,
+          "total": 1260,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11310000,
+        "nanousd": 1376000,
+        "ms": 1300
+      }
+    ],
+    "request": "2b32802c35aa47b5b4cd00da19e328bf3911e35afe1f2bc910dad6d095c25ca9"
+  }
+}

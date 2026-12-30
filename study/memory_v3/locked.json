@@ -1,0 +1,32 @@
+{
+  "files": {
+    "code/memory_v3/learn.py": "d1ce6e7f8c8f44e074d4758ec4914d8678db262b0ea4490cfe6718d40865f77a",
+    "code/memory_v3/selectors.py": "900265ddb79f058a20ddffeaae25225ab3939865d835ba7db6f22023620e5bce",
+    "code/memory_v3/trial.py": "ad3014244812b6104baa1290c3a65d4fc73ec14a6bb019dee5744839976e49f8",
+    "code/memory_v3/score.py": "f67aed0059894634a3369744abd25bb4312e060b8f78aa66798ede8b5f42fbe8",
+    "study/memory_v3/questions.sha256": "48e09d7cea8e3d52c7d01bdcf81893290255bbf06d4fa1a02e3fc2ba5ff31683",
+    "study/retrieval_trial/locked.json": "ce74d42a4618f95e5dc20245b77f7bd9a2142a0baa0dac60a51c59f92be05799",
+    "study/runs/official/A01.json": "8181251e0864215d89c23fe9534e3b57edab516be758ac14d04429c170eed872",
+    "study/runs/dev-astra/B18.json": "b74a76ebdde428bf88f3237e59bc9dbcc56ef0b0f7df3fdc3cc7351027d2a69c",
+    "study/runs/dev-astra/B36.json": "69c89d029ced1cb4c8ac16fbe5899e70c7cdf85da63647844be22f0de479a8a2",
+    "study/runs/dev-astra/B02.json": "01ca1795407375fb12990925f7303b6952c1e586b3460c18fb8ed09008b82f78",
+    "study/runs/dev-astra/B21.json": "1c64c5bf46c702926aee37f7ac3299f911242032baede779307643e0e110daa7",
+    "study/runs/dev-astra/B07.json": "8e8c725f80e871756db42b5b9d00f621b2d54bb914aabfcdd99e094cc1b9e81c",
+    "study/runs/official/A04.json": "7a87440b4708cc63de6e91495b2770710bec344334778da0da46ba59343b3c59",
+    "study/runs/dev-astra/B04.json": "232ec0bd93753597085d5da656e9577dde5d4bb1aec65a03bf94b8e782b174d6",
+    "study/runs/dev-astra/B05.json": "5dc1da1eb4a7d331b3510a89d2cba237d9d52e2222e7e7d6cc6ea298ec5ec17a",
+    "study/runs/official/A02.json": "292694a52e09a2826cfc9ee8e74c9e1b2d8b454f12dd5b2d89f2bb2d0e7eba54",
+    "study/runs/dev-astra/B27.json": "0d9a9076b32c44e58351e349a5c39cae00efa742cac6d6b75943ea4b93fad9c3",
+    "study/runs/dev-astra/B32.json": "d0fd411cdbea77a4930bf5a1d8278a31b317b27bf7d6fac002e79054e1773741",
+    "study/runs/official/A03.json": "0c3138ff088fdcf7adf858e96b00f35f81a945c0baf267aa82d3ac52a9c540d9",
+    "study/runs/dev-astra/B03.json": "58c34d43eb693c61490edc694ae05eb509369ac5e423727a491027cbeff04ab3"
+  },
+  "model": "gpt-6.3-astra",
+  "episodes": "01f4e7e5368287784c0f440eaa40e4d0b82fd49de5cf802ad2dd06f52d1b34c3",
+  "evidence": "e42467f0af09195ef6c2d4645a6760cdd77d4f53737496eeaa1479d0b9518e80",
+  "training": {
+    "effects": "f24d4e7f40d97e6c2888c4eb567b2f750c10b086cd6b2e81e461bef4eaa2db87",
+    "output": "d68ef89ff8c8569cd284367acc944fcfeecd93622a3937b48775a164e368476e",
+    "conditions": "07e8de90465b1d47a45636a70033d2c7aa259b6df1bcf9585af6fc5d67290146"
+  }
+}

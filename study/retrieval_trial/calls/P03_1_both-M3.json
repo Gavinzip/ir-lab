@@ -1,0 +1,37 @@
+{
+  "request": "f1077f0d1a5b641d64cf609867d9e8cc994b919e550a1c6a15d5d019d4832068",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Mark a packet to highlight it for later review or select it for saving, exporting, or printing [D438]. Ignore a packet to exclude it from analysis, making Wireshark behave as though it does not exist in the capture [D443]. Both states are temporary and lost when the capture file is closed [D438] [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1542,
+      "output": 74,
+      "total": 1616,
+      "cached": 1227,
+      "reasoning": 0
+    },
+    "nanousd": 5970800,
+    "ms": 2087,
+    "attempts": [
+      {
+        "id": "9fe901e1ad3845d7800d572e79ce9029",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1542,
+          "output": 74,
+          "total": 1616,
+          "cached": 1227,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109253200,
+        "nanousd": 5970800,
+        "ms": 2079
+      }
+    ],
+    "request": "f1077f0d1a5b641d64cf609867d9e8cc994b919e550a1c6a15d5d019d4832068"
+  }
+}

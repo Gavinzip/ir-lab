@@ -1,0 +1,37 @@
+{
+  "request": "915b44e31f296939ebda743f43a5aa46dc33e4fb5a6ab8f0c9d86eae5f3201dc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark lists 500 MB of available RAM and 500 MB of available disk space. Larger capture files require more RAM and additional disk space. [D066]",
+    "finished": true,
+    "usage": {
+      "input": 1519,
+      "output": 38,
+      "total": 1557,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1709000,
+    "ms": 1526,
+    "attempts": [
+      {
+        "id": "8da10e6d6b52487db3250d630227acdf",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1519,
+          "output": 38,
+          "total": 1557,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12507000,
+        "nanousd": 1709000,
+        "ms": 1510
+      }
+    ],
+    "request": "915b44e31f296939ebda743f43a5aa46dc33e4fb5a6ab8f0c9d86eae5f3201dc"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "47ba438883bc909c8a414be9178a12454cbd1aada3868fe630b5c58437a7bae5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Gerald Combs initially developed Wireshark [D087]. Richard Sharpe originally developed the book, with funding from the Wireshark Fund [D029].",
+    "finished": true,
+    "usage": {
+      "input": 1209,
+      "output": 37,
+      "total": 1246,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1394000,
+    "ms": 1334,
+    "attempts": [
+      {
+        "id": "71892b00cf6e41d6a7bd3bc333f4a525",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1209,
+          "output": 37,
+          "total": 1246,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11472000,
+        "nanousd": 1394000,
+        "ms": 1331
+      }
+    ],
+    "request": "47ba438883bc909c8a414be9178a12454cbd1aada3868fe630b5c58437a7bae5"
+  }
+}

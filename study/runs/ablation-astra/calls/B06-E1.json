@@ -1,0 +1,37 @@
+{
+  "request": "277de2c6fbeebf9f42efba483a21e49355d35a820699c6dbd536273907d000e8",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Wireshark book is intended for anyone who uses Wireshark. [D017] It covers all basic features and some advanced features, but its coverage is not exhaustive due to Wireshark’s complexity. [D017]",
+    "finished": true,
+    "usage": {
+      "input": 1025,
+      "output": 51,
+      "total": 1076,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 10240000,
+    "ms": 1702,
+    "attempts": [
+      {
+        "id": "1254f2c711e14f19a442d42d36d512a3",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1025,
+          "output": 51,
+          "total": 1076,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -88512000,
+        "nanousd": 10240000,
+        "ms": 1696
+      }
+    ],
+    "request": "277de2c6fbeebf9f42efba483a21e49355d35a820699c6dbd536273907d000e8"
+  }
+}

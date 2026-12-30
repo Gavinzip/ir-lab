@@ -1,0 +1,132 @@
+{
+  "id": "B05",
+  "phase": "dev",
+  "question": "Contrast the minimum support lifetime of a Wireshark release with the possible extensions in months.",
+  "docs": [
+    {
+      "id": "D073",
+      "title": "1.4. Release Life Cycle",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html",
+      "excerpt": "1.4. Release Life Cycle Chapter 1. Introduction Next 1.4. Release Life Cycle The Wireshark download page lists three types of releases: Stable , Old Stable , and Development . The Stable release is the latest official version of Wireshark. In most cases this is the version you should use. The Old Stable release is an older official version of Wireshark which is still supported. You may be required to use one of these, for example if your organization has strict software approval policies. The Development version is used for testing new features. Use this if you need one of those features. The Stable and Old Stable release lifetimes conform to the following guidelines: At least two (and preferably exactly two) branches will be supported at any given time. Each release shall be supported for a minimum of 18 months. Support might be extended to 24 or 30 months, e.g. for",
+      "score": 0.13210994106680313
+    },
+    {
+      "id": "D315",
+      "title": "4.6. The “Manage Interfaces” Dialog Box",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapManageInterfacesSection.html",
+      "excerpt": "manage the following: Show Whether or not to show or hide this interface in the welcome screen and the “Capture Options” dialog. Friendly Name A name for the interface that is human readable. Interface Name The device name of the interface. Comment Can be used to add a descriptive comment for the interface. The “Pipes” tab lets you capture from a named pipe. To successfully add a pipe, its associated named pipe must have already been created. Click + and type the name of the pipe including its path. Alternatively, Browse can be used to locate the pipe. To remove a pipe from the list of interfaces, select it and press - . On Microsoft Windows, the “Remote Interfaces” tab lets you capture from an interface on a different machine. The Remote Packet Capture Protocol service must first be running on the target platform before Wireshark can connect to it.",
+      "score": 0.09535817652196119
+    },
+    {
+      "id": "D066",
+      "title": "1.3. System Requirements",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "excerpt": "medium-sized capture files no more than a few hundred MB. Larger capture files will require more memory and disk space. Busy networks mean large captures A busy network can produce huge capture files. Capturing on even a 100 megabit network can produce hundreds of megabytes of capture data in a short time. A computer with a fast processor, and lots of memory and disk space is always a good idea. If Wireshark runs out of memory it will crash. See https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark should support any version of Windows that is still within its extended support lifetime . At the time of writing this includes Windows 11, 10, Server 2022, Server 2019, and Server 2016. It also requires the following: The Universal C",
+      "score": 0.08240292369862709
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered) release branches. The Development channel installs development and release candidate packages when they are available, and stable releases otherwise. To configure your release channel, go to Preferences → Advanced and search for “update.channel”. See Section 11.6, “Preferences” for details. Prev",
+      "score": 0.07643425222304356
+    },
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.07240993940878755
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Contrast",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "range",
+          "format"
+        ],
+        "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6-luna",
+      "text": "Each Wireshark release is supported for a minimum of 18 months [D073]. Support may be extended to 24 or 30 months [D073].",
+      "finished": true,
+      "usage": {
+        "input": 1519,
+        "output": 37,
+        "total": 1556,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 170400,
+      "ms": 757,
+      "attempts": [
+        {
+          "id": "a91b6a8b1a5c43c8b46bc693419b30a1",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1519,
+            "output": 37,
+            "total": 1556,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1279200,
+          "nanousd": 170400,
+          "ms": 752
+        }
+      ],
+      "request": "1f23a5a82e4dfda5827e60c53f585d466df09182ec27e73f722d12f5971dc672",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D073"
+      ],
+      "documents": [
+        "D073",
+        "D315",
+        "D066",
+        "D147",
+        "D161"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "D073 shows the minimum and both extensions. The lesson relates to selecting or presenting items, not time.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

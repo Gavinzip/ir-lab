@@ -1,0 +1,37 @@
+{
+  "request": "1af5a94ad380b60e0c63b08df37949d051739fc1f65c17c0d1a59ccee71ae59d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the colors and that they override configured coloring rules.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1303,
+      "output": 30,
+      "total": 1333,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1453000,
+    "ms": 1655,
+    "attempts": [
+      {
+        "id": "328787359f4c46bf920edfc145f105b5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1303,
+          "output": 30,
+          "total": 1333,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11866000,
+        "nanousd": 1453000,
+        "ms": 1631
+      }
+    ],
+    "request": "1af5a94ad380b60e0c63b08df37949d051739fc1f65c17c0d1a59ccee71ae59d"
+  }
+}

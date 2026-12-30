@@ -1,0 +1,2 @@
+# 024 分組、實驗程序與可追溯介面
+規格 §§2、5–8，教材 pp.25–37，見 [資料與實畫](../../study/DEVLOG.md)。新增 study/data 下分組資料，code/study 的 preflight、protocol、runner、web，新版 study、history、study_nav 模板，沿用原 Flask code/app.py、base.html、style.css、icon.svg。code/static/study.js 處理實際送出和引文展開。舊 ask 模板與 JS 保留給初版原始碼對照。review/study 下的 comparison.jpg 是桌面檢索、mobile.jpg 是模擬手機證據、history.jpg 是舊實驗回放，均取自原站 Aside，僅供核對，非公開素材。修正模板欄位同名後，新增頁面 500 轉為 200。未用假資料代替實機生成。

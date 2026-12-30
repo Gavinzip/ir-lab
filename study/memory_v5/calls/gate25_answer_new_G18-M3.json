@@ -1,0 +1,37 @@
+{
+  "request": "54dde7b859760fc630f0fea0592fc0b19c8f9e1cad5607c3c00e5e3a8117db93",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "If opening a browser is unsupported in your version of Wireshark, the corresponding Help menu items are hidden. If the browser opens but shows no page, check the web browser setting in the preferences dialog. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1378,
+      "output": 49,
+      "total": 1427,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1623000,
+    "ms": 1670,
+    "attempts": [
+      {
+        "id": "425d5a4baa9c4f4b9a676f2bfbbb5568",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1378,
+          "output": 49,
+          "total": 1427,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11742000,
+        "nanousd": 1623000,
+        "ms": 1659
+      }
+    ],
+    "request": "54dde7b859760fc630f0fea0592fc0b19c8f9e1cad5607c3c00e5e3a8117db93"
+  }
+}

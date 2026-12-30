@@ -1,0 +1,37 @@
+{
+  "request": "f14c1deb7f5d7f0a7dee7d208ac77829046d4653e50e38da84f0ed336321874b",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "File Open (Ctrl+O) opens a dialog so you can choose a capture file to view [D182]. Open Recent lists recently opened capture files; selecting one opens it directly [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1664,
+      "output": 44,
+      "total": 1708,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 188400,
+    "ms": 692,
+    "attempts": [
+      {
+        "id": "49360243e6524d9e9ed5777776b99ca8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1664,
+          "output": 44,
+          "total": 1708,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1259800,
+        "nanousd": 188400,
+        "ms": 689
+      }
+    ],
+    "request": "f14c1deb7f5d7f0a7dee7d208ac77829046d4653e50e38da84f0ed336321874b"
+  }
+}

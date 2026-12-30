@@ -1,0 +1,37 @@
+{
+  "request": "c76931885f9cfbda30ef12f325e25e0e7148ff27a7a862cf7e8cae33cc5dee7d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark’s packet list shows individual captured network frames or packets, including lower-level traffic such as TCP handshakes and retransmissions.\n\nmitmproxy’s default flow list shows proxied application-level flows, typically one HTTP request and its corresponding response per entry. A flow may span multiple network packets, and only traffic passing through the proxy appears.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 159,
+      "total": 219,
+      "cached": 0,
+      "reasoning": 83
+    },
+    "nanousd": 855000,
+    "ms": 3744,
+    "attempts": [
+      {
+        "id": "0f8d4c0fe0df44b29d0dbb487e728e70",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 159,
+          "total": 219,
+          "cached": 0,
+          "reasoning": 83
+        },
+        "held": 0,
+        "delta": -6713000,
+        "nanousd": 855000,
+        "ms": 3740
+      }
+    ],
+    "request": "c76931885f9cfbda30ef12f325e25e0e7148ff27a7a862cf7e8cae33cc5dee7d"
+  }
+}

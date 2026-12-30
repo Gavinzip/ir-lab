@@ -1,0 +1,37 @@
+{
+  "request": "264afe246bbe62853f07d9a0b1bfbb4a14ada188010d53781f18046a93aa42a7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File Open (Ctrl+O) displays a dialog for selecting a capture file to view. [D182] Open Recent lists recently opened capture files in a submenu; selecting one opens it directly. [D182]",
+    "finished": true,
+    "usage": {
+      "input": 1664,
+      "output": 47,
+      "total": 1711,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1899000,
+    "ms": 1725,
+    "attempts": [
+      {
+        "id": "d99dbfc5a918401391aa9d1341df0636",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1664,
+          "output": 47,
+          "total": 1711,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12586000,
+        "nanousd": 1899000,
+        "ms": 1722
+      }
+    ],
+    "request": "264afe246bbe62853f07d9a0b1bfbb4a14ada188010d53781f18046a93aa42a7"
+  }
+}

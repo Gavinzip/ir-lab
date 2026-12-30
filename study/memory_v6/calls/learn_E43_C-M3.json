@@ -1,0 +1,37 @@
+{
+  "request": "6ee423c7f5f198e5299f2f83824ab92e0ad8c06326fa9e61d8bdc27f11ebc65d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Go to Packet toolbar appears between the main toolbar and the packet list, similar to the Find Packet toolbar. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1472,
+      "output": 30,
+      "total": 1502,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1622000,
+    "ms": 1405,
+    "attempts": [
+      {
+        "id": "50e669fbd4874986a5df2b82d3f31252",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1472,
+          "output": 30,
+          "total": 1502,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11924000,
+        "nanousd": 1622000,
+        "ms": 1376
+      }
+    ],
+    "request": "6ee423c7f5f198e5299f2f83824ab92e0ad8c06326fa9e61d8bdc27f11ebc65d"
+  }
+}

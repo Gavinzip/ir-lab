@@ -1,0 +1,37 @@
+{
+  "request": "3f69199c603411a73b5fe0278b9261aa93c1d8a85c12f5796a2c2a30bb6c6144",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Wireshark guide identifies three ways to merge capture files [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1529,
+      "output": 20,
+      "total": 1549,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13032000,
+    "ms": 1685,
+    "attempts": [
+      {
+        "id": "76d1aaff722e4734bfbff9e52bcc463a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1529,
+          "output": 20,
+          "total": 1549,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -99984000,
+        "nanousd": 13032000,
+        "ms": 1680
+      }
+    ],
+    "request": "3f69199c603411a73b5fe0278b9261aa93c1d8a85c12f5796a2c2a30bb6c6144"
+  }
+}

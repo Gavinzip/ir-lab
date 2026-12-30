@@ -1,0 +1,939 @@
+{
+  "ablation": {
+    "compare": {
+      "E1": {
+        "correct": {
+          "n": 9,
+          "d": 13,
+          "rate": 0.692308
+        },
+        "grounded": {
+          "n": 8,
+          "d": 13,
+          "rate": 0.615385
+        },
+        "tokens": 17854,
+        "usd": 0.0394012,
+        "per_correct": 0.004377911,
+        "per_grounded": 0.00492515
+      },
+      "E2": {
+        "correct": {
+          "n": 9,
+          "d": 13,
+          "rate": 0.692308
+        },
+        "grounded": {
+          "n": 8,
+          "d": 13,
+          "rate": 0.615385
+        },
+        "tokens": 19764,
+        "usd": 0.0542332,
+        "per_correct": 0.006025911,
+        "per_grounded": 0.00677915
+      },
+      "E3": {
+        "correct": {
+          "n": 8,
+          "d": 13,
+          "rate": 0.615385
+        },
+        "grounded": {
+          "n": 8,
+          "d": 13,
+          "rate": 0.615385
+        },
+        "tokens": 20904,
+        "usd": 0.0603132,
+        "per_correct": 0.00753915,
+        "per_grounded": 0.00753915
+      },
+      "E4": {
+        "correct": {
+          "n": 9,
+          "d": 13,
+          "rate": 0.692308
+        },
+        "grounded": {
+          "n": 8,
+          "d": 13,
+          "rate": 0.615385
+        },
+        "tokens": 21843,
+        "usd": 0.1880416,
+        "per_correct": 0.020893511,
+        "per_grounded": 0.0235052
+      }
+    },
+    "fact": {
+      "E1": {
+        "correct": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "tokens": 19095,
+        "usd": 0.0535972,
+        "per_correct": 0.004466433,
+        "per_grounded": 0.004466433
+      },
+      "E2": {
+        "correct": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "tokens": 21277,
+        "usd": 0.0698372,
+        "per_correct": 0.005819767,
+        "per_grounded": 0.005819767
+      },
+      "E3": {
+        "correct": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "tokens": 22634,
+        "usd": 0.0804372,
+        "per_correct": 0.0067031,
+        "per_grounded": 0.0067031
+      },
+      "E4": {
+        "correct": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 12,
+          "d": 15,
+          "rate": 0.8
+        },
+        "tokens": 23069,
+        "usd": 0.0934532,
+        "per_correct": 0.007787767,
+        "per_grounded": 0.007787767
+      }
+    },
+    "missing": {
+      "E1": {
+        "correct": {
+          "n": 7,
+          "d": 7,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 7330,
+        "usd": 0.023116,
+        "per_correct": 0.003302286,
+        "per_grounded": null
+      },
+      "E2": {
+        "correct": {
+          "n": 7,
+          "d": 7,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 8366,
+        "usd": 0.031404,
+        "per_correct": 0.004486286,
+        "per_grounded": null
+      },
+      "E3": {
+        "correct": {
+          "n": 7,
+          "d": 7,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 8920,
+        "usd": 0.035836,
+        "per_correct": 0.005119429,
+        "per_grounded": null
+      },
+      "E4": {
+        "correct": {
+          "n": 7,
+          "d": 7,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 9450,
+        "usd": 0.0587252,
+        "per_correct": 0.008389314,
+        "per_grounded": null
+      }
+    },
+    "multi": {
+      "E1": {
+        "correct": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "tokens": 1005,
+        "usd": 0.00916,
+        "per_correct": 0.00916,
+        "per_grounded": 0.00916
+      },
+      "E2": {
+        "correct": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "tokens": 1153,
+        "usd": 0.010344,
+        "per_correct": 0.010344,
+        "per_grounded": 0.010344
+      },
+      "E3": {
+        "correct": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "tokens": 1239,
+        "usd": 0.010872,
+        "per_correct": 0.010872,
+        "per_grounded": 0.010872
+      },
+      "E4": {
+        "correct": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "tokens": 1241,
+        "usd": 0.010952,
+        "per_correct": 0.010952,
+        "per_grounded": 0.010952
+      }
+    },
+    "number": {
+      "E1": {
+        "correct": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "tokens": 5177,
+        "usd": 0.0092096,
+        "per_correct": 0.0023024,
+        "per_grounded": 0.0023024
+      },
+      "E2": {
+        "correct": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "tokens": 5746,
+        "usd": 0.0130256,
+        "per_correct": 0.0032564,
+        "per_grounded": 0.0032564
+      },
+      "E3": {
+        "correct": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "tokens": 6111,
+        "usd": 0.0159776,
+        "per_correct": 0.0039944,
+        "per_grounded": 0.0039944
+      },
+      "E4": {
+        "correct": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "grounded": {
+          "n": 4,
+          "d": 4,
+          "rate": 1.0
+        },
+        "tokens": 6715,
+        "usd": 0.0497352,
+        "per_correct": 0.0124338,
+        "per_grounded": 0.0124338
+      }
+    }
+  },
+  "steps": {
+    "E2": {
+      "n": 40,
+      "correct": {
+        "gains": [],
+        "losses": [],
+        "net": {
+          "n": 0,
+          "d": 40,
+          "rate": 0.0
+        }
+      },
+      "grounded": {
+        "gains": [],
+        "losses": [],
+        "net": {
+          "n": 0,
+          "d": 33,
+          "rate": 0.0
+        }
+      },
+      "answer_tokens": 5845,
+      "update_tokens": 0,
+      "nanousd": 44360000
+    },
+    "E3": {
+      "n": 40,
+      "correct": {
+        "gains": [],
+        "losses": [
+          "B07"
+        ],
+        "net": {
+          "n": -1,
+          "d": 40,
+          "rate": -0.025
+        }
+      },
+      "grounded": {
+        "gains": [],
+        "losses": [],
+        "net": {
+          "n": 0,
+          "d": 33,
+          "rate": 0.0
+        }
+      },
+      "answer_tokens": 3502,
+      "update_tokens": 0,
+      "nanousd": 24592000
+    },
+    "E4": {
+      "n": 40,
+      "correct": {
+        "gains": [
+          "B07"
+        ],
+        "losses": [],
+        "net": {
+          "n": 1,
+          "d": 40,
+          "rate": 0.025
+        }
+      },
+      "grounded": {
+        "gains": [],
+        "losses": [],
+        "net": {
+          "n": 0,
+          "d": 33,
+          "rate": 0.0
+        }
+      },
+      "answer_tokens": 582,
+      "update_tokens": 1928,
+      "nanousd": 197471200
+    }
+  },
+  "development": {
+    "gpt-6.3-astra": {
+      "M1": {
+        "correct": {
+          "n": 34,
+          "d": 40,
+          "rate": 0.85
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 4403,
+        "usd": 0.1014,
+        "per_correct": 0.002982353,
+        "per_grounded": null
+      },
+      "M2": {
+        "correct": {
+          "n": 32,
+          "d": 40,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 59804,
+        "usd": 0.513888,
+        "per_correct": 0.016059,
+        "per_grounded": 0.02055552,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 17,
+            "sufficient_markers": {
+              "n": 17,
+              "d": 17,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B32",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 8,
+            "sufficient_markers": {
+              "n": 8,
+              "d": 8,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B07",
+              "B15",
+              "B24",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      },
+      "M3": {
+        "correct": {
+          "n": 33,
+          "d": 40,
+          "rate": 0.825
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 62055,
+        "usd": 0.3684504,
+        "per_correct": 0.011165164,
+        "per_grounded": 0.014738016,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 17,
+            "sufficient_markers": {
+              "n": 17,
+              "d": 17,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B32",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 9,
+            "sufficient_markers": {
+              "n": 9,
+              "d": 9,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [
+              "B07"
+            ],
+            "false_abstentions": [
+              "B15",
+              "B24",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      }
+    },
+    "gpt-6-luna": {
+      "M1": {
+        "correct": {
+          "n": 24,
+          "d": 40,
+          "rate": 0.6
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 9601,
+        "usd": 0.0038665,
+        "per_correct": 0.000161104,
+        "per_grounded": null
+      },
+      "M2": {
+        "correct": {
+          "n": 32,
+          "d": 40,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 60100,
+        "usd": 0.0065716,
+        "per_correct": 0.000205363,
+        "per_grounded": 0.000262864,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 18,
+            "sufficient_markers": {
+              "n": 18,
+              "d": 18,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [
+              "B32"
+            ],
+            "false_abstentions": [
+              "B26",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 9,
+            "sufficient_markers": {
+              "n": 8,
+              "d": 9,
+              "rate": 0.888889
+            },
+            "check_manually": [
+              "B33"
+            ],
+            "unsupported": [],
+            "false_abstentions": [
+              "B07",
+              "B24",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      },
+      "M3": {
+        "correct": {
+          "n": 32,
+          "d": 40,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 62243,
+        "usd": 0.00182642,
+        "per_correct": 5.7076e-05,
+        "per_grounded": 7.3057e-05,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 18,
+            "sufficient_markers": {
+              "n": 18,
+              "d": 18,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 10,
+            "sufficient_markers": {
+              "n": 7,
+              "d": 10,
+              "rate": 0.7
+            },
+            "check_manually": [
+              "B12",
+              "B15",
+              "B33"
+            ],
+            "unsupported": [],
+            "false_abstentions": [
+              "B07",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "M1": {
+        "correct": {
+          "n": 31,
+          "d": 40,
+          "rate": 0.775
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 3633,
+        "usd": 0.01765,
+        "per_correct": 0.000569355,
+        "per_grounded": null
+      },
+      "M2": {
+        "correct": {
+          "n": 33,
+          "d": 40,
+          "rate": 0.825
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 59842,
+        "usd": 0.128852,
+        "per_correct": 0.003904606,
+        "per_grounded": 0.00515408,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 17,
+            "sufficient_markers": {
+              "n": 17,
+              "d": 17,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B32",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 10,
+            "sufficient_markers": {
+              "n": 9,
+              "d": 10,
+              "rate": 0.9
+            },
+            "check_manually": [
+              "B09"
+            ],
+            "unsupported": [
+              "B07",
+              "B24"
+            ],
+            "false_abstentions": [
+              "B15",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      },
+      "M3": {
+        "correct": {
+          "n": 34,
+          "d": 40,
+          "rate": 0.85
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 62249,
+        "usd": 0.095946,
+        "per_correct": 0.002821941,
+        "per_grounded": 0.00383784,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 17,
+            "sufficient_markers": {
+              "n": 17,
+              "d": 17,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B32",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 11,
+            "sufficient_markers": {
+              "n": 11,
+              "d": 11,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [
+              "B07",
+              "B24",
+              "B30"
+            ],
+            "false_abstentions": [
+              "B15",
+              "B27"
+            ]
+          }
+        }
+      }
+    },
+    "gpt-6.1-terra": {
+      "M1": {
+        "correct": {
+          "n": 28,
+          "d": 40,
+          "rate": 0.7
+        },
+        "grounded": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "tokens": 6517,
+        "usd": 0.023245,
+        "per_correct": 0.000830179,
+        "per_grounded": null
+      },
+      "M2": {
+        "correct": {
+          "n": 32,
+          "d": 40,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 59819,
+        "usd": 0.064311,
+        "per_correct": 0.002009719,
+        "per_grounded": 0.00257244,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 17,
+            "sufficient_markers": {
+              "n": 17,
+              "d": 17,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B32",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 8,
+            "sufficient_markers": {
+              "n": 6,
+              "d": 8,
+              "rate": 0.75
+            },
+            "check_manually": [
+              "B05",
+              "B09"
+            ],
+            "unsupported": [],
+            "false_abstentions": [
+              "B07",
+              "B15",
+              "B24",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      },
+      "M3": {
+        "correct": {
+          "n": 32,
+          "d": 40,
+          "rate": 0.8
+        },
+        "grounded": {
+          "n": 25,
+          "d": 33,
+          "rate": 0.757576
+        },
+        "tokens": 61835,
+        "usd": 0.0133576,
+        "per_correct": 0.000417425,
+        "per_grounded": 0.000534304,
+        "skills": {
+          "evidence-based-answering": {
+            "routed": 24,
+            "answered": 17,
+            "sufficient_markers": {
+              "n": 17,
+              "d": 17,
+              "rate": 1.0
+            },
+            "check_manually": [],
+            "unsupported": [],
+            "false_abstentions": [
+              "B26",
+              "B32",
+              "B35"
+            ]
+          },
+          "evidence-based-comparison": {
+            "routed": 15,
+            "answered": 8,
+            "sufficient_markers": {
+              "n": 6,
+              "d": 8,
+              "rate": 0.75
+            },
+            "check_manually": [
+              "B05",
+              "B09"
+            ],
+            "unsupported": [],
+            "false_abstentions": [
+              "B07",
+              "B15",
+              "B24",
+              "B27",
+              "B30"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "repeated_prompt": {
+    "matched": 40,
+    "different": {
+      "response": [
+        "B02",
+        "B05",
+        "B06",
+        "B08",
+        "B13",
+        "B18",
+        "B21",
+        "B23",
+        "B28",
+        "B33",
+        "B36"
+      ],
+      "correct": [],
+      "grounded": [],
+      "supported": [],
+      "abstain": [],
+      "validation": []
+    }
+  }
+}

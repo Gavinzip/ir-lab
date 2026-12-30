@@ -1,0 +1,37 @@
+{
+  "request": "701facd1ca83ca5be562ddcac48a75126b332622ac09abb9425156fb07a0819d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Display filters control which packets are visible in the Packet List pane [D168]. The Packet Bytes pane displays the data of one selected packet in hexadecimal and ASCII format [D274].",
+    "finished": true,
+    "usage": {
+      "input": 1583,
+      "output": 40,
+      "total": 1623,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14264000,
+    "ms": 2575,
+    "attempts": [
+      {
+        "id": "76e85adeee3a4987af43658caf195cc1",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1583,
+          "output": 40,
+          "total": 1623,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101968000,
+        "nanousd": 14264000,
+        "ms": 2570
+      }
+    ],
+    "request": "701facd1ca83ca5be562ddcac48a75126b332622ac09abb9425156fb07a0819d"
+  }
+}

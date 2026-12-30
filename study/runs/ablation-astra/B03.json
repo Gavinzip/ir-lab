@@ -1,0 +1,325 @@
+{
+  "id": "B03",
+  "phase": "adapt",
+  "question": "How many copies of the Wireshark guide were printed in Kaohsiung in 2023?",
+  "docs": [
+    {
+      "id": "D010",
+      "title": "Preface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/Preface.html",
+      "excerpt": "Preface Prev Next Preface 1. Foreword 2. Who should read this document? 3. Acknowledgements 4. About this document 5. Where to get the latest copy of this document? 6. Providing feedback about this document 7. Typographic Conventions 7.1. Admonitions 7.2. Shell Prompt and Source Code Examples 1. Foreword Wireshark is the world’s foremost network protocol analyzer, but the rich feature set can be daunting for the unfamiliar. This document is part of an effort by the Wireshark team to improve Wireshark’s usability. We hope that you find it useful and look forward to your comments. Prev Next Wireshark User’s Guide Home 2. Who should read this document?",
+      "score": 0.14496215031165402
+    },
+    {
+      "id": "D035",
+      "title": "5. Where to get the latest copy of this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreDownload.html",
+      "excerpt": "5. Where to get the latest copy of this document? Prev Preface Next 5. Where to get the latest copy of this document? The latest copy of this documentation can always be found at https://www.wireshark.org/docs/wsug_html_chunked/ . Prev Up Next 4. About this document Home 6. Providing feedback about this document",
+      "score": 0.1437233814592137
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.13565762977339718
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.13098902342499705
+    },
+    {
+      "id": "D041",
+      "title": "6. Providing feedback about this document",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreFeedback.html",
+      "excerpt": "6. Providing feedback about this document Prev Preface Next 6. Providing feedback about this document Should you have any feedback about this document, please send it to the authors through wireshark-dev[AT]wireshark.org . Prev Up Next 5. Where to get the latest copy of this document? Home 7. Typographic Conventions",
+      "score": 0.12784705884290049
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 923,
+        "output": 8,
+        "total": 931,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 7704000,
+      "ms": 1888,
+      "attempts": [
+        {
+          "id": "6c346edfc1ca495cab9ed60e3bb4b2e6",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 923,
+            "output": 8,
+            "total": 931,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -81848000,
+          "nanousd": 7704000,
+          "ms": 1882
+        }
+      ],
+      "request": "be03720c9c8f402b7fb6b90dbd80a77ab4ff5c4f39043c4d5b117687a98608f2",
+      "method": "E1",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1071,
+        "output": 8,
+        "total": 1079,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 8888000,
+      "ms": 1957,
+      "attempts": [
+        {
+          "id": "78f42b13994b43d38d02e61eba601460",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1071,
+            "output": 8,
+            "total": 1079,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -86528000,
+          "nanousd": 8888000,
+          "ms": 1949
+        }
+      ],
+      "request": "2807a1e0168c7d24da40f74f1ff85907c62c58f74387edc84bc70392e2cb6f31",
+      "method": "E2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1162,
+        "output": 8,
+        "total": 1170,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 9616000,
+      "ms": 1555,
+      "attempts": [
+        {
+          "id": "9b49155712b04ee8a989089f55606a66",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1162,
+            "output": 8,
+            "total": 1170,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -89680000,
+          "nanousd": 9616000,
+          "ms": 1548
+        }
+      ],
+      "request": "c42a04eaab5c1ad13c95c242ed70e5cc2f6164c2290b958ba94b0cc83b639b64",
+      "method": "E3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1162,
+        "output": 8,
+        "total": 1170,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 9616000,
+      "ms": 1517,
+      "attempts": [
+        {
+          "id": "5e4265a923904718a6538a9b8eff7e43",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1162,
+            "output": 8,
+            "total": 1170,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -89680000,
+          "nanousd": 9616000,
+          "ms": 1511
+        }
+      ],
+      "request": "c42a04eaab5c1ad13c95c242ed70e5cc2f6164c2290b958ba94b0cc83b639b64",
+      "method": "E4",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "All decline an unsupported local statistic. Keep location and date requirements tied to direct evidence.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"many\",\"location\",\"year\"],\"lesson\":\"Verify that direct evidence ties the requested count to both the specified location and year before reporting it.\"}",
+    "finished": true,
+    "usage": {
+      "input": 438,
+      "output": 42,
+      "total": 480,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5184000,
+    "ms": 2253,
+    "attempts": [
+      {
+        "id": "08bddfd597504a20b4dc9d48daa6dfd7",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 438,
+          "output": 42,
+          "total": 480,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -68560000,
+        "nanousd": 5184000,
+        "ms": 2248
+      }
+    ],
+    "request": "8f0e235495bd20eae9a1b9f063f01d4b6cf59cf5d2c1e4f4fbeee563d8cbe1b2"
+  },
+  "decision": {
+    "action": "ADD",
+    "reason": "L2"
+  },
+  "done": true
+}

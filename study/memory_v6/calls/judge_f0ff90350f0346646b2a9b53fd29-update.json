@@ -1,0 +1,37 @@
+{
+  "request": "e4dc55f64f4ad3f575639ffdff8cf21fd863c32099b35ec4849efae7bb43e4c3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the Destination field’s meaning and cites the relevant excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1105,
+      "output": 31,
+      "total": 1136,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1260000,
+    "ms": 1486,
+    "attempts": [
+      {
+        "id": "17ebf22a1e2646b2a04153570d198ebf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1105,
+          "output": 31,
+          "total": 1136,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11243000,
+        "nanousd": 1260000,
+        "ms": 1463
+      }
+    ],
+    "request": "e4dc55f64f4ad3f575639ffdff8cf21fd863c32099b35ec4849efae7bb43e4c3"
+  }
+}

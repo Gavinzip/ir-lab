@@ -1,0 +1,37 @@
+{
+  "request": "602e6db6f29d85d6e24a9d4a89efdf4ec061ca6e9a091dfea6cb149e627ab948",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Tab: Moves between screen elements, such as the toolbars, packet list, and packet details. [D168]\n\nShift + Tab: Also moves between screen elements. [D168]\n\nShow bytes as bits: Displays byte data as binary digits. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1398,
+      "output": 58,
+      "total": 1456,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1688000,
+    "ms": 1640,
+    "attempts": [
+      {
+        "id": "b05c4d1fe99d4192896bcc1cd81a50c1",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1398,
+          "output": 58,
+          "total": 1456,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11956000,
+        "nanousd": 1688000,
+        "ms": 1615
+      }
+    ],
+    "request": "602e6db6f29d85d6e24a9d4a89efdf4ec061ca6e9a091dfea6cb149e627ab948"
+  }
+}

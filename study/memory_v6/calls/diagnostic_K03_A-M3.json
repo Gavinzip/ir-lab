@@ -1,0 +1,37 @@
+{
+  "request": "a238763bd0e80f2873898cccbcbc37f4702c710365f599f5920b2da762948e53",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "View → Internals → Keyboard Shortcuts. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1324,
+      "output": 17,
+      "total": 1341,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1409000,
+    "ms": 1391,
+    "attempts": [
+      {
+        "id": "2d4c6e2e774f49f892fbe895c267edbf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1324,
+          "output": 17,
+          "total": 1341,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11763000,
+        "nanousd": 1409000,
+        "ms": 1280
+      }
+    ],
+    "request": "a238763bd0e80f2873898cccbcbc37f4702c710365f599f5920b2da762948e53"
+  }
+}

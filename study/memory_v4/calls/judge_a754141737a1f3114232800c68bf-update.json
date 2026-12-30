@@ -1,0 +1,37 @@
+{
+  "request": "959bc5e3a8e4dbec8faaa15e9c502ea59330d6f67a351cb32c23a8ceee2824a7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both grouping behavior and the directory limitation are accurately supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 790,
+      "output": 31,
+      "total": 821,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 945000,
+    "ms": 1763,
+    "attempts": [
+      {
+        "id": "69084091786c44a2be3161b167bfb08e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 790,
+          "output": 31,
+          "total": 821,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10186000,
+        "nanousd": 945000,
+        "ms": 1729
+      }
+    ],
+    "request": "959bc5e3a8e4dbec8faaa15e9c502ea59330d6f67a351cb32c23a8ceee2824a7"
+  }
+}

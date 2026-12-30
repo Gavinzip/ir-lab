@@ -1,0 +1,37 @@
+{
+  "request": "9dbe5426c3a67f6d2bd571af1b4d3b653e76e1d559680004fdc4e39a9ea818f9",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark uses the “Time shift for this packet” field (frame.offset_shift), visible under the Frame section of the Packet Details pane.",
+    "finished": true,
+    "usage": {
+      "input": 64,
+      "output": 83,
+      "total": 147,
+      "cached": 0,
+      "reasoning": 48
+    },
+    "nanousd": 3832000,
+    "ms": 3086,
+    "attempts": [
+      {
+        "id": "38f83b69c2144f5286621be272e924b3",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 64,
+          "output": 83,
+          "total": 147,
+          "cached": 0,
+          "reasoning": 48
+        },
+        "held": 0,
+        "delta": -56872000,
+        "nanousd": 3832000,
+        "ms": 3077
+      }
+    ],
+    "request": "9dbe5426c3a67f6d2bd571af1b4d3b653e76e1d559680004fdc4e39a9ea818f9"
+  }
+}

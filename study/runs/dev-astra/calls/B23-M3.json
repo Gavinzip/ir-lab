@@ -1,0 +1,37 @@
+{
+  "request": "8b57b7b4ec9a605456d4221c38707cd84917cece32dc3833c6e9e67ba9f7e753",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark runs on different platforms and window managers, with varying visual styles and versions of the underlying graphical user interface (GUI) toolkit [D161]. These differences affect appearance but not functionality, so the screenshots should still be easy to understand [D161].",
+    "finished": true,
+    "usage": {
+      "input": 1409,
+      "output": 56,
+      "total": 1465,
+      "cached": 1098,
+      "reasoning": 0
+    },
+    "nanousd": 5167200,
+    "ms": 2501,
+    "attempts": [
+      {
+        "id": "e3547dd2391b4c6a88d0c516ada54aa4",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1409,
+          "output": 56,
+          "total": 1465,
+          "cached": 1098,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -105368800,
+        "nanousd": 5167200,
+        "ms": 2497
+      }
+    ],
+    "request": "8b57b7b4ec9a605456d4221c38707cd84917cece32dc3833c6e9e67ba9f7e753"
+  }
+}

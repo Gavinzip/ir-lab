@@ -1,0 +1,37 @@
+{
+  "request": "c23eaae422ade8eb8002c984ba0303f7d959db1ec9ccc40c2e9d9d92433b820a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Time shifts affect every packet, including ignored packets and those hidden by the current filter [D453]. An asterisk appears beside the filename in the title bar to indicate unsaved changes [D453]. Beginning with Wireshark 4.2.0, saving writes corrected timestamps to the capture file [D453]. Closing without saving prompts a warning unless it has been disabled in preferences [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1560,
+      "output": 85,
+      "total": 1645,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1985000,
+    "ms": 2022,
+    "attempts": [
+      {
+        "id": "fae4278db2f14e03bbc8edcb90926f4e",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1560,
+          "output": 85,
+          "total": 1645,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12489000,
+        "nanousd": 1985000,
+        "ms": 2013
+      }
+    ],
+    "request": "c23eaae422ade8eb8002c984ba0303f7d959db1ec9ccc40c2e9d9d92433b820a"
+  }
+}

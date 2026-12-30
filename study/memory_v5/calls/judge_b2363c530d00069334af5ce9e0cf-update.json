@@ -1,0 +1,37 @@
+{
+  "request": "25714ec3a02f986956f4458b38a9232e860b0d5f15e211fbbc11443b48da8ad5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the original packet and its details and bytes, supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1378,
+      "output": 66,
+      "total": 1444,
+      "cached": 0,
+      "reasoning": 29
+    },
+    "nanousd": 1708000,
+    "ms": 2110,
+    "attempts": [
+      {
+        "id": "239fe2cbde144f13a5d8809787855e60",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1378,
+          "output": 66,
+          "total": 1444,
+          "cached": 0,
+          "reasoning": 29
+        },
+        "held": 0,
+        "delta": -12003000,
+        "nanousd": 1708000,
+        "ms": 2074
+      }
+    ],
+    "request": "25714ec3a02f986956f4458b38a9232e860b0d5f15e211fbbc11443b48da8ad5"
+  }
+}

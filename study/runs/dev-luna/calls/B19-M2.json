@@ -1,0 +1,37 @@
+{
+  "request": "f12524fcd9fdcae181d9ca4e38034c277cd0879ff7b5a067178d92e895cf1875",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The left side generally shows context-related information; the right side shows the selected configuration profile. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1639,
+      "output": 26,
+      "total": 1665,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 176900,
+    "ms": 698,
+    "attempts": [
+      {
+        "id": "f428cc8dea5c4c77a54b2e4eb49bce68",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1639,
+          "output": 26,
+          "total": 1665,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1253300,
+        "nanousd": 176900,
+        "ms": 695
+      }
+    ],
+    "request": "f12524fcd9fdcae181d9ca4e38034c277cd0879ff7b5a067178d92e895cf1875"
+  }
+}

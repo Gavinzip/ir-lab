@@ -1,0 +1,37 @@
+{
+  "request": "0efffa7b712d4ea31a48de93c7b979fe7b7c26e86c13118a3a130480e30b612c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both the tab labeling and the behavior when the option is cleared.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1167,
+      "output": 33,
+      "total": 1200,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1332000,
+    "ms": 1569,
+    "attempts": [
+      {
+        "id": "e493d58e24144741b545d1e389cfda26",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1167,
+          "output": 33,
+          "total": 1200,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11509000,
+        "nanousd": 1332000,
+        "ms": 1549
+      }
+    ],
+    "request": "0efffa7b712d4ea31a48de93c7b979fe7b7c26e86c13118a3a130480e30b612c"
+  }
+}

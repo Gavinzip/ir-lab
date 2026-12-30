@@ -1,0 +1,37 @@
+{
+  "request": "ca1373a0c35d369bcb7eab49bde3cadc9d09e3473d856ef185e36aeae9e2edd6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "An ignored packet is displayed with a white background and grey foreground, regardless of the coloring rules set. [D443]",
+    "finished": true,
+    "usage": {
+      "input": 1456,
+      "output": 28,
+      "total": 1484,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1596000,
+    "ms": 1280,
+    "attempts": [
+      {
+        "id": "eae3dec1a2624e1f97c1effbe77095d6",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1456,
+          "output": 28,
+          "total": 1484,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12410000,
+        "nanousd": 1596000,
+        "ms": 1260
+      }
+    ],
+    "request": "ca1373a0c35d369bcb7eab49bde3cadc9d09e3473d856ef185e36aeae9e2edd6"
+  }
+}

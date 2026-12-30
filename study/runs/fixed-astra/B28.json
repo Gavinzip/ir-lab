@@ -1,0 +1,122 @@
+{
+  "id": "B28",
+  "phase": "dev",
+  "question": "Why might a Wireshark menu item be greyed out, using save as the example?",
+  "docs": [
+    {
+      "id": "D182",
+      "title": "3.5. The “File” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "excerpt": "temporary capture. It is discussed in more detail in Section 5.5, “Import Hex Dump” . Close Ctrl + W This menu item closes the current capture. If you haven’t saved the capture, you will be asked to do so first (this can be disabled by a preference setting). Save Ctrl + S This menu item saves the current capture. If you have not set a default capture file name (perhaps with the -w <capfile> option), Wireshark pops up the Save Capture File As dialog box (which is discussed further in Section 5.3.1, “The “Save Capture File As” Dialog Box” ). If you have already saved the current capture, this menu item will be greyed out. You cannot save a live capture while the capture is in progress. You must stop the capture in order to save. Save As…​ Shift + Ctrl + S This menu item allows you to save",
+      "score": 0.2693401192710918
+    },
+    {
+      "id": "D175",
+      "title": "3.4. The Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "excerpt": "3.4. The Menu Chapter 3. User Interface Next 3.4. The Menu Wireshark’s main menu is located either at the top of the main window (Windows, Linux) or at the top of your main screen (macOS). An example is shown in Figure 3.2, “The Menu” . Note Some menu items will be disabled (greyed out) if the corresponding feature isn’t available. For example, you cannot save a capture file if you haven’t captured or loaded any packets. Figure 3.2. The Menu The main menu contains the following items: File This menu contains items to open and merge capture files, save, print, or export capture files in whole or in part, and to quit the Wireshark application. See Section 3.5, “The “File” Menu” . Edit This menu contains items to find a packet, set a time reference, or mark one or more packets, handle configuration profiles, and set your preferences; (cut, copy,",
+      "score": 0.2278439183803119
+    },
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.21931442499245687
+    },
+    {
+      "id": "D418",
+      "title": "6.6. Defining And Saving Filters",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html",
+      "excerpt": "6.6. Defining And Saving Filters Chapter 6. Working With Captured Packets Next 6.6. Defining And Saving Filters You create pre-defined filters that appear in the capture and display filter bookmark menus ( ). This can save time in remembering and retyping some of the more complex filters you use. To create or edit capture filters, select Manage Capture Filters from the capture filter bookmark menu or Capture → Capture Filters…​ from the main menu. Display filters can be created or edited by selecting Manage Display Filters from the display filter bookmark menu or Analyze → Display Filters…​ from the main menu. Wireshark will open the corresponding dialog as shown in Figure 6.10, “The “Capture Filters” and “Display Filters” dialog boxes” . The two dialogs look and work similar to one another. Both are described here, and the differences are noted as needed. Figure 6.10. The “Capture Filters” and “Display Filters”",
+      "score": 0.21636687752650519
+    },
+    {
+      "id": "D242",
+      "title": "3.14. The “Tools” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseToolsMenuSection.html",
+      "excerpt": "3.14. The “Tools” Menu Chapter 3. User Interface Next 3.14. The “Tools” Menu The Wireshark Tools menu contains the fields shown in Table 3.12, “Tools menu items” . Figure 3.12. The “Tools” Menu Table 3.12. Tools menu items Menu Item Accelerator Description Firewall ACL Rules This allows you to create command-line ACL rules for many different firewall products, including Cisco IOS, Linux Netfilter (iptables), OpenBSD pf and Windows Firewall (via netsh). Rules for MAC addresses, IPv4 addresses, TCP and UDP ports, and IPv4+port combinations are supported. It is assumed that the rules will be applied to an outside interface. Menu item is greyed out unless one (and only one) frame is selected in the packet list. Credentials This allows you to extract credentials from the current capture file. Some of the dissectors (ftp, http, imap, pop, smtp) have been instrumented to provide the module with usernames and passwords and more",
+      "score": 0.20920585071730885
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Wireshark greys out menu items when the corresponding feature is unavailable [D175]. For example, Save may be greyed out if you haven’t captured or loaded any packets [D175], if the current capture has already been saved, or if a live capture is still in progress. You must stop the live capture before saving [D182].",
+      "finished": true,
+      "usage": {
+        "input": 1575,
+        "output": 75,
+        "total": 1650,
+        "cached": 1264,
+        "reasoning": 0
+      },
+      "nanousd": 5993600,
+      "ms": 2547,
+      "attempts": [
+        {
+          "id": "aab548fc59414fac89d53a46522236f6",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1575,
+            "output": 75,
+            "total": 1650,
+            "cached": 1264,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -107606400,
+          "nanousd": 5993600,
+          "ms": 2542
+        }
+      ],
+      "request": "95e6bc63e8225fb7587b238c6b53939dbb290001dcf47a5f8aa69982e75f8e49",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D175",
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D175",
+        "D203",
+        "D418",
+        "D242"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D175 supports the disabled menu example and D182 the capture and save restrictions.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

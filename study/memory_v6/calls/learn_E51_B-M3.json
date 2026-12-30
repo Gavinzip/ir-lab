@@ -1,0 +1,37 @@
+{
+  "request": "f0568fab4c55cec58801e50aabec6e8b628c061eadf7f56de742d8ec572519e0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Info: Shows additional information about the packet’s content. [D264]\n\nAlign Center: Center-aligns the values in the chosen column. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1346,
+      "output": 36,
+      "total": 1382,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1526000,
+    "ms": 1654,
+    "attempts": [
+      {
+        "id": "2c28c4e293d64aa382a4b735f1b57c2c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1346,
+          "output": 36,
+          "total": 1382,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12126000,
+        "nanousd": 1526000,
+        "ms": 1615
+      }
+    ],
+    "request": "f0568fab4c55cec58801e50aabec6e8b628c061eadf7f56de742d8ec572519e0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "86c55f40edb9d39509cea7c18b963fa64826fcdb8660b0644d752b0092e43633",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes both controls with and without a selection, and the cited excerpt supports each claim.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1121,
+      "output": 36,
+      "total": 1157,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1301000,
+    "ms": 1574,
+    "attempts": [
+      {
+        "id": "fd756a1dfd29493687439e4298fd0b4c",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1121,
+          "output": 36,
+          "total": 1157,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11449000,
+        "nanousd": 1301000,
+        "ms": 1527
+      }
+    ],
+    "request": "86c55f40edb9d39509cea7c18b963fa64826fcdb8660b0644d752b0092e43633"
+  }
+}

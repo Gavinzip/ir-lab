@@ -1,0 +1,37 @@
+{
+  "request": "12bd5a3d7dc3ea904ca752883266a1f5514e05b72a95ce1df5cecfbc6d34bf89",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The last line reports the currently used directory containing all files in the file set [D369]. The dialog content is updated each time a capture file is opened or closed [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1518,
+      "output": 41,
+      "total": 1559,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1723000,
+    "ms": 1759,
+    "attempts": [
+      {
+        "id": "6aa46412e9b14feead68ada1a9508e67",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1518,
+          "output": 41,
+          "total": 1559,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12315000,
+        "nanousd": 1723000,
+        "ms": 1731
+      }
+    ],
+    "request": "12bd5a3d7dc3ea904ca752883266a1f5514e05b72a95ce1df5cecfbc6d34bf89"
+  }
+}

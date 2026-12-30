@@ -1,0 +1,20 @@
+<form method="post" action="{{url_for('qa.learn')}}" class="study-review">{{csrf()}}<input type="hidden" name="id" value="{{log.id}}">
+{% if not log.get('update') %}
+<fieldset class="rating"><legend>這個回答正確嗎？</legend>{% for value,label in [('1','正確'),('0','錯誤')] %}<label><input type="radio" name="score" value="{{value}}" required>{{label}}</label>{% endfor %}</fieldset>
+<label>給模型的回饋<textarea name="feedback" rows="2" required maxlength="400" placeholder="指出哪個主張缺少證據，請勿填入個資"></textarea></label>
+<button class="study-button" name="action" value="reflect" {% if missing %}disabled{% endif %}>送出回饋</button>
+{% else %}
+{% set change=log.get('update').text %}
+{% set lesson=change|lesson_text %}
+{% if lesson == change or lesson is not string %}
+<p>這次沒有適合其他問題的新提醒，記憶維持不變。</p>
+{% else %}
+<p>下次遇到類似的問題，提醒 AI</p><p lang="en">{{lesson}}</p>
+{% if log.decision %}
+<p role="status">{{'已記住。下次在這個瀏覽器問類似的問題時，AI 可以使用這條提醒。' if log.decision[0]=='ADD' else '已略過。' if log.decision[1]=='review_declined' else '記憶已滿，最多保留三條提醒。' if log.decision[1]=='full' else '這條提醒未通過儲存檢查，記憶維持不變。'}}</p>
+{% else %}
+<p>只記住回答方法，不記住這題的答案。</p>
+<button class="study-button" name="action" value="approve">記住這個方法</button> <button class="study-button" name="action" value="skip">略過</button>
+{% endif %}
+{% endif %}
+{% endif %}</form>

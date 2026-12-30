@@ -1,0 +1,37 @@
+{
+  "request": "c91f7e348859fe45a8ba758b6f2243906dba481d6a1da180d4fae610180ec679",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Yes. Wireshark’s View menu lets users hide or show the main toolbar. [D196] The supplied documentation does not establish whether or how the toolbar can be customized.",
+    "finished": true,
+    "usage": {
+      "input": 1723,
+      "output": 40,
+      "total": 1763,
+      "cached": 1720,
+      "reasoning": 0
+    },
+    "nanousd": 37500,
+    "ms": 838,
+    "attempts": [
+      {
+        "id": "0c0298e061d14bf4bcf2980c54a82ae2",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1723,
+          "output": 40,
+          "total": 1763,
+          "cached": 1720,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1394200,
+        "nanousd": 37500,
+        "ms": 833
+      }
+    ],
+    "request": "c91f7e348859fe45a8ba758b6f2243906dba481d6a1da180d4fae610180ec679"
+  }
+}

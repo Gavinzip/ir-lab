@@ -1,0 +1,240 @@
+{
+  "id": "I03",
+  "phase": "independent",
+  "question": "Which Wireshark dialog does the statusbar edit icon use to add a comment?",
+  "docs": [
+    {
+      "id": "D285",
+      "title": "3.22. The Statusbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStatusbarSection.html",
+      "excerpt": "side will show the selected configuration profile. Drag the handles between the text areas to change the size. Figure 3.21. The initial Statusbar This statusbar is shown while no capture file is loaded, e.g., when Wireshark is started. Figure 3.22. The Statusbar with a loaded capture file The colorized bullet…​ on the left shows the highest expert information level found in the currently loaded capture file. Hovering the mouse over this icon will show a description of the expert info level, and clicking the icon will bring up the Expert Information dialog box. For a detailed description of this dialog and each expert level, see Section 7.4, “Expert Information” . The edit icon…​ on the left side lets you add a comment to the capture file using the Capture File Properties dialog. The left side…​ shows the capture file name by default. It also shows field information when hovering over",
+      "score": 0.33870930233681895
+    },
+    {
+      "id": "D305",
+      "title": "4.4. The “Capture” Section Of The Welcome Screen",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapInterfaceSection.html",
+      "excerpt": "4.4. The “Capture” Section Of The Welcome Screen Chapter 4. Capturing Live Network Data Next 4.4. The “Capture” Section Of The Welcome Screen When you open Wireshark without starting a capture or opening a capture file it will display the “Welcome Screen,” which lists any recently opened capture files and available capture interfaces. Network activity for each interface will be shown in a sparkline next to the interface name. It is possible to select more than one interface and capture from them simultaneously. Figure 4.1. Capture interfaces on Microsoft Windows Figure 4.2. Capture interfaces on macOS Some interfaces allow or require configuration prior to capture. This will be indicated by a configuration icon ( ) to the left of the interface name. Clicking on the icon will show the configuration dialog for that interface. Hovering over an interface will show any associated IPv4 and IPv6 addresses and its capture filter.",
+      "score": 0.18743563064729826
+    },
+    {
+      "id": "D291",
+      "title": "Chapter 4. Capturing Live Network Data",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterCapture.html",
+      "excerpt": "Chapter 4. Capturing Live Network Data Prev Next Chapter 4. Capturing Live Network Data 4.1. Introduction 4.2. Prerequisites 4.3. Start Capturing 4.4. The “Capture” Section Of The Welcome Screen 4.5. The “Capture Options” Dialog Box 4.6. The “Manage Interfaces” Dialog Box 4.7. The “Compiled Filter Output” Dialog Box 4.8. Capture files and file modes 4.9. Link-layer header type 4.10. Filtering while capturing 4.10.1. Automatic Remote Traffic Filtering 4.11. While a Capture is running …​ 4.11.1. Stop the running capture 4.11.2. Restart a running capture 4.1. Introduction Capturing live network data is one of the major features of Wireshark. The Wireshark capture engine provides the following features: Capture from different kinds of network hardware such as Ethernet or 802.11. Simultaneously capture from multiple network interfaces. Stop the capture on different triggers such as the amount of captured data, elapsed time, or the number of packets. Simultaneously show decoded packets while Wireshark",
+      "score": 0.16355295527292119
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.1564109807613783
+    },
+    {
+      "id": "D196",
+      "title": "3.7. The “View” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseViewMenuSection.html",
+      "excerpt": "3.7. The “View” Menu Chapter 3. User Interface Next 3.7. The “View” Menu The Wireshark View menu contains the fields shown in Table 3.4, “View menu items” . Figure 3.5. The “View” Menu Table 3.4. View menu items Menu Item Accelerator Description Main Toolbar This menu item hides or shows the main toolbar, see Section 3.16, “The “Main” Toolbar” . Filter Toolbar This menu item hides or shows the filter toolbar, see Section 3.17, “The “Filter” Toolbar” . Wireless Toolbar This menu item hides or shows the wireless toolbar. May not be present on some platforms. Statusbar This menu item hides or shows the statusbar, see Section 3.22, “The Statusbar” . Packet List This menu item hides or shows the packet list pane, see Section 3.18, “The “Packet List” Pane” . Packet Details This menu item hides or shows the packet details pane, see Section 3.19, “The “Packet Details” Pane”",
+      "score": 0.1289313424222123
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The Capture File Properties dialog.",
+      "finished": true,
+      "usage": {
+        "input": 58,
+        "output": 111,
+        "total": 169,
+        "cached": 0,
+        "reasoning": 99
+      },
+      "nanousd": 4904000,
+      "ms": 4184,
+      "attempts": [
+        {
+          "id": "f3d603c79adc4946a99b1ce688d34111",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 58,
+            "output": 111,
+            "total": 169,
+            "cached": 0,
+            "reasoning": 99
+          },
+          "held": 0,
+          "delta": -55504000,
+          "nanousd": 4904000,
+          "ms": 4178
+        }
+      ],
+      "request": "2db116f10222eeac2dceffbe40ff44f1cbd5274fae3b5f4f53807f0e4e4b72e7",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The statusbar edit icon uses the Capture File Properties dialog to add a comment to the capture file [D285].",
+      "finished": true,
+      "usage": {
+        "input": 1718,
+        "output": 27,
+        "total": 1745,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14824000,
+      "ms": 2398,
+      "attempts": [
+        {
+          "id": "0d28de6376604d5abb4b48244c548690",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1718,
+            "output": 27,
+            "total": 1745,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101880000,
+          "nanousd": 14824000,
+          "ms": 2393
+        }
+      ],
+      "request": "8abd07e1e3ddf89e9450364d1d9cb597c640e138e67ed28cb6f6dc749b29e3bb",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D285"
+      ],
+      "documents": [
+        "D285",
+        "D305",
+        "D291",
+        "D154",
+        "D196"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The statusbar edit icon uses the Capture File Properties dialog to add a comment to the capture file [D285].",
+      "finished": true,
+      "usage": {
+        "input": 1718,
+        "output": 27,
+        "total": 1745,
+        "cached": 1407,
+        "reasoning": 0
+      },
+      "nanousd": 4130800,
+      "ms": 1731,
+      "attempts": [
+        {
+          "id": "93e9c8234c724a2bbf672ee285552485",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1718,
+            "output": 27,
+            "total": 1745,
+            "cached": 1407,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -112573200,
+          "nanousd": 4130800,
+          "ms": 1727
+        }
+      ],
+      "request": "8abd07e1e3ddf89e9450364d1d9cb597c640e138e67ed28cb6f6dc749b29e3bb",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D285"
+      ],
+      "documents": [
+        "D285",
+        "D305",
+        "D291",
+        "D154",
+        "D196"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D285 explicitly names Capture File Properties.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

@@ -1,0 +1,37 @@
+{
+  "request": "d866679512612c6af3d7043a3fb52de7eb8c79a5c649d9f9a366c5ae9eb344f4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the column’s purpose and the guide’s DNS request and response example.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1238,
+      "output": 34,
+      "total": 1272,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1408000,
+    "ms": 1833,
+    "attempts": [
+      {
+        "id": "61034237487b4362a96ea2ef5ff5a85c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1238,
+          "output": 34,
+          "total": 1272,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11337000,
+        "nanousd": 1408000,
+        "ms": 1808
+      }
+    ],
+    "request": "d866679512612c6af3d7043a3fb52de7eb8c79a5c649d9f9a366c5ae9eb344f4"
+  }
+}

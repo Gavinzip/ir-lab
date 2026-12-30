@@ -1,0 +1,240 @@
+{
+  "id": "H03",
+  "phase": "held",
+  "question": "What is the difference between Conversations and Protocol Hierarchy on the Wireshark Statistics menu?",
+  "docs": [
+    {
+      "id": "D175",
+      "title": "3.4. The Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "excerpt": "Menu” . Analyze This menu contains items to manipulate display filters, enable or disable the dissection of protocols, configure user specified decodes and follow a TCP stream. See Section 3.10, “The “Analyze” Menu” . Statistics This menu contains items to display various statistic windows, including a summary of the packets that have been captured, display protocol hierarchy statistics and much more. See Section 3.11, “The “Statistics” Menu” . Telephony This menu contains items to display various telephony related statistic windows, including a media analysis, flow diagrams, display protocol hierarchy statistics and much more. See Section 3.12, “The “Telephony” Menu” . Wireless This menu contains items to display Bluetooth and IEEE 802.11 wireless statistics. Tools This menu contains various tools available in Wireshark, such as creating Firewall ACL Rules. See Section 3.14, “The “Tools” Menu” . Help This menu contains items to help the user, e.g., access to some basic help,",
+      "score": 0.21483503200725615
+    },
+    {
+      "id": "D224",
+      "title": "3.11. The “Statistics” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStatisticsMenuSection.html",
+      "excerpt": "3.11. The “Statistics” Menu Chapter 3. User Interface Next 3.11. The “Statistics” Menu The Wireshark Statistics menu contains the fields shown in Table 3.9, “Statistics menu items” . Figure 3.9. The “Statistics” Menu Each menu item brings up a new window showing specific statistics. Table 3.9. Statistics menu items Menu Item Accelerator Description Capture File Properties Show information about the capture file, see Section 8.2, “The “Capture File Properties” Dialog” . Resolved Addresses See Section 8.3, “Resolved Addresses” Protocol Hierarchy Display a hierarchical tree of protocol statistics, see Section 8.4, “The “Protocol Hierarchy” Window” . Conversations Display a list of conversations (traffic between two endpoints), see Section 8.5.1, “The “Conversations” Window” . Endpoints Display a list of endpoints (traffic to/from an address), see Section 8.6.1, “The “Endpoints” Window” . Packet Lengths See Section 8.7, “Packet Lengths” I/O Graphs Display user specified graphs (e.g., the number of packets in the course",
+      "score": 0.19658907923084934
+    },
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.18272041441495057
+    },
+    {
+      "id": "D217",
+      "title": "3.10. The “Analyze” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseAnalyzeMenuSection.html",
+      "excerpt": "a dialog box that allows you to build a display filter expression to apply. This shows possible fields and their applicable relations and values, and allows you to search by name and description. See Section 6.5, “The “Display Filter Expression” Dialog Box” . Apply as Column Shift + Ctrl + I Adds the selected protocol item in the packet details pane as a column to the packet list. Apply as Filter Change the current display filter and apply it immediately. Depending on the chosen menu item, the current display filter string will be replaced or appended to by the selected protocol field in the packet details pane. Prepare as Filter Change the current display filter but won’t apply it. Depending on the chosen menu item, the current display filter string will be replaced or appended to by the selected protocol field in the packet details pane. Conversation Filter Apply a",
+      "score": 0.14790638406861417
+    },
+    {
+      "id": "D264",
+      "title": "3.18. The “Packet List” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketListPaneSection.html",
+      "excerpt": "presentation format of this timestamp can be changed, see Section 6.12, “Time Display Formats And Time References” . Delta The delta time from the previous displayed packet. Source The address where this packet is coming from. Destination The address where this packet is going to. Protocol The protocol name in a short (perhaps abbreviated) version. Length The length of each packet. Info Additional information about the packet content. The first column shows how each packet is related to the selected packet. For example, in the image above the first packet is selected, which is a DNS request. Wireshark shows a rightward arrow for the request itself, followed by a leftward arrow for the response in packet 2. Why is there a dashed line? There are more DNS packets further down that use the same port numbers. Wireshark treats them as belonging to the same conversation and draws a line connecting",
+      "score": 0.11915500689763737
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "each",
+        "changes"
+      ],
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "source": "A01"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Conversations shows who is communicating with whom, listing pairs of endpoints and their traffic statistics, such as packets, bytes, and duration.\n\nProtocol Hierarchy shows which protocols are present in the capture, organized by protocol layers, along with packet counts, byte counts, and percentages.\n\nIn short, Conversations focuses on communication between endpoints, while Protocol Hierarchy focuses on the distribution of protocols in the captured traffic.",
+      "finished": true,
+      "usage": {
+        "input": 59,
+        "output": 84,
+        "total": 143,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 3832000,
+      "ms": 2753,
+      "attempts": [
+        {
+          "id": "56ab912cb022409da128cb746a14ee5c",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 59,
+            "output": 84,
+            "total": 143,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -56800000,
+          "nanousd": 3832000,
+          "ms": 2746
+        }
+      ],
+      "request": "0fa1cbcd3b50e64d80eb94732ef245a9e8c3c312e133e597f5239f19988b0cf7",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Conversations displays a list of traffic exchanges between pairs of endpoints [D224]. Protocol Hierarchy displays a hierarchical tree of protocol statistics [D224].",
+      "finished": true,
+      "usage": {
+        "input": 1579,
+        "output": 34,
+        "total": 1613,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13992000,
+      "ms": 1983,
+      "attempts": [
+        {
+          "id": "253de6513723432aabd62fa9375d1c98",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1579,
+            "output": 34,
+            "total": 1613,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102856000,
+          "nanousd": 13992000,
+          "ms": 1976
+        }
+      ],
+      "request": "ef08c00ae8a96b8909143fcc2bb211e8cef09296f329c234abde7dbe1a915fda",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D224"
+      ],
+      "documents": [
+        "D175",
+        "D224",
+        "D203",
+        "D217",
+        "D264"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "each",
+          "changes"
+        ],
+        "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+        "source": "A01"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Conversations displays a list of traffic exchanges between pairs of endpoints [D224]. Protocol Hierarchy displays a hierarchical tree of protocol statistics [D224].",
+      "finished": true,
+      "usage": {
+        "input": 1604,
+        "output": 34,
+        "total": 1638,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14192000,
+      "ms": 1804,
+      "attempts": [
+        {
+          "id": "0302b8bb4d3847ab9860aede6ac6b0fe",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1604,
+            "output": 34,
+            "total": 1638,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103792000,
+          "nanousd": 14192000,
+          "ms": 1796
+        }
+      ],
+      "request": "869bffd97132e4ebeebac8276ac6ee22248911d8133ad2cbed9ed0263c3af98b",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D224"
+      ],
+      "documents": [
+        "D175",
+        "D224",
+        "D203",
+        "D217",
+        "D264"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "Endpoint pairs versus layered protocol statistics are distinguished. D224 states both. L1 addresses editable state, not viewing reports.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

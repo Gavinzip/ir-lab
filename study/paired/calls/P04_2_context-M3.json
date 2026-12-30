@@ -1,0 +1,37 @@
+{
+  "request": "f9acfef3fad7244eba0ce34fb39960241f566260020471be52ca56f3a10c5b57",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "No. Wireshark checks syntax as you type and turns the background green when the filter is valid, but does not apply it automatically [D259]. Press the Enter/Return key or click the Apply button to activate it [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1610,
+      "output": 53,
+      "total": 1663,
+      "cached": 1299,
+      "reasoning": 0
+    },
+    "nanousd": 5127600,
+    "ms": 2527,
+    "attempts": [
+      {
+        "id": "b3700ef91a00483cb15b3be36e1cbd64",
+        "stage": "settle",
+        "label": "paired",
+        "status": "ok",
+        "usage": {
+          "input": 1610,
+          "output": 53,
+          "total": 1663,
+          "cached": 1299,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -112720400,
+        "nanousd": 5127600,
+        "ms": 2518
+      }
+    ],
+    "request": "f9acfef3fad7244eba0ce34fb39960241f566260020471be52ca56f3a10c5b57"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "570d0101a57eff44c9ef466270f699f8bed634092307af7a7ab8da5d2b35b0b0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "F7 moves to the previous packet; F8 moves to the next packet. Neither requires the packet list to be focused. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1335,
+      "output": 33,
+      "total": 1368,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1500000,
+    "ms": 1495,
+    "attempts": [
+      {
+        "id": "7a0e7dadb7424ea69cad35018a24491d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1335,
+          "output": 33,
+          "total": 1368,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11666000,
+        "nanousd": 1500000,
+        "ms": 1433
+      }
+    ],
+    "request": "570d0101a57eff44c9ef466270f699f8bed634092307af7a7ab8da5d2b35b0b0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "698af1714ef84078b1ab686c21afff113812bf6959899e76adaf386711459087",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately gives the right-click location, menu option, effect, and visibility condition, all supported by D398.\"}",
+    "finished": true,
+    "usage": {
+      "input": 972,
+      "output": 40,
+      "total": 1012,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1172000,
+    "ms": 1759,
+    "attempts": [
+      {
+        "id": "b44e8edc258045ce8bd18a95bbb25cbf",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 972,
+          "output": 40,
+          "total": 1012,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10587000,
+        "nanousd": 1172000,
+        "ms": 1734
+      }
+    ],
+    "request": "698af1714ef84078b1ab686c21afff113812bf6959899e76adaf386711459087"
+  }
+}

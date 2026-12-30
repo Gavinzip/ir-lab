@@ -1,0 +1,37 @@
+{
+  "request": "95f08c016c0edf606e3f88af1638ecee67bb8fea03c7c3375c1b05b216099778",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "On Windows, Wireshark requires 500 MB of available disk space; capture files require additional space [D066]. A display resolution of 1280 × 1024 or higher is recommended [D066].",
+    "finished": true,
+    "usage": {
+      "input": 1571,
+      "output": 47,
+      "total": 1618,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1806000,
+    "ms": 1510,
+    "attempts": [
+      {
+        "id": "474c7aadff56433a8b0f64bcf02beba2",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1571,
+          "output": 47,
+          "total": 1618,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12726000,
+        "nanousd": 1806000,
+        "ms": 1488
+      }
+    ],
+    "request": "95f08c016c0edf606e3f88af1638ecee67bb8fea03c7c3375c1b05b216099778"
+  }
+}

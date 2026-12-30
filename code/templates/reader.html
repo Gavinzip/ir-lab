@@ -1,0 +1,28 @@
+{# Carry the result position through native links, including open-in-new-tab. #}
+{% macro paper_url(url,slot) -%}
+  {%- set path,sep,fragment=url.partition('#') -%}
+  {{- path }}{{ '&' if '?' in path else '?' }}paper={{ slot }}{{ sep }}{{ fragment -}}
+{%- endmacro %}
+{% macro annotated(text,docs,colored=false) -%}
+{%- set ids=docs|map(attribute='id')|list -%}
+{%- for part,ref in text|cited_segments(docs) -%}
+  {%- if ref -%}
+    {%- set i=ids.index(ref) -%}
+    {%- set url=source_link(docs[i],loop.previtem[0] if loop.previtem is defined and loop.previtem[0]|trim|length>12 else text) -%}
+    <a class="cite-link" data-read {% if colored %}data-paper="{{i+1}}" {% endif %}href="{{paper_url(url,i+1) if colored else url}}" aria-label="核對 {{ref}} 原文">{{part}}</a>
+  {%- else -%}{{part}}{%- endif -%}
+{%- endfor -%}
+{%- endmacro %}
+{% macro trail(rows,title) %}
+<section class="trail" aria-label="{{title}}">
+ <header><b>{{title}}</b><small>選擇步驟看細節</small></header>
+ <div class="tracks">
+ {% for name,value,copy,enabled in rows %}
+ <details name="sequence" class="station s{{loop.index}} {{'skipped' if not enabled}}" {% if loop.first %}open{% endif %}>
+ <summary><small>0{{loop.index}}　{{name}}</small><b>{{value}}</b></summary>
+ <div class="explain">{{copy}}</div>
+ </details>
+ {% endfor %}
+ </div>
+</section>
+{% endmacro %}

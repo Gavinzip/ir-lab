@@ -1,0 +1,37 @@
+{
+  "request": "d94d61f8a0641a747cabd1893e9022bec3d2f6da0c6ac6acc4e9d0bab019246f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It shows a live list of HTTP flows, with each new request appearing as a row. The list includes details such as the request method and URL, and the response status when available.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 121,
+      "total": 179,
+      "cached": 0,
+      "reasoning": 78
+    },
+    "nanousd": 663000,
+    "ms": 2992,
+    "attempts": [
+      {
+        "id": "998800756f1445ee97825bde1e46cdce",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 121,
+          "total": 179,
+          "cached": 0,
+          "reasoning": 78
+        },
+        "held": 0,
+        "delta": -6894000,
+        "nanousd": 663000,
+        "ms": 2989
+      }
+    ],
+    "request": "d94d61f8a0641a747cabd1893e9022bec3d2f6da0c6ac6acc4e9d0bab019246f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "9d88e6107defd02d9832b1105a8e32f7215b71806efe1ed2fbc8d21dd78ca1f7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Filter Field Reference opens the filter field reference web page for the selected protocol in your web browser. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1660,
+      "output": 27,
+      "total": 1687,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1795000,
+    "ms": 1617,
+    "attempts": [
+      {
+        "id": "cc18d0bc18c340ba9165db5d46f82ea8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1660,
+          "output": 27,
+          "total": 1687,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12631000,
+        "nanousd": 1795000,
+        "ms": 1596
+      }
+    ],
+    "request": "9d88e6107defd02d9832b1105a8e32f7215b71806efe1ed2fbc8d21dd78ca1f7"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "02c2e734089d0e329bd216a98694a00f9cd558ecd20cdcccf8ee6619d47d5278",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The right side generally shows the selected configuration profile [D285]. The left side generally shows context-related information [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1639,
+      "output": 29,
+      "total": 1668,
+      "cached": 1328,
+      "reasoning": 0
+    },
+    "nanousd": 4179200,
+    "ms": 1516,
+    "attempts": [
+      {
+        "id": "7126ddecdcbc48bc82c5a1b030bdbed7",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1639,
+          "output": 29,
+          "total": 1668,
+          "cached": 1328,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110260800,
+        "nanousd": 4179200,
+        "ms": 1508
+      }
+    ],
+    "request": "02c2e734089d0e329bd216a98694a00f9cd558ecd20cdcccf8ee6619d47d5278"
+  }
+}

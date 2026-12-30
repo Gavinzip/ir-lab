@@ -1,0 +1,37 @@
+{
+  "request": "4c07657a712c167ec24508239b75984c30b1761f7ba4d31dac22b8f184547167",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark requires at least two supported branches at any given time [D073] and prefers exactly two [D073]. Each release is supported for at least 18 months [D073], with possible extensions to 24 or 30 months total [D073].\n\nIf X.Y+4 arrives before X.Y’s minimum lifetime ends, support ends when that lifetime expires [D073]. If X.Y+4 arrives later, support ends when X.Y+4 is released [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1191,
+      "output": 103,
+      "total": 1294,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3412000,
+    "ms": 1961,
+    "attempts": [
+      {
+        "id": "852d8eb4d6974223aaedd4ebc0d0b9dd",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1191,
+          "output": 103,
+          "total": 1294,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -22468000,
+        "nanousd": 3412000,
+        "ms": 1953
+      }
+    ],
+    "request": "4c07657a712c167ec24508239b75984c30b1761f7ba4d31dac22b8f184547167"
+  }
+}

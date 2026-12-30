@@ -1,0 +1,37 @@
+{
+  "request": "c82845c8f1f25308f128c481c95fb23e6f0855cafe825e08caa51f9acc9e4b27",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It lets you enable or disable various protocol dissectors. [D217]",
+    "finished": true,
+    "usage": {
+      "input": 1241,
+      "output": 19,
+      "total": 1260,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1336000,
+    "ms": 1769,
+    "attempts": [
+      {
+        "id": "4f2a129441c549f1afc98a637a480406",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1241,
+          "output": 19,
+          "total": 1260,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11563000,
+        "nanousd": 1336000,
+        "ms": 1734
+      }
+    ],
+    "request": "c82845c8f1f25308f128c481c95fb23e6f0855cafe825e08caa51f9acc9e4b27"
+  }
+}

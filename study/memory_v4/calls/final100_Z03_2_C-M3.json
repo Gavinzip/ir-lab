@@ -1,0 +1,37 @@
+{
+  "request": "dd74e3df45c41e9eaf800b6dc0ab280f9de4806ab60dba2f123f1cb002c69527",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The statusbar’s “Packets” count shows captured packets, while “Displayed” shows packets currently being displayed. [D285] “Marked” appears only if you have marked packets; “Dropped” appears only if Wireshark was unable to capture all packets. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1709,
+      "output": 61,
+      "total": 1770,
+      "cached": 1706,
+      "reasoning": 0
+    },
+    "nanousd": 393300,
+    "ms": 2320,
+    "attempts": [
+      {
+        "id": "0ef1ae9585ab425fac9f9b2c736c9475",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1709,
+          "output": 61,
+          "total": 1770,
+          "cached": 1706,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14431700,
+        "nanousd": 393300,
+        "ms": 2305
+      }
+    ],
+    "request": "dd74e3df45c41e9eaf800b6dc0ab280f9de4806ab60dba2f123f1cb002c69527"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "5f2660cc390e98693f31eacad4c4748b5204e072ab871eba21a9586f753bb0a4",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Generated information is produced by Wireshark, is not present in the captured data, and appears in square brackets; examples include response times, TCP analysis, IP geolocation, and checksum validation. [D269] A link is generated when Wireshark detects a relationship to another packet and appears blue and underlined; double-clicking it jumps to that packet. [D269] Go to Linked Packet is greyed out precisely when the selected protocol field does not correspond to a packet. [D203]",
+    "finished": true,
+    "usage": {
+      "input": 1656,
+      "output": 106,
+      "total": 1762,
+      "cached": 1653,
+      "reasoning": 0
+    },
+    "nanousd": 69830,
+    "ms": 1213,
+    "attempts": [
+      {
+        "id": "10a4f9bb8e664189ad0d1ffa1dff48f7",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1656,
+          "output": 106,
+          "total": 1762,
+          "cached": 1653,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1382670,
+        "nanousd": 69830,
+        "ms": 1204
+      }
+    ],
+    "request": "5f2660cc390e98693f31eacad4c4748b5204e072ab871eba21a9586f753bb0a4"
+  }
+}

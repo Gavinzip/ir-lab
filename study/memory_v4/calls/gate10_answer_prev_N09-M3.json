@@ -1,0 +1,37 @@
+{
+  "request": "101b06fb5d808e5fc2484a8edf1b0e8ceecf446c16fc79993eddf2c44e35b65a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark’s Edit → Packet Comment dialog lets you add a comment to a single packet. The pcapng format supports saving packet comments; pcap does not [D189].",
+    "finished": true,
+    "usage": {
+      "input": 1577,
+      "output": 41,
+      "total": 1618,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1782000,
+    "ms": 1880,
+    "attempts": [
+      {
+        "id": "af4bb896aa6a48b080704fc1b486fa08",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1577,
+          "output": 41,
+          "total": 1618,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12701000,
+        "nanousd": 1782000,
+        "ms": 1873
+      }
+    ],
+    "request": "101b06fb5d808e5fc2484a8edf1b0e8ceecf446c16fc79993eddf2c44e35b65a"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "507254bc7a61e00bb3da1c9577354ade980484b518a7f6711620eea5665962bc",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Three ways.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 66,
+      "total": 122,
+      "cached": 0,
+      "reasoning": 57
+    },
+    "nanousd": 3088000,
+    "ms": 2524,
+    "attempts": [
+      {
+        "id": "6ac615aecf474ded8237403cbbf956f4",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 66,
+          "total": 122,
+          "cached": 0,
+          "reasoning": 57
+        },
+        "held": 0,
+        "delta": -57304000,
+        "nanousd": 3088000,
+        "ms": 2520
+      }
+    ],
+    "request": "507254bc7a61e00bb3da1c9577354ade980484b518a7f6711620eea5665962bc"
+  }
+}

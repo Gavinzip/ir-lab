@@ -1,0 +1,37 @@
+{
+  "request": "b1055815e3886cdb58ed56ef4e5e3e2042df384bd61119a116b096d8aa770f4f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes toggling the selected item from opening it, and both claims are supported.\"}",
+    "finished": true,
+    "usage": {
+      "input": 895,
+      "output": 35,
+      "total": 930,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1070000,
+    "ms": 1785,
+    "attempts": [
+      {
+        "id": "738443a4cfb54cbb9f8e630b3e7d9b2a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 895,
+          "output": 35,
+          "total": 930,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10421000,
+        "nanousd": 1070000,
+        "ms": 1692
+      }
+    ],
+    "request": "b1055815e3886cdb58ed56ef4e5e3e2042df384bd61119a116b096d8aa770f4f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "77dc44150b9952e8607f24328e914f852a7535ba05c608b016bb6de6b0ff2111",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Below the file limit, each switch creates a new file. Once the limit is reached, each switch replaces the oldest file [D325].\n\nFile Sets are identified by matching the current file’s prefix and suffix in its directory [D369]. Multiple sets sharing that pattern may be mistaken for one set; renamed files or files spread across directories may not all be found [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1145,
+      "output": 80,
+      "total": 1225,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 154500,
+    "ms": 1145,
+    "attempts": [
+      {
+        "id": "c5563c68b8b74a0f87596483c1456ddb",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1145,
+          "output": 80,
+          "total": 1225,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1124700,
+        "nanousd": 154500,
+        "ms": 1135
+      }
+    ],
+    "request": "77dc44150b9952e8607f24328e914f852a7535ba05c608b016bb6de6b0ff2111"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "c48ca3b726a41a9558c8cc08af998138205b11421c602950759cc055ae9a0f72",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Analyze → Display Filters creates or edits predefined display filters for the bookmark menu [D418]. File → Import from Hex Dump reads packet data from a hex dump into a temporary capture file, with options for the input format and encapsulation [D364].",
+    "finished": true,
+    "usage": {
+      "input": 1503,
+      "output": 54,
+      "total": 1557,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1773000,
+    "ms": 4178,
+    "attempts": [
+      {
+        "id": "796fc8aebef5417a84af35dc18c1bce7",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1503,
+          "output": 54,
+          "total": 1557,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12408000,
+        "nanousd": 1773000,
+        "ms": 4162
+      }
+    ],
+    "request": "c48ca3b726a41a9558c8cc08af998138205b11421c602950759cc055ae9a0f72"
+  }
+}

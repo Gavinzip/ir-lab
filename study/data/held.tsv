@@ -1,0 +1,5 @@
+id	kind	question	reference	anchors	route
+H01	compare	Compare the Stable and Development update channels in Updating Wireshark. Which channel is the default and what does each install?	Stable is default and uses only stable branches. Development installs development and release candidates when available, otherwise stable releases.	147:Stable channel is the default|147:Development channel installs|147:stable releases otherwise	comparison
+H02	fact	What does Wireshark use to show the offset currently applied to time shifted packets, and where is it visible?	The frame.offset_shift field in packet details.	453:frame.offset_shift field|453:viewed in the packet details	general
+H03	compare	What is the difference between Conversations and Protocol Hierarchy on the Wireshark Statistics menu?	Conversations lists traffic between pairs of endpoints. Protocol Hierarchy shows a tree of protocol statistics.	224:hierarchical tree of protocol statistics|224:traffic between two endpoints	comparison
+H04	missing	Compare the annual maintenance budgets of the Wireshark Statistics and Wireless menus in euros for 2025.	No yearly budgets by menu are documented.	-	comparison

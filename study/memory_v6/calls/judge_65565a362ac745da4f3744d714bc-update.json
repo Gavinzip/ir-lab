@@ -1,0 +1,37 @@
+{
+  "request": "af3db759f9e08c39ae24485611731e4053cb8e276128589b0b017b056a3d7b1c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt states that Selected packet includes only the selected packet for export or printing.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1142,
+      "output": 33,
+      "total": 1175,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1307000,
+    "ms": 1498,
+    "attempts": [
+      {
+        "id": "93d769c8c4694976b326e72377b340c1",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1142,
+          "output": 33,
+          "total": 1175,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11258000,
+        "nanousd": 1307000,
+        "ms": 1477
+      }
+    ],
+    "request": "af3db759f9e08c39ae24485611731e4053cb8e276128589b0b017b056a3d7b1c"
+  }
+}

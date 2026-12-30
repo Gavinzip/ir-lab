@@ -1,0 +1,37 @@
+{
+  "request": "fa23002ad846ae4542a39a06118b260954a035cda47f6497e94bca4b44863e44",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Protocol field: Displays the protocol name in a short, possibly abbreviated form. Higher-level protocols can overwrite lower-level information, so the field typically shows the highest possible level. [D264]\n\nPin Row to Top: Keeps a packet’s row visible in a separate strip above the packet list, regardless of display filter changes or scroll position. A fixed maximum number of rows can be pinned. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1493,
+      "output": 108,
+      "total": 1601,
+      "cached": 0,
+      "reasoning": 21
+    },
+    "nanousd": 2033000,
+    "ms": 2337,
+    "attempts": [
+      {
+        "id": "0eb21e25f62f4896bb11a5df1d895962",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1493,
+          "output": 108,
+          "total": 1601,
+          "cached": 0,
+          "reasoning": 21
+        },
+        "held": 0,
+        "delta": -12355000,
+        "nanousd": 2033000,
+        "ms": 2313
+      }
+    ],
+    "request": "fa23002ad846ae4542a39a06118b260954a035cda47f6497e94bca4b44863e44"
+  }
+}

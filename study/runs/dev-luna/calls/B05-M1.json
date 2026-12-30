@@ -1,0 +1,37 @@
+{
+  "request": "628e403618b2d79c555a0f6778092846eda89964c125e39a3f1538d27685e499",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "A Wireshark release is supported for at least 12 months, with possible extensions of 6 months each, for up to 24 months total.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 437,
+      "total": 496,
+      "cached": 0,
+      "reasoning": 400
+    },
+    "nanousd": 224400,
+    "ms": 2644,
+    "attempts": [
+      {
+        "id": "35c42ab220864cf5ad7ac66485441b9d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 437,
+          "total": 496,
+          "cached": 0,
+          "reasoning": 400
+        },
+        "held": 0,
+        "delta": -533100,
+        "nanousd": 224400,
+        "ms": 2641
+      }
+    ],
+    "request": "628e403618b2d79c555a0f6778092846eda89964c125e39a3f1538d27685e499"
+  }
+}

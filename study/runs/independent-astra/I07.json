@@ -1,0 +1,242 @@
+{
+  "id": "I07",
+  "phase": "independent",
+  "question": "Which two wireless technologies does Wireshark's Wireless menu cover?",
+  "docs": [
+    {
+      "id": "D237",
+      "title": "3.13. The “Wireless” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseWirelessMenuSection.html",
+      "excerpt": "3.13. The “Wireless” Menu Chapter 3. User Interface Next 3.13. The “Wireless” Menu The Wireless menu lets you analyze Bluetooth and IEEE 802.11 wireless LAN activity as shown in Figure 3.11, “The “Wireless” Menu” . Figure 3.11. The “Wireless” Menu Each menu item shows specific Bluetooth and IEEE 802.11 statistics. Table 3.11. Wireless menu items Menu Item Accelerator Description Bluetooth ATT Server Attributes See Section 10.2, “Bluetooth ATT Server Attributes” Bluetooth Devices See Section 10.3, “Bluetooth Devices” Bluetooth HCI Summary See Section 10.4, “Bluetooth HCI Summary” WLAN Traffic See Section 10.5, “WLAN Traffic” Prev Up Next 3.12. The “Telephony” Menu Home 3.14. The “Tools” Menu",
+      "score": 0.1729679399478098
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.15171917350780692
+    },
+    {
+      "id": "D175",
+      "title": "3.4. The Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "excerpt": "Menu” . Analyze This menu contains items to manipulate display filters, enable or disable the dissection of protocols, configure user specified decodes and follow a TCP stream. See Section 3.10, “The “Analyze” Menu” . Statistics This menu contains items to display various statistic windows, including a summary of the packets that have been captured, display protocol hierarchy statistics and much more. See Section 3.11, “The “Statistics” Menu” . Telephony This menu contains items to display various telephony related statistic windows, including a media analysis, flow diagrams, display protocol hierarchy statistics and much more. See Section 3.12, “The “Telephony” Menu” . Wireless This menu contains items to display Bluetooth and IEEE 802.11 wireless statistics. Tools This menu contains various tools available in Wireshark, such as creating Firewall ACL Rules. See Section 3.14, “The “Tools” Menu” . Help This menu contains items to help the user, e.g., access to some basic help,",
+      "score": 0.13731746808641307
+    },
+    {
+      "id": "D242",
+      "title": "3.14. The “Tools” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseToolsMenuSection.html",
+      "excerpt": "viewing the IEEE MAC address registry data that Wireshark uses to resolve MAC address blocks to vendor names. The table can be searched by address prefix or vendor name. TLS Keylog Launcher This can launch an application such as a web browser or a terminal window with the SSLKEYLOGFILE environment variable set to the same value as the TLS secret log file. Note that you will probably have to quit your existing web browser session in order to have it run under a fresh environment. Lua Debugger This option opens the built-in graphical debugger for Lua scripts. See “Lua Debugger” in the Wireshark Developer’s Guide. Lua Console This option allows you to work with the Lua interpreter optionally built into Wireshark, to inspect Lua internals and evaluate code. See “Lua Support in Wireshark” in the Wireshark Developer’s Guide. Prev Up Next 3.13. The “Wireless” Menu Home 3.15. The “Help” Menu",
+      "score": 0.1306359623530125
+    },
+    {
+      "id": "D045",
+      "title": "Intended Audience and Organization | Nmap Network Scanning",
+      "url": "https://nmap.org/book/organization.html",
+      "excerpt": "and examples. Scanning a large network can take a long time, so Chapter 6 is full of performance optimization advice. Chapter 7 details service and application version detection, in which Nmap queries ports to determine exactly what is running rather than simply guessing based on the port number. Chapter 8 covers one of Nmap's most loved features: remote OS detection. Chapter 9 details the Nmap Scripting Engine (NSE), which allows users to write (and share) simple scripts to automate a wide variety of networking tasks. My favorite chapter is number 10: Detecting and Subverting Firewalls and Intrusion Detection Systems . For balance, that is followed by a chapter on defending against Nmap scans. Chapter 12 then fully documents the Zenmap multi-platform Nmap GUI and results viewer. The next two chapters cover output formats and data files. The final four chapters are reference guides for the whole family of tools: Nmap,",
+      "score": 0.10922423872480908
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "IEEE 802.11 (Wi-Fi) and Bluetooth.",
+      "finished": true,
+      "usage": {
+        "input": 54,
+        "output": 16,
+        "total": 70,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 1072000,
+      "ms": 1671,
+      "attempts": [
+        {
+          "id": "14fb3dc62cd14e34b084a9278d5ec49e",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 54,
+            "output": 16,
+            "total": 70,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59304000,
+          "nanousd": 1072000,
+          "ms": 1663
+        }
+      ],
+      "request": "ea120bd3ff073a83aee62a994c0406f639841f150a3e885cd418b62c261cc499",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Bluetooth and IEEE 802.11 wireless LAN [D237] [D175].",
+      "finished": true,
+      "usage": {
+        "input": 1619,
+        "output": 21,
+        "total": 1640,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13792000,
+      "ms": 1481,
+      "attempts": [
+        {
+          "id": "529c744daca44e6ea943b97cbf1ca732",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1619,
+            "output": 21,
+            "total": 1640,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100928000,
+          "nanousd": 13792000,
+          "ms": 1472
+        }
+      ],
+      "request": "c1c86bcb9c6cbd9fb80df0e2c77a3f27406ef33f2f5c93f7ede0d5f6c251762e",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D237",
+        "D175"
+      ],
+      "documents": [
+        "D237",
+        "D154",
+        "D175",
+        "D242",
+        "D045"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Bluetooth and IEEE 802.11 wireless LAN [D237] [D175].",
+      "finished": true,
+      "usage": {
+        "input": 1619,
+        "output": 21,
+        "total": 1640,
+        "cached": 1308,
+        "reasoning": 0
+      },
+      "nanousd": 3851200,
+      "ms": 1499,
+      "attempts": [
+        {
+          "id": "24c8edd5cf804d40a8998ac3d7d79a6a",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1619,
+            "output": 21,
+            "total": 1640,
+            "cached": 1308,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -110868800,
+          "nanousd": 3851200,
+          "ms": 1489
+        }
+      ],
+      "request": "c1c86bcb9c6cbd9fb80df0e2c77a3f27406ef33f2f5c93f7ede0d5f6c251762e",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D237",
+        "D175"
+      ],
+      "documents": [
+        "D237",
+        "D154",
+        "D175",
+        "D242",
+        "D045"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "Both D237 and D175 explicitly list the two technologies.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

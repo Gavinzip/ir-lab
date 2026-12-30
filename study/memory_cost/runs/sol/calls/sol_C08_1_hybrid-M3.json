@@ -1,0 +1,37 @@
+{
+  "request": "11e76908b871ffb740b16a51b3b8d15ced6e0644a42484ff987563ee7c035a40",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Find in selected Packet highlights matching fields in the protocol tree. If one selected packet becomes multiple, the checkbox is disabled and the in-packet search highlights are removed [D428].\n\nIn Packet Bytes, the highlight follows the mouse by default. Holding Ctrl while moving the mouse temporarily keeps the current highlight unchanged. To turn hover highlighting on or off persistently, use the right-click context menu; the setting is stored in the selected profile’s recent file [D274].",
+    "finished": true,
+    "usage": {
+      "input": 1343,
+      "output": 97,
+      "total": 1440,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3656000,
+    "ms": 2038,
+    "attempts": [
+      {
+        "id": "52b4be25be534f09933081a05be3a0c4",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1343,
+          "output": 97,
+          "total": 1440,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -23754000,
+        "nanousd": 3656000,
+        "ms": 2025
+      }
+    ],
+    "request": "11e76908b871ffb740b16a51b3b8d15ced6e0644a42484ff987563ee7c035a40"
+  }
+}

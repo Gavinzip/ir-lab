@@ -1,0 +1,37 @@
+{
+  "request": "043e88ca7da7d2df70c0fa2edead70132a528491641036a92c0d8d61e2ad4832",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both navigation keys and both closing methods, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1141,
+      "output": 35,
+      "total": 1176,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1316000,
+    "ms": 1461,
+    "attempts": [
+      {
+        "id": "88c5e689e23e4bd5a0983b639a488b46",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1141,
+          "output": 35,
+          "total": 1176,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11142000,
+        "nanousd": 1316000,
+        "ms": 1439
+      }
+    ],
+    "request": "043e88ca7da7d2df70c0fa2edead70132a528491641036a92c0d8d61e2ad4832"
+  }
+}

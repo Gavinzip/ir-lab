@@ -1,0 +1,37 @@
+{
+  "request": "f59260fe9921d86d5be67bf568517f757f33d2fa65a5b3385e03a439cf78edfd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes the commands and states that moving to the next file closes the current one.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1328,
+      "output": 35,
+      "total": 1363,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1503000,
+    "ms": 1720,
+    "attempts": [
+      {
+        "id": "e7b60f7fbba743c2a8cb56757b796ddc",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1328,
+          "output": 35,
+          "total": 1363,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11566000,
+        "nanousd": 1503000,
+        "ms": 1689
+      }
+    ],
+    "request": "f59260fe9921d86d5be67bf568517f757f33d2fa65a5b3385e03a439cf78edfd"
+  }
+}

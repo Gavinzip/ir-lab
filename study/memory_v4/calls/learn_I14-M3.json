@@ -1,0 +1,37 @@
+{
+  "request": "bcaabc5b87596ca6bdbf5ab04366ef74210e6f42adbbe58a94d27577030ca413",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Press the 0 key. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1314,
+      "output": 14,
+      "total": 1328,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1384000,
+    "ms": 2791,
+    "attempts": [
+      {
+        "id": "acb494a0d45c489d8d76dc38e068e379",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1314,
+          "output": 14,
+          "total": 1328,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11812000,
+        "nanousd": 1384000,
+        "ms": 2781
+      }
+    ],
+    "request": "bcaabc5b87596ca6bdbf5ab04366ef74210e6f42adbbe58a94d27577030ca413"
+  }
+}

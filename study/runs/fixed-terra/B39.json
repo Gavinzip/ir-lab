@@ -1,0 +1,121 @@
+{
+  "id": "B39",
+  "phase": "dev",
+  "question": "What happens when Wireshark runs out of memory according to its system requirements?",
+  "docs": [
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.1268734217623675
+    },
+    {
+      "id": "D066",
+      "title": "1.3. System Requirements",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "excerpt": "1.3. System Requirements Chapter 1. Introduction Next 1.3. System Requirements The amount of resources Wireshark needs depends on your environment and on the size of the capture file you are analyzing. The values below should be fine for small to medium-sized capture files no more than a few hundred MB. Larger capture files will require more memory and disk space. Busy networks mean large captures A busy network can produce huge capture files. Capturing on even a 100 megabit network can produce hundreds of megabytes of capture data in a short time. A computer with a fast processor, and lots of memory and disk space is always a good idea. If Wireshark runs out of memory it will crash. See https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark",
+      "score": 0.10446755884317807
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.09997046923338511
+    },
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found at https://www.wireshark.org/download/src/all-versions/ . Both are GPG-signed and include verification instructions for Windows, Linux, and macOS. As noted above, you can also verify downloads on Windows and macOS using the code signature validation features on those systems. Prev Up Next Chapter 1. Introduction Home 1.3. System Requirements",
+      "score": 0.09549699772701618
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute your improvements back to the Wireshark team. You gain three benefits by contributing your improvements back to the community: Other people who find your contributions useful will appreciate them, and you will know that you have helped people in the same way that the developers of Wireshark have helped you. The developers of Wireshark can further improve your changes or implement additional features on top of your code, which may also benefit you. The maintainers and developers of Wireshark will maintain your code, fixing it when API changes or other changes are made, and generally keeping it in tune with what is happening with Wireshark. So when Wireshark is updated (which is often), you can get a new Wireshark version",
+      "score": 0.09522499677910135
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Wireshark will crash if it runs out of memory. [D066]",
+      "finished": true,
+      "usage": {
+        "input": 1445,
+        "output": 20,
+        "total": 1465,
+        "cached": 1442,
+        "reasoning": 0
+      },
+      "nanousd": 175100,
+      "ms": 1117,
+      "attempts": [
+        {
+          "id": "0e869b0efa614375a2d66d7cfa227c23",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1445,
+            "output": 20,
+            "total": 1465,
+            "cached": 1442,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -13803900,
+          "nanousd": 175100,
+          "ms": 1112
+        }
+      ],
+      "request": "1a079fc7ca011f7d84c17bb3b12a7e2d9cf44753bb2363588b68aa336af2b365",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D066"
+      ],
+      "documents": [
+        "D161",
+        "D066",
+        "D107",
+        "D059",
+        "D087"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D066 explicitly states the outcome.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

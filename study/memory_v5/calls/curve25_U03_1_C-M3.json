@@ -1,0 +1,37 @@
+{
+  "request": "37f2145feb83474baa26d1a2b161a87cbeaedb0f75dc2a594fe11f7b6388e8ad",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Colorization slows the display of new packets while capturing or loading capture files. [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1491,
+      "output": 23,
+      "total": 1514,
+      "cached": 1488,
+      "reasoning": 0
+    },
+    "nanousd": 192400,
+    "ms": 1306,
+    "attempts": [
+      {
+        "id": "8fb27339fd58497f95e2f013da9d98e2",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1491,
+          "output": 23,
+          "total": 1514,
+          "cached": 1488,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14063600,
+        "nanousd": 192400,
+        "ms": 1285
+      }
+    ],
+    "request": "37f2145feb83474baa26d1a2b161a87cbeaedb0f75dc2a594fe11f7b6388e8ad"
+  }
+}

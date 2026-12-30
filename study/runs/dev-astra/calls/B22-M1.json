@@ -1,0 +1,37 @@
+{
+  "request": "cd9fd47efc92fb575cb48c2c455b6b39fb6be6a731ea06233365a2e0161ec0be",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Page Setup button.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 28,
+      "total": 85,
+      "cached": 0,
+      "reasoning": 17
+    },
+    "nanousd": 1576000,
+    "ms": 2232,
+    "attempts": [
+      {
+        "id": "4610599e49bc4be8bc55678b4551f179",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 28,
+          "total": 85,
+          "cached": 0,
+          "reasoning": 17
+        },
+        "held": 0,
+        "delta": -58944000,
+        "nanousd": 1576000,
+        "ms": 2229
+      }
+    ],
+    "request": "cd9fd47efc92fb575cb48c2c455b6b39fb6be6a731ea06233365a2e0161ec0be"
+  }
+}

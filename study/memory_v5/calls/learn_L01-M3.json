@@ -1,0 +1,37 @@
+{
+  "request": "f29568696cd4b3af87c88f68bcbdab8cd66dd0b4304cde9ba96a858ac065a8f0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File → Open Recent lets you directly reopen recently opened capture files from a submenu. [D182]",
+    "finished": true,
+    "usage": {
+      "input": 1238,
+      "output": 24,
+      "total": 1262,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1358000,
+    "ms": 1443,
+    "attempts": [
+      {
+        "id": "ecdadfde753740449b09c350164890d5",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1238,
+          "output": 24,
+          "total": 1262,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11498000,
+        "nanousd": 1358000,
+        "ms": 1431
+      }
+    ],
+    "request": "f29568696cd4b3af87c88f68bcbdab8cd66dd0b4304cde9ba96a858ac065a8f0"
+  }
+}

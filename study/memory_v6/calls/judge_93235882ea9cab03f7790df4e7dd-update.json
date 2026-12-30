@@ -1,0 +1,37 @@
+{
+  "request": "9218be7cfcd2ce230d431c5a1576188d9249aaecbccd9bc62de2906eeaa077e5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the pane contents and both secondary-data settings, with all substantive claims supported.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1237,
+      "output": 35,
+      "total": 1272,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1412000,
+    "ms": 2211,
+    "attempts": [
+      {
+        "id": "308cfaea51d6465683558f066b5f7ac5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1237,
+          "output": 35,
+          "total": 1272,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11608000,
+        "nanousd": 1412000,
+        "ms": 2182
+      }
+    ],
+    "request": "9218be7cfcd2ce230d431c5a1576188d9249aaecbccd9bc62de2906eeaa077e5"
+  }
+}

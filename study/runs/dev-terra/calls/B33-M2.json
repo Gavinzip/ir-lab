@@ -1,0 +1,37 @@
+{
+  "request": "b8d279f92b5ca1597a180d3d66ced62d13de40f980b311c1ed0853849fb36c50",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Use the up and down arrows (↑ and ↓) to change the focused flow [D060]. Use the left and right arrows (← and →) to switch between panes in the flow details view [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1578,
+      "output": 48,
+      "total": 1626,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1818000,
+    "ms": 1526,
+    "attempts": [
+      {
+        "id": "a1d2d1ea874f44d492da423674be6824",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1578,
+          "output": 48,
+          "total": 1626,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12290000,
+        "nanousd": 1818000,
+        "ms": 1522
+      }
+    ],
+    "request": "b8d279f92b5ca1597a180d3d66ced62d13de40f980b311c1ed0853849fb36c50"
+  }
+}

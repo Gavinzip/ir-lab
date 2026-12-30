@@ -1,0 +1,37 @@
+{
+  "request": "d9fc0870db5bf5f5071333ee22b009b0976e27c7b8655029c483b70b6305c37c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "No. is the packet’s number in the capture file and does not change when a display filter is used [D264]. Delta is the time since the previous displayed packet, so it depends on which packets the filter displays [D264].",
+    "finished": true,
+    "usage": {
+      "input": 1581,
+      "output": 52,
+      "total": 1633,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1841000,
+    "ms": 2695,
+    "attempts": [
+      {
+        "id": "93daf57670df4ceb9d09bf0a3073fe90",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1581,
+          "output": 52,
+          "total": 1633,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12619000,
+        "nanousd": 1841000,
+        "ms": 2678
+      }
+    ],
+    "request": "d9fc0870db5bf5f5071333ee22b009b0976e27c7b8655029c483b70b6305c37c"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "fbea0c489e9f5a7bfad0c1e90ade45e78f71106f3ef719ea9db6a875e100dfe1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It selects packet 5, packets 10 through 15 inclusive, and every packet from 20 to the end of the capture [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1584,
+      "output": 34,
+      "total": 1618,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1754000,
+    "ms": 1559,
+    "attempts": [
+      {
+        "id": "bafa31c988f84f52a73e815b89671ee9",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1584,
+          "output": 34,
+          "total": 1618,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12265000,
+        "nanousd": 1754000,
+        "ms": 1554
+      }
+    ],
+    "request": "fbea0c489e9f5a7bfad0c1e90ade45e78f71106f3ef719ea9db6a875e100dfe1"
+  }
+}

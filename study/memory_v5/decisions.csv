@@ -1,0 +1,25 @@
+after,type,family,status,proposal,reason,source,before,tested,test_ids,improved,regressed,lost_correct,gained_correct,active
+10,answer,action,too_few,,,,,0,,,,,,
+10,answer,conditional,keep,"Verify that the described action matches the cited source, including any conditions or exceptions, and abstain when unsupported.",,L46 L50,,8,G17 G18 G19 G20 G21 G22 G23 G24,,,,,
+10,answer,comparison,too_few,,,,,0,,,,,,
+10,retrieval,action,keep,titles,,,original,8,G01 G02 G03 G04 G05 G06 G07 G08,,,,,original
+10,retrieval,conditional,rollback,titles,,,original,8,G17 G18 G19 G20 G21 G22 G23 G24,,G18 G22,G18 G22,,original
+10,retrieval,comparison,rollback,titles,,,original,8,G09 G10 G11 G12 G13 G14 G15 G16,G12,G10 G15,G10 G15,G12,original
+25,answer,action,invalid_form,"Verify the action’s main function, target and scope against the cited source, and cite the evidence directly.",,L09 L21,,0,,,,,,
+25,answer,conditional,keep,"Verify the selected action, its resulting behavior and any conditions or exceptions against the cited source, abstaining when support is missing.",,L45 L40 L38 L46 L50,,8,G17 G18 G19 G20 G21 G22 G23 G24,,,,,
+25,answer,comparison,keep,"Compare the main task of each item, cite supporting evidence for each description, and abstain from unsupported distinctions.",,L71 L86,,8,G09 G10 G11 G12 G13 G14 G15 G16,,,,,
+25,retrieval,action,keep,titles,already tested,,original,0,,,,,,original
+25,retrieval,conditional,keep,titles,already tested,,original,0,,,,,,original
+25,retrieval,comparison,keep,titles,already tested,,original,0,,,,,,original
+50,answer,action,keep,"Check that the cited source directly supports the action, its target and scope, and any relevant context or exceptions, abstaining when support is insufficient.",,L20 L02 L09 L21,,8,G01 G02 G03 G04 G05 G06 G07 G08,,,,,
+50,answer,conditional,keep,"Compare each conditional action separately, verify its specific effect and relevant exceptions, cite supporting evidence for each, and abstain when evidence is insufficient.",,L52 L51 L57 L37 L54,,8,G17 G18 G19 G20 G21 G22 G23 G24,,,,,
+50,answer,comparison,invalid_form,"Compare each item's main task and relevant conditions, cite each supported distinction, and abstain from unsupported claims.",,L81 L66 L71 L86,,0,,,,,,
+50,retrieval,action,keep,titles,already tested,,original,0,,,,,,original
+50,retrieval,conditional,keep,titles,already tested,,original,0,,,,,,original
+50,retrieval,comparison,keep,titles,already tested,,original,0,,,,,,original
+100,answer,action,keep,"Verify the action, its target, and any relevant effects against the cited source, and abstain from unsupported details.",,L11 L12 L13 L28 L17,,8,G01 G02 G03 G04 G05 G06 G07 G08,,,,,
+100,answer,conditional,keep,"Verify the selected action, its immediate effect and relevant context against cited evidence, and abstain from unsupported details.",,L33 L34 L48 L36 L35,,8,G17 G18 G19 G20 G21 G22 G23 G24,,,,,
+100,answer,comparison,keep,"Compare each item by its primary task and any relevant conditions or exceptions, citing support for each distinct claim and abstaining where evidence is missing.",,L78 L85 L84 L75 L81,,8,G09 G10 G11 G12 G13 G14 G15 G16,,,,,
+100,retrieval,action,keep,titles,already tested,,original,0,,,,,,original
+100,retrieval,conditional,keep,titles,already tested,,original,0,,,,,,original
+100,retrieval,comparison,keep,titles,already tested,,original,0,,,,,,original

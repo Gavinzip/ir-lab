@@ -1,0 +1,37 @@
+{
+  "request": "21ea95bf7f5bc4ce652b1805a636182afcb324f4218e6faaddf4dfdc4d940a49",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both tasks and the keyboard-focus qualifier are accurately supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1146,
+      "output": 31,
+      "total": 1177,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1301000,
+    "ms": 3515,
+    "attempts": [
+      {
+        "id": "a265c95209b9454b8d5c8f93651c44dd",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1146,
+          "output": 31,
+          "total": 1177,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11413000,
+        "nanousd": 1301000,
+        "ms": 3468
+      }
+    ],
+    "request": "21ea95bf7f5bc4ce652b1805a636182afcb324f4218e6faaddf4dfdc4d940a49"
+  }
+}

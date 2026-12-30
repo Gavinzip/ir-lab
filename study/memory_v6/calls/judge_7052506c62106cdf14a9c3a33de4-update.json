@@ -1,0 +1,37 @@
+{
+  "request": "dffc7a538f7d8f6dc9a5db5ffbcb3796e95f91fb62e769ef94cb748978a5fcfa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt directly states that Cancel closes the dialog without saving changes.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1399,
+      "output": 30,
+      "total": 1429,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1549000,
+    "ms": 3197,
+    "attempts": [
+      {
+        "id": "86697ee940cc4f839117ec4f321615ba",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1399,
+          "output": 30,
+          "total": 1429,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12211000,
+        "nanousd": 1549000,
+        "ms": 3137
+      }
+    ],
+    "request": "dffc7a538f7d8f6dc9a5db5ffbcb3796e95f91fb62e769ef94cb748978a5fcfa"
+  }
+}

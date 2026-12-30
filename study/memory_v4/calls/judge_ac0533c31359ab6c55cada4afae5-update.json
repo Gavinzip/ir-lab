@@ -1,0 +1,37 @@
+{
+  "request": "b53a997c6b98876b14d565cc6646172e479b549f8c3181c7aff371446265aa98",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the audience and describes the scope and limitations of feature coverage.\"}",
+    "finished": true,
+    "usage": {
+      "input": 393,
+      "output": 60,
+      "total": 453,
+      "cached": 0,
+      "reasoning": 26
+    },
+    "nanousd": 693000,
+    "ms": 2033,
+    "attempts": [
+      {
+        "id": "10847d25806d4b0090bd344736d5f37d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 393,
+          "output": 60,
+          "total": 453,
+          "cached": 0,
+          "reasoning": 26
+        },
+        "held": 0,
+        "delta": -8588000,
+        "nanousd": 693000,
+        "ms": 2019
+      }
+    ],
+    "request": "b53a997c6b98876b14d565cc6646172e479b549f8c3181c7aff371446265aa98"
+  }
+}

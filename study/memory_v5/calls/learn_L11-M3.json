@@ -1,0 +1,37 @@
+{
+  "request": "f9e7d84a2d05da3b724fa9fba4fe3eacab4c12b5666fcba959b4c8b2603b873d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It attempts to find the previous packet matching the criteria set in Find Packet. [D189]",
+    "finished": true,
+    "usage": {
+      "input": 1509,
+      "output": 23,
+      "total": 1532,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1624000,
+    "ms": 1381,
+    "attempts": [
+      {
+        "id": "a545b89cb52845aa89612b80f354c656",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1509,
+          "output": 23,
+          "total": 1532,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12112000,
+        "nanousd": 1624000,
+        "ms": 1368
+      }
+    ],
+    "request": "f9e7d84a2d05da3b724fa9fba4fe3eacab4c12b5666fcba959b4c8b2603b873d"
+  }
+}

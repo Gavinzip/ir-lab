@@ -1,0 +1,37 @@
+{
+  "request": "28b28de70eac752abf7ab126b7f2bc7666c84bc3aa694fe9d5c8a375281e4640",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Gerald Combs converted the Wireshark guide from DocBook/XML to AsciiDoc. [D029]",
+    "finished": true,
+    "usage": {
+      "input": 1315,
+      "output": 27,
+      "total": 1342,
+      "cached": 1312,
+      "reasoning": 0
+    },
+    "nanousd": 26920,
+    "ms": 701,
+    "attempts": [
+      {
+        "id": "c3aefd64e7d442fdb4690c98214ec9bf",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1315,
+          "output": 27,
+          "total": 1342,
+          "cached": 1312,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1305680,
+        "nanousd": 26920,
+        "ms": 699
+      }
+    ],
+    "request": "28b28de70eac752abf7ab126b7f2bc7666c84bc3aa694fe9d5c8a375281e4640"
+  }
+}

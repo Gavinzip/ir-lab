@@ -1,0 +1,37 @@
+{
+  "request": "3f35c4edfc35dc006831fc28bf38d32f548ee1adc5a7823934fbf3dea14448fe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both the visual cues and the double-click behavior.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1242,
+      "output": 30,
+      "total": 1272,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1392000,
+    "ms": 1638,
+    "attempts": [
+      {
+        "id": "65deff255d754652bbce7b4b4393feee",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1242,
+          "output": 30,
+          "total": 1272,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11264000,
+        "nanousd": 1392000,
+        "ms": 1627
+      }
+    ],
+    "request": "3f35c4edfc35dc006831fc28bf38d32f548ee1adc5a7823934fbf3dea14448fe"
+  }
+}

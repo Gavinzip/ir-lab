@@ -1,0 +1,37 @@
+{
+  "request": "0288fcb01c4e87cfa4d2785b87e6caf3eee5e5ed7814fa3e56619c3a391c2bcf",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports all three file formats and the ARGB32 clipboard format.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1396,
+      "output": 32,
+      "total": 1428,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1556000,
+    "ms": 1632,
+    "attempts": [
+      {
+        "id": "1cadcdaac72f4d7a911f288f27fac444",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1396,
+          "output": 32,
+          "total": 1428,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11778000,
+        "nanousd": 1556000,
+        "ms": 1589
+      }
+    ],
+    "request": "0288fcb01c4e87cfa4d2785b87e6caf3eee5e5ed7814fa3e56619c3a391c2bcf"
+  }
+}

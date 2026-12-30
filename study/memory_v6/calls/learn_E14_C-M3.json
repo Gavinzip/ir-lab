@@ -1,0 +1,37 @@
+{
+  "request": "1c9d1234d139545fe47d847b5055c82fad1a27b03571d95d77b4d740bcf546c8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It copies the packet bytes to the clipboard as C-style escape sequences [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1086,
+      "output": 21,
+      "total": 1107,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1191000,
+    "ms": 1565,
+    "attempts": [
+      {
+        "id": "2477aa5766b1484b9c085cd16cee23c1",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1086,
+          "output": 21,
+          "total": 1107,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11063000,
+        "nanousd": 1191000,
+        "ms": 1538
+      }
+    ],
+    "request": "1c9d1234d139545fe47d847b5055c82fad1a27b03571d95d77b4d740bcf546c8"
+  }
+}

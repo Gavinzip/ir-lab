@@ -1,0 +1,37 @@
+{
+  "request": "5d9c8725d22c0ef562246f49745a28e4891abcc996c74217b97bfd761e4083d3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the Backspace behavior and is supported by D168.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1164,
+      "output": 31,
+      "total": 1195,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1319000,
+    "ms": 1525,
+    "attempts": [
+      {
+        "id": "e5df60777d6f4e92a73c235de937ef2c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1164,
+          "output": 31,
+          "total": 1195,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11372000,
+        "nanousd": 1319000,
+        "ms": 1498
+      }
+    ],
+    "request": "5d9c8725d22c0ef562246f49745a28e4891abcc996c74217b97bfd761e4083d3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "7754c949a80b3911b9241e1d88f24e4b596b0e9511b467eff830c7ea6090bd57",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark’s download page lists installers by operating system and processor architecture, helping you choose the right package. It automatically directs you to a nearby download mirror and lets you select another mirror if needed.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 90,
+      "total": 147,
+      "cached": 0,
+      "reasoning": 44
+    },
+    "nanousd": 4056000,
+    "ms": 3894,
+    "attempts": [
+      {
+        "id": "541bde59ee3e4fc499ae9e6645775f84",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 90,
+          "total": 147,
+          "cached": 0,
+          "reasoning": 44
+        },
+        "held": 0,
+        "delta": -56376000,
+        "nanousd": 4056000,
+        "ms": 3887
+      }
+    ],
+    "request": "7754c949a80b3911b9241e1d88f24e4b596b0e9511b467eff830c7ea6090bd57"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "9caf5c5b028c3ade6280783620c540a1776fe7b6e39bcdeffba235550b243928",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "At least two branches must be supported at any time; exactly two are preferred [D073].\n\nEach release has a minimum support lifetime of 18 months, which might be extended to 24 or 30 months [D073].\n\nFor X.Y, support ends at the end of its minimum lifetime if X.Y+4 arrives earlier; if X.Y+4 arrives later, support ends when it is released [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1191,
+      "output": 89,
+      "total": 1280,
+      "cached": 1188,
+      "reasoning": 0
+    },
+    "nanousd": 507400,
+    "ms": 3404,
+    "attempts": [
+      {
+        "id": "1dbd86cc97a4478ab50c367ea5809653",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1191,
+          "output": 89,
+          "total": 1280,
+          "cached": 1188,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12434600,
+        "nanousd": 507400,
+        "ms": 3398
+      }
+    ],
+    "request": "9caf5c5b028c3ade6280783620c540a1776fe7b6e39bcdeffba235550b243928"
+  }
+}

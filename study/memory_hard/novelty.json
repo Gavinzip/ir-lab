@@ -1,0 +1,53 @@
+{
+  "unique_history": 194,
+  "comparisons": {
+    "C01": {
+      "closest": "P09",
+      "jaccard": 0.1333
+    },
+    "C02": {
+      "closest": "A04",
+      "jaccard": 0.1389
+    },
+    "C03": {
+      "closest": "P02",
+      "jaccard": 0.3056
+    },
+    "C04": {
+      "closest": "I18",
+      "jaccard": 0.1818
+    },
+    "C05": {
+      "closest": "B05",
+      "jaccard": 0.1351
+    },
+    "C06": {
+      "closest": "P02",
+      "jaccard": 0.25
+    },
+    "C07": {
+      "closest": "A4",
+      "jaccard": 0.2
+    },
+    "C08": {
+      "closest": "I17",
+      "jaccard": 0.1351
+    },
+    "C09": {
+      "closest": "P02",
+      "jaccard": 0.1818
+    },
+    "C10": {
+      "closest": "B05",
+      "jaccard": 0.1429
+    },
+    "C11": {
+      "closest": "A04",
+      "jaccard": 0.1
+    },
+    "C12": {
+      "closest": "P12",
+      "jaccard": 0.1176
+    }
+  }
+}

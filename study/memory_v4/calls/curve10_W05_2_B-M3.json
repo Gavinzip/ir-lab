@@ -1,0 +1,37 @@
+{
+  "request": "7f5c5bbe1e87bddd207e880398b10e73b5d0720f5691a28b570a093e8b1658db",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Mark All Displayed Packets (Ctrl + Shift + M) marks all displayed packets. Unmark All Displayed Packets (Ctrl + Alt + M) unmarks all displayed packets. [D189]",
+    "finished": true,
+    "usage": {
+      "input": 1341,
+      "output": 135,
+      "total": 1476,
+      "cached": 1338,
+      "reasoning": 87
+    },
+    "nanousd": 744900,
+    "ms": 3121,
+    "attempts": [
+      {
+        "id": "596111576ad146b8b137b21bb0afe37d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1341,
+          "output": 135,
+          "total": 1476,
+          "cached": 1338,
+          "reasoning": 87
+        },
+        "held": 0,
+        "delta": -12603100,
+        "nanousd": 744900,
+        "ms": 3106
+      }
+    ],
+    "request": "7f5c5bbe1e87bddd207e880398b10e73b5d0720f5691a28b570a093e8b1658db"
+  }
+}

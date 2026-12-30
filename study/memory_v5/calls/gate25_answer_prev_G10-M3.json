@@ -1,0 +1,37 @@
+{
+  "request": "f052c8d457419b78dcbdb756456776c4276611da9f678beaff93e4eac966f34f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Values supplies the decoded field value in a name/value pair for each field. [D389]\n\nRaw Bytes supplies the raw hex bytes of the field’s packet data in a name/value pair for each field. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1447,
+      "output": 49,
+      "total": 1496,
+      "cached": 1444,
+      "reasoning": 0
+    },
+    "nanousd": 320200,
+    "ms": 1824,
+    "attempts": [
+      {
+        "id": "e762da6aa88343c9b970c9ca738d0b40",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1447,
+          "output": 49,
+          "total": 1496,
+          "cached": 1444,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13227800,
+        "nanousd": 320200,
+        "ms": 1792
+      }
+    ],
+    "request": "f052c8d457419b78dcbdb756456776c4276611da9f678beaff93e4eac966f34f"
+  }
+}

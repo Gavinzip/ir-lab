@@ -1,0 +1,37 @@
+{
+  "request": "e52e6f0077335ca817bbb82f536ebf4edc59dd243a0f677357bbd6dddd26d512",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly says Cancel applies changes and closes the dialog.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1190,
+      "output": 29,
+      "total": 1219,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1335000,
+    "ms": 1763,
+    "attempts": [
+      {
+        "id": "97cb2aa17d274c22b9272c12d22ae4f1",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1190,
+          "output": 29,
+          "total": 1219,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11462000,
+        "nanousd": 1335000,
+        "ms": 1751
+      }
+    ],
+    "request": "e52e6f0077335ca817bbb82f536ebf4edc59dd243a0f677357bbd6dddd26d512"
+  }
+}

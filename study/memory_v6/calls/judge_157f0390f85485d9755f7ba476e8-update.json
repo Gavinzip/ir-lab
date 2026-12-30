@@ -1,0 +1,37 @@
+{
+  "request": "9a91f1f562aa41be0e00c7b55105d278c5202530109d68132466b7477c22857d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately compares both commands, explains that the current file closes, and cites support for the availability conditions.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1328,
+      "output": 38,
+      "total": 1366,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1518000,
+    "ms": 2201,
+    "attempts": [
+      {
+        "id": "8a3ea8a740fe4a21bb4adbdf5f5cd5ef",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1328,
+          "output": 38,
+          "total": 1366,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11555000,
+        "nanousd": 1518000,
+        "ms": 2174
+      }
+    ],
+    "request": "9a91f1f562aa41be0e00c7b55105d278c5202530109d68132466b7477c22857d"
+  }
+}

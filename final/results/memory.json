@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L1",
+    "source": "A1",
+    "keywords": [
+      "original",
+      "version",
+      "released"
+    ],
+    "lesson": "Extract specific identifiers and precise temporal data from provided source text to ensure accuracy."
+  },
+  {
+    "id": "L2",
+    "source": "A2",
+    "keywords": [
+      "compare",
+      "versus",
+      "difference"
+    ],
+    "lesson": "Cite each component of a comparison separately using individual brackets for each source reference."
+  },
+  {
+    "id": "L3",
+    "source": "A3",
+    "keywords": [
+      "exact",
+      "number",
+      "date"
+    ],
+    "lesson": "Verify that the provided context contains the specific quantitative data and temporal parameters required before attempting to answer."
+  }
+]

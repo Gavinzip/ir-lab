@@ -1,0 +1,37 @@
+{
+  "request": "bce460a2aeaab0c9c34917d0dfb9b1e920dd3ac600f1d0a1fe6c480d96b356ab",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "F1",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 104,
+      "total": 162,
+      "cached": 0,
+      "reasoning": 96
+    },
+    "nanousd": 57800,
+    "ms": 1119,
+    "attempts": [
+      {
+        "id": "7c82cf1ac7e4431a8627797fb522ebfe",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 104,
+          "total": 162,
+          "cached": 0,
+          "reasoning": 96
+        },
+        "held": 0,
+        "delta": -696700,
+        "nanousd": 57800,
+        "ms": 1118
+      }
+    ],
+    "request": "bce460a2aeaab0c9c34917d0dfb9b1e920dd3ac600f1d0a1fe6c480d96b356ab"
+  }
+}

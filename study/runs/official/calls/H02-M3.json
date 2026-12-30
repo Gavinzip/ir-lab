@@ -1,0 +1,37 @@
+{
+  "request": "470104a319d05e394a5a0ddb8aeda9e33b79dfcda9ca42a08001523c86508ac6",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark uses the frame.offset_shift field to show the currently applied time offset, which is visible in the packet details [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1475,
+      "output": 32,
+      "total": 1507,
+      "cached": 1164,
+      "reasoning": 0
+    },
+    "nanousd": 4233600,
+    "ms": 1805,
+    "attempts": [
+      {
+        "id": "3810bfdb962243ffa47dd32e7227a357",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 1475,
+          "output": 32,
+          "total": 1507,
+          "cached": 1164,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109462400,
+        "nanousd": 4233600,
+        "ms": 1796
+      }
+    ],
+    "request": "470104a319d05e394a5a0ddb8aeda9e33b79dfcda9ca42a08001523c86508ac6"
+  }
+}

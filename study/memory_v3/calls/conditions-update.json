@@ -1,0 +1,37 @@
+{
+  "request": "07e8de90465b1d47a45636a70033d2c7aa259b6df1bcf9585af6fc5d67290146",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"sources\":[\"A04\",\"B04\",\"B05\"],\"skill\":\"both\",\"lesson\":\"Check each requested option and limit, preserve prerequisites and degrees of certainty, cite distinct claims separately, and abstain when evidence is insufficient.\",\"apply_when\":\"Questions concern conditional availability typical ranges or possible extensions beyond minimum limits\",\"avoid_when\":\"Questions concern operational effects or displayed content rather than conditions\",\"keywords\":[\"minimum\",\"maximum\",\"usually\",\"possible\",\"optional\",\"available\",\"extended\",\"depending\",\"required\"],\"avoid\":[\"displayed\",\"printed\",\"exported\",\"deleted\",\"modified\"]}",
+    "finished": true,
+    "usage": {
+      "input": 840,
+      "output": 116,
+      "total": 956,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 11360000,
+    "ms": 6324,
+    "attempts": [
+      {
+        "id": "9e92b0d3b7a84d5b92157997c816decf",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 840,
+          "output": 116,
+          "total": 956,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -78080000,
+        "nanousd": 11360000,
+        "ms": 6317
+      }
+    ],
+    "request": "07e8de90465b1d47a45636a70033d2c7aa259b6df1bcf9585af6fc5d67290146"
+  }
+}

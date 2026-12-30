@@ -1,0 +1,225 @@
+{
+  "id": "B37",
+  "phase": "held",
+  "question": "What is the exact ISBN of the 2035 paperback edition of the Wireshark guide?",
+  "docs": [
+    {
+      "id": "D456",
+      "title": "NSE Scripts | Nmap Network Scanning",
+      "url": "https://nmap.org/book/nse-scripts.html",
+      "excerpt": "NSE Scripts This section (a long list of NSE scripts with brief summaries) is only provided in the printed edition of this book because we already provide a better online interface to the information at the NSE Documentation Portal .",
+      "score": 0.131755296340078
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.07190999227972578
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.07085991170565976
+    },
+    {
+      "id": "D015",
+      "title": "Nmap Network Scanning—The Official Nmap Project Guide to Network Discovery and Security Scanning",
+      "url": "https://nmap.org/book/",
+      "excerpt": "“Fyodor” Lyon , wrote this book to share everything he has learned about network scanning during more than a decade of Nmap development. It was briefly the #1 selling computer book on Amazon ( screenshot ). The book is in English, though several translations are in the works. Key facts: The ISBN is 978-0-9799587-1-7 (ISBN-10 is 0-9799587-1-7) and suggested retail prices are $49.95 in the U.S., £34.95 in the U.K., and €39.95 in Europe. Like most books, it costs less online (as little as $32.97 - see purchasing options ). It is 468 pages long. The official release date was January 1, 2009, though Amazon managed to beat that by a couple weeks. About half of the content is available in the free online edition . Chapters exclusive to the print edition include “Detecting and Subverting Firewalls and Intrusion Detection Systems”, “Optimizing Nmap Performance”, “Port Scanning Techniques and Algorithms”, “Host",
+      "score": 0.06724486637391168
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.061448642398864425
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 60,
+        "output": 8,
+        "total": 68,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 200000,
+      "ms": 1392,
+      "attempts": [
+        {
+          "id": "136a5f64dda749119c5b4e96b8113b63",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 60,
+            "output": 8,
+            "total": 68,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -14904000,
+          "nanousd": 200000,
+          "ms": 1387
+        }
+      ],
+      "request": "b70a1e673ec7b7d1878376d0ce313d347c701784dd8c6732a3957c9e7409130f",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1303,
+        "output": 8,
+        "total": 1311,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2686000,
+      "ms": 1003,
+      "attempts": [
+        {
+          "id": "857c44a8927249398f781ad0c7c55b19",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1303,
+            "output": 8,
+            "total": 1311,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -23686000,
+          "nanousd": 2686000,
+          "ms": 997
+        }
+      ],
+      "request": "30ec4e79d0472a288d4643ad076a649ab3376500aa0ff1e4b3ec6abec79ede68",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D456",
+        "D017",
+        "D296",
+        "D015",
+        "D141"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1303,
+        "output": 8,
+        "total": 1311,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2686000,
+      "ms": 1243,
+      "attempts": [
+        {
+          "id": "0772c24a2e0b42439bd25fe4315984bd",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1303,
+            "output": 8,
+            "total": 1311,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -23686000,
+          "nanousd": 2686000,
+          "ms": 1239
+        }
+      ],
+      "request": "30ec4e79d0472a288d4643ad076a649ab3376500aa0ff1e4b3ec6abec79ede68",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D456",
+        "D017",
+        "D296",
+        "D015",
+        "D141"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No publication record for this proposed future edition is present. No identifier was fabricated.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

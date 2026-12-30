@@ -1,0 +1,37 @@
+{
+  "request": "b8f05bb1b98d01c3ef6d786f2494e96dcdbcbaca03f1ecb12de987bd1094fb45",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Range: In the Display Filter Expression dialog, it specifies a range of integers or a group of ranges, such as 1-12 or 39-42,98-2000. [D413]\n\nPacket List Info: The Info column provides additional information about packet content. Wireshark fills packet-list columns with information from protocol dissectors. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1357,
+      "output": 78,
+      "total": 1435,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1747000,
+    "ms": 2151,
+    "attempts": [
+      {
+        "id": "e68a30a202fa42b98b45cef0963a0a64",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1357,
+          "output": 78,
+          "total": 1435,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11807000,
+        "nanousd": 1747000,
+        "ms": 2116
+      }
+    ],
+    "request": "b8f05bb1b98d01c3ef6d786f2494e96dcdbcbaca03f1ecb12de987bd1094fb45"
+  }
+}

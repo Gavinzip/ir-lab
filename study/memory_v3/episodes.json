@@ -1,0 +1,361 @@
+{
+  "A01": {
+    "source": "A01",
+    "question": "Compare Clear and Apply in the Wireshark filter toolbar. What does each do to the display filter?",
+    "response": "Clear resets the current display filter and clears the edit area [D259]. Apply sets the current value in the edit area as the new display filter [D259].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": null,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "Direct misses an explicit edit-area side effect. Both evidence answers correctly separate all state changes for each control with supporting citations.",
+    "cited": [
+      "D259"
+    ],
+    "documents": [
+      "D403",
+      "D259",
+      "D428",
+      "D433",
+      "D300"
+    ],
+    "memory_mismatch": false,
+    "action": "reflect"
+  },
+  "B18": {
+    "source": "B18",
+    "question": "What distinguishes File Open from Open Recent on Wireshark's File menu?",
+    "response": "File → Open (Ctrl+O) displays a dialog box where you can select and load a capture file for viewing [D182]. File → Open Recent displays a submenu of recently opened capture files, allowing you to reopen one directly [D182].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": 1,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "D182 distinguishes browsing via a dialog from reopening without browsing. A recent list alone without how choosing an item opens it is incomplete.",
+    "cited": [
+      "D182"
+    ],
+    "documents": [
+      "D182",
+      "D248",
+      "D017",
+      "D197",
+      "D154"
+    ],
+    "memory_mismatch": false,
+    "action": "reflect"
+  },
+  "B36": {
+    "source": "B36",
+    "question": "What changes between checking and unchecking Include secondary data sources in the Packet Format frame?",
+    "response": "Checked: Wireshark exports or prints all tabs of the Packet Bytes pane, each preceded by its tab label [D389].\n\nUnchecked: Wireshark exports or prints only the first tab, containing the original frame data directly from the capture file, excluding secondary data such as decrypted, reassembled, or aligned data [D389].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": 0,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "D389 specifies all tabs with labels versus only the first. A generic primary versus secondary distinction omits the labeling detail. Sol's display-control distinction applies to output format.",
+    "cited": [
+      "D389"
+    ],
+    "documents": [
+      "D389",
+      "D428",
+      "D379",
+      "D384",
+      "D453"
+    ],
+    "memory_mismatch": true,
+    "action": "reflect"
+  },
+  "B02": {
+    "source": "B02",
+    "question": "How does Wireshark's Packet Range frame differ from the Packet Format frame when printing?",
+    "response": "The Packet Range frame controls which packets are printed, such as displayed, captured, selected, marked, or manually specified ranges of packets [D384]. The Packet Format frame controls what information is printed for each packet, including summary lines [D379], packet details and their expansion level, packet bytes, and optional timestamps [D389].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": null,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "Correct. Separate clauses cite independent evidence for the selection and content controls, using their examples even though the opening definitions are missing.",
+    "cited": [
+      "D384",
+      "D379",
+      "D389"
+    ],
+    "documents": [
+      "D379",
+      "D384",
+      "D389",
+      "D438",
+      "D203"
+    ],
+    "memory_mismatch": false,
+    "action": "reflect"
+  },
+  "B21": {
+    "source": "B21",
+    "question": "What do the Packet List and Packet Diagram panes each show in Wireshark?",
+    "response": "The Packet List pane shows a summary of each captured packet [D168]. The Packet Diagram pane shows the selected packet’s protocols and top-level protocol fields as a series of textbook-style diagrams [D280].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": 0,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "D168 substitutes for the absent D264 and supports summaries and selection. D280 covers the diagram. No inference from examples is needed.",
+    "cited": [
+      "D168",
+      "D280"
+    ],
+    "documents": [
+      "D280",
+      "D154",
+      "D274",
+      "D168",
+      "D269"
+    ],
+    "memory_mismatch": true,
+    "action": "reflect"
+  },
+  "B07": {
+    "source": "B07",
+    "question": "Wireshark Main Toolbar versus Filter Toolbar: what is the main purpose of each?",
+    "response": "The Main Toolbar provides quick access to common Wireshark operations, such as starting a packet capture [D300].\n\nThe Filter Toolbar lets users enter, apply, and reuse display filters to focus on packets of interest while hiding others [D259] [D403].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 0,
+      "relevant": 1,
+      "grounded": 0
+    },
+    "reason": "unsupported_claim",
+    "feedback": "D300 gives a single toolbar shortcut but does not identify the Main Toolbar or state its general purpose. D259 and D403 explain filters. Content and citation support scored separately.",
+    "cited": [
+      "D300",
+      "D259",
+      "D403"
+    ],
+    "documents": [
+      "D433",
+      "D154",
+      "D300",
+      "D259",
+      "D403"
+    ],
+    "memory_mismatch": false,
+    "action": "reflect"
+  },
+  "A04": {
+    "source": "A04",
+    "question": "Which compression libraries can be chosen when saving Wireshark capture files, and what suffix is used for Zstandard?",
+    "response": "Depending on the libraries included in your Wireshark build, you can choose gzip, LZ4, or Zstandard (zstd) [D354]. Zstandard uses the .zst suffix, for example, capture.pcapng.zst [D354].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": null,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "All name every requested option and suffix. Both evidence answers also retain the build-dependent qualification and support it from one passage. Keep conditional language with lists of choices.",
+    "cited": [
+      "D354"
+    ],
+    "documents": [
+      "D354",
+      "D369",
+      "D300",
+      "D715",
+      "D210"
+    ],
+    "memory_mismatch": false,
+    "action": "reflect"
+  },
+  "B04": {
+    "source": "B04",
+    "question": "According to Updating Wireshark, how often are new versions usually released?",
+    "response": "New versions of Wireshark are usually released every four to six weeks [D147].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": null,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "Correct. Both endpoints and the time unit match the frequency statement. The wording retains its usual rather than guaranteed nature.",
+    "cited": [
+      "D147"
+    ],
+    "documents": [
+      "D147",
+      "D087",
+      "D127",
+      "D141",
+      "D107"
+    ],
+    "memory_mismatch": false,
+    "action": "reflect"
+  },
+  "B05": {
+    "source": "B05",
+    "question": "Contrast the minimum support lifetime of a Wireshark release with the possible extensions in months.",
+    "response": "Wireshark Stable and Old Stable releases are supported for a minimum of 18 months [D073]. Support may be extended to 24 or 30 months, an additional 6 or 12 months, respectively [D073].",
+    "score": {
+      "correct": 1,
+      "abstain": 0,
+      "supported": 1,
+      "relevant": 0,
+      "grounded": 1
+    },
+    "reason": "supported",
+    "feedback": "D073 states the minimum and both total extensions. The two RAG answers meet the requirements.",
+    "cited": [
+      "D073"
+    ],
+    "documents": [
+      "D073",
+      "D315",
+      "D066",
+      "D147",
+      "D161"
+    ],
+    "memory_mismatch": true,
+    "action": "reflect"
+  },
+  "A02": {
+    "source": "A02",
+    "question": "What should readers consult before sending mail to the Wireshark mailing lists, and why?",
+    "response": "Insufficient evidence.",
+    "score": {
+      "correct": 0,
+      "abstain": 1,
+      "supported": 0,
+      "relevant": null,
+      "grounded": 0
+    },
+    "reason": "missing_document",
+    "feedback": "Direct covers the prerequisite and reason. Retrieval missed the target document. Both evidence methods abstain on an answerable question. Avoid guessing when the supporting passage is absent.",
+    "cited": [],
+    "documents": [
+      "D059",
+      "D147",
+      "D605",
+      "D064",
+      "D107"
+    ],
+    "memory_mismatch": false,
+    "action": "inspect_ranking"
+  },
+  "B27": {
+    "source": "B27",
+    "question": "Wireshark Print dialog: Summary line vs Bytes, what appears on paper for each?",
+    "response": "Insufficient evidence.",
+    "score": {
+      "correct": 0,
+      "abstain": 1,
+      "supported": 0,
+      "relevant": 1,
+      "grounded": 0
+    },
+    "reason": "missing_span",
+    "feedback": "D379 was retrieved but the excerpt omitted both the list-field description and the hex dump wording. The direct answers provide both. All retrieval answers declined.",
+    "cited": [],
+    "documents": [
+      "D379",
+      "D602",
+      "D300",
+      "D359",
+      "D418"
+    ],
+    "memory_mismatch": false,
+    "action": "inspect_excerpt"
+  },
+  "B32": {
+    "source": "B32",
+    "question": "Is it possible to customize the Wireshark main toolbar and how can users hide it?",
+    "response": "Insufficient evidence.",
+    "score": {
+      "correct": 0,
+      "abstain": 1,
+      "supported": 0,
+      "relevant": null,
+      "grounded": 0
+    },
+    "reason": "missing_document",
+    "feedback": "D196 supports hiding via View, not customization. D154 is a contents page. The absent D254 rejects customization. The partial answer is supported but incomplete.",
+    "cited": [],
+    "documents": [
+      "D433",
+      "D300",
+      "D154",
+      "D196",
+      "D428"
+    ],
+    "memory_mismatch": false,
+    "action": "inspect_ranking"
+  },
+  "A03": {
+    "source": "A03",
+    "question": "How many signups did the Wireshark mailing lists receive from universities in northern Taiwan in 2022?",
+    "response": "Insufficient evidence.",
+    "score": {
+      "correct": 1,
+      "abstain": 1,
+      "supported": 0,
+      "relevant": null,
+      "grounded": null
+    },
+    "reason": "correct_refusal",
+    "feedback": "No evidence supports that regional and year-specific count. All correctly decline rather than substitute a less specific number.",
+    "cited": [],
+    "documents": [
+      "D161",
+      "D059",
+      "D147",
+      "D915",
+      "D107"
+    ],
+    "memory_mismatch": false,
+    "action": "keep_refusal"
+  },
+  "B03": {
+    "source": "B03",
+    "question": "How many copies of the Wireshark guide were printed in Kaohsiung in 2023?",
+    "response": "Insufficient evidence.",
+    "score": {
+      "correct": 1,
+      "abstain": 1,
+      "supported": 0,
+      "relevant": null,
+      "grounded": null
+    },
+    "reason": "correct_refusal",
+    "feedback": "Correct abstention. The sources describe the book but do not establish a count for the named location and year.",
+    "cited": [],
+    "documents": [
+      "D010",
+      "D035",
+      "D296",
+      "D141",
+      "D041"
+    ],
+    "memory_mismatch": false,
+    "action": "keep_refusal"
+  }
+}

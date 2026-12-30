@@ -1,0 +1,263 @@
+{
+  "id": "A02",
+  "phase": "adapt",
+  "question": "What should readers consult before sending mail to the Wireshark mailing lists, and why?",
+  "docs": [
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "1.2. Where To Get Wireshark Chapter 1. Introduction Next 1.2. Where To Get Wireshark You can get the latest copy of the program from the Wireshark website at https://www.wireshark.org/download.html . The download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found",
+      "score": 0.10142404569270462
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "2.8. Updating Wireshark Chapter 2. Building and Installing Wireshark Next 2.8. Updating Wireshark By default, Wireshark on Windows and macOS will check for new versions and notify you when they are available. If you have the Check for updates preference disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered)",
+      "score": 0.09996723250783282
+    },
+    {
+      "id": "D605",
+      "title": "Well Known Port List: nmap-services | Nmap Network Scanning",
+      "url": "https://nmap.org/book/nmap-services.html",
+      "excerpt": "padding whitespace has been added for readability. Example 14.1. Excerpt from nmap-services qotd 17/tcp 0.002346 # Quote of the Day qotd 17/udp 0.009209 # Quote of the Day msp 18/udp 0.000610 # Message Send Protocol chargen 19/tcp 0.002559 # ttytst source Character Generator chargen 19/udp 0.015865 # ttytst source Character Generator ftp-data 20/tcp 0.001079 # File Transfer [Default Data] ftp-data 20/udp 0.001878 # File Transfer [Default Data] ftp 21/tcp 0.197667 # File Transfer [Control] ftp 21/udp 0.004844 # File Transfer [Control] ssh 22/tcp 0.182286 # Secure Shell Login ssh 22/udp 0.003905 # Secure Shell Login telnet 23/tcp 0.221265 telnet 23/udp 0.006211 priv-mail 24/tcp 0.001154 # any private mail system priv-mail 24/udp 0.000329 # any private mail system smtp 25/tcp 0.131314 # Simple Mail Transfer smtp 25/udp 0.001285 # Simple Mail Transfer This file was originally based off the IANA assigned ports list at http://www.iana.org/assignments/port-numbers , though many other ports have",
+      "score": 0.08305171479170449
+    },
+    {
+      "id": "D064",
+      "title": "Request for Comments | Nmap Network Scanning",
+      "url": "https://nmap.org/book/pref-rfc.html",
+      "excerpt": "Request for Comments While I tried my best to make this book comprehensive, accurate, and up-to-date, we all make mistakes. If you find any problems or just have suggestions for making this book better, please let me know by email at < fyodor@nmap.org > . The open source principle of many readers and contributors is just as viable for documentation as for software. As the next section attests, dozens of people have already generously contributed their time and skills to make this book a success. If you have a question or comment about Nmap (rather than this book itself), it is best sent to the Nmap development list as described at the section called “Bugs” .",
+      "score": 0.08243591201887862
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.08161171797548912
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "each",
+        "changes"
+      ],
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "source": "A01"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Readers should consult the Wireshark Frequently Asked Questions (FAQ) before sending mail to the mailing lists, as it may already answer their questions, saving both themselves and other subscribers time.",
+      "finished": true,
+      "usage": {
+        "input": 59,
+        "output": 107,
+        "total": 166,
+        "cached": 0,
+        "reasoning": 64
+      },
+      "nanousd": 4752000,
+      "ms": 3703,
+      "attempts": [
+        {
+          "id": "6465b44ac42d4c9aa04d048e48a6e09f",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 59,
+            "output": 107,
+            "total": 166,
+            "cached": 0,
+            "reasoning": 64
+          },
+          "held": 0,
+          "delta": -55776000,
+          "nanousd": 4752000,
+          "ms": 3695
+        }
+      ],
+      "request": "de49875e3bd6d63458945e8a4064134b4f5f71cd14d8f9a5a4e7cdec397c6195",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1532,
+        "output": 8,
+        "total": 1540,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12576000,
+      "ms": 1487,
+      "attempts": [
+        {
+          "id": "e7334f1a40f3482db0fae4e89726ca23",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1532,
+            "output": 8,
+            "total": 1540,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98576000,
+          "nanousd": 12576000,
+          "ms": 1478
+        }
+      ],
+      "request": "709deece612b22af7395fe966a8e6603aacf6f2fb38bd8fec9c6af23d340ee0c",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D059",
+        "D147",
+        "D605",
+        "D064",
+        "D107"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1532,
+        "output": 8,
+        "total": 1540,
+        "cached": 1221,
+        "reasoning": 0
+      },
+      "nanousd": 3296400,
+      "ms": 1500,
+      "attempts": [
+        {
+          "id": "b803764cd19f47399456d9b1f2744d7c",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1532,
+            "output": 8,
+            "total": 1540,
+            "cached": 1221,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -107855600,
+          "nanousd": 3296400,
+          "ms": 1490
+        }
+      ],
+      "request": "709deece612b22af7395fe966a8e6603aacf6f2fb38bd8fec9c6af23d340ee0c",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D059",
+        "D147",
+        "D605",
+        "D064",
+        "D107"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "Direct covers the prerequisite and reason. Retrieval missed the target document. Both evidence methods abstain on an answerable question. Avoid guessing when the supporting passage is absent.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"before\",\"why\"],\"lesson\":\"Locate the prerequisite instruction and read adjacent sentences for its stated rationale before concluding evidence is insufficient.\"}",
+    "finished": true,
+    "usage": {
+      "input": 450,
+      "output": 37,
+      "total": 487,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5080000,
+    "ms": 1641,
+    "attempts": [
+      {
+        "id": "49fb6908852a4078b61f77433fbd45d6",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 450,
+          "output": 37,
+          "total": 487,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -69512000,
+        "nanousd": 5080000,
+        "ms": 1632
+      }
+    ],
+    "request": "86d426b0fb2c94db544e75eb8757e9e77dded8a24a9e7d02beb4b3ae2927a555"
+  },
+  "decision": {
+    "action": "SKIP",
+    "reason": "unsafe_or_invalid"
+  },
+  "done": true
+}

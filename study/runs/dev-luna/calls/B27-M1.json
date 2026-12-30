@@ -1,0 +1,37 @@
+{
+  "request": "41cf2353a24f37e4dc5211dbd1be308a31bb1f51b25330e5cbad4701eac73185",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "**Summary line** prints each packet’s one-line entry from the packet list (such as number, time, source, destination, protocol, and info).\n\n**Bytes** prints each packet’s raw data as hexadecimal bytes, typically with an ASCII representation alongside. It does not print the decoded protocol tree.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 227,
+      "total": 286,
+      "cached": 0,
+      "reasoning": 161
+    },
+    "nanousd": 119400,
+    "ms": 1850,
+    "attempts": [
+      {
+        "id": "d1626a73947c41059651746ae71f4682",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 227,
+          "total": 286,
+          "cached": 0,
+          "reasoning": 161
+        },
+        "held": 0,
+        "delta": -635900,
+        "nanousd": 119400,
+        "ms": 1847
+      }
+    ],
+    "request": "41cf2353a24f37e4dc5211dbd1be308a31bb1f51b25330e5cbad4701eac73185"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "1d343102e5920935fd4072e9022331949753da064d2cd258743f26eb24bc4cdf",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both set boundaries and captures outside a file set, supported by D182.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1369,
+      "output": 61,
+      "total": 1430,
+      "cached": 0,
+      "reasoning": 24
+    },
+    "nanousd": 1674000,
+    "ms": 2398,
+    "attempts": [
+      {
+        "id": "cfc3c802a81540c99a1cb1b75cd236ed",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1369,
+          "output": 61,
+          "total": 1430,
+          "cached": 0,
+          "reasoning": 24
+        },
+        "held": 0,
+        "delta": -11692000,
+        "nanousd": 1674000,
+        "ms": 2374
+      }
+    ],
+    "request": "1d343102e5920935fd4072e9022331949753da064d2cd258743f26eb24bc4cdf"
+  }
+}

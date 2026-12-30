@@ -1,0 +1,37 @@
+{
+  "request": "dc5790aaa8615b80a9fce9f7a5a538504efc13b768a26dc0e70ff77e9fc16324",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Three panes: Request, Response, and Detail.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 14,
+      "total": 73,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 258000,
+    "ms": 920,
+    "attempts": [
+      {
+        "id": "05483cd8f4454e05aab199e985fdb1aa",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 14,
+          "total": 73,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14858000,
+        "nanousd": 258000,
+        "ms": 918
+      }
+    ],
+    "request": "dc5790aaa8615b80a9fce9f7a5a538504efc13b768a26dc0e70ff77e9fc16324"
+  }
+}

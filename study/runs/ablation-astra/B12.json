@@ -1,0 +1,328 @@
+{
+  "id": "B12",
+  "phase": "held",
+  "question": "How do Windows and macOS differ in the location of the Wireshark main menu?",
+  "docs": [
+    {
+      "id": "D248",
+      "title": "3.15. The “Help” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseHelpMenuSection.html",
+      "excerpt": "from: https://wiki.wireshark.org/SampleCaptures . Release Notes This menu item starts a Web browser showing the Release Notes of the current version. About Wireshark This menu item brings up an information window that provides various detailed information items on Wireshark, such as how it’s built, the plugins loaded, the used folders, …​ Check for Updates → …​ This menu item starts the updater utility that checks whether there’s an new version of Wireshark available. This item is only available on Windows and macOS. Note Opening a Web browser might be unsupported in your version of Wireshark. If this is the case the corresponding menu items will be hidden. If calling a Web browser fails on your machine, nothing happens, or the browser starts but no page is shown, have a look at the web browser setting in the preferences dialog. Prev Up Next 3.14. The “Tools” Menu Home 3.16. The “Main” Toolbar",
+      "score": 0.1908780903280072
+    },
+    {
+      "id": "D127",
+      "title": "2.5. Installing Wireshark under macOS",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "excerpt": "official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for more details. Prev Up Next 2.4. Building from source under Windows Home 2.6. Installing the binaries under UNIX",
+      "score": 0.1889660265838079
+    },
+    {
+      "id": "D175",
+      "title": "3.4. The Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "excerpt": "3.4. The Menu Chapter 3. User Interface Next 3.4. The Menu Wireshark’s main menu is located either at the top of the main window (Windows, Linux) or at the top of your main screen (macOS). An example is shown in Figure 3.2, “The Menu” . Note Some menu items will be disabled (greyed out) if the corresponding feature isn’t available. For example, you cannot save a capture file if you haven’t captured or loaded any packets. Figure 3.2. The Menu The main menu contains the following items: File This menu contains items to open and merge capture files, save, print, or export capture files in whole or in part, and to quit the Wireshark application. See Section 3.5, “The “File” Menu” . Edit This menu contains items to find a packet, set a time reference, or mark one or more packets, handle configuration profiles, and set your preferences; (cut, copy,",
+      "score": 0.16350939247385599
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.14988122375754367
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.14683598356991626
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "On Windows, Wireshark’s main menu is located at the top of the main application window [D175]. On macOS, it is located at the top of the main screen [D175].",
+      "finished": true,
+      "usage": {
+        "input": 1352,
+        "output": 45,
+        "total": 1397,
+        "cached": 1280,
+        "reasoning": 0
+      },
+      "nanousd": 2888000,
+      "ms": 1713,
+      "attempts": [
+        {
+          "id": "ba56a9881cd6403cadb6c67bdab3e9fc",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1352,
+            "output": 45,
+            "total": 1397,
+            "cached": 1280,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -99496000,
+          "nanousd": 2888000,
+          "ms": 1706
+        }
+      ],
+      "request": "6add852324395d0140bbda10b64581be447d56abe773a79fe78f9833f367d494",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D175"
+      ],
+      "documents": [
+        "D248",
+        "D127",
+        "D175",
+        "D107",
+        "D154"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "On Windows, Wireshark’s main menu is at the top of the main application window [D175]. On macOS, it is at the top of the main screen [D175].",
+      "finished": true,
+      "usage": {
+        "input": 1500,
+        "output": 43,
+        "total": 1543,
+        "cached": 1280,
+        "reasoning": 0
+      },
+      "nanousd": 3992000,
+      "ms": 1967,
+      "attempts": [
+        {
+          "id": "ba6b0242e17d471a813a7139759fbb23",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1500,
+            "output": 43,
+            "total": 1543,
+            "cached": 1280,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -104256000,
+          "nanousd": 3992000,
+          "ms": 1961
+        }
+      ],
+      "request": "549b4d31579deda076edd4d803da8e51709fb1e516022e7743f552cf4aaa289b",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D175"
+      ],
+      "documents": [
+        "D248",
+        "D127",
+        "D175",
+        "D107",
+        "D154"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "On Windows, Wireshark’s main menu is at the top of the main application window [D175]. On macOS, it is at the top of the main screen [D175].",
+      "finished": true,
+      "usage": {
+        "input": 1595,
+        "output": 43,
+        "total": 1638,
+        "cached": 1280,
+        "reasoning": 0
+      },
+      "nanousd": 4752000,
+      "ms": 1798,
+      "attempts": [
+        {
+          "id": "09c354ef63fe4ab99362f245e60fcfa6",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1595,
+            "output": 43,
+            "total": 1638,
+            "cached": 1280,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -107752000,
+          "nanousd": 4752000,
+          "ms": 1791
+        }
+      ],
+      "request": "49dcb513d0a1c0dad17525aad8a1009686803bba5872714328db9d42ea3f56e1",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D175"
+      ],
+      "documents": [
+        "D248",
+        "D127",
+        "D175",
+        "D107",
+        "D154"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "differ",
+          "difference"
+        ],
+        "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare",
+        "differ"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "On Windows, Wireshark’s main menu is at the top of the main window [D175]. On macOS, it is at the top of the main screen [D175].",
+      "finished": true,
+      "usage": {
+        "input": 1620,
+        "output": 42,
+        "total": 1662,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14640000,
+      "ms": 2037,
+      "attempts": [
+        {
+          "id": "ce81b5f4680246d7add00fe3e57f710a",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1620,
+            "output": 42,
+            "total": 1662,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98928000,
+          "nanousd": 14640000,
+          "ms": 2029
+        }
+      ],
+      "request": "5e14b7ec8d9b92a9457865d2f144a583d9b62e834f39df0bebd064a675ad4dea",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D175"
+      ],
+      "documents": [
+        "D248",
+        "D127",
+        "D175",
+        "D107",
+        "D154"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "D175 supports window versus screen. L1 requires distinct functions while the same menu changes position.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

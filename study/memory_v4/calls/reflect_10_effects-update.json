@@ -1,0 +1,37 @@
+{
+  "request": "d384e7c36b906c0d57ee64786c6fa8bb183adc7a8a9d534c2fef59685f36532d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+    "finished": true,
+    "usage": {
+      "input": 300,
+      "output": 53,
+      "total": 353,
+      "cached": 0,
+      "reasoning": 25
+    },
+    "nanousd": 565000,
+    "ms": 2126,
+    "attempts": [
+      {
+        "id": "c40ebf097a924a46ad934567d9e59605",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 300,
+          "output": 53,
+          "total": 353,
+          "cached": 0,
+          "reasoning": 25
+        },
+        "held": 0,
+        "delta": -8140000,
+        "nanousd": 565000,
+        "ms": 2111
+      }
+    ],
+    "request": "d384e7c36b906c0d57ee64786c6fa8bb183adc7a8a9d534c2fef59685f36532d"
+  }
+}

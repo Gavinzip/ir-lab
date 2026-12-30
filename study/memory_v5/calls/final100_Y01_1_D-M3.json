@@ -1,0 +1,37 @@
+{
+  "request": "b03ed2a5dc9c9abdae893fe893a76448ab272eb1aaf8c6831cf5d9228949ae97",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Time Shift shortcut is Ctrl + Shift + T. [D189] Unsaved time shifts are indicated by an asterisk (*) beside the file name in the title bar. [D453]",
+    "finished": true,
+    "usage": {
+      "input": 1515,
+      "output": 43,
+      "total": 1558,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1730000,
+    "ms": 1564,
+    "attempts": [
+      {
+        "id": "02438c03003f49a892bc412db396dee4",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1515,
+          "output": 43,
+          "total": 1558,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12374000,
+        "nanousd": 1730000,
+        "ms": 1527
+      }
+    ],
+    "request": "b03ed2a5dc9c9abdae893fe893a76448ab272eb1aaf8c6831cf5d9228949ae97"
+  }
+}

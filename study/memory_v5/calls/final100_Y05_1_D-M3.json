@@ -1,0 +1,37 @@
+{
+  "request": "04c2d84511f67b934426053cda5a71d2b3c9f58dc63a502a119dfbd97bb12728",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go Back normally jumps back in packet history; with Option held, it goes back in selection history [D254].\n\nGo Forward normally jumps forward in packet history; with Option held, it goes forward in selection history [D254].",
+    "finished": true,
+    "usage": {
+      "input": 1741,
+      "output": 50,
+      "total": 1791,
+      "cached": 1738,
+      "reasoning": 0
+    },
+    "nanousd": 339900,
+    "ms": 1798,
+    "attempts": [
+      {
+        "id": "b61402f7faba4ba98cab2e327056209e",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1741,
+          "output": 50,
+          "total": 1791,
+          "cached": 1738,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14034100,
+        "nanousd": 339900,
+        "ms": 1778
+      }
+    ],
+    "request": "04c2d84511f67b934426053cda5a71d2b3c9f58dc63a502a119dfbd97bb12728"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "tfidf_v1": {
+    "docs": 18,
+    "covered": 14,
+    "total": 20,
+    "gains": [],
+    "losses": []
+  },
+  "tfidf_window": {
+    "docs": 18,
+    "covered": 16,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I23"
+    ],
+    "losses": []
+  },
+  "tfidf_dual": {
+    "docs": 18,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "tfidf_adaptive": {
+    "docs": 18,
+    "covered": 16,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I23"
+    ],
+    "losses": []
+  },
+  "rrf_v1": {
+    "docs": 20,
+    "covered": 16,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I19"
+    ],
+    "losses": []
+  },
+  "rrf_window": {
+    "docs": 20,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "rrf_dual": {
+    "docs": 20,
+    "covered": 19,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I11",
+      "I19",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "rrf_adaptive": {
+    "docs": 20,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "facet_v1": {
+    "docs": 18,
+    "covered": 14,
+    "total": 20,
+    "gains": [],
+    "losses": []
+  },
+  "facet_window": {
+    "docs": 18,
+    "covered": 16,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I23"
+    ],
+    "losses": []
+  },
+  "facet_dual": {
+    "docs": 18,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "facet_adaptive": {
+    "docs": 18,
+    "covered": 16,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I23"
+    ],
+    "losses": []
+  },
+  "blend_v1": {
+    "docs": 20,
+    "covered": 16,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I19"
+    ],
+    "losses": []
+  },
+  "blend_window": {
+    "docs": 20,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "blend_dual": {
+    "docs": 20,
+    "covered": 19,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I11",
+      "I19",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "blend_adaptive": {
+    "docs": 20,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I04",
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "title_v1": {
+    "docs": 19,
+    "covered": 15,
+    "total": 20,
+    "gains": [
+      "I19"
+    ],
+    "losses": []
+  },
+  "title_window": {
+    "docs": 19,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "title_dual": {
+    "docs": 19,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "title_adaptive": {
+    "docs": 19,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "hybrid_v1": {
+    "docs": 19,
+    "covered": 15,
+    "total": 20,
+    "gains": [
+      "I19"
+    ],
+    "losses": []
+  },
+  "hybrid_window": {
+    "docs": 19,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "hybrid_dual": {
+    "docs": 19,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "hybrid_adaptive": {
+    "docs": 19,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "guard_v1": {
+    "docs": 19,
+    "covered": 15,
+    "total": 20,
+    "gains": [
+      "I19"
+    ],
+    "losses": []
+  },
+  "guard_window": {
+    "docs": 19,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  },
+  "guard_dual": {
+    "docs": 19,
+    "covered": 18,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I20",
+      "I23"
+    ],
+    "losses": []
+  },
+  "guard_adaptive": {
+    "docs": 19,
+    "covered": 17,
+    "total": 20,
+    "gains": [
+      "I11",
+      "I19",
+      "I23"
+    ],
+    "losses": []
+  }
+}

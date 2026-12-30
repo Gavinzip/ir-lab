@@ -1,0 +1,37 @@
+{
+  "request": "4ad34bfae0a5bd606e59c0d2216dbb7625df2cf50dea2099ea1b906742c46003",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the macOS format, update procedures, notifications, personal settings, and reboot qualification.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1573,
+      "output": 37,
+      "total": 1610,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1758000,
+    "ms": 2016,
+    "attempts": [
+      {
+        "id": "73018169ec174e1eb07d9976c4c47c07",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1573,
+          "output": 37,
+          "total": 1610,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12396000,
+        "nanousd": 1758000,
+        "ms": 1983
+      }
+    ],
+    "request": "4ad34bfae0a5bd606e59c0d2216dbb7625df2cf50dea2099ea1b906742c46003"
+  }
+}

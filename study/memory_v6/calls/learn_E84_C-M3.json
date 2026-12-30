@@ -1,0 +1,37 @@
+{
+  "request": "e9dd27f1582dcfb86eb200f685be726beb75e56f2e24d3e8759cc5671be32c94",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Display Filter Expression Search: Searches the capture file for packets matching a display filter. When exactly one packet is selected, the Find Packet toolbar can instead search that packet’s protocol tree. [D428]\n\nPacket List Protocol field: Typically shows the highest protocol level identified, as higher-level dissectors may overwrite information from lower levels. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1502,
+      "output": 190,
+      "total": 1692,
+      "cached": 0,
+      "reasoning": 115
+    },
+    "nanousd": 2452000,
+    "ms": 4437,
+    "attempts": [
+      {
+        "id": "a15b03265bb5415e8b70b925fb8c69d6",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1502,
+          "output": 190,
+          "total": 1692,
+          "cached": 0,
+          "reasoning": 115
+        },
+        "held": 0,
+        "delta": -12054000,
+        "nanousd": 2452000,
+        "ms": 4415
+      }
+    ],
+    "request": "e9dd27f1582dcfb86eb200f685be726beb75e56f2e24d3e8759cc5671be32c94"
+  }
+}

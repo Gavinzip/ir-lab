@@ -1,0 +1,37 @@
+{
+  "request": "e474785cfe2c2dcb932fdc7e02a19df7654f0ef14bfb02f3e41d86d0e239edd4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies a temporary libpcap capture file.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1348,
+      "output": 29,
+      "total": 1377,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1493000,
+    "ms": 1424,
+    "attempts": [
+      {
+        "id": "f7178fbdff994a45ac829cfe88dea51a",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1348,
+          "output": 29,
+          "total": 1377,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11369000,
+        "nanousd": 1493000,
+        "ms": 1415
+      }
+    ],
+    "request": "e474785cfe2c2dcb932fdc7e02a19df7654f0ef14bfb02f3e41d86d0e239edd4"
+  }
+}

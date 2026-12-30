@@ -1,0 +1,37 @@
+{
+  "request": "ba0b34efee103bfc5179de4e2fad00573e1d904a222884ade49f1ed385947bd7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Values exports a name/value pair for each field with its decoded value [D389]. Raw Bytes exports a name/value pair for each field with the raw hexadecimal bytes of its packet data [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1595,
+      "output": 44,
+      "total": 1639,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1815000,
+    "ms": 1608,
+    "attempts": [
+      {
+        "id": "b618760076214514bc727e92cf00e252",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1595,
+          "output": 44,
+          "total": 1639,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12846000,
+        "nanousd": 1815000,
+        "ms": 1596
+      }
+    ],
+    "request": "ba0b34efee103bfc5179de4e2fad00573e1d904a222884ade49f1ed385947bd7"
+  }
+}

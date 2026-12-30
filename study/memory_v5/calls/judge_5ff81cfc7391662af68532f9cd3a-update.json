@@ -1,0 +1,37 @@
+{
+  "request": "67c436793474b771f892dff7330f97db662d21a888ad312232cc040b3aeba594",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately names the menu item and describes which frames its summarized display shows.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1343,
+      "output": 32,
+      "total": 1375,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1503000,
+    "ms": 1452,
+    "attempts": [
+      {
+        "id": "e6e13f625a854f39bfd34503cdabe5cf",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1343,
+          "output": 32,
+          "total": 1375,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12001000,
+        "nanousd": 1503000,
+        "ms": 1390
+      }
+    ],
+    "request": "67c436793474b771f892dff7330f97db662d21a888ad312232cc040b3aeba594"
+  }
+}

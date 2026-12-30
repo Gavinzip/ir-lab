@@ -1,0 +1,218 @@
+{
+  "id": "B33",
+  "phase": "held",
+  "question": "How do the arrow keys used to change the focused flow differ from those used to switch panes in mitmproxy?",
+  "docs": [
+    {
+      "id": "D060",
+      "title": "User Interface",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-userinterface/",
+      "excerpt": "of mitmproxy. 00:14 mitmproxy adds rows to the view as new requests come in. 00:18 Let’s generate some requests using curl in a separate terminal. 00:23 Use curl’s --proxy option to configure mitmproxy as a proxy. 00:31 We use the text-based weather service wttr.in . 00:46 You see the requests to wttr.in in the list of flows. 01:12 mitmproxy is controlled using keyboard shortcuts. 01:17 Use your arrow keys ↑ and ↓ to change the focused flow ( >> ). 01:21 The focused flow ( >> ) is used as a target for various commands. 01:30 One such command shows the flow details, it is bound to ENTER . 01:36 Press ENTER to view the details of the focused flow. 01:42 The flow details view has 3 panes: request, response, and detail. 01:47 Use your arrow keys ← and → to switch between panes. 01:52 Press q to exit the",
+      "score": 0.33100309249991827
+    },
+    {
+      "id": "D074",
+      "title": "Modify Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-modifyrequests/",
+      "excerpt": "Press i to prepopulate mitmproxy’s command prompt, enter the flow filter ~u /Dunedin & ~q , and press ENTER . 00:22 Let’s generate a request using curl in a separate terminal. 00:40 We now want to modify the intercepted request. 01:08 Put the focus ( >> ) on the intercepted flow. This is already the case in our example. 01:12 Press ENTER to open the details view for the intercepted flow. 01:19 Press e to edit the intercepted flow. 01:25 mitmproxy asks which part to modify. 01:29 Select path by using your arrow keys and press ENTER . 01:33 mitmproxy shows all path components line by line, in our example its just Dunedin . 01:41 Press ENTER to modify the selected path component. 01:48 Replace Dunedin with Innsbruck . 01:54 Press ESC to confirm your change. 02:04 Press q to go back to the flow details view. 02:08 Press a",
+      "score": 0.2234413986148815
+    },
+    {
+      "id": "D264",
+      "title": "3.18. The “Packet List” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketListPaneSection.html",
+      "excerpt": "the preferences. See Section 11.6, “Preferences” . The default columns will show: No. The number of the packet in the capture file. This number won’t change, even if a display filter is used. Time The timestamp of the packet. The presentation format of this timestamp can be changed, see Section 6.12, “Time Display Formats And Time References” . Delta The delta time from the previous displayed packet. Source The address where this packet is coming from. Destination The address where this packet is going to. Protocol The protocol name in a short (perhaps abbreviated) version. Length The length of each packet. Info Additional information about the packet content. The first column shows how each packet is related to the selected packet. For example, in the image above the first packet is selected, which is a DNS request. Wireshark shows a rightward arrow for the request itself, followed by a leftward",
+      "score": 0.18771741501933495
+    },
+    {
+      "id": "D081",
+      "title": "Replay Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-replayrequests/",
+      "excerpt": "Replay Requests Another powerful feature of mitmproxy is replaying previous flows. Two types of replays are supported: Client-side Replay: mitmproxy replays previous client requests, i.e., sends the same request to the server again. Server-side Replay: mitmproxy replays server responses for requests that match an earlier recorded request. In this tutorial we focus on the more common use case of client-side replays. See the docs for more info on server-side replay . Video Content Welcome to the mitmproxy tutorial. In this lesson we cover replaying requests. 00:00 Let’s generate a request that we can replay. We use curl in a separate terminal. 00:15 We now want to replay the this request. 00:43 Put the focus ( >> ) on the request that should be replayed. This is already the case in our example. 00:47 Press r to replay the request. 00:56 Note that no new rows are added for replayed flows,",
+      "score": 0.16114125035214194
+    },
+    {
+      "id": "D067",
+      "title": "Intercept Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-interceptrequests/",
+      "excerpt": "00:00 We first need to configure mitmproxy to intercept requests. 00:16 Press i to prepopulate mitmproxy’s command prompt with set intercept '' . 00:21 We use the flow filter expression ~u <regex> to only intercept specific URLs. 00:30 Additionally, we use the filter ~q to only intercept requests, but not responses. 00:37 We combine both flow filters using & . 00:44 Enter ~u /Dunedin & ~q between the quotes of the set intercept command and press ENTER . 00:47 The bottom bar shows that the interception has been configured. 01:02 Let’s generate a request using curl in a separate terminal. 01:08 You see a new line in in the list of flows. 01:36 The new flow is displayed in red to indicate that it has been intercepted. 01:40 Put the focus ( >> ) on the intercepted flow. This is already the case in our example. 01:46 Press a to",
+      "score": 0.1498111066596267
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Up and down arrows move the focused flow through the flow list; left and right arrows switch focus between panes.",
+      "finished": true,
+      "usage": {
+        "input": 64,
+        "output": 276,
+        "total": 340,
+        "cached": 0,
+        "reasoning": 248
+      },
+      "nanousd": 144400,
+      "ms": 2143,
+      "attempts": [
+        {
+          "id": "527a4cb4b5df43ba8ab9ac83848a6a2b",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 64,
+            "output": 276,
+            "total": 340,
+            "cached": 0,
+            "reasoning": 248
+          },
+          "held": 0,
+          "delta": -613700,
+          "nanousd": 144400,
+          "ms": 2139
+        }
+      ],
+      "request": "1ae5ca3caa2c2d8f3007e560620cb0ead9f592b2040d66d2ad61f67309a73bb0",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Use ↑ and ↓ to change the focused flow; use ← and → to switch between panes in the flow details view. [D060]",
+      "finished": true,
+      "usage": {
+        "input": 1578,
+        "output": 32,
+        "total": 1610,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 173800,
+      "ms": 654,
+      "attempts": [
+        {
+          "id": "e3b542de95574b829dffe481a8ba2716",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1578,
+            "output": 32,
+            "total": 1610,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1236700,
+          "nanousd": 173800,
+          "ms": 649
+        }
+      ],
+      "request": "38d84ef9f597ff300f8e8947da22737cc05c7b1457c2610242873bfc5496fb80",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Use ↑ and ↓ to change the focused flow; use ← and → to switch between panes in the flow details view. [D060]",
+      "finished": true,
+      "usage": {
+        "input": 1578,
+        "output": 32,
+        "total": 1610,
+        "cached": 1575,
+        "reasoning": 0
+      },
+      "nanousd": 32050,
+      "ms": 603,
+      "attempts": [
+        {
+          "id": "30c96533730f481cbb508f358e9a91ae",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1578,
+            "output": 32,
+            "total": 1610,
+            "cached": 1575,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1378450,
+          "nanousd": 32050,
+          "ms": 598
+        }
+      ],
+      "request": "38d84ef9f597ff300f8e8947da22737cc05c7b1457c2610242873bfc5496fb80",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D060 matches both pairs of keys. Separating selected objects from changes to their presentation fits these two controls directly. Both operations are explicitly defined.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

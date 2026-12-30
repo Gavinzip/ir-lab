@@ -1,0 +1,37 @@
+{
+  "request": "3c9e70791289107e0ca421bed8d5e7b28d2a92553b92ce5c7fd538e076cb0192",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Each line contains a data offset, 16 hexadecimal bytes, and 16 ASCII bytes. Non-printable bytes are displayed as a period (.). [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1675,
+      "output": 37,
+      "total": 1712,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1860000,
+    "ms": 2488,
+    "attempts": [
+      {
+        "id": "3247975ab7f64c56a8f88d4b781638aa",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1675,
+          "output": 37,
+          "total": 1712,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12586000,
+        "nanousd": 1860000,
+        "ms": 2476
+      }
+    ],
+    "request": "3c9e70791289107e0ca421bed8d5e7b28d2a92553b92ce5c7fd538e076cb0192"
+  }
+}

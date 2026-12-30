@@ -1,0 +1,37 @@
+{
+  "request": "046437b0ac77bcc8fe3ac76235a6617240cc78eef8c94f2bf80f1db9e0922d3f",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"names\",\"changes\"],\"lesson\":\"Match each person's name to the specific change clause, not nearby names tied to other tasks.\"}",
+    "finished": true,
+    "usage": {
+      "input": 400,
+      "output": 152,
+      "total": 552,
+      "cached": 0,
+      "reasoning": 113
+    },
+    "nanousd": 116000,
+    "ms": 1289,
+    "attempts": [
+      {
+        "id": "56ffbf6a512946578576726d0ffbeb1e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 400,
+          "output": 152,
+          "total": 552,
+          "cached": 0,
+          "reasoning": 113
+        },
+        "held": 0,
+        "delta": -787300,
+        "nanousd": 116000,
+        "ms": 1287
+      }
+    ],
+    "request": "046437b0ac77bcc8fe3ac76235a6617240cc78eef8c94f2bf80f1db9e0922d3f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "d2ed7c6de4c447f590dd2e503af02a023a0739866a7caf4f80b40ebae9697c6d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers temporary suspension, persistent disabling through the context menu, and storage in the selected profile’s recent file.\"}",
+    "finished": true,
+    "usage": {
+      "input": 903,
+      "output": 40,
+      "total": 943,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1103000,
+    "ms": 2228,
+    "attempts": [
+      {
+        "id": "e00e9b1b31a44f419afc08154da2346c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 903,
+          "output": 40,
+          "total": 943,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10550000,
+        "nanousd": 1103000,
+        "ms": 2162
+      }
+    ],
+    "request": "d2ed7c6de4c447f590dd2e503af02a023a0739866a7caf4f80b40ebae9697c6d"
+  }
+}

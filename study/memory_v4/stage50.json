@@ -1,0 +1,795 @@
+{
+  "experience": [
+    {
+      "key": "learn_B10",
+      "id": "B10",
+      "arm": "D",
+      "question": "Which two starting environments does Start Wireshark mention for launching the application?",
+      "answer": "A shell or a window manager [D161].",
+      "status": "valid",
+      "cited": [
+        "D161"
+      ],
+      "coverage": "complete",
+      "evidence": "7b7744a898af6848cb492e96b57cffd5181d9f97b6a352803337b8105b720015",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "274a5127f167d6d65a7c94263d61eb6a041a801dcc2d6abeb4451c32c9554c36",
+      "judge": "judge_7bdf18ee25d49fbb6612e113a19f",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt explicitly identifies a shell and a window manager.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B31",
+      "id": "B31",
+      "arm": "D",
+      "question": "How many ways to merge capture files does the Wireshark guide identify?",
+      "answer": "Three ways. [D359]",
+      "status": "valid",
+      "cited": [
+        "D359"
+      ],
+      "coverage": "complete",
+      "evidence": "8b8bdb4a2ec3f6a27ab7c1ae21a7f33d79bae7a1abe408153363263da0e343bf",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "eb5326be757c024ee78e7e4a3e0bd88dab046fba46765ab5ee91795840677323",
+      "judge": "judge_e1a38e6d9394c861c09378a1923d",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt explicitly identifies three ways.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_X01",
+      "id": "X01",
+      "arm": "D",
+      "question": "Which Wireshark menu command opens a capture file and what is its keyboard shortcut?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "2ede17aff8b664f93c9fb2f6d26448f7be6ebcf6799407f25c794140a2607466",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "f178cc177f704606707fe4259f9efe819e44d3a1b48bb4d7be1c1e6bf7fac294",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_X05",
+      "id": "X05",
+      "arm": "D",
+      "question": "Compare what the Wireshark File menu does on Open and on Import from Hex Dump.",
+      "answer": "Open shows a file-open dialog for loading a capture file for viewing. Import from Hex Dump shows an import dialog for a text file containing a hex dump [D182]; Wireshark writes the described data to a temporary libpcap capture file [D364].",
+      "status": "valid",
+      "cited": [
+        "D182",
+        "D364"
+      ],
+      "coverage": "span",
+      "evidence": "9c4a30fa82e9be28b09a0df45ac6a48a3818c9c972e9bcf3dee7964bb856dbb0",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "8edd1394a5a65cbb8b55f90e0fc05e1aa8f8c6648d75c56d1bb6f3c33a6171a5",
+      "judge": "judge_7d87a7e109755d2166eb8865fb10",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately distinguishes opening a capture file from importing a hex dump into a temporary capture file.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I24",
+      "id": "I24",
+      "arm": "D",
+      "question": "Which part of the Wireshark team handles ongoing development and maintenance, and what two responsibilities are mentioned?",
+      "answer": "The Wireshark team, a loose group of individuals, handles ongoing development and maintenance. Its members fix bugs and provide new functionality. [D087]",
+      "status": "valid",
+      "cited": [
+        "D087"
+      ],
+      "coverage": "complete",
+      "evidence": "2d0d644ea9754efb930b46408f2fa40ead9daf4c902b00358a085ab37eaba658",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "8c0033a5aceb22d151fe5225d8b2992b258e5776e56ae1c8e37b86dd0ff748d5",
+      "judge": "judge_dae479841d76cbb3c87f3f1f0879",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately identifies the team and both responsibilities, all supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I04",
+      "id": "I04",
+      "arm": "D",
+      "question": "Which resolution does Wireshark recommend for a Windows display?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "589378b25fb68bf3f09950c9b2791b89238398dc9af9d41558f8eb7f78823c31",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "26598341bf766babe50953059614a0a00e56bcd6bcd1eb411457077304f3e8cd",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_P05",
+      "id": "P05",
+      "arm": "D",
+      "question": "How do I restrict a Wireshark export to the selected packet and include the contents of its Packet Details tree?",
+      "answer": "Select the packet in the Packet List [D269]. In the Export Packet Dissections dialog, choose “Selected packet” in the Packet Range frame [D384]. In the Packet Format frame, select “Packet details” and choose All collapsed, As displayed, or All expanded for the tree’s export state [D389].",
+      "status": "valid",
+      "cited": [
+        "D269",
+        "D384",
+        "D389"
+      ],
+      "coverage": "complete",
+      "evidence": "48031278a6f097b01124bc4a29b1b89cb5e1267ddf0cdde1982e54e22c01302f",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "9a9b9bb586d77304a19a298e23dfeaf4e1db3a86ad82cb83b79d779205560442",
+      "judge": "judge_0d0d4a0e984b538a068565779941",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately identifies the packet selection, range setting, and details tree export options, all supported by the cited excerpts.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_X03",
+      "id": "X03",
+      "arm": "D",
+      "question": "What is the initial zoom reset key in Wireshark print preview and which two keys can zoom in?",
+      "answer": "Press 0 to reset the zoom level. Press + or = to zoom in. [D379]",
+      "status": "valid",
+      "cited": [
+        "D379"
+      ],
+      "coverage": "complete",
+      "evidence": "a31c7de49d0244a913e923fdbad7ad25c6cebe7d382d74f8686fff93adfa1104",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "8ad384cac3168fe47e64a17816ab74115f69725499ab2b23044e9f6201749f09",
+      "judge": "judge_8e065ab98afc6a1dc4ddddfdb6c8",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt confirms 0 resets zoom and + or = zooms in.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I01",
+      "id": "I01",
+      "arm": "D",
+      "question": "Which Wireshark mailing list announces new releases?",
+      "answer": "The wireshark-announce mailing list announces new Wireshark releases. [D073]",
+      "status": "valid",
+      "cited": [
+        "D073"
+      ],
+      "coverage": "complete",
+      "evidence": "d035ea329db84ee456125595b86d58941c43ac1b643ed1be545a74ecb3a5f93b",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "1f59ab359cf288cc050ca5f52f78816ae364599ca47200934c76a0f0ad4f1e7f",
+      "judge": "judge_b5b4f4efc43eb965624085d1d353",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer identifies the correct mailing list, and the cited excerpt directly supports it.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_P07",
+      "id": "P07",
+      "arm": "D",
+      "question": "How does pressing a Wireshark filter button differ from typing a valid display filter in the edit area in terms of immediate application?",
+      "answer": "Pressing a filter button applies its display filter immediately [D259]. Typing a valid filter turns the edit area green, but does not apply it until you press Apply or Enter/Return [D259].",
+      "status": "valid",
+      "cited": [
+        "D259"
+      ],
+      "coverage": "complete",
+      "evidence": "f659ae8f703526ef57815ad17bc82477c38c9bac3f0b1979af873b8d00f864b3",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "d388253e08a594ab3ae79db2a2997a88526bb988b9ad6066a42a2a4d52d2c921",
+      "judge": "judge_2689aea53398457588b601d792f1",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately contrasts immediate button application with typing followed by Apply or Enter/Return.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_P11",
+      "id": "P11",
+      "arm": "D",
+      "question": "What happens to the current display filter string when Wireshark Prepare as Filter is chosen, and is it applied immediately?",
+      "answer": "Depending on the menu item chosen, the current display filter string is replaced or appended to using the selected protocol field. It is not applied immediately. [D217]",
+      "status": "valid",
+      "cited": [
+        "D217"
+      ],
+      "coverage": "complete",
+      "evidence": "ced914374a437b3c3d9b8294c434c756c7ca8e6d750eb04506086fb73b9030e2",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "a0d9c9299acb4df707cc8d7b5891d58b06882334fb08c3ee9e29535367328df2",
+      "judge": "judge_037bc865251d600817e67b7da254",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states the replacement or append behavior and that the filter is not applied immediately.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_C11",
+      "id": "C11",
+      "arm": "D",
+      "question": "In Wireshark Multiple files ring buffer mode, what happens at a Next file every switch below the maximum number of files and once that limit is reached? Which file is replaced, if any? Compare File Sets with matching prefix and suffix against members renamed or spread over several directories. What mistakes can result?",
+      "answer": "At a “Next file every” switch, Wireshark creates a new file if the ring buffer limit has not been reached; otherwise, it replaces the oldest previously used file [D325].\n\nFor File Sets, Wireshark scans the current file’s directory for matching prefixes and suffixes. It can mistake several sets with the same prefix and suffix for one set, while renamed files or files spread across directories can cause it to miss members of a set [D369].",
+      "status": "valid",
+      "cited": [
+        "D325",
+        "D369"
+      ],
+      "coverage": "complete",
+      "evidence": "f8a01541065a085025ebae7828ea88a97786013cefd9f08d6a8a61939858a706",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "f5d55775412090bf9642d692fd96c821b030c688ee490ee0c9f2121170839596",
+      "judge": "judge_2be45fd27819cf207f02dc176525",
+      "correct": 1,
+      "grounded": 1,
+      "note": "All requested behavior and File Set detection mistakes are accurately stated and supported by the cited excerpts.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B07",
+      "id": "B07",
+      "arm": "D",
+      "question": "Wireshark Main Toolbar versus Filter Toolbar: what is the main purpose of each?",
+      "answer": "The Main Toolbar provides quick access to frequently used menu items [D254]. The Filter Toolbar lets you quickly edit and apply display filters [D259].",
+      "status": "valid",
+      "cited": [
+        "D254",
+        "D259"
+      ],
+      "coverage": "complete",
+      "evidence": "e3af99924a6bd692d93a092f71315e1ad357f345f2ed58d69af745520255326f",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "dd66eaa94ec9d15612f5a064333cfac6d6a7bf273a0202d26fe85fe4e519323a",
+      "judge": "judge_4c05a903541cdd00dbc5a09098c2",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both toolbar purposes are accurately stated and supported by the cited excerpts.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B36",
+      "id": "B36",
+      "arm": "D",
+      "question": "What changes between checking and unchecking Include secondary data sources in the Packet Format frame?",
+      "answer": "Checked: Exports or prints all Packet Bytes tabs, each preceded by its tab label [D389].\n\nUnchecked: Exports or prints only the first tab, containing frame data from the capture file; secondary data such as decrypted, reassembled, or aligned data is excluded [D389].",
+      "status": "valid",
+      "cited": [
+        "D389"
+      ],
+      "coverage": "complete",
+      "evidence": "7541f130cde93e8b1d71e73982c7caa9e671eca70ba6967b4018f3b13f48f2e3",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "bb65445e58a5586e51fcebb3c5ab663843ba2ef5c5c49c98a9f23e88aface599",
+      "judge": "judge_f3805a97fd1da0f6687441adccea",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately describes both settings and cites the supporting excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B09",
+      "id": "B09",
+      "arm": "D",
+      "question": "What is the difference between Go Back and Go Forward in Wireshark packet history?",
+      "answer": "Go Back moves backward through previously visited packets; Go Forward moves forward through that history, much like a web browser’s page history [D433].",
+      "status": "valid",
+      "cited": [
+        "D433"
+      ],
+      "coverage": "complete",
+      "evidence": "538ab9afe682adc7399be2148254e61cfdcedfa7c78316bc311aac2b76457da5",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "64c7e3020c256d5d1925bc7f1f0218bdcee751e962695c381f7c1fc26a16825a",
+      "judge": "judge_d050624582923b4763dec1556a4c",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately distinguishes backward and forward packet-history navigation and cites the supporting excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_C06",
+      "id": "C06",
+      "arm": "D",
+      "question": "Compare Marked packets and Remove ignored packets for printed output in Wireshark Packet Range. For each state, give its visible colors specified by the guide despite coloring rules, the output effect of its option, and what closing the capture does to that state.",
+      "answer": "Marked packets have a black background regardless of coloring rules; closing the capture loses their marked state [D438]. The “Marked packets” option prints only marked packets [D384].\n\nIgnored packets have a white background and grey foreground regardless of coloring rules; closing the capture loses their ignored state [D443]. “Remove ignored packets” excludes ignored packets from printed output [D384].",
+      "status": "valid",
+      "cited": [
+        "D438",
+        "D384",
+        "D443"
+      ],
+      "coverage": "complete",
+      "evidence": "824f1591b62cd5e85141cce7f9a367fdf4a4e3c5a7968dcf82b78769cf7ec092",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "158dee9dcb1d0725bff2e6c3ebe51ceac4dae531d7199e9fc98193cf763b7a1a",
+      "judge": "judge_32a5959f371458347110edf2d7f3",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately covers the specified colors, output effects, and loss of both states upon closing.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_X02",
+      "id": "X02",
+      "arm": "D",
+      "question": "How does Wireshark describe the default printer used when choosing Print and what does Help display in the same dialog?",
+      "answer": "Print prints to your default printer. Help displays the Printing Packets section of the User’s Guide. [D379]",
+      "status": "valid",
+      "cited": [
+        "D379"
+      ],
+      "coverage": "complete",
+      "evidence": "d49ab02a781b9a5e4a2c146d627089c933fc08dcfca5607b0220da4d9b5242e9",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "82844f32dd01fd7018773f1c9adb32fb3d080a390a41855232460c7a107678bc",
+      "judge": "judge_8f0ff108ff7ea5890e54df6aebb3",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt supports both the default printer and Help descriptions.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I19",
+      "id": "I19",
+      "arm": "D",
+      "question": "Which file format does Open Capture Files identify as native to Wireshark?",
+      "answer": "Wireshark’s native file format is pcapng [D349].",
+      "status": "valid",
+      "cited": [
+        "D349"
+      ],
+      "coverage": "complete",
+      "evidence": "5606bf9a0596695e04f85fcd3601ae92bebd7255cfe409921364a6bb38a66bc1",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "66af62b44f943e966522208c6e062e58598c954cc4636e26d18bbe72e90ecbd8",
+      "judge": "judge_d74e9abd16dbc26df903ef4c49f7",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt explicitly identifies pcapng as Wireshark’s native file format.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I03",
+      "id": "I03",
+      "arm": "D",
+      "question": "Which Wireshark dialog does the statusbar edit icon use to add a comment?",
+      "answer": "The Capture File Properties dialog. [D285]",
+      "status": "valid",
+      "cited": [
+        "D285"
+      ],
+      "coverage": "complete",
+      "evidence": "3febb2e9a40aa34bfd34add01486c5b48e7322b4919a0968e98e7dec9b1f59f8",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "10a2070c623477394600ff9d53b6fc85ae295c6e36dc17ea873087a63c4bb2a0",
+      "judge": "judge_037dde7e507628709257384ff629",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt explicitly identifies the Capture File Properties dialog.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B39",
+      "id": "B39",
+      "arm": "D",
+      "question": "What happens when Wireshark runs out of memory according to its system requirements?",
+      "answer": "Wireshark will crash if it runs out of memory. [D066]",
+      "status": "valid",
+      "cited": [
+        "D066"
+      ],
+      "coverage": "complete",
+      "evidence": "9a87fa135ede3ecaa2d1ffdaf86dbdb7b9651b91908081d3710cb1e7f1c581b1",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "411ff67fbbcb26a24ba437dbb459bd3dd96a0e2a3289212c1a06717108dfc2a0",
+      "judge": "judge_9843a8aefaf45a8847d555377af5",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states the consequence and cites the relevant excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_T03",
+      "id": "T03",
+      "arm": "D",
+      "question": "When quitting Wireshark with an unsaved capture, what prompt can appear and can a preference disable it?",
+      "answer": "Wireshark may ask you to save the capture file before quitting. You can disable this prompt with a preference setting. [D182]",
+      "status": "valid",
+      "cited": [
+        "D182"
+      ],
+      "coverage": "complete",
+      "evidence": "a04db7d71ee4fa4b220e13e128dc6021a1983d768352fdbff6b51473b189d25e",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "0dfdab33d6862b62dd3a70035bcc850c2c6f5230886c4ef2a75607d5c0dc44a5",
+      "judge": "judge_fba7af1b16b6f7ed86140be51432",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt supports both the save prompt and the preference to disable it.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_T09",
+      "id": "T09",
+      "arm": "D",
+      "question": "Compare Normal Size and Reset Layout on the Wireshark Main Toolbar. Which setting does each restore, and to what?",
+      "answer": "Normal Size restores the zoom level to 100% [D254]. Reset Layout restores the layout to its default size [D254].",
+      "status": "valid",
+      "cited": [
+        "D254"
+      ],
+      "coverage": "complete",
+      "evidence": "e67628cb90b7c5b69f49ead07ce5ae8a3b10dbead642964af43732198cd47fdc",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "7061b55e227e0d470a1847f4dfad9c45a8c11a88b2ac173789c814fcdde05499",
+      "judge": "judge_160a62176653cdc82353dcd49902",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both restoration settings and their targets match the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I17",
+      "id": "I17",
+      "arm": "D",
+      "question": "How does Seconds Since Previous Captured Packet differ from Seconds Since Previous Displayed Packet?",
+      "answer": "Seconds Since Previous Captured Packet measures time relative to the previous captured packet [D448]. Seconds Since Previous Displayed Packet measures time relative to the previous displayed packet [D448].",
+      "status": "valid",
+      "cited": [
+        "D448"
+      ],
+      "coverage": "complete",
+      "evidence": "0798217b9a06f883cb784bda0f5588cbea9c1a2f56bdb9542d3c262e2c6bfb29",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "2d49a396351d7c3e58ab6139efaeefdec496f618e54f4c746686ec0ed607a5e1",
+      "judge": "judge_a35c396a4a43ff50346f225e6625",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both definitions accurately match the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B21",
+      "id": "B21",
+      "arm": "D",
+      "question": "What do the Packet List and Packet Diagram panes each show in Wireshark?",
+      "answer": "The Packet List pane shows packets in a list, with columns containing information from protocol dissectors [D264]. The Packet Diagram pane shows the selected packet’s protocols and top-level protocol fields as diagrams [D280].",
+      "status": "valid",
+      "cited": [
+        "D264",
+        "D280"
+      ],
+      "coverage": "span",
+      "evidence": "9e11c309add123f5cb796689eb74b10a587c028b8973587417560353ff056414",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "588a3d21ce722f558cd6607d8eeada0a1cb6410e79c3d7f43390374abcd9fcb4",
+      "judge": "judge_10eed8e2a64f592d874134f843e5",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both pane descriptions accurately reflect the cited excerpts.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B14",
+      "id": "B14",
+      "arm": "D",
+      "question": "In Wireshark's Help menu, which function key opens the User’s Guide?",
+      "answer": "F1 opens the User’s Guide. [D248]",
+      "status": "valid",
+      "cited": [
+        "D248"
+      ],
+      "coverage": "complete",
+      "evidence": "8aa438e7b57bec4129d2059fa60d1e0aab5a22e3e4b3fd7d5a563322eaa56f01",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "5f66fd2e1eb8d8968af87953e9bc25d45da7e8da27d94168484c68ba361c3620",
+      "judge": "judge_70e2348cfafcf4e0278a3e7c06a8",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt identifies F1 as the User’s Guide accelerator.",
+      "cause": "supported"
+    }
+  ],
+  "proposals": {
+    "conditions": {
+      "status": "candidate",
+      "family": "conditions",
+      "id": "conditions_50",
+      "lesson": "Verify shared and distinct conditions, outcomes, timing, and relationships for each option, cite support for every claim, and abstain from unsupported details.",
+      "sources": [
+        "P01",
+        "X04",
+        "T03",
+        "B39",
+        "X02"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N02",
+          "N04",
+          "N08",
+          "N09",
+          "N12"
+        ]
+      }
+    },
+    "effects": {
+      "status": "candidate",
+      "family": "effects",
+      "id": "effects_50",
+      "lesson": "Verify each compared state separately, including triggers, immediate effects, persistence and exceptions, cite evidence for each dimension, and abstain from unsupported details.",
+      "sources": [
+        "B14",
+        "T09",
+        "C06",
+        "B36",
+        "P07"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N01",
+          "N03",
+          "N05",
+          "N10",
+          "N11"
+        ]
+      }
+    },
+    "output": {
+      "status": "candidate",
+      "family": "output",
+      "id": "output_50",
+      "lesson": "Check that each compared role, direction, reference point, or exception matches its cited source, and abstain from unsupported distinctions.",
+      "sources": [
+        "B21",
+        "I17",
+        "I19",
+        "B09",
+        "B07"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N06",
+          "N07"
+        ]
+      }
+    }
+  },
+  "search": {
+    "conditions": {
+      "n": 17,
+      "coverage": {
+        "original": 17,
+        "window": 17,
+        "dual": 15,
+        "section": 17,
+        "section_window": 17,
+        "section_dual": 15
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "effects": {
+      "n": 9,
+      "coverage": {
+        "original": 8,
+        "window": 8,
+        "dual": 7,
+        "section": 8,
+        "section_window": 8,
+        "section_dual": 7
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "output": {
+      "n": 13,
+      "coverage": {
+        "original": 9,
+        "window": 10,
+        "dual": 10,
+        "section": 8,
+        "section_window": 9,
+        "section_dual": 10
+      },
+      "proposed": "window",
+      "previous": "original",
+      "action": "trial",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N06",
+          "N07"
+        ]
+      }
+    },
+    "other": {
+      "n": 6,
+      "coverage": {
+        "original": 6,
+        "window": 6,
+        "dual": 6,
+        "section": 6,
+        "section_window": 6,
+        "section_dual": 6
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    }
+  },
+  "state": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "window",
+      "other": "original"
+    }
+  },
+  "signature": "41fad1c44f96725869431105aba2cbccadc4eed21ac92046c75a1c30d6e93ad0"
+}

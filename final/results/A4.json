@@ -1,0 +1,91 @@
+{
+  "id": "A4",
+  "phase": "adapt",
+  "answers": [
+    {
+      "text": "Before version 4.4.0, Wireshark used the `.pcapng` format as the default for capturing and saving files, which supports multiple interfaces and metadata. While the older `.pcap` format is still supported for compatibility, `.pcapng` is the standard for modern captures. There has been no fundamental change to the file extension format itself in version 4.4.0; the version update primarily focuses on internal improvements, features, and performance rather than changing the standard file extension.",
+      "usage": {
+        "prompt_tokens": 70,
+        "completion_tokens": 105,
+        "total_tokens": 175
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "A4",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 0,
+      "grounded": null
+    },
+    {
+      "text": "Before Wireshark 4.4.0, the filename format for a file set was Prefix_Number_DateTimeSuffix [D369]. After version 4.4.0, the format is Prefix_DateTime_NumberSuffix [D369].",
+      "usage": {
+        "prompt_tokens": 1546,
+        "completion_tokens": 56,
+        "total_tokens": 1602
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "A4",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D369",
+        "D107",
+        "D161",
+        "D197",
+        "D017"
+      ],
+      "validation": "valid",
+      "cited": [
+        "D369"
+      ],
+      "evidence_sha256": "9d34614ff05ec37c8b5703dea2261d4e6c8a232db4f36ba7a985341660d47b2b",
+      "correct": 1,
+      "grounded": 1
+    },
+    {
+      "text": "Before version 4.4.0, the filename format for a file set was Prefix_Number_DateTimeSuffix [D369]. In version 4.4.0 and later, the format is Prefix_DateTime_NumberSuffix [D369].",
+      "usage": {
+        "prompt_tokens": 1566,
+        "completion_tokens": 56,
+        "total_tokens": 1622
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "A4",
+      "skill": "evidence-based-answering",
+      "memory": "L1",
+      "documents": [
+        "D369",
+        "D107",
+        "D161",
+        "D197",
+        "D017"
+      ],
+      "validation": "valid",
+      "cited": [
+        "D369"
+      ],
+      "evidence_sha256": "9d34614ff05ec37c8b5703dea2261d4e6c8a232db4f36ba7a985341660d47b2b",
+      "correct": 1,
+      "grounded": 1
+    }
+  ],
+  "review": "D369 gives both sequences and the version boundary. Preserve the order of components exactly.",
+  "update": {
+    "text": "{\"action\":\"add\",\"keywords\":[\"sequence\",\"order\",\"format\"],\"lesson\":\"Map the exact sequence of components for both states to ensure structural precision in comparative descriptions.\"}",
+    "usage": {
+      "prompt_tokens": 419,
+      "completion_tokens": 34,
+      "total_tokens": 453
+    },
+    "finish": "stop",
+    "action": "SKIP",
+    "reason": "full"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "326b7a34732484b982fe3803b3c4bfbe7e61c97e9e977c7eabcf3f1abf02ff74",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A printed summary line contains the same fields as the packet list, with one line for each packet [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1224,
+      "output": 27,
+      "total": 1251,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1359000,
+    "ms": 1531,
+    "attempts": [
+      {
+        "id": "7e013d7262fc41f4b9580d6ec8bee69b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1224,
+          "output": 27,
+          "total": 1251,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11481000,
+        "nanousd": 1359000,
+        "ms": 1504
+      }
+    ],
+    "request": "326b7a34732484b982fe3803b3c4bfbe7e61c97e9e977c7eabcf3f1abf02ff74"
+  }
+}

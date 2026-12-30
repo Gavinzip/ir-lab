@@ -1,0 +1,37 @@
+{
+  "request": "8943d9f3fa569fb0701e9a7a43ab26d6a9e4a7d54c89025e3a344f921765542a",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Press the 0 (zero) key to reset zoom in Wireshark’s Print preview [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1702,
+      "output": 26,
+      "total": 1728,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14656000,
+    "ms": 1624,
+    "attempts": [
+      {
+        "id": "5f8598eecf034a7f94668a4da67f12ab",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1702,
+          "output": 26,
+          "total": 1728,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -103200000,
+        "nanousd": 14656000,
+        "ms": 1616
+      }
+    ],
+    "request": "8943d9f3fa569fb0701e9a7a43ab26d6a9e4a7d54c89025e3a344f921765542a"
+  }
+}

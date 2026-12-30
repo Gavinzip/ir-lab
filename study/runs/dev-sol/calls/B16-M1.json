@@ -1,0 +1,37 @@
+{
+  "request": "aedf6b928a3155a5bcf716598756eebdc1fbeb162f912fd356d006dd31546655",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The Find Packet toolbar appears directly below the display filter bar and above the packet list.",
+    "finished": true,
+    "usage": {
+      "input": 55,
+      "output": 21,
+      "total": 76,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 320000,
+    "ms": 1088,
+    "attempts": [
+      {
+        "id": "f21e9a576dfd4d6ab9940bd8f168343f",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 55,
+          "output": 21,
+          "total": 76,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14764000,
+        "nanousd": 320000,
+        "ms": 1085
+      }
+    ],
+    "request": "aedf6b928a3155a5bcf716598756eebdc1fbeb162f912fd356d006dd31546655"
+  }
+}

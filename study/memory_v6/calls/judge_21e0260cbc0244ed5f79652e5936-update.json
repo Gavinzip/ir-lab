@@ -1,0 +1,37 @@
+{
+  "request": "c870ac424ffc01beaba052a36e077a90052c6e782a60affa96c70a2a795b14ea",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that Recent lists recently applied filters for selection, as cited.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1250,
+      "output": 32,
+      "total": 1282,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1410000,
+    "ms": 1719,
+    "attempts": [
+      {
+        "id": "f41b4e221bad405cac367b1429748f45",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1250,
+          "output": 32,
+          "total": 1282,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11744000,
+        "nanousd": 1410000,
+        "ms": 1596
+      }
+    ],
+    "request": "c870ac424ffc01beaba052a36e077a90052c6e782a60affa96c70a2a795b14ea"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "093fb8a5c3cd0e7f329ef12b90a3250083760721b1f77b7a7112f86a7f6a4b0b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Three ways.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 152,
+      "total": 208,
+      "cached": 0,
+      "reasoning": 143
+    },
+    "nanousd": 816000,
+    "ms": 3640,
+    "attempts": [
+      {
+        "id": "a3c3c47ccea84150a2b50afb31fa112c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 152,
+          "total": 208,
+          "cached": 0,
+          "reasoning": 143
+        },
+        "held": 0,
+        "delta": -6733000,
+        "nanousd": 816000,
+        "ms": 3636
+      }
+    ],
+    "request": "093fb8a5c3cd0e7f329ef12b90a3250083760721b1f77b7a7112f86a7f6a4b0b"
+  }
+}

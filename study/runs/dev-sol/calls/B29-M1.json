@@ -1,0 +1,37 @@
+{
+  "request": "8f666cd695f67d57b82d6c04a2f2e303f624d0ff465883cb98f80e3f4315d7c9",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Thomas Stjerne and Ole André Vadla Ravnås.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 16,
+      "total": 73,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 274000,
+    "ms": 1121,
+    "attempts": [
+      {
+        "id": "32ba8d53226f4ea2bba487c0209ef712",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 16,
+          "total": 73,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14820000,
+        "nanousd": 274000,
+        "ms": 1117
+      }
+    ],
+    "request": "8f666cd695f67d57b82d6c04a2f2e303f624d0ff465883cb98f80e3f4315d7c9"
+  }
+}

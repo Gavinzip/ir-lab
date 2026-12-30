@@ -1,0 +1,37 @@
+{
+  "request": "4d54c969fca14081b7ccec2fb5106b681ead2f81d942c65b457e6800544c1c36",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "No. Wireshark scans only the directory containing the currently loaded file, so it will not find matching set files in other directories. Separate sets in the same directory that share a prefix and suffix can be treated as one set because Wireshark matches that filename pattern. [D369]",
+    "finished": true,
+    "usage": {
+      "input": 1115,
+      "output": 62,
+      "total": 1177,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1425000,
+    "ms": 1827,
+    "attempts": [
+      {
+        "id": "e1cac7919397425db7cb2cb8a790e7fe",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1115,
+          "output": 62,
+          "total": 1177,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10995000,
+        "nanousd": 1425000,
+        "ms": 1765
+      }
+    ],
+    "request": "4d54c969fca14081b7ccec2fb5106b681ead2f81d942c65b457e6800544c1c36"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "03f24c9357482e2ba26813a69faa3af6ffe961269ed7561d139af38c4a248c95",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both shortcuts and their respective scopes are stated accurately and supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 952,
+      "output": 32,
+      "total": 984,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1112000,
+    "ms": 1567,
+    "attempts": [
+      {
+        "id": "a17c75a6cfc84a528b77a3ea8272d223",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 952,
+          "output": 32,
+          "total": 984,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10627000,
+        "nanousd": 1112000,
+        "ms": 1524
+      }
+    ],
+    "request": "03f24c9357482e2ba26813a69faa3af6ffe961269ed7561d139af38c4a248c95"
+  }
+}

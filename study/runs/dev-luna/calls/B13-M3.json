@@ -1,0 +1,37 @@
+{
+  "request": "72fd68b45110ddbeb9328eb4db79293c2dfb9473ba2928c912053fac21f7d701",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The default view shows a list of flows, and mitmproxy adds a row for each new request [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1455,
+      "output": 28,
+      "total": 1483,
+      "cached": 1452,
+      "reasoning": 0
+    },
+    "nanousd": 28820,
+    "ms": 626,
+    "attempts": [
+      {
+        "id": "1c57faa788fc4cb1abc8f563c5b8e9da",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1455,
+          "output": 28,
+          "total": 1483,
+          "cached": 1452,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1374480,
+        "nanousd": 28820,
+        "ms": 624
+      }
+    ],
+    "request": "72fd68b45110ddbeb9328eb4db79293c2dfb9473ba2928c912053fac21f7d701"
+  }
+}

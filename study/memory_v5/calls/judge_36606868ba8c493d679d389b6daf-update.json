@@ -1,0 +1,37 @@
+{
+  "request": "6c743a24c8aaeda2d2901ab30ceb65825dceb390021a760f0dfdc47bc816dce8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer correctly identifies both page size and orientation, and the cited excerpt supports both.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1191,
+      "output": 33,
+      "total": 1224,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1356000,
+    "ms": 1604,
+    "attempts": [
+      {
+        "id": "876bd15f48064d6a8bbab4183b846926",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1191,
+          "output": 33,
+          "total": 1224,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11326000,
+        "nanousd": 1356000,
+        "ms": 1545
+      }
+    ],
+    "request": "6c743a24c8aaeda2d2901ab30ceb65825dceb390021a760f0dfdc47bc816dce8"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "e5c148e401dbda03539013ec1e2ec0b2b235fdc9f8c488cff268835371505b64",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Collapse Subtrees collapses only the currently selected subtree in the packet details tree [D196]. Collapse All collapses the tree view of all packets in the capture list [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1615,
+      "output": 41,
+      "total": 1656,
+      "cached": 1612,
+      "reasoning": 0
+    },
+    "nanousd": 288600,
+    "ms": 1681,
+    "attempts": [
+      {
+        "id": "3e4bedf0a7c94845a501471d0b1d772e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1615,
+          "output": 41,
+          "total": 1656,
+          "cached": 1612,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14381400,
+        "nanousd": 288600,
+        "ms": 1670
+      }
+    ],
+    "request": "e5c148e401dbda03539013ec1e2ec0b2b235fdc9f8c488cff268835371505b64"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "bf46e09ff6cb8baa95bb4a656c929cacf19db892583b228fa26d995b910dcc8d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The read filter field is green for a valid filter and red for an invalid one. Read filters use the same syntax as display filters. [D349]",
+    "finished": true,
+    "usage": {
+      "input": 1450,
+      "output": 35,
+      "total": 1485,
+      "cached": 1447,
+      "reasoning": 0
+    },
+    "nanousd": 250350,
+    "ms": 1703,
+    "attempts": [
+      {
+        "id": "2e2bfe71c94b41249e1100a67b6780ed",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1450,
+          "output": 35,
+          "total": 1485,
+          "cached": 1447,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13820650,
+        "nanousd": 250350,
+        "ms": 1677
+      }
+    ],
+    "request": "bf46e09ff6cb8baa95bb4a656c929cacf19db892583b228fa26d995b910dcc8d"
+  }
+}

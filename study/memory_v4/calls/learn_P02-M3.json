@@ -1,0 +1,37 @@
+{
+  "request": "8b860ab55a89596aabf821a15d04f281da0a63ff43d8c52863296cca05a62d9f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Marked packets in Packet Range selects only marked packets for export, subject to the Captured or Displayed selection. [D384]\n\nPacket summary line in Packet Format includes each packet’s summary line as shown in the Packet List pane. Column headings can also be included. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1577,
+      "output": 61,
+      "total": 1638,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1882000,
+    "ms": 1763,
+    "attempts": [
+      {
+        "id": "1da4309b36734b92833500df13cf284a",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1577,
+          "output": 61,
+          "total": 1638,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12705000,
+        "nanousd": 1882000,
+        "ms": 1753
+      }
+    ],
+    "request": "8b860ab55a89596aabf821a15d04f281da0a63ff43d8c52863296cca05a62d9f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "60dfec3bc6c446a011c27fb0a5d3223b53f896a9f9f9f4f03d8f5c0897554c8c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Undo all shifts removes all unsaved time shifts from packets. [D453] The frame.offset_shift field displays the current offset in the packet details. [D453]",
+    "finished": true,
+    "usage": {
+      "input": 1333,
+      "output": 38,
+      "total": 1371,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1523000,
+    "ms": 1779,
+    "attempts": [
+      {
+        "id": "4cd32a2ae55b45b5b1f730dd4c02522e",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1333,
+          "output": 38,
+          "total": 1371,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11990000,
+        "nanousd": 1523000,
+        "ms": 1766
+      }
+    ],
+    "request": "60dfec3bc6c446a011c27fb0a5d3223b53f896a9f9f9f4f03d8f5c0897554c8c"
+  }
+}

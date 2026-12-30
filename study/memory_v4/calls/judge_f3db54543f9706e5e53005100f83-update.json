@@ -1,0 +1,37 @@
+{
+  "request": "279fb50d27708e55eb0b2d617741a08f78a3b6d727426380fc84ea887967cd1c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both drag-and-drop outcomes, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1237,
+      "output": 32,
+      "total": 1269,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1397000,
+    "ms": 1808,
+    "attempts": [
+      {
+        "id": "298440c1ec4f4c9bac56ef25530e161f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1237,
+          "output": 32,
+          "total": 1269,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11705000,
+        "nanousd": 1397000,
+        "ms": 1797
+      }
+    ],
+    "request": "279fb50d27708e55eb0b2d617741a08f78a3b6d727426380fc84ea887967cd1c"
+  }
+}

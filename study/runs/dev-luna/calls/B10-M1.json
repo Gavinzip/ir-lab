@@ -1,0 +1,37 @@
+{
+  "request": "8a0a56cb0bf86ef3e5cdae69a1ed4be84ba7baa5d33ff9763a0352a0d8ec53ad",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The desktop environment and the command line.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 109,
+      "total": 165,
+      "cached": 0,
+      "reasoning": 95
+    },
+    "nanousd": 60100,
+    "ms": 867,
+    "attempts": [
+      {
+        "id": "3dbc0771993d420da7ead69b3ec8d03a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 109,
+          "total": 165,
+          "cached": 0,
+          "reasoning": 95
+        },
+        "held": 0,
+        "delta": -696500,
+        "nanousd": 60100,
+        "ms": 864
+      }
+    ],
+    "request": "8a0a56cb0bf86ef3e5cdae69a1ed4be84ba7baa5d33ff9763a0352a0d8ec53ad"
+  }
+}

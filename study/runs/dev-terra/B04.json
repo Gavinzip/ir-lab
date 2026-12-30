@@ -1,0 +1,256 @@
+{
+  "id": "B04",
+  "phase": "adapt",
+  "question": "According to Updating Wireshark, how often are new versions usually released?",
+  "docs": [
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "2.8. Updating Wireshark Chapter 2. Building and Installing Wireshark Next 2.8. Updating Wireshark By default, Wireshark on Windows and macOS will check for new versions and notify you when they are available. If you have the Check for updates preference disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered)",
+      "score": 0.2010624565754908
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute your improvements back to the Wireshark team. You gain three benefits by contributing your improvements back to the community: Other people who find your contributions useful will appreciate them, and you will know that you have helped people in the same way that the developers of Wireshark have helped you. The developers of Wireshark can further improve your changes or implement additional features on top of your code, which may also benefit you. The maintainers and developers of Wireshark will maintain your code, fixing it when API changes or other changes are made, and generally keeping it in tune with what is happening with Wireshark. So when Wireshark is updated (which is often), you can get a new Wireshark version",
+      "score": 0.16334714283258853
+    },
+    {
+      "id": "D127",
+      "title": "2.5. Installing Wireshark under macOS",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "excerpt": "2.5. Installing Wireshark under macOS Chapter 2. Building and Installing Wireshark Next 2.5. Installing Wireshark under macOS The official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for",
+      "score": 0.10693551079503924
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.10402335181340186
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.09401672139545443
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "New versions are usually released every four to eight weeks.",
+      "finished": true,
+      "usage": {
+        "input": 56,
+        "output": 129,
+        "total": 185,
+        "cached": 0,
+        "reasoning": 112
+      },
+      "nanousd": 701000,
+      "ms": 2513,
+      "attempts": [
+        {
+          "id": "c46b311325b744b2b75546cf4987aa02",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 56,
+            "output": 129,
+            "total": 185,
+            "cached": 0,
+            "reasoning": 112
+          },
+          "held": 0,
+          "delta": -6854000,
+          "nanousd": 701000,
+          "ms": 2511
+        }
+      ],
+      "request": "e5fc42bf6622d89598c3ab423d2834cd6bb4b7a116c5f1ff726b23b3a0b34691",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "New versions are usually released every four to six weeks. [D147]",
+      "finished": true,
+      "usage": {
+        "input": 1429,
+        "output": 19,
+        "total": 1448,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 1524000,
+      "ms": 1286,
+      "attempts": [
+        {
+          "id": "7b9144d6061f463cbb541324fbb325ba",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1429,
+            "output": 19,
+            "total": 1448,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -12277000,
+          "nanousd": 1524000,
+          "ms": 1284
+        }
+      ],
+      "request": "583491ff457a486c1e49839b9a0a2406b0b39099de3e9b2ed1760f1db92b6a42",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D147"
+      ],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "New versions are usually released every four to six weeks. [D147]",
+      "finished": true,
+      "usage": {
+        "input": 1429,
+        "output": 19,
+        "total": 1448,
+        "cached": 1426,
+        "reasoning": 0
+      },
+      "nanousd": 169300,
+      "ms": 1484,
+      "attempts": [
+        {
+          "id": "eba3885751714680a64317aadfa6f615",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1429,
+            "output": 19,
+            "total": 1448,
+            "cached": 1426,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -13631700,
+          "nanousd": 169300,
+          "ms": 1482
+        }
+      ],
+      "request": "583491ff457a486c1e49839b9a0a2406b0b39099de3e9b2ed1760f1db92b6a42",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D147"
+      ],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "Correct. Both endpoints and the time unit match the frequency statement. The wording retains its usual rather than guaranteed nature.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"range\",\"units\",\"release\"],\"lesson\":\"Check both range endpoints, the time unit, and any qualification when reporting a release frequency.\"}",
+    "finished": true,
+    "usage": {
+      "input": 397,
+      "output": 104,
+      "total": 501,
+      "cached": 0,
+      "reasoning": 61
+    },
+    "nanousd": 917000,
+    "ms": 2260,
+    "attempts": [
+      {
+        "id": "b4d558e42a39425f86c8b515d0b7dd8d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 397,
+          "output": 104,
+          "total": 501,
+          "cached": 0,
+          "reasoning": 61
+        },
+        "held": 0,
+        "delta": -8148000,
+        "nanousd": 917000,
+        "ms": 2259
+      }
+    ],
+    "request": "99021407def91b9170566aa4eacb67abda64d9d643a81447a2afba71e549eb32"
+  },
+  "decision": {
+    "action": "SKIP",
+    "reason": "unrelated"
+  },
+  "done": true
+}

@@ -1,0 +1,290 @@
+{
+  "base": {
+    "metrics": {
+      "correct": 16,
+      "grounded": 12,
+      "both_grounded": 6,
+      "right_refusal": 4,
+      "abstain": 12,
+      "invalid": 0,
+      "up": 0,
+      "tie": 20,
+      "down": 0,
+      "same_input": 24,
+      "same_input_delta": 0,
+      "attempts": 24,
+      "input": 37980,
+      "cached": 16458,
+      "output": 778,
+      "total": 38758,
+      "nanousd": 209879200
+    },
+    "median_ms": 1927.0,
+    "outcomes": {
+      "P01": [
+        1,
+        1
+      ],
+      "P02": [
+        1,
+        1
+      ],
+      "P03": [
+        1,
+        1
+      ],
+      "P04": [
+        1,
+        1
+      ],
+      "P05": [
+        0,
+        0
+      ],
+      "P06": [
+        0,
+        0
+      ],
+      "P07": [
+        0,
+        0
+      ],
+      "P08": [
+        1,
+        1
+      ],
+      "P09": [
+        1,
+        1
+      ],
+      "P10": [
+        1,
+        1
+      ],
+      "P11": [
+        0,
+        0
+      ],
+      "P12": [
+        1,
+        1
+      ]
+    }
+  },
+  "rank": {
+    "metrics": {
+      "correct": 18,
+      "grounded": 14,
+      "both_grounded": 7,
+      "right_refusal": 4,
+      "abstain": 10,
+      "invalid": 0,
+      "up": 2,
+      "tie": 18,
+      "down": 0,
+      "same_input": 6,
+      "same_input_delta": 0,
+      "attempts": 24,
+      "input": 38508,
+      "cached": 18176,
+      "output": 943,
+      "total": 39451,
+      "nanousd": 207646400
+    },
+    "median_ms": 1910.0,
+    "outcomes": {
+      "P01": [
+        1,
+        1
+      ],
+      "P02": [
+        1,
+        1
+      ],
+      "P03": [
+        1,
+        1
+      ],
+      "P04": [
+        1,
+        1
+      ],
+      "P05": [
+        1,
+        1
+      ],
+      "P06": [
+        0,
+        0
+      ],
+      "P07": [
+        0,
+        0
+      ],
+      "P08": [
+        1,
+        1
+      ],
+      "P09": [
+        1,
+        1
+      ],
+      "P10": [
+        1,
+        1
+      ],
+      "P11": [
+        0,
+        0
+      ],
+      "P12": [
+        1,
+        1
+      ]
+    }
+  },
+  "span": {
+    "metrics": {
+      "correct": 22,
+      "grounded": 16,
+      "both_grounded": 8,
+      "right_refusal": 4,
+      "abstain": 6,
+      "invalid": 0,
+      "up": 6,
+      "tie": 12,
+      "down": 2,
+      "same_input": 0,
+      "same_input_delta": 0,
+      "attempts": 24,
+      "input": 37678,
+      "cached": 17783,
+      "output": 989,
+      "total": 38667,
+      "nanousd": 205833200
+    },
+    "median_ms": 2002.0,
+    "outcomes": {
+      "P01": [
+        0,
+        0
+      ],
+      "P02": [
+        1,
+        1
+      ],
+      "P03": [
+        1,
+        1
+      ],
+      "P04": [
+        1,
+        1
+      ],
+      "P05": [
+        0,
+        0
+      ],
+      "P06": [
+        1,
+        1
+      ],
+      "P07": [
+        1,
+        1
+      ],
+      "P08": [
+        1,
+        1
+      ],
+      "P09": [
+        1,
+        1
+      ],
+      "P10": [
+        1,
+        1
+      ],
+      "P11": [
+        1,
+        1
+      ],
+      "P12": [
+        1,
+        1
+      ]
+    }
+  },
+  "both": {
+    "metrics": {
+      "correct": 24,
+      "grounded": 18,
+      "both_grounded": 9,
+      "right_refusal": 4,
+      "abstain": 4,
+      "invalid": 0,
+      "up": 8,
+      "tie": 10,
+      "down": 2,
+      "same_input": 0,
+      "same_input_delta": 0,
+      "attempts": 24,
+      "input": 37954,
+      "cached": 16444,
+      "output": 1089,
+      "total": 39043,
+      "nanousd": 222217600
+    },
+    "median_ms": 2065.5,
+    "outcomes": {
+      "P01": [
+        0,
+        0
+      ],
+      "P02": [
+        1,
+        1
+      ],
+      "P03": [
+        1,
+        1
+      ],
+      "P04": [
+        1,
+        1
+      ],
+      "P05": [
+        1,
+        1
+      ],
+      "P06": [
+        1,
+        1
+      ],
+      "P07": [
+        1,
+        1
+      ],
+      "P08": [
+        1,
+        1
+      ],
+      "P09": [
+        1,
+        1
+      ],
+      "P10": [
+        1,
+        1
+      ],
+      "P11": [
+        1,
+        1
+      ],
+      "P12": [
+        1,
+        1
+      ]
+    }
+  }
+}

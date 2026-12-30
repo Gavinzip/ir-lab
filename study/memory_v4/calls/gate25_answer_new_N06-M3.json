@@ -1,0 +1,37 @@
+{
+  "request": "094cc7dd712c4e86fcbb19f568c870a51690363622661d307582ca30445bd78e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "“Is present” is a unary relation that checks whether the selected field exists in a packet; it needs no comparison value [D413]. Equality (==) is a binary relation that requires additional data, such as a value to match [D413].",
+    "finished": true,
+    "usage": {
+      "input": 1602,
+      "output": 55,
+      "total": 1657,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1877000,
+    "ms": 1674,
+    "attempts": [
+      {
+        "id": "0ff17126d6854fa2a946405ca3315ebd",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1602,
+          "output": 55,
+          "total": 1657,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12987000,
+        "nanousd": 1877000,
+        "ms": 1665
+      }
+    ],
+    "request": "094cc7dd712c4e86fcbb19f568c870a51690363622661d307582ca30445bd78e"
+  }
+}

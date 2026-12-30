@@ -1,0 +1,37 @@
+{
+  "request": "101d2624760ab589cf0eed8e2094665c42c5a6d9aa040e8b2bb786c3ed22f427",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The count of dropped packets.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 87,
+      "total": 145,
+      "cached": 0,
+      "reasoning": 75
+    },
+    "nanousd": 493000,
+    "ms": 2282,
+    "attempts": [
+      {
+        "id": "b2c0a477fc584bca99c0616d91116aa5",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 87,
+          "total": 145,
+          "cached": 0,
+          "reasoning": 75
+        },
+        "held": 0,
+        "delta": -7066000,
+        "nanousd": 493000,
+        "ms": 2278
+      }
+    ],
+    "request": "101d2624760ab589cf0eed8e2094665c42c5a6d9aa040e8b2bb786c3ed22f427"
+  }
+}

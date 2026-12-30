@@ -1,0 +1,37 @@
+{
+  "request": "67da298749099fbf7a446fdeeb447f4383b26e7891f43770bb2a6df1b8df1d68",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A one-packet reference shifts every packet timestamp by the same amount, preserving all time intervals.\n\nTwo-packet references use specified times for two packets to adjust both the offset and the time scale. This can compensate for clock drift, so intervals between packets may change.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 141,
+      "total": 201,
+      "cached": 0,
+      "reasoning": 82
+    },
+    "nanousd": 765000,
+    "ms": 3135,
+    "attempts": [
+      {
+        "id": "2bc8adcbd81d4773b7abd2948fe254f5",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 141,
+          "total": 201,
+          "cached": 0,
+          "reasoning": 82
+        },
+        "held": 0,
+        "delta": -6800000,
+        "nanousd": 765000,
+        "ms": 3132
+      }
+    ],
+    "request": "67da298749099fbf7a446fdeeb447f4383b26e7891f43770bb2a6df1b8df1d68"
+  }
+}

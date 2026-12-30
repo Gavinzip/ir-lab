@@ -1,0 +1,37 @@
+{
+  "request": "d388253e08a594ab3ae79db2a2997a88526bb988b9ad6066a42a2a4d52d2c921",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Pressing a filter button applies its display filter immediately [D259]. Typing a valid filter turns the edit area green, but does not apply it until you press Apply or Enter/Return [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1554,
+      "output": 46,
+      "total": 1600,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1784000,
+    "ms": 1756,
+    "attempts": [
+      {
+        "id": "dc2f0ac76d3a42a096b7e9d274471073",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1554,
+          "output": 46,
+          "total": 1600,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12811000,
+        "nanousd": 1784000,
+        "ms": 1716
+      }
+    ],
+    "request": "d388253e08a594ab3ae79db2a2997a88526bb988b9ad6066a42a2a4d52d2c921"
+  }
+}

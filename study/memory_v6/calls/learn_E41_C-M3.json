@@ -1,0 +1,37 @@
+{
+  "request": "26ac3ce614213ab3f9b0bce31a99eab60ee01df8e9e0f5131937a9fe0e67c746",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Click OK in the bottom-right corner of the Display Filter Macros window to save your modifications. [D423]",
+    "finished": true,
+    "usage": {
+      "input": 1568,
+      "output": 27,
+      "total": 1595,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1703000,
+    "ms": 1377,
+    "attempts": [
+      {
+        "id": "a578232018b34b4aa21c1843793ccf4d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1568,
+          "output": 27,
+          "total": 1595,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12770000,
+        "nanousd": 1703000,
+        "ms": 1357
+      }
+    ],
+    "request": "26ac3ce614213ab3f9b0bce31a99eab60ee01df8e9e0f5131937a9fe0e67c746"
+  }
+}

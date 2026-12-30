@@ -1,0 +1,37 @@
+{
+  "request": "680f86f49aed33d709466a800b9cc08cafd87f4ae325cfcf559ee6126414d42d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "File → Open (Ctrl+O) displays a dialog box where you can browse for and load a capture file for viewing [D182].\n\nFile → Open Recent displays a submenu of recently opened capture files, letting you reopen one directly by clicking its entry [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1689,
+      "output": 58,
+      "total": 1747,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15832000,
+    "ms": 2192,
+    "attempts": [
+      {
+        "id": "dfa311cab0a74434a8df8bc836cb1e1c",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1689,
+          "output": 58,
+          "total": 1747,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101112000,
+        "nanousd": 15832000,
+        "ms": 2186
+      }
+    ],
+    "request": "680f86f49aed33d709466a800b9cc08cafd87f4ae325cfcf559ee6126414d42d"
+  }
+}

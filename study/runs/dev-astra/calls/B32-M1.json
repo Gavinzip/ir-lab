@@ -1,0 +1,37 @@
+{
+  "request": "f21e4618f7e20653f274b915d4a6f239eca17030f548d499cd7621ef038a4cfe",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark’s main toolbar cannot be customized. However, users can hide it by selecting View > Main Toolbar to uncheck the option. Select it again to restore the toolbar.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 40,
+      "total": 99,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2072000,
+    "ms": 2552,
+    "attempts": [
+      {
+        "id": "4f2a85e90cc541418978913f00c47d48",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 40,
+          "total": 99,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58400000,
+        "nanousd": 2072000,
+        "ms": 2549
+      }
+    ],
+    "request": "f21e4618f7e20653f274b915d4a6f239eca17030f548d499cd7621ef038a4cfe"
+  }
+}

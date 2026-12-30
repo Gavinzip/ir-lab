@@ -1,0 +1,37 @@
+{
+  "request": "7a6795b1686575e6c3e2a5fadd01398da72a92206288f8b99c6383b0ed3db9d4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens a window showing expert information found in the capture, including notable or unusual behavior identified by some protocol dissectors, such as invalid checksums or retransmissions. [D217]",
+    "finished": true,
+    "usage": {
+      "input": 1628,
+      "output": 41,
+      "total": 1669,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1833000,
+    "ms": 1715,
+    "attempts": [
+      {
+        "id": "ee1534876cf941d7a6b71763f5c10a70",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1628,
+          "output": 41,
+          "total": 1669,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12300000,
+        "nanousd": 1833000,
+        "ms": 1701
+      }
+    ],
+    "request": "7a6795b1686575e6c3e2a5fadd01398da72a92206288f8b99c6383b0ed3db9d4"
+  }
+}

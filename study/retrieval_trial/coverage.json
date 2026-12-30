@@ -1,0 +1,74 @@
+{
+  "P05": {
+    "base": {
+      "rank": null,
+      "complete": false
+    },
+    "rank": {
+      "rank": 4,
+      "complete": true
+    },
+    "span": {
+      "rank": null,
+      "complete": false
+    },
+    "both": {
+      "rank": 4,
+      "complete": true
+    }
+  },
+  "P06": {
+    "base": {
+      "rank": 1,
+      "complete": false
+    },
+    "rank": {
+      "rank": 1,
+      "complete": false
+    },
+    "span": {
+      "rank": 1,
+      "complete": true
+    },
+    "both": {
+      "rank": 1,
+      "complete": true
+    }
+  },
+  "P07": {
+    "base": {
+      "rank": 1,
+      "complete": false
+    },
+    "rank": {
+      "rank": 1,
+      "complete": false
+    },
+    "span": {
+      "rank": 1,
+      "complete": true
+    },
+    "both": {
+      "rank": 1,
+      "complete": true
+    }
+  },
+  "P11": {
+    "base": {
+      "rank": 1,
+      "complete": false
+    },
+    "rank": {
+      "rank": 1,
+      "complete": false
+    },
+    "span": {
+      "rank": 1,
+      "complete": true
+    },
+    "both": {
+      "rank": 1,
+      "complete": true
+    }
+  }
+}

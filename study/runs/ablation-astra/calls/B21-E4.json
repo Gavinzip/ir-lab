@@ -1,0 +1,37 @@
+{
+  "request": "358c54c67ffc8cb3eff13ae27f16bc993d37c0338fe8440b7b7c3f9e6acbc9b8",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Packet List pane displays a summary of each captured packet. Selecting a packet controls what appears in the other panes [D168].\n\nThe Packet Diagram pane displays the selected packet’s protocols and top-level protocol fields as a series of diagrams, similar to those found in textbooks and IETF RFCs [D280].",
+    "finished": true,
+    "usage": {
+      "input": 1675,
+      "output": 66,
+      "total": 1741,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 16040000,
+    "ms": 2219,
+    "attempts": [
+      {
+        "id": "3a4f1c1f2b2046a0a769aa689e1b7cee",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1675,
+          "output": 66,
+          "total": 1741,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -99792000,
+        "nanousd": 16040000,
+        "ms": 2212
+      }
+    ],
+    "request": "358c54c67ffc8cb3eff13ae27f16bc993d37c0338fe8440b7b7c3f9e6acbc9b8"
+  }
+}

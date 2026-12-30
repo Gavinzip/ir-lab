@@ -1,0 +1,37 @@
+{
+  "request": "35b3bec9da6de18be38bbad503d0d865aa2acc37a00c94c08d766415317be11e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "View → Reload reloads the current capture file. [D254]",
+    "finished": true,
+    "usage": {
+      "input": 1526,
+      "output": 18,
+      "total": 1544,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1616000,
+    "ms": 2454,
+    "attempts": [
+      {
+        "id": "d8a5d718a68c468ebd52a80fac6da6f1",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1526,
+          "output": 18,
+          "total": 1544,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12159000,
+        "nanousd": 1616000,
+        "ms": 2441
+      }
+    ],
+    "request": "35b3bec9da6de18be38bbad503d0d865aa2acc37a00c94c08d766415317be11e"
+  }
+}

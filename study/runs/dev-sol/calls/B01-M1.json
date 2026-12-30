@@ -1,0 +1,37 @@
+{
+  "request": "4fbc51222c4642ad489f5265fb5a19f11b38b113cb668d402510102dee2368d5",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Gerald Combs.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 9,
+      "total": 66,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 204000,
+    "ms": 2488,
+    "attempts": [
+      {
+        "id": "69407f0f189c4b428087e575008fb34c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 9,
+          "total": 66,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14874000,
+        "nanousd": 204000,
+        "ms": 2487
+      }
+    ],
+    "request": "4fbc51222c4642ad489f5265fb5a19f11b38b113cb668d402510102dee2368d5"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "5bc8685bc7b42d30beffef345b903164a4e3818940d43270207cab5608f6edee",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Depending on the submenu option chosen, Prepare as Filter replaces the current display filter string or appends the selected protocol field to it [D217]. The modified filter is not applied immediately [D217]. Press Enter or click Apply to activate it [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1453,
+      "output": 56,
+      "total": 1509,
+      "cached": 1142,
+      "reasoning": 0
+    },
+    "nanousd": 5184800,
+    "ms": 2051,
+    "attempts": [
+      {
+        "id": "07ccbc93655c43239928e6525a2cb3b8",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1453,
+          "output": 56,
+          "total": 1509,
+          "cached": 1142,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109311200,
+        "nanousd": 5184800,
+        "ms": 2040
+      }
+    ],
+    "request": "5bc8685bc7b42d30beffef345b903164a4e3818940d43270207cab5608f6edee"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "418899199cec7279418ef3ed0d7483a93b8987e4cd74767e759beca67e6d94c2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Align Center center-aligns the values in the selected column [D398].\n\nA printed packet summary line contains the summary as shown in the Packet List pane. Column headings can also be included [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1073,
+      "output": 64,
+      "total": 1137,
+      "cached": 0,
+      "reasoning": 17
+    },
+    "nanousd": 1393000,
+    "ms": 2232,
+    "attempts": [
+      {
+        "id": "bd44915342ea474ca047fe07af7a9657",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1073,
+          "output": 64,
+          "total": 1137,
+          "cached": 0,
+          "reasoning": 17
+        },
+        "held": 0,
+        "delta": -11026000,
+        "nanousd": 1393000,
+        "ms": 2206
+      }
+    ],
+    "request": "418899199cec7279418ef3ed0d7483a93b8987e4cd74767e759beca67e6d94c2"
+  }
+}

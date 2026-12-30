@@ -1,0 +1,37 @@
+{
+  "request": "c45a466ad421150b0f496dcbb6f19f5fc92f5ab084a33881d1baf0622870890b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both options, preservation of all duplicate-key values, and Compact’s benefits.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1176,
+      "output": 35,
+      "total": 1211,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1351000,
+    "ms": 1498,
+    "attempts": [
+      {
+        "id": "ec4c84620b4d4eb8b1cebfcbbd68efcc",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1176,
+          "output": 35,
+          "total": 1211,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11600000,
+        "nanousd": 1351000,
+        "ms": 1456
+      }
+    ],
+    "request": "c45a466ad421150b0f496dcbb6f19f5fc92f5ab084a33881d1baf0622870890b"
+  }
+}

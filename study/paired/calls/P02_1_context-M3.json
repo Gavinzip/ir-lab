@@ -1,0 +1,37 @@
+{
+  "request": "7623abe713a04ba7fa4327b5991cf7dc38e45cdc854cabf777badc247b814485",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Marked packets in Packet Range determines which packets are exported: only marked packets within the selected Captured or Displayed scope [D384].\n\nPacket summary line in Packet Format determines what is included for each exported packet: its summary line as shown in the Packet List pane [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1588,
+      "output": 60,
+      "total": 1648,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15104000,
+    "ms": 1903,
+    "attempts": [
+      {
+        "id": "cbb92c33ab8843f39c07f03d574858ac",
+        "stage": "settle",
+        "label": "paired",
+        "status": "ok",
+        "usage": {
+          "input": 1588,
+          "output": 60,
+          "total": 1648,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100720000,
+        "nanousd": 15104000,
+        "ms": 1894
+      }
+    ],
+    "request": "7623abe713a04ba7fa4327b5991cf7dc38e45cdc854cabf777badc247b814485"
+  }
+}

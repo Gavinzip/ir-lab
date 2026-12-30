@@ -1,0 +1,327 @@
+{
+  "id": "B18",
+  "phase": "held",
+  "question": "What distinguishes File Open from Open Recent on Wireshark's File menu?",
+  "docs": [
+    {
+      "id": "D182",
+      "title": "3.5. The “File” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "excerpt": "3.5. The “File” Menu Chapter 3. User Interface Next 3.5. The “File” Menu The Wireshark file menu contains the fields shown in Table 3.2, “File menu items” . Figure 3.3. The “File” Menu Table 3.2. File menu items Menu Item Accelerator Description Open…​ Ctrl + O This shows the file open dialog box that allows you to load a capture file for viewing. It is discussed in more detail in Section 5.2.1, “The “Open Capture File” Dialog Box” . Open Recent This lets you open recently opened capture files. Clicking on one of the submenu items will open the corresponding capture file directly. Merge…​ This menu item lets you merge a capture file into the currently loaded one. It is discussed in more detail in Section 5.4, “Merging Capture Files” . Import from Hex Dump…​ This menu item brings up the import file dialog box that allows you to import",
+      "score": 0.11732990084896788
+    },
+    {
+      "id": "D248",
+      "title": "3.15. The “Help” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseHelpMenuSection.html",
+      "excerpt": "menu item starts a Web browser showing the webpage from: https://www.wireshark.org/ . FAQs This menu item starts a Web browser showing various FAQs. Downloads This menu item starts a Web browser showing the downloads from: https://www.wireshark.org/download.html . Wiki This menu item starts a Web browser showing the front page from: https://wiki.wireshark.org/ . Sample Captures This menu item starts a Web browser showing the sample captures from: https://wiki.wireshark.org/SampleCaptures . Release Notes This menu item starts a Web browser showing the Release Notes of the current version. About Wireshark This menu item brings up an information window that provides various detailed information items on Wireshark, such as how it’s built, the plugins loaded, the used folders, …​ Check for Updates → …​ This menu item starts the updater utility that checks whether there’s an new version of Wireshark available. This item is only available on Windows and macOS. Note Opening a Web",
+      "score": 0.10618500680071014
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.09865993682841401
+    },
+    {
+      "id": "D197",
+      "title": "Wireshark and SSL/TLS",
+      "url": "https://docs.mitmproxy.org/stable/howto/wireshark-tls/",
+      "excerpt": "Wireshark and SSL/TLS Master Secrets The SSL/TLS master keys can be logged by mitmproxy so that external programs can decrypt SSL/TLS connections both from and to the proxy. Recent versions of Wireshark can use these log files to decrypt packets. See the Wireshark wiki for more information. Key logging is enabled by setting the environment variable SSLKEYLOGFILE so that it points to a writable text file: SSLKEYLOGFILE = \" $PWD /.mitmproxy/sslkeylogfile.txt\" mitmproxy You can also export this environment variable to make it persistent for all applications started from your current shell session. You can specify the key file path in Wireshark via Edit -> Preferences -> Protocols -> TLS -> (Pre)-Master-Secret log filename . If your SSLKEYLOGFILE does not exist yet, just create an empty text file, so you can select it in Wireshark (or run mitmproxy to create and collect master secrets). Note that SSLKEYLOGFILE is respected by other",
+      "score": 0.09645656027539082
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.094536245377996
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "File → Open (Ctrl+O) displays a dialog box to browse for and load a capture file. [D182]\n\nFile → Open Recent displays a submenu of recently opened capture files, allowing you to reopen one directly without browsing. [D182]",
+      "finished": true,
+      "usage": {
+        "input": 1421,
+        "output": 55,
+        "total": 1476,
+        "cached": 1349,
+        "reasoning": 0
+      },
+      "nanousd": 3315600,
+      "ms": 2369,
+      "attempts": [
+        {
+          "id": "e915aa19ad864c018db29853b9f7c065",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1421,
+            "output": 55,
+            "total": 1476,
+            "cached": 1349,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102444400,
+          "nanousd": 3315600,
+          "ms": 2363
+        }
+      ],
+      "request": "90f73337d9590cc719775601f5e9732f2f8d41454606d936c8c5c9b54fef4109",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D248",
+        "D017",
+        "D197",
+        "D154"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "File → Open (Ctrl+O) displays a dialog box that lets you select and load a capture file for viewing [D182]. File → Open Recent displays a submenu of recently opened capture files, allowing you to reopen one directly without using the file dialog [D182].",
+      "finished": true,
+      "usage": {
+        "input": 1569,
+        "output": 59,
+        "total": 1628,
+        "cached": 1349,
+        "reasoning": 0
+      },
+      "nanousd": 4659600,
+      "ms": 2371,
+      "attempts": [
+        {
+          "id": "90b6d3e7fc92428c8e69799717303d8e",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1569,
+            "output": 59,
+            "total": 1628,
+            "cached": 1349,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -106964400,
+          "nanousd": 4659600,
+          "ms": 2364
+        }
+      ],
+      "request": "65198fa9e7520a04b18385eccd891be99b0cf3b5f9da6667066ae20e3744f566",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D248",
+        "D017",
+        "D197",
+        "D154"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "distinguishes",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "File → Open (Ctrl+O) displays a dialog box to select and load a capture file for viewing [D182]. File → Open Recent lets you directly reopen a previously opened capture file by selecting it from a submenu [D182].",
+      "finished": true,
+      "usage": {
+        "input": 1664,
+        "output": 52,
+        "total": 1716,
+        "cached": 1349,
+        "reasoning": 0
+      },
+      "nanousd": 5139600,
+      "ms": 2304,
+      "attempts": [
+        {
+          "id": "8983526b751c401c82487dcf532b8f0e",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1664,
+            "output": 52,
+            "total": 1716,
+            "cached": 1349,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -110740400,
+          "nanousd": 5139600,
+          "ms": 2296
+        }
+      ],
+      "request": "013aa48601db32528c31dec98505f2c102238b87bb296633e756cd1a68f0d861",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D248",
+        "D017",
+        "D197",
+        "D154"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "distinguishes",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "differ",
+          "difference"
+        ],
+        "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "File → Open (Ctrl+O) displays a dialog box where you can browse for and load a capture file for viewing [D182].\n\nFile → Open Recent displays a submenu of recently opened capture files, letting you reopen one directly by clicking its entry [D182].",
+      "finished": true,
+      "usage": {
+        "input": 1689,
+        "output": 58,
+        "total": 1747,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15832000,
+      "ms": 2192,
+      "attempts": [
+        {
+          "id": "dfa311cab0a74434a8df8bc836cb1e1c",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1689,
+            "output": 58,
+            "total": 1747,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101112000,
+          "nanousd": 15832000,
+          "ms": 2186
+        }
+      ],
+      "request": "680f86f49aed33d709466a800b9cc08cafd87f4ae325cfcf559ee6126414d42d",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D248",
+        "D017",
+        "D197",
+        "D154"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 1,
+        "grounded": 1
+      }
+    },
+    "feedback": "D182 supports the dialog and direct recent open. Parallel examples fit the two commands.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

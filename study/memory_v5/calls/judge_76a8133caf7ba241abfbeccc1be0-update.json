@@ -1,0 +1,37 @@
+{
+  "request": "f3210c1882623ad9ff1869d6ad6669a2aee3e3d4e4793a06642ebaadf207f31d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the dialog and its interface-information function, both supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1285,
+      "output": 35,
+      "total": 1320,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1460000,
+    "ms": 2666,
+    "attempts": [
+      {
+        "id": "b4974b5e405848c2809c20b3b2aa56b4",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1285,
+          "output": 35,
+          "total": 1320,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11676000,
+        "nanousd": 1460000,
+        "ms": 2653
+      }
+    ],
+    "request": "f3210c1882623ad9ff1869d6ad6669a2aee3e3d4e4793a06642ebaadf207f31d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "7100e74fa2e7db10693300cfe366ae701af8645c4f0fb3d63e9fc926104a9bf4",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Packet Range frame determines which packets to print, such as all packets, selected packets, marked packets, or a specified range. The Packet Format frame determines how those packets are printed, including whether to show packet summaries, protocol details, packet bytes, and whether to print each packet on a separate page.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 65,
+      "total": 124,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3072000,
+    "ms": 2211,
+    "attempts": [
+      {
+        "id": "2539b432d7eb41e697c797a2c2d52974",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 65,
+          "total": 124,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57472000,
+        "nanousd": 3072000,
+        "ms": 2210
+      }
+    ],
+    "request": "7100e74fa2e7db10693300cfe366ae701af8645c4f0fb3d63e9fc926104a9bf4"
+  }
+}

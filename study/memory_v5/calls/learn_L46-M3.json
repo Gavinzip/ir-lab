@@ -1,0 +1,37 @@
+{
+  "request": "68f16605b9ae41bf18a42059ec1354f8d2ee2ff04aac778408933ca8fa723c30",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens a web browser displaying one of the locally installed HTML manual pages. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1489,
+      "output": 23,
+      "total": 1512,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1604000,
+    "ms": 2745,
+    "attempts": [
+      {
+        "id": "60391c205cba485d921b4439b69bc6e8",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1489,
+          "output": 23,
+          "total": 1512,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12321000,
+        "nanousd": 1604000,
+        "ms": 2687
+      }
+    ],
+    "request": "68f16605b9ae41bf18a42059ec1354f8d2ee2ff04aac778408933ca8fa723c30"
+  }
+}

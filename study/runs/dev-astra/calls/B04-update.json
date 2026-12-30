@@ -1,0 +1,37 @@
+{
+  "request": "75c5c114971114540d855bd3b61b7d00a0c3d2f3f0d2b9ab7967320c4f8343d3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"often\",\"range\",\"units\"],\"lesson\":\"Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.\"}",
+    "finished": true,
+    "usage": {
+      "input": 449,
+      "output": 44,
+      "total": 493,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5352000,
+    "ms": 1911,
+    "attempts": [
+      {
+        "id": "2f32b30a65704b488bbada3fb729dcaa",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 449,
+          "output": 44,
+          "total": 493,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -69120000,
+        "nanousd": 5352000,
+        "ms": 1909
+      }
+    ],
+    "request": "75c5c114971114540d855bd3b61b7d00a0c3d2f3f0d2b9ab7967320c4f8343d3"
+  }
+}

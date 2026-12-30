@@ -1,0 +1,37 @@
+{
+  "request": "a776ac7341cc6e588e5de7608d85ac3d9dbdca9a63ca1a9e49b23ffa46c171b4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "When enabled, Wireshark scrolls the packet list as new packets arrive, keeping the latest packet in view. When disabled, it adds new packets to the end of the list without scrolling. [D203]",
+    "finished": true,
+    "usage": {
+      "input": 1515,
+      "output": 47,
+      "total": 1562,
+      "cached": 1512,
+      "reasoning": 0
+    },
+    "nanousd": 313600,
+    "ms": 1457,
+    "attempts": [
+      {
+        "id": "2f8d4ef0ed3b4b20b3aef5a19b8bc4e5",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1515,
+          "output": 47,
+          "total": 1562,
+          "cached": 1512,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13737400,
+        "nanousd": 313600,
+        "ms": 1439
+      }
+    ],
+    "request": "a776ac7341cc6e588e5de7608d85ac3d9dbdca9a63ca1a9e49b23ffa46c171b4"
+  }
+}

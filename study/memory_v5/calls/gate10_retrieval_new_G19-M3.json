@@ -1,0 +1,37 @@
+{
+  "request": "df57f7c11cc0b332896739e7db655a4d20e8bb6609840a76043cbc0f8c3d5d33",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "With Include secondary data sources selected, every Packet Bytes tab is printed, preceded by its tab label. If you clear it, only the first tab is printed; it contains the frame data directly from the capture file. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1531,
+      "output": 51,
+      "total": 1582,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1786000,
+    "ms": 1586,
+    "attempts": [
+      {
+        "id": "7cea78a442764459b5cc04cc5747677a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1531,
+          "output": 51,
+          "total": 1582,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12643000,
+        "nanousd": 1786000,
+        "ms": 1575
+      }
+    ],
+    "request": "df57f7c11cc0b332896739e7db655a4d20e8bb6609840a76043cbc0f8c3d5d33"
+  }
+}

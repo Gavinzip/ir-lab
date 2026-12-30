@@ -1,0 +1,236 @@
+{
+  "id": "I22",
+  "phase": "independent",
+  "question": "How much energy did the Wireshark user guide website consume last November in kilowatt hours?",
+  "docs": [
+    {
+      "id": "D248",
+      "title": "3.15. The “Help” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseHelpMenuSection.html",
+      "excerpt": "Accelerator Description User’s Guide F1 This menu item brings up the Wireshark User’s Guide you’re reading right now. Manual Pages → …​ This menu item starts a Web browser showing one of the locally installed html manual pages. Website This menu item starts a Web browser showing the webpage from: https://www.wireshark.org/ . FAQs This menu item starts a Web browser showing various FAQs. Downloads This menu item starts a Web browser showing the downloads from: https://www.wireshark.org/download.html . Wiki This menu item starts a Web browser showing the front page from: https://wiki.wireshark.org/ . Sample Captures This menu item starts a Web browser showing the sample captures from: https://wiki.wireshark.org/SampleCaptures . Release Notes This menu item starts a Web browser showing the Release Notes of the current version. About Wireshark This menu item brings up an information window that provides various detailed information items on Wireshark, such as how it’s built, the plugins",
+      "score": 0.08931070792627026
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.07407739996816487
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "benefits by contributing your improvements back to the community: Other people who find your contributions useful will appreciate them, and you will know that you have helped people in the same way that the developers of Wireshark have helped you. The developers of Wireshark can further improve your changes or implement additional features on top of your code, which may also benefit you. The maintainers and developers of Wireshark will maintain your code, fixing it when API changes or other changes are made, and generally keeping it in tune with what is happening with Wireshark. So when Wireshark is updated (which is often), you can get a new Wireshark version from the website and your changes will already be included without any additional effort from you. The Wireshark source code and binary kits for some platforms are all available on the download page of the Wireshark website: https://www.wireshark.org/download.html . Prev",
+      "score": 0.07072498643021358
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.0692331965533653
+    },
+    {
+      "id": "D073",
+      "title": "1.4. Release Life Cycle",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html",
+      "excerpt": "and (the non-R2) Windows Server 2008. 2.0 November 18, 2015 November 18, 2017 Last release to support OS X on 32-bit x86. 1.12 July 31, 2014 July 31, 2016 Last release using the GTK+ GUI by default. Last release to support Windows Server 2003. 1.10 June 5, 2013 June 5, 2015 Last release to support Windows XP and U3 packages. 1.8 June 21, 2012 June 21, 2014 Last release to support Mac OS X on PPC. 1.6 June 7, 2011 June 7, 2013 Last release that compiles on Red Hat EL 5. 1.4 August 30, 2010 August 30, 2012 1.2 June 15, 2009 June 30, 2011 Last release to support Windows 2000. 1.0 March 31, 2008 September 30, 2010 Last release to support GTK+ 1.0. 1.4.6. Discussion Support for 32-bit Windows ended on May 22, 2024. Wireshark 3.6 is the last release that supports it. Support for Windows 8.1 ended",
+      "score": 0.06600888529532034
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 60,
+        "output": 8,
+        "total": 68,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 800000,
+      "ms": 1491,
+      "attempts": [
+        {
+          "id": "b1f18c12c173433dafb1274e36f8b07c",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 60,
+            "output": 8,
+            "total": 68,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59768000,
+          "nanousd": 800000,
+          "ms": 1483
+        }
+      ],
+      "request": "28f27ec20cf10d5c064ff98692742c4a490e8edb6975bd63a2002e1010fd6de9",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1592,
+        "output": 8,
+        "total": 1600,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13056000,
+      "ms": 1504,
+      "attempts": [
+        {
+          "id": "804b3bf09272412399b77c359e14f91d",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1592,
+            "output": 8,
+            "total": 1600,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100272000,
+          "nanousd": 13056000,
+          "ms": 1494
+        }
+      ],
+      "request": "b15cfde98f7c0df7b7bdc896d89426fe08d79fb199f34af276bc0f62ab345a26",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D248",
+        "D296",
+        "D087",
+        "D017",
+        "D073"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1592,
+        "output": 8,
+        "total": 1600,
+        "cached": 1281,
+        "reasoning": 0
+      },
+      "nanousd": 3320400,
+      "ms": 1495,
+      "attempts": [
+        {
+          "id": "fc8add387e4d42838ae89141c2aa3968",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1592,
+            "output": 8,
+            "total": 1600,
+            "cached": 1281,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -110007600,
+          "nanousd": 3320400,
+          "ms": 1486
+        }
+      ],
+      "request": "b15cfde98f7c0df7b7bdc896d89426fe08d79fb199f34af276bc0f62ab345a26",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D248",
+        "D296",
+        "D087",
+        "D017",
+        "D073"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "All decline unsupported energy statistics.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

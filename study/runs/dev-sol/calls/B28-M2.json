@@ -1,0 +1,37 @@
+{
+  "request": "e47397f11a6547207882ca30034d67572f057b07c717daf375b31961f1f48f98",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark greys out menu items when the corresponding action isn’t available. For example, File → Save As is unavailable if you haven’t captured or loaded any packets [D175]. If a live capture is running, stop it before saving [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1575,
+      "output": 57,
+      "total": 1632,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3720000,
+    "ms": 1954,
+    "attempts": [
+      {
+        "id": "0acc666039964aeaadd25b6362b592af",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1575,
+          "output": 57,
+          "total": 1632,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24676000,
+        "nanousd": 3720000,
+        "ms": 1950
+      }
+    ],
+    "request": "e47397f11a6547207882ca30034d67572f057b07c717daf375b31961f1f48f98"
+  }
+}

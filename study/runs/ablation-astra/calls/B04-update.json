@@ -1,0 +1,37 @@
+{
+  "request": "4550501fa5cdf704d1b9c1c488462dda0d99fe77f4ec582c2c990cfbc59dc90d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"often\",\"range\"],\"lesson\":\"Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.\"}",
+    "finished": true,
+    "usage": {
+      "input": 502,
+      "output": 38,
+      "total": 540,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5536000,
+    "ms": 1807,
+    "attempts": [
+      {
+        "id": "48fee41046664c24a3e6c3bf67a1ef29",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 502,
+          "output": 38,
+          "total": 540,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -70632000,
+        "nanousd": 5536000,
+        "ms": 1801
+      }
+    ],
+    "request": "4550501fa5cdf704d1b9c1c488462dda0d99fe77f4ec582c2c990cfbc59dc90d"
+  }
+}

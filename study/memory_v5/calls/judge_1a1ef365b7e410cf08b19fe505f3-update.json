@@ -1,0 +1,37 @@
+{
+  "request": "e188b2656655935dcc087d2fa8c004fd9bafd0898deb375c28ab00b3ab00a045",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both answers follow from the described directory scan and prefix-and-suffix matching mechanism.\"}",
+    "finished": true,
+    "usage": {
+      "input": 977,
+      "output": 52,
+      "total": 1029,
+      "cached": 0,
+      "reasoning": 18
+    },
+    "nanousd": 1237000,
+    "ms": 3700,
+    "attempts": [
+      {
+        "id": "9bf5ed7f4bee44a681e0645c7a665d44",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 977,
+          "output": 52,
+          "total": 1029,
+          "cached": 0,
+          "reasoning": 18
+        },
+        "held": 0,
+        "delta": -10530000,
+        "nanousd": 1237000,
+        "ms": 3688
+      }
+    ],
+    "request": "e188b2656655935dcc087d2fa8c004fd9bafd0898deb375c28ab00b3ab00a045"
+  }
+}

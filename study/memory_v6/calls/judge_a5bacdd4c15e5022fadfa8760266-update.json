@@ -1,0 +1,37 @@
+{
+  "request": "bfc7a95bbfcd5d47f821858640320dd771ef3873b3a5bdf194f8547fe140109c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both the marker and the counter reset behavior, supported by D448.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1169,
+      "output": 34,
+      "total": 1203,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1339000,
+    "ms": 2461,
+    "attempts": [
+      {
+        "id": "517f769a7fb8425faccd21dc48ddc7db",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1169,
+          "output": 34,
+          "total": 1203,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11150000,
+        "nanousd": 1339000,
+        "ms": 2440
+      }
+    ],
+    "request": "bfc7a95bbfcd5d47f821858640320dd771ef3873b3a5bdf194f8547fe140109c"
+  }
+}

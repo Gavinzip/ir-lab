@@ -1,0 +1,23 @@
+{% from 'reader.html' import annotated,trail %}
+{% set marks=r.evaluation.scores.values()|map(attribute='correct')|list %}
+<details class="qa-source official" id="row-{{r.id}}" data-diff="{{ 1 if marks|min != marks|max else 0 }}" data-miss="{{ 1 if marks|min==0 else 0 }}">
+  <summary><b>{{r.id}}</b>　{{r.question}} <span class="tag">{{marks|sum}} / 3 答對</span></summary>
+  <p class="study-meta">{{'學習期' if r.phase=='adapt' else '保留期'}} · {{r.answers.M2.model}} · AI 初判</p>
+  {% for method,a in r.answers.items() %}
+  {% set score=r.evaluation.scores[method] %}
+  <article>
+    <h3>{{method}}　{{'答對' if score.correct else '未答對'}}{% if score.grounded is not none %} · {{'有據' if score.grounded else '未達有據標準'}}{% endif %}</h3>
+    <p lang="en">{{annotated(a.text,r.docs)}}</p>
+    <p class="study-meta">{{a.skill or '無技能'}} · {{a.validation}} · {{a.usage.total}} tokens · {{a.ms}} ms · US$ {{'%.6f'|format(a.nanousd/1e9)}}</p>
+    {% if a.lesson %}<p>命中 {{a.lesson.id}}（{{a.lesson.source}}） · {{'適用' if score.relevant else '不適用'}}　{{a.lesson.lesson}}</p>{% endif %}
+  </article>
+  {% endfor %}
+  <p>判定依據　{{r.evaluation.feedback}}</p>
+  {% if r.get('update') %}
+  <details><summary>更新 {{r.decision.action}} · {{r.decision.reason}} · {{r.get('update').usage.total}} tokens</summary><p>{{r.get('update').text}}</p></details>
+  {% else %}<p>策略已凍結，本題沒有更新。</p>{% endif %}
+  {% for d in r.docs %}
+  <details id="row-{{r.id}}-{{d.id}}"><summary>{{d.id}}　{{d.title}} · {{'%.4f'|format(d.score)}}{% if d.id in r.answers.M2.cited or d.id in r.answers.M3.cited %} · 已引用{% endif %}</summary>
+  <p lang="en">{{d.excerpt}}</p>{% if d.url.startswith('https://') or d.url.startswith('http://') %}<a href="{{d.url}}" target="_blank" rel="noopener noreferrer">開啟原始文件</a>{% endif %}</details>
+  {% endfor %}
+</details>

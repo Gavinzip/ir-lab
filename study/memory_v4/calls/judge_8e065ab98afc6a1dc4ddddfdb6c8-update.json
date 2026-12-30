@@ -1,0 +1,37 @@
+{
+  "request": "7fed88566ff841ebbdcf90c6ff35a4495b8dada39325c51af71dc0397a5d2235",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt confirms 0 resets zoom and + or = zooms in.\"}",
+    "finished": true,
+    "usage": {
+      "input": 990,
+      "output": 32,
+      "total": 1022,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1150000,
+    "ms": 1625,
+    "attempts": [
+      {
+        "id": "4a902573d52f4bd8a4cc5386004475a6",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 990,
+          "output": 32,
+          "total": 1022,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10688000,
+        "nanousd": 1150000,
+        "ms": 1579
+      }
+    ],
+    "request": "7fed88566ff841ebbdcf90c6ff35a4495b8dada39325c51af71dc0397a5d2235"
+  }
+}

@@ -1,0 +1,28 @@
+練習區最近一次回答
+
+01　檢索
+5 篇文件
+02　技能
+比較異同
+03　記憶
+未命中
+04　生成
+已回應
+05　引用
+編號有效
+
+How does Wireshark’s Packet Range frame differ from the Packet Format frame when printing?
+
+M3　／　檢索 5 篇 · 3.6 ms
+
+回答
+
+The Packet Range frame controls which packets are printed, such as displayed, captured, selected, marked, or manually specified packet ranges [D384]. The Packet Format frame controls what information is printed for each packet, such as summary lines [D379], packet details and their expansion level, and packet bytes [D389].
+
+文件編號已核對。請展開引文確認語意。 D384 D379 D389
+
+gpt-6.3-astra · 1563 輸入 ＋ 68 輸出 · 1631 tokens · 2907 ms · US$ 0.015224 · 驗證 valid
+
+技能　evidence-based-comparison · 觸發詞「differ」
+
+記憶　本次未使用策略

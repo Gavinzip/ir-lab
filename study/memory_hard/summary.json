@@ -1,0 +1,1078 @@
+{
+  "training": {
+    "calls": 0,
+    "tokens": 0,
+    "nanousd": 0
+  },
+  "arms": {
+    "off": {
+      "totals": {
+        "selected": 0,
+        "expected_selection": 4,
+        "n": 24,
+        "answerable": 20,
+        "identical_input": 24,
+        "correct": 24,
+        "grounded": 20,
+        "refusal": 4,
+        "correct_refusal": 4,
+        "invalid": 0,
+        "correct_tie": 24,
+        "correct_flips_without_change": 0,
+        "grounded_tie": 20,
+        "grounded_flips_without_change": 0,
+        "calls": 24,
+        "nanousd": 268837200,
+        "input": 32980,
+        "output": 1788,
+        "total": 34768,
+        "cached": 8753,
+        "reasoning": 0,
+        "correct_two_round_wins": 0,
+        "correct_two_round_losses": 0,
+        "grounded_two_round_wins": 0,
+        "grounded_two_round_losses": 0
+      },
+      "by_memory": {
+        "V1": {},
+        "V2": {},
+        "V3": {},
+        "none": {
+          "n": 24,
+          "answerable": 20,
+          "identical_input": 24,
+          "correct": 24,
+          "grounded": 20,
+          "refusal": 4,
+          "correct_refusal": 4,
+          "invalid": 0,
+          "correct_tie": 24,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 20,
+          "grounded_flips_without_change": 0,
+          "calls": 24,
+          "nanousd": 268837200,
+          "input": 32980,
+          "output": 1788,
+          "total": 34768,
+          "cached": 8753,
+          "reasoning": 0
+        }
+      },
+      "cases": {
+        "C01": [
+          {
+            "id": "69ada888ae42",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "e9a92ebfd8ed",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C02": [
+          {
+            "id": "a50e7b3f8fea",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "6e86fc1fdf15",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C03": [
+          {
+            "id": "927c255c4ea2",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "741a43a27bde",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C04": [
+          {
+            "id": "cd41cd8affbf",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "e1dbf78ec547",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C05": [
+          {
+            "id": "75f4a55cdff9",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "4c89d6be98f0",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C06": [
+          {
+            "id": "6637e7167922",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "8826554a8a6b",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C07": [
+          {
+            "id": "7491030f7e66",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "ed910dd1228b",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C08": [
+          {
+            "id": "8cd07b271a73",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "9998636a627c",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C09": [
+          {
+            "id": "321d553dd887",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "090b7661036a",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C10": [
+          {
+            "id": "7d9e045a0842",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          },
+          {
+            "id": "5c5dfb533028",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          }
+        ],
+        "C11": [
+          {
+            "id": "d91efbc8862a",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "e649589a2410",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C12": [
+          {
+            "id": "fae05fb9db67",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          },
+          {
+            "id": "d29b4f713b23",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          }
+        ]
+      }
+    },
+    "keyword": {
+      "totals": {
+        "selected": 20,
+        "expected_selection": 20,
+        "n": 24,
+        "answerable": 20,
+        "identical_input": 4,
+        "correct": 24,
+        "grounded": 20,
+        "refusal": 4,
+        "correct_refusal": 4,
+        "invalid": 0,
+        "correct_tie": 24,
+        "correct_flips_without_change": 0,
+        "grounded_tie": 20,
+        "grounded_flips_without_change": 0,
+        "calls": 24,
+        "nanousd": 258596400,
+        "input": 33546,
+        "output": 1825,
+        "total": 35371,
+        "cached": 10891,
+        "reasoning": 0,
+        "correct_two_round_wins": 0,
+        "correct_two_round_losses": 0,
+        "grounded_two_round_wins": 0,
+        "grounded_two_round_losses": 0
+      },
+      "by_memory": {
+        "V1": {
+          "n": 6,
+          "answerable": 6,
+          "identical_input": 0,
+          "correct": 6,
+          "grounded": 6,
+          "refusal": 0,
+          "correct_refusal": 0,
+          "invalid": 0,
+          "correct_tie": 6,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 6,
+          "grounded_flips_without_change": 0,
+          "calls": 6,
+          "nanousd": 64876400,
+          "input": 9144,
+          "output": 483,
+          "total": 9627,
+          "cached": 3631,
+          "reasoning": 0
+        },
+        "V2": {
+          "n": 4,
+          "answerable": 4,
+          "identical_input": 0,
+          "correct": 4,
+          "grounded": 4,
+          "refusal": 0,
+          "correct_refusal": 0,
+          "invalid": 0,
+          "correct_tie": 4,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 4,
+          "grounded_flips_without_change": 0,
+          "calls": 4,
+          "nanousd": 35486800,
+          "input": 6348,
+          "output": 339,
+          "total": 6687,
+          "cached": 3797,
+          "reasoning": 0
+        },
+        "V3": {
+          "n": 10,
+          "answerable": 8,
+          "identical_input": 0,
+          "correct": 10,
+          "grounded": 8,
+          "refusal": 2,
+          "correct_refusal": 2,
+          "invalid": 0,
+          "correct_tie": 10,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 8,
+          "grounded_flips_without_change": 0,
+          "calls": 10,
+          "nanousd": 116432800,
+          "input": 12590,
+          "output": 796,
+          "total": 13386,
+          "cached": 2122,
+          "reasoning": 0
+        },
+        "none": {
+          "n": 4,
+          "answerable": 2,
+          "identical_input": 4,
+          "correct": 4,
+          "grounded": 2,
+          "refusal": 2,
+          "correct_refusal": 2,
+          "invalid": 0,
+          "correct_tie": 4,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 2,
+          "grounded_flips_without_change": 0,
+          "calls": 4,
+          "nanousd": 41800400,
+          "input": 5464,
+          "output": 207,
+          "total": 5671,
+          "cached": 1341,
+          "reasoning": 0
+        }
+      },
+      "cases": {
+        "C01": [
+          {
+            "id": "1e0e67e63d2b",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "5b648d2b536c",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C02": [
+          {
+            "id": "3b58ac4be1c5",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "63ee51d8c423",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C03": [
+          {
+            "id": "ee8c074edfe8",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "ee2c38cee1ce",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C04": [
+          {
+            "id": "41d6c87aafe8",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "4b3083104b18",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C05": [
+          {
+            "id": "e660e462b135",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "40ac395ceecf",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C06": [
+          {
+            "id": "5c19655d3346",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "8a9c78bbeadc",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C07": [
+          {
+            "id": "4d1523a23b83",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "15c0572665f4",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C08": [
+          {
+            "id": "12b0377473b0",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "d6aded46211b",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C09": [
+          {
+            "id": "f76ea6f1dc2d",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "490524cde5ff",
+            "memory": "none",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C10": [
+          {
+            "id": "31a3e3194fc9",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          },
+          {
+            "id": "27dfdf5c4721",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          }
+        ],
+        "C11": [
+          {
+            "id": "8f32e6d64503",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "2f19aeb5a255",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C12": [
+          {
+            "id": "eff790f81178",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          },
+          {
+            "id": "a2080c365cfa",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "totals": {
+        "selected": 22,
+        "expected_selection": 20,
+        "n": 24,
+        "answerable": 20,
+        "identical_input": 2,
+        "correct": 24,
+        "grounded": 20,
+        "refusal": 4,
+        "correct_refusal": 4,
+        "invalid": 0,
+        "correct_tie": 24,
+        "correct_flips_without_change": 0,
+        "grounded_tie": 20,
+        "grounded_flips_without_change": 0,
+        "calls": 24,
+        "nanousd": 246326000,
+        "input": 33596,
+        "output": 1813,
+        "total": 35409,
+        "cached": 12495,
+        "reasoning": 0,
+        "correct_two_round_wins": 0,
+        "correct_two_round_losses": 0,
+        "grounded_two_round_wins": 0,
+        "grounded_two_round_losses": 0
+      },
+      "by_memory": {
+        "V1": {
+          "n": 4,
+          "answerable": 4,
+          "identical_input": 0,
+          "correct": 4,
+          "grounded": 4,
+          "refusal": 0,
+          "correct_refusal": 0,
+          "invalid": 0,
+          "correct_tie": 4,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 4,
+          "grounded_flips_without_change": 0,
+          "calls": 4,
+          "nanousd": 24417600,
+          "input": 6456,
+          "output": 308,
+          "total": 6764,
+          "cached": 5204,
+          "reasoning": 0
+        },
+        "V2": {
+          "n": 8,
+          "answerable": 8,
+          "identical_input": 0,
+          "correct": 8,
+          "grounded": 8,
+          "refusal": 0,
+          "correct_refusal": 0,
+          "invalid": 0,
+          "correct_tie": 8,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 8,
+          "grounded_flips_without_change": 0,
+          "calls": 8,
+          "nanousd": 80076000,
+          "input": 12398,
+          "output": 706,
+          "total": 13104,
+          "cached": 6230,
+          "reasoning": 0
+        },
+        "V3": {
+          "n": 10,
+          "answerable": 8,
+          "identical_input": 0,
+          "correct": 10,
+          "grounded": 8,
+          "refusal": 2,
+          "correct_refusal": 2,
+          "invalid": 0,
+          "correct_tie": 10,
+          "correct_flips_without_change": 0,
+          "grounded_tie": 8,
+          "grounded_flips_without_change": 0,
+          "calls": 10,
+          "nanousd": 123976400,
+          "input": 12590,
+          "output": 783,
+          "total": 13373,
+          "cached": 1061,
+          "reasoning": 0
+        },
+        "none": {
+          "n": 2,
+          "answerable": 0,
+          "identical_input": 2,
+          "correct": 2,
+          "grounded": 0,
+          "refusal": 2,
+          "correct_refusal": 2,
+          "invalid": 0,
+          "correct_tie": 2,
+          "correct_flips_without_change": 0,
+          "calls": 2,
+          "nanousd": 17856000,
+          "input": 2152,
+          "output": 16,
+          "total": 2168,
+          "cached": 0,
+          "reasoning": 0
+        }
+      },
+      "cases": {
+        "C01": [
+          {
+            "id": "7d36c3215602",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "a45940b77f16",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C02": [
+          {
+            "id": "ed177478faa4",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "631c126d490e",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C03": [
+          {
+            "id": "c8b063b158c0",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "cbe6ea5984b5",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C04": [
+          {
+            "id": "1cc5866aa979",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "e2f85fdb0139",
+            "memory": "V1",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C05": [
+          {
+            "id": "f56b81c03d6a",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "3404fb13247d",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C06": [
+          {
+            "id": "862f3dc271c1",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "44cfc1b8e6ca",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C07": [
+          {
+            "id": "b8baa8c7cd87",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "6e5e05a4f0d6",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C08": [
+          {
+            "id": "63441925c711",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "998560749d78",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C09": [
+          {
+            "id": "3c40ca339e13",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "eff16f7d188c",
+            "memory": "V2",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C10": [
+          {
+            "id": "6ba4adf7104c",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          },
+          {
+            "id": "4984e9ce78d9",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          }
+        ],
+        "C11": [
+          {
+            "id": "319f753e1c04",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          },
+          {
+            "id": "b0e51088c40e",
+            "memory": "V3",
+            "correct": 1,
+            "grounded": 1,
+            "delta": {
+              "correct": 0,
+              "grounded": 0
+            }
+          }
+        ],
+        "C12": [
+          {
+            "id": "357fd8c66023",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          },
+          {
+            "id": "ed529fea66bc",
+            "memory": "none",
+            "correct": 1,
+            "grounded": null,
+            "delta": {
+              "correct": 0
+            }
+          }
+        ]
+      }
+    }
+  }
+}

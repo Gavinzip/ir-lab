@@ -1,0 +1,37 @@
+{
+  "request": "57bd7e0b59921daadd700d6e76d8ff7c24b9ad96e05fe1b69105e1f05ac4d81b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"location\",\"year\"],\"lesson\":\"Verify that print counts are explicitly tied to both the requested location and year before stating a number.\"}",
+    "finished": true,
+    "usage": {
+      "input": 391,
+      "output": 99,
+      "total": 490,
+      "cached": 0,
+      "reasoning": 57
+    },
+    "nanousd": 886000,
+    "ms": 2476,
+    "attempts": [
+      {
+        "id": "334d5bbb2113454ca8356013b48a755a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 391,
+          "output": 99,
+          "total": 490,
+          "cached": 0,
+          "reasoning": 57
+        },
+        "held": 0,
+        "delta": -8110000,
+        "nanousd": 886000,
+        "ms": 2473
+      }
+    ],
+    "request": "57bd7e0b59921daadd700d6e76d8ff7c24b9ad96e05fe1b69105e1f05ac4d81b"
+  }
+}

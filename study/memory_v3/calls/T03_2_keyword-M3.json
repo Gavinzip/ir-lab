@@ -1,0 +1,37 @@
+{
+  "request": "e3550e5a24ae180778f7b524caa17ef857646085740699ce0a843a6e9ae59ad5",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark will prompt you to save your capture file before quitting if you haven’t previously saved it [D182]. Yes, this prompt can be disabled in the preferences [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1332,
+      "output": 42,
+      "total": 1374,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 12336000,
+    "ms": 2556,
+    "attempts": [
+      {
+        "id": "49f9d9ccf235422697ca91d99e88401b",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1332,
+          "output": 42,
+          "total": 1374,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -94384000,
+        "nanousd": 12336000,
+        "ms": 2546
+      }
+    ],
+    "request": "e3550e5a24ae180778f7b524caa17ef857646085740699ce0a843a6e9ae59ad5"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "id": "H04",
+  "phase": "held",
+  "question": "Compare the annual maintenance budgets of the Wireshark Statistics and Wireless menus in euros for 2025.",
+  "docs": [
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "1.6. Development And Maintenance Of Wireshark Chapter 1. Introduction Next 1.6. Development And Maintenance Of Wireshark Wireshark was initially developed by Gerald Combs. Ongoing development and maintenance of Wireshark is handled by the Wireshark team, a loose group of individuals who fix bugs and provide new functionality. There have also been a large number of people who have contributed protocol dissectors to Wireshark, and it is expected that this will continue. You can find a list of the people who have contributed code to Wireshark by checking the about dialog box of Wireshark, or at the authors page on the Wireshark web site. Wireshark is an open source software project, and is released under the GNU General Public License (GPL) version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute",
+      "score": 0.11415509304748031
+    },
+    {
+      "id": "D403",
+      "title": "6.3. Filtering Packets While Viewing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html",
+      "excerpt": "6.3. Filtering Packets While Viewing Chapter 6. Working With Captured Packets Next 6.3. Filtering Packets While Viewing Wireshark has two filtering languages: capture filters and display filters . Capture filters are used for filtering when capturing packets and are discussed in Section 4.10, “Filtering while capturing” . Display filters are used for filtering which packets are displayed and are discussed below. For more information about display filter syntax, see the wireshark-filter(4) man page. Display filters allow you to concentrate on the packets you are interested in while hiding the currently uninteresting ones. They allow you to only display packets based on: Protocol The presence of a field The values of fields A comparison between fields …​ and a lot more! To only display packets containing a particular protocol, type the protocol name in the display filter toolbar of the Wireshark window and press enter to apply the filter. Figure 6.8,",
+      "score": 0.09131144799936819
+    },
+    {
+      "id": "D418",
+      "title": "6.6. Defining And Saving Filters",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html",
+      "excerpt": "6.6. Defining And Saving Filters Chapter 6. Working With Captured Packets Next 6.6. Defining And Saving Filters You create pre-defined filters that appear in the capture and display filter bookmark menus ( ). This can save time in remembering and retyping some of the more complex filters you use. To create or edit capture filters, select Manage Capture Filters from the capture filter bookmark menu or Capture → Capture Filters…​ from the main menu. Display filters can be created or edited by selecting Manage Display Filters from the display filter bookmark menu or Analyze → Display Filters…​ from the main menu. Wireshark will open the corresponding dialog as shown in Figure 6.10, “The “Capture Filters” and “Display Filters” dialog boxes” . The two dialogs look and work similar to one another. Both are described here, and the differences are noted as needed. Figure 6.10. The “Capture Filters” and “Display Filters”",
+      "score": 0.08601518009447662
+    },
+    {
+      "id": "D393",
+      "title": "Chapter 6. Working With Captured Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html",
+      "excerpt": "up in the byte view as the selected bytes. Figure 6.1. Wireshark with a TCP packet selected for viewing You can also select and view packets the same way while Wireshark is capturing if you selected “Update list of packets in real time” in the “Capture Preferences” dialog box. In addition you can view individual packets in a separate window as shown in Figure 6.2, “Viewing a packet in a separate window” . You can do this by double-clicking on an item in the packet list or by selecting the packet in which you are interested in the packet list pane and selecting View → Show Packet in New Window . This allows you to easily compare two or more packets, even across multiple files. The single-packet window also has its own find bar for searching within that packet’s protocol tree: see Section 6.8.3, “Finding Text in the Single-Packet Window”",
+      "score": 0.08458957079537557
+    },
+    {
+      "id": "D237",
+      "title": "3.13. The “Wireless” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseWirelessMenuSection.html",
+      "excerpt": "3.13. The “Wireless” Menu Chapter 3. User Interface Next 3.13. The “Wireless” Menu The Wireless menu lets you analyze Bluetooth and IEEE 802.11 wireless LAN activity as shown in Figure 3.11, “The “Wireless” Menu” . Figure 3.11. The “Wireless” Menu Each menu item shows specific Bluetooth and IEEE 802.11 statistics. Table 3.11. Wireless menu items Menu Item Accelerator Description Bluetooth ATT Server Attributes See Section 10.2, “Bluetooth ATT Server Attributes” Bluetooth Devices See Section 10.3, “Bluetooth Devices” Bluetooth HCI Summary See Section 10.4, “Bluetooth HCI Summary” WLAN Traffic See Section 10.5, “WLAN Traffic” Prev Up Next 3.12. The “Telephony” Menu Home 3.14. The “Tools” Menu",
+      "score": 0.07848626913387605
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "each",
+        "changes"
+      ],
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "source": "A01"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 62,
+        "output": 8,
+        "total": 70,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 816000,
+      "ms": 2024,
+      "attempts": [
+        {
+          "id": "82e45821694441f19a4f51c91263799c",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 62,
+            "output": 8,
+            "total": 70,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59840000,
+          "nanousd": 816000,
+          "ms": 2017
+        }
+      ],
+      "request": "1b75c8a4a1ebf5b25e68ee2beb7b98214f1b92d49dfc8a9b047eae3992b63939",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1528,
+        "output": 8,
+        "total": 1536,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12544000,
+      "ms": 1345,
+      "attempts": [
+        {
+          "id": "768012059e844002bf5a8eb6fd95cd9b",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1528,
+            "output": 8,
+            "total": 1536,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102360000,
+          "nanousd": 12544000,
+          "ms": 1338
+        }
+      ],
+      "request": "e0cdeedcaa4fd75061066f63b5a026cd90ebf370ca94a5f4c3a73857b2462ac9",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D087",
+        "D403",
+        "D418",
+        "D393",
+        "D237"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "each",
+          "changes"
+        ],
+        "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+        "source": "A01"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1553,
+        "output": 8,
+        "total": 1561,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12744000,
+      "ms": 1703,
+      "attempts": [
+        {
+          "id": "95e367c620b8443e9c2284cd0a292142",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1553,
+            "output": 8,
+            "total": 1561,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103296000,
+          "nanousd": 12744000,
+          "ms": 1694
+        }
+      ],
+      "request": "04c420744373dbc5fb20b25a681ad6ea0d951aef9511980177141e84eb648aae",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D087",
+        "D403",
+        "D418",
+        "D393",
+        "D237"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 0,
+        "grounded": null
+      }
+    },
+    "feedback": "All decline the unsupported budgets. An edit-state lesson does not apply to costs.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

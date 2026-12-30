@@ -1,0 +1,37 @@
+{
+  "request": "514c4f8a352c2840d6e863de8def136c5da19d862abe7ac03b18423b23d96a7b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The colored bullet shows the highest expert information level found in the currently loaded capture file. Hovering over it displays a description of that level; clicking it opens the Expert Information dialog box. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1309,
+      "output": 45,
+      "total": 1354,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1534000,
+    "ms": 1841,
+    "attempts": [
+      {
+        "id": "d6c59deee26e4f6f9b797bb58cc50a16",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1309,
+          "output": 45,
+          "total": 1354,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11874000,
+        "nanousd": 1534000,
+        "ms": 1801
+      }
+    ],
+    "request": "514c4f8a352c2840d6e863de8def136c5da19d862abe7ac03b18423b23d96a7b"
+  }
+}

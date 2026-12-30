@@ -1,0 +1,37 @@
+{
+  "request": "44ed0496a8ab09cdcb1cb442ba684fb413a822f19de0d693f175e33e4b6dc477",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "By default, Packet Bytes highlights the bytes for the field under the mouse pointer, and the highlight follows the cursor. Hold Ctrl while moving the mouse to keep the highlighted field from changing, or toggle hover highlighting through the right-click context menu. The setting is stored in the selected profile’s recent file. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1064,
+      "output": 68,
+      "total": 1132,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1404000,
+    "ms": 1944,
+    "attempts": [
+      {
+        "id": "00fde631250d41d0a0317e553a6280aa",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1064,
+          "output": 68,
+          "total": 1132,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10912000,
+        "nanousd": 1404000,
+        "ms": 1926
+      }
+    ],
+    "request": "44ed0496a8ab09cdcb1cb442ba684fb413a822f19de0d693f175e33e4b6dc477"
+  }
+}

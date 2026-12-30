@@ -1,0 +1,37 @@
+{
+  "request": "52469a901b51211298827dd574928c413b76da55f7cfb1304cfc17fa448001cd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the customization method and the referenced section.\"}",
+    "finished": true,
+    "usage": {
+      "input": 915,
+      "output": 28,
+      "total": 943,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1055000,
+    "ms": 1947,
+    "attempts": [
+      {
+        "id": "76e5fa413d504adea0339f54338107d1",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 915,
+          "output": 28,
+          "total": 943,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10523000,
+        "nanousd": 1055000,
+        "ms": 1854
+      }
+    ],
+    "request": "52469a901b51211298827dd574928c413b76da55f7cfb1304cfc17fa448001cd"
+  }
+}

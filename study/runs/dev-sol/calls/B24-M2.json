@@ -1,0 +1,37 @@
+{
+  "request": "1a229110fc56121b3d7db1a255e3eceef44091e6c9a0e37bef38240add6a90cf",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "With one reference packet, Wireshark uses its specified absolute date and time to apply the same offset to every packet [D453]. With two reference packets, Wireshark uses both specified times to adjust timestamps across the capture, correcting clock drift as well as offset [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1589,
+      "output": 61,
+      "total": 1650,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3788000,
+    "ms": 1561,
+    "attempts": [
+      {
+        "id": "903cd95e14e34722887e4038662d44a9",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1589,
+          "output": 61,
+          "total": 1650,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25116000,
+        "nanousd": 3788000,
+        "ms": 1557
+      }
+    ],
+    "request": "1a229110fc56121b3d7db1a255e3eceef44091e6c9a0e37bef38240add6a90cf"
+  }
+}

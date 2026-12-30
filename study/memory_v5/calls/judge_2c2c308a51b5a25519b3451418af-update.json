@@ -1,0 +1,37 @@
+{
+  "request": "78728452a5e69c2437bec401bf727bfe5bb06fcc4a574f7916c1af48cb2a8185",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The excerpt supports both the directory limitation and the possibility of grouping separate sets with matching prefixes and suffixes.\"}",
+    "finished": true,
+    "usage": {
+      "input": 975,
+      "output": 53,
+      "total": 1028,
+      "cached": 0,
+      "reasoning": 14
+    },
+    "nanousd": 1240000,
+    "ms": 2207,
+    "attempts": [
+      {
+        "id": "a2ca07c4ca524ca38ab6f0d0e0722633",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 975,
+          "output": 53,
+          "total": 1028,
+          "cached": 0,
+          "reasoning": 14
+        },
+        "held": 0,
+        "delta": -10515000,
+        "nanousd": 1240000,
+        "ms": 2194
+      }
+    ],
+    "request": "78728452a5e69c2437bec401bf727bfe5bb06fcc4a574f7916c1af48cb2a8185"
+  }
+}

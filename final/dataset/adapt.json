@@ -1,0 +1,6 @@
+[
+ {"id":"A1","question":"What was the original name of Wireshark and when was version 0.2.0 released?","answerable":true,"reference":"Ethereal, July 1998.","sources":["D080"]},
+ {"id":"A2","question":"Compare the Packet Details pane and the Packet Bytes pane in Wireshark.","answerable":true,"reference":"Both describe the selected packet. Details shows protocol fields as a tree, Bytes shows a hex dump.","sources":["D269","D274"]},
+ {"id":"A3","question":"What is the exact number of Wireshark downloads at NUK on January 5, 2026?","answerable":false,"reference":"Insufficient evidence. No campus download counts.","sources":[]},
+ {"id":"A4","question":"What is the filename format of Wireshark file sets before and after version 4.4.0?","answerable":true,"reference":"Before 4.4.0 Prefix_Number_DateTimeSuffix, from 4.4.0 Prefix_DateTime_NumberSuffix. Accept equivalent ordering with suffix.","sources":["D369"]}
+]

@@ -1,0 +1,37 @@
+{
+  "request": "3a8073ac632527d2756f565e3bfe3fc1b2e77f60f736aace5536bf01e147e771",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both the marker and the counter reset behavior, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1166,
+      "output": 59,
+      "total": 1225,
+      "cached": 0,
+      "reasoning": 22
+    },
+    "nanousd": 1461000,
+    "ms": 2349,
+    "attempts": [
+      {
+        "id": "41ad84b8e753468aae57ee888f6c9072",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1166,
+          "output": 59,
+          "total": 1225,
+          "cached": 0,
+          "reasoning": 22
+        },
+        "held": 0,
+        "delta": -11018000,
+        "nanousd": 1461000,
+        "ms": 2328
+      }
+    ],
+    "request": "3a8073ac632527d2756f565e3bfe3fc1b2e77f60f736aace5536bf01e147e771"
+  }
+}

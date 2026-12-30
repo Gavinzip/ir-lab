@@ -1,0 +1,103 @@
+{
+  "total": {
+    "shared_source": 26,
+    "question": 0,
+    "reference": 0,
+    "anchor": 0,
+    "same_topic": 0,
+    "pairs": 2064,
+    "review": 0
+  },
+  "by_split": {
+    "history-dev": {
+      "shared_source": 0,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 320,
+      "review": 0
+    },
+    "history-independent": {
+      "shared_source": 1,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 192,
+      "review": 0
+    },
+    "history-adapt": {
+      "shared_source": 0,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 32,
+      "review": 0
+    },
+    "history-held": {
+      "shared_source": 0,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 32,
+      "review": 0
+    },
+    "dev-independent": {
+      "shared_source": 19,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 960,
+      "review": 0
+    },
+    "dev-adapt": {
+      "shared_source": 2,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 160,
+      "review": 0
+    },
+    "dev-held": {
+      "shared_source": 2,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 160,
+      "review": 0
+    },
+    "independent-adapt": {
+      "shared_source": 1,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 96,
+      "review": 0
+    },
+    "independent-held": {
+      "shared_source": 1,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 96,
+      "review": 0
+    },
+    "adapt-held": {
+      "shared_source": 0,
+      "question": 0,
+      "reference": 0,
+      "anchor": 0,
+      "same_topic": 0,
+      "pairs": 16,
+      "review": 0
+    }
+  }
+}

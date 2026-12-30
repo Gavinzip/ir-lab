@@ -1,0 +1,37 @@
+{
+  "request": "7199021ba3d3ca6d951db2081bb51a282d626e7c3b3b87170c9b3e80449edc2d",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "It selects packet 5, packets 10 through 15 inclusive, and every packet from packet 20 to the end of the capture. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 36,
+      "total": 1595,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 173900,
+    "ms": 595,
+    "attempts": [
+      {
+        "id": "e36a8406d33c41b3a052dae07b5f2eb6",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 36,
+          "total": 1595,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1213900,
+        "nanousd": 173900,
+        "ms": 592
+      }
+    ],
+    "request": "7199021ba3d3ca6d951db2081bb51a282d626e7c3b3b87170c9b3e80449edc2d"
+  }
+}

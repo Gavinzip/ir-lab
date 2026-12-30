@@ -1,0 +1,37 @@
+{
+  "request": "0c9ef1bd06faed483b7d6ce319b44a93d235e257e239f171c075aae349f14736",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "OK builds a filter string from the expression [D413]. Cancel leaves the dialog without any effect [D413].",
+    "finished": true,
+    "usage": {
+      "input": 1321,
+      "output": 27,
+      "total": 1348,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1456000,
+    "ms": 1650,
+    "attempts": [
+      {
+        "id": "8164c6d6fa784c19a2bc30605e002ce2",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1321,
+          "output": 27,
+          "total": 1348,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12052000,
+        "nanousd": 1456000,
+        "ms": 1639
+      }
+    ],
+    "request": "0c9ef1bd06faed483b7d6ce319b44a93d235e257e239f171c075aae349f14736"
+  }
+}

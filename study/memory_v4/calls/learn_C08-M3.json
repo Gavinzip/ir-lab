@@ -1,0 +1,37 @@
+{
+  "request": "ae82b102e264d26ac826b24abfe3dc88da2e8091b0f80c310df48611e6f49e38",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Find in selected Packet highlights matching protocol-tree fields. If the selection becomes multiple, its checkbox is disabled and in-packet highlights are removed. [D428]\n\nIn Packet Bytes, holding Ctrl while moving the mouse temporarily keeps the highlighted field from changing. The context menu instead toggles hover highlighting persistently; the setting is stored in the selected profile’s recent file. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1341,
+      "output": 81,
+      "total": 1422,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1746000,
+    "ms": 2133,
+    "attempts": [
+      {
+        "id": "98b1dd7dcd834c65ba412b34041e6b0f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1341,
+          "output": 81,
+          "total": 1422,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11948000,
+        "nanousd": 1746000,
+        "ms": 2108
+      }
+    ],
+    "request": "ae82b102e264d26ac826b24abfe3dc88da2e8091b0f80c310df48611e6f49e38"
+  }
+}

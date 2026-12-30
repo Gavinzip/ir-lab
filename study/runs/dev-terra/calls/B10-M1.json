@@ -1,0 +1,37 @@
+{
+  "request": "112bfe068ea900fe858c41ae7769bb255b96b27971ee3729fa38bec494347965",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A command-line shell and a graphical window manager.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 138,
+      "total": 194,
+      "cached": 0,
+      "reasoning": 122
+    },
+    "nanousd": 746000,
+    "ms": 2882,
+    "attempts": [
+      {
+        "id": "8dd1afa6d2d34339a3fc60f2bab2b777",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 138,
+          "total": 194,
+          "cached": 0,
+          "reasoning": 122
+        },
+        "held": 0,
+        "delta": -6823000,
+        "nanousd": 746000,
+        "ms": 2880
+      }
+    ],
+    "request": "112bfe068ea900fe858c41ae7769bb255b96b27971ee3729fa38bec494347965"
+  }
+}

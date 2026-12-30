@@ -1,0 +1,37 @@
+{
+  "request": "8f0e235495bd20eae9a1b9f063f01d4b6cf59cf5d2c1e4f4fbeee563d8cbe1b2",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"many\",\"location\",\"year\"],\"lesson\":\"Verify that direct evidence ties the requested count to both the specified location and year before reporting it.\"}",
+    "finished": true,
+    "usage": {
+      "input": 438,
+      "output": 42,
+      "total": 480,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5184000,
+    "ms": 2253,
+    "attempts": [
+      {
+        "id": "08bddfd597504a20b4dc9d48daa6dfd7",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 438,
+          "output": 42,
+          "total": 480,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -68560000,
+        "nanousd": 5184000,
+        "ms": 2248
+      }
+    ],
+    "request": "8f0e235495bd20eae9a1b9f063f01d4b6cf59cf5d2c1e4f4fbeee563d8cbe1b2"
+  }
+}

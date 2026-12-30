@@ -1,0 +1,37 @@
+{
+  "request": "50bf5778998ea71a07a76f1d081613f6289f39aadd17fa1a0894759f6abec0d7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Marked packets prints only marked packets; First to last marked prints an inclusive range, which can include unmarked packets between the endpoints [D384]. The Captured or Displayed selection also applies [D384].\n\nAs displayed prints each Packet Details tree expanded like that of the most recently selected packet. Include column headings puts column headers before each packet summary line [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1606,
+      "output": 97,
+      "total": 1703,
+      "cached": 0,
+      "reasoning": 17
+    },
+    "nanousd": 2091000,
+    "ms": 2474,
+    "attempts": [
+      {
+        "id": "9b742ca2b98540f59686134b948b60f5",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1606,
+          "output": 97,
+          "total": 1703,
+          "cached": 0,
+          "reasoning": 17
+        },
+        "held": 0,
+        "delta": -12709000,
+        "nanousd": 2091000,
+        "ms": 2463
+      }
+    ],
+    "request": "50bf5778998ea71a07a76f1d081613f6289f39aadd17fa1a0894759f6abec0d7"
+  }
+}

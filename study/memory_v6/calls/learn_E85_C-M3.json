@@ -1,0 +1,37 @@
+{
+  "request": "6393c9114491a9d7a624d63f3d81b1990a6a49533e5ec8344ab2d1a964c99401",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Display Filters dialog: Cancel closes the dialog without saving any changes. [D418]\n\nPacket List Destination field: Shows the address where the packet is going. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1539,
+      "output": 39,
+      "total": 1578,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1734000,
+    "ms": 2003,
+    "attempts": [
+      {
+        "id": "fc7ed515b4974bd0b34871c43559657f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1539,
+          "output": 39,
+          "total": 1578,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12655000,
+        "nanousd": 1734000,
+        "ms": 1983
+      }
+    ],
+    "request": "6393c9114491a9d7a624d63f3d81b1990a6a49533e5ec8344ab2d1a964c99401"
+  }
+}

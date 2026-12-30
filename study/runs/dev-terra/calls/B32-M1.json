@@ -1,0 +1,37 @@
+{
+  "request": "44f4d8bbf52c4fe85644e4596fbf51ef2c94f2de862f8c353dc2eea767120334",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Wireshark main toolbar cannot be customized. To hide it, open the View menu and deselect Main Toolbar.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 130,
+      "total": 189,
+      "cached": 0,
+      "reasoning": 100
+    },
+    "nanousd": 709000,
+    "ms": 2931,
+    "attempts": [
+      {
+        "id": "dc14edaf02634cd1b273d33defece1a0",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 130,
+          "total": 189,
+          "cached": 0,
+          "reasoning": 100
+        },
+        "held": 0,
+        "delta": -6850000,
+        "nanousd": 709000,
+        "ms": 2927
+      }
+    ],
+    "request": "44f4d8bbf52c4fe85644e4596fbf51ef2c94f2de862f8c353dc2eea767120334"
+  }
+}

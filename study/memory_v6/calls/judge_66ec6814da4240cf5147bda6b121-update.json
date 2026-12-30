@@ -1,0 +1,37 @@
+{
+  "request": "83163f99f48a81d649ffd9f76256d84d2bf70f8d4cc0e8aa8f933130b4b2fe9f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer provides both preview examples and accurately describes the ignored-packet behavior, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1511,
+      "output": 35,
+      "total": 1546,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1686000,
+    "ms": 1752,
+    "attempts": [
+      {
+        "id": "1f36f4972f5748ffb8a09b646b914880",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1511,
+          "output": 35,
+          "total": 1546,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12101000,
+        "nanousd": 1686000,
+        "ms": 1733
+      }
+    ],
+    "request": "83163f99f48a81d649ffd9f76256d84d2bf70f8d4cc0e8aa8f933130b4b2fe9f"
+  }
+}

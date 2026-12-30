@@ -1,0 +1,37 @@
+{
+  "request": "2b05d5479f07df1fc43781d9766b85fb4d68a65313fb7e293e1778859d0527a8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Packet Bytes exports or prints the contents of the Packet Bytes pane [D389], which displays packet data as a hex dump [D274]. With “Include secondary data sources” selected, it includes all tabs, each preceded by its label. Otherwise, it includes only the first tab, containing frame data from the capture file, and excludes secondary data such as decrypted, reassembled, or aligned data [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1331,
+      "output": 87,
+      "total": 1418,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1766000,
+    "ms": 2005,
+    "attempts": [
+      {
+        "id": "ef3a2d6e2d93463f8e5d265a8087a033",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1331,
+          "output": 87,
+          "total": 1418,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11662000,
+        "nanousd": 1766000,
+        "ms": 1985
+      }
+    ],
+    "request": "2b05d5479f07df1fc43781d9766b85fb4d68a65313fb7e293e1778859d0527a8"
+  }
+}

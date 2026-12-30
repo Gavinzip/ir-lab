@@ -1,0 +1,37 @@
+{
+  "request": "00acb65691b9efbd32ce607fd5db1b603b1178af1f0daac5b2990dceb2e3324a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go to Preferences → Advanced and search for “update.channel”. [D147]",
+    "finished": true,
+    "usage": {
+      "input": 542,
+      "output": 20,
+      "total": 562,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 642000,
+    "ms": 2339,
+    "attempts": [
+      {
+        "id": "ad2fe12a29e94fe18e6e1f5ea80f2439",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 542,
+          "output": 20,
+          "total": 562,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9282000,
+        "nanousd": 642000,
+        "ms": 2311
+      }
+    ],
+    "request": "00acb65691b9efbd32ce607fd5db1b603b1178af1f0daac5b2990dceb2e3324a"
+  }
+}

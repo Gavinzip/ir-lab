@@ -1,0 +1,37 @@
+{
+  "request": "200f9ee442c1a92ed9f861abd636a49f46e08ab97f899d569d06f6b1cca5e7dd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens a dialog where you can create, edit, name, and save display filter macros for future use. [D217] These macros provide shortcuts for complex filters. [D423]",
+    "finished": true,
+    "usage": {
+      "input": 1569,
+      "output": 42,
+      "total": 1611,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1779000,
+    "ms": 1818,
+    "attempts": [
+      {
+        "id": "719f480b435649d287cb5a068660c85b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1569,
+          "output": 42,
+          "total": 1611,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12725000,
+        "nanousd": 1779000,
+        "ms": 1748
+      }
+    ],
+    "request": "200f9ee442c1a92ed9f861abd636a49f46e08ab97f899d569d06f6b1cca5e7dd"
+  }
+}

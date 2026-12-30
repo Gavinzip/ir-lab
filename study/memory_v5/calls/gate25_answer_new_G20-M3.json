@@ -1,0 +1,37 @@
+{
+  "request": "8a38873206c81836dd6bf9a27940dc9f073cdc095dfaf55447a25811287666fa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark jumps to the corresponding packet in the capture file. The link is blue and underlined. [D269]",
+    "finished": true,
+    "usage": {
+      "input": 1598,
+      "output": 29,
+      "total": 1627,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1743000,
+    "ms": 1262,
+    "attempts": [
+      {
+        "id": "851f0468934045fda0932b7d94227787",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1598,
+          "output": 29,
+          "total": 1627,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12760000,
+        "nanousd": 1743000,
+        "ms": 1250
+      }
+    ],
+    "request": "8a38873206c81836dd6bf9a27940dc9f073cdc095dfaf55447a25811287666fa"
+  }
+}

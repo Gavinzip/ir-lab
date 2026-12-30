@@ -1,0 +1,37 @@
+{
+  "request": "90c198224d86a18c4b4faae3712a3616f7a9c9edc570bed31a017fe87a27620b",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "New versions of Wireshark are usually released every four to six weeks. [D147]",
+    "finished": true,
+    "usage": {
+      "input": 1190,
+      "output": 23,
+      "total": 1213,
+      "cached": 1118,
+      "reasoning": 0
+    },
+    "nanousd": 1943200,
+    "ms": 1792,
+    "attempts": [
+      {
+        "id": "936dbc6d1fbe4a08af16b232faf1e137",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1190,
+          "output": 23,
+          "total": 1213,
+          "cached": 1118,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -98720800,
+        "nanousd": 1943200,
+        "ms": 1787
+      }
+    ],
+    "request": "90c198224d86a18c4b4faae3712a3616f7a9c9edc570bed31a017fe87a27620b"
+  }
+}

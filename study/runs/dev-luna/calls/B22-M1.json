@@ -1,0 +1,37 @@
+{
+  "request": "dfaa59916c5589e97d1ae25e4230df5719ea4716acd9ea1dc8f8099c88043cff",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Page Setup dialog controls page size and orientation.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 14,
+      "total": 71,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 12700,
+    "ms": 597,
+    "attempts": [
+      {
+        "id": "972d1d54a39f4eacb609e2b13f46e02e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 14,
+          "total": 71,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -743500,
+        "nanousd": 12700,
+        "ms": 594
+      }
+    ],
+    "request": "dfaa59916c5589e97d1ae25e4230df5719ea4716acd9ea1dc8f8099c88043cff"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "fba4e1a9276ef918d8bc8965b23e9b3aea34305fed677049e46b90d865aef509",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the tab labels and the first-tab-only behavior, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1170,
+      "output": 37,
+      "total": 1207,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1355000,
+    "ms": 1947,
+    "attempts": [
+      {
+        "id": "fa901241381e45838c099a1980bc4866",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1170,
+          "output": 37,
+          "total": 1207,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11493000,
+        "nanousd": 1355000,
+        "ms": 1914
+      }
+    ],
+    "request": "fba4e1a9276ef918d8bc8965b23e9b3aea34305fed677049e46b90d865aef509"
+  }
+}

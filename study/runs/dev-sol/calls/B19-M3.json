@@ -1,0 +1,37 @@
+{
+  "request": "b9a20a50fcc886ed5142721eddebbdb1ee5fcff52c1566ce90760c657cccd576",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The right side generally shows the selected configuration profile [D285], and the left side generally shows context-related information [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1639,
+      "output": 30,
+      "total": 1669,
+      "cached": 1328,
+      "reasoning": 0
+    },
+    "nanousd": 1054800,
+    "ms": 1158,
+    "attempts": [
+      {
+        "id": "8bfef6b32cec407990656c3a3d3549b8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1639,
+          "output": 30,
+          "total": 1669,
+          "cached": 1328,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27551200,
+        "nanousd": 1054800,
+        "ms": 1154
+      }
+    ],
+    "request": "b9a20a50fcc886ed5142721eddebbdb1ee5fcff52c1566ce90760c657cccd576"
+  }
+}

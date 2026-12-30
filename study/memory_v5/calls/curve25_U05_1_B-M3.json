@@ -1,0 +1,37 @@
+{
+  "request": "48fa19680a07796c36992ff73c19df561a2a165d358b6d43e8d928bf4c62324d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The originally selected packet remains visible in the separate window, showing its packet details and bytes. [D393] [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1547,
+      "output": 46,
+      "total": 1593,
+      "cached": 1544,
+      "reasoning": 14
+    },
+    "nanousd": 310200,
+    "ms": 2255,
+    "attempts": [
+      {
+        "id": "2ca2ec4a49614f9181b2f5a537ec7ff0",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1547,
+          "output": 46,
+          "total": 1593,
+          "cached": 1544,
+          "reasoning": 14
+        },
+        "held": 0,
+        "delta": -14172800,
+        "nanousd": 310200,
+        "ms": 2238
+      }
+    ],
+    "request": "48fa19680a07796c36992ff73c19df561a2a165d358b6d43e8d928bf4c62324d"
+  }
+}

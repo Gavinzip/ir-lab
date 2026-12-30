@@ -1,0 +1,37 @@
+{
+  "request": "70d7b6dfd3e843469d85b1b883e60fe43f2db2966768f4d5ea92de73c3479e35",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both keyboard behaviors are accurately described and supported by D168.\"}",
+    "finished": true,
+    "usage": {
+      "input": 901,
+      "output": 28,
+      "total": 929,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1041000,
+    "ms": 1853,
+    "attempts": [
+      {
+        "id": "e96bc1e4ebc14003b649639b2b7611fd",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 901,
+          "output": 28,
+          "total": 929,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10458000,
+        "nanousd": 1041000,
+        "ms": 1765
+      }
+    ],
+    "request": "70d7b6dfd3e843469d85b1b883e60fe43f2db2966768f4d5ea92de73c3479e35"
+  }
+}

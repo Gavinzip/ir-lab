@@ -1,0 +1,37 @@
+{
+  "request": "eff35c7b1624f9643a660812bc95b04866e62f12a28b29551fe850bbf70fd66c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that Recent lists recently applied filters for selection, supported by D259.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1077,
+      "output": 34,
+      "total": 1111,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1247000,
+    "ms": 1594,
+    "attempts": [
+      {
+        "id": "fc55d35dc4fd4ef0bb7a3c8760c95b50",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1077,
+          "output": 34,
+          "total": 1111,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11108000,
+        "nanousd": 1247000,
+        "ms": 1498
+      }
+    ],
+    "request": "eff35c7b1624f9643a660812bc95b04866e62f12a28b29551fe850bbf70fd66c"
+  }
+}

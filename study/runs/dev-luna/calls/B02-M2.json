@@ -1,0 +1,37 @@
+{
+  "request": "d57d2b2e6e4a7a7d7a50ea4f1c8ace423c0d74dd34c8c5d9aad6b8705d739102",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Packet Range frame controls which packets are printed—for example, displayed or captured packets, selected or marked packets, or a manually specified range. [D384] The Packet Format frame controls what packet content is printed, such as the Packet Details tree’s expansion state and whether to include Packet Bytes and secondary data sources. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 71,
+      "total": 1630,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 191400,
+    "ms": 897,
+    "attempts": [
+      {
+        "id": "9a0e57cccbfc4c7984020c4bdd3e159a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 71,
+          "total": 1630,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1238600,
+        "nanousd": 191400,
+        "ms": 895
+      }
+    ],
+    "request": "d57d2b2e6e4a7a7d7a50ea4f1c8ace423c0d74dd34c8c5d9aad6b8705d739102"
+  }
+}

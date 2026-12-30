@@ -1,0 +1,37 @@
+{
+  "request": "ab2b763e56368ce5ee48cc9f9c47814c996f95fbe4e1a651a6255f3bf9cbdbfc",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The last line reports the current directory containing all files in the file set [D369]. The dialog content is updated each time a capture file is opened or closed [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1492,
+      "output": 40,
+      "total": 1532,
+      "cached": 1181,
+      "reasoning": 0
+    },
+    "nanousd": 4560400,
+    "ms": 1996,
+    "attempts": [
+      {
+        "id": "d215db40b7e74ee08ae32b33adb17613",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1492,
+          "output": 40,
+          "total": 1532,
+          "cached": 1181,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -106567600,
+        "nanousd": 4560400,
+        "ms": 1989
+      }
+    ],
+    "request": "ab2b763e56368ce5ee48cc9f9c47814c996f95fbe4e1a651a6255f3bf9cbdbfc"
+  }
+}

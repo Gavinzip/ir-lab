@@ -1,0 +1,37 @@
+{
+  "request": "bce42f6c6a0b053b15f76e1da213fae595b1ca55c9b0f9270d2dd24d378d46ec",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The handles resize the statusbar’s text areas [D285]. With a capture loaded, the left side shows the capture file name by default; a colorized bullet also indicates the highest expert information level found in the capture [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1482,
+      "output": 52,
+      "total": 1534,
+      "cached": 1479,
+      "reasoning": 0
+    },
+    "nanousd": 336950,
+    "ms": 1764,
+    "attempts": [
+      {
+        "id": "22c457bdc5184cda863cc6ed05553787",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1482,
+          "output": 52,
+          "total": 1534,
+          "cached": 1479,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13871050,
+        "nanousd": 336950,
+        "ms": 1744
+      }
+    ],
+    "request": "bce42f6c6a0b053b15f76e1da213fae595b1ca55c9b0f9270d2dd24d378d46ec"
+  }
+}

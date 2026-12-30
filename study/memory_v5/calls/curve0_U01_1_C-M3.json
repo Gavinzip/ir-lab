@@ -1,0 +1,37 @@
+{
+  "request": "981dbc8d1cdad941b379f7f86efe3564d12b500a69ff77ff4d71da84f711ff50",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Next Time Reference: Ctrl + Alt + N. [D189]\nPrevious Time Reference: Ctrl + Alt + B. [D189]",
+    "finished": true,
+    "usage": {
+      "input": 1527,
+      "output": 32,
+      "total": 1559,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1687000,
+    "ms": 1521,
+    "attempts": [
+      {
+        "id": "e8b3636075fa48ee9455e02b022d550a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1527,
+          "output": 32,
+          "total": 1559,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12528000,
+        "nanousd": 1687000,
+        "ms": 1500
+      }
+    ],
+    "request": "981dbc8d1cdad941b379f7f86efe3564d12b500a69ff77ff4d71da84f711ff50"
+  }
+}

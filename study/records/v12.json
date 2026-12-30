@@ -1,0 +1,387 @@
+{
+  "counts": {
+    "covered": 22,
+    "window": 4,
+    "unanswerable": 7,
+    "absent": 7
+  },
+  "by_kind": {
+    "fact": {
+      "covered": 11,
+      "window": 1,
+      "absent": 3
+    },
+    "compare": {
+      "window": 3,
+      "covered": 6,
+      "absent": 4
+    },
+    "missing": {
+      "unanswerable": 7
+    },
+    "number": {
+      "covered": 4
+    },
+    "multi": {
+      "covered": 1
+    }
+  },
+  "ceiling": 26,
+  "original": {
+    "source_hits": 32,
+    "sources": 39,
+    "all_anchors": 22,
+    "answerable": 33,
+    "words": 26111,
+    "gains": [],
+    "losses": []
+  },
+  "aligned": {
+    "words": 26111,
+    "covered": 21,
+    "gains": [],
+    "losses": [
+      "B20"
+    ]
+  },
+  "items": {
+    "B01": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B02": {
+      "status": "window",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {
+        "D384": {
+          "missing": [
+            "which packets will be exported or printed"
+          ],
+          "first_possible_start": 0
+        },
+        "D389": {
+          "missing": [
+            "which parts of dissection"
+          ],
+          "first_possible_start": 0
+        }
+      },
+      "aligned": false
+    },
+    "B03": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    },
+    "B04": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B05": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B06": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B07": {
+      "status": "absent",
+      "absent": [
+        "D254"
+      ],
+      "over_budget": [],
+      "omitted": {
+        "D259": {
+          "missing": [
+            "edit and apply display filters"
+          ],
+          "first_possible_start": 0
+        }
+      },
+      "aligned": false
+    },
+    "B08": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B09": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B10": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B11": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B12": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B13": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B14": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B15": {
+      "status": "absent",
+      "absent": [
+        "D113"
+      ],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B16": {
+      "status": "window",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {
+        "D428": {
+          "missing": [
+            "between the main toolbar and the packet list"
+          ],
+          "first_possible_start": 0
+        }
+      },
+      "aligned": false
+    },
+    "B17": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    },
+    "B18": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B19": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B20": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B21": {
+      "status": "absent",
+      "absent": [
+        "D264"
+      ],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B22": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B23": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B24": {
+      "status": "window",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {
+        "D453": {
+          "missing": [
+            "one packet is used",
+            "two packets are used",
+            "computed linearly"
+          ],
+          "first_possible_start": 74
+        }
+      },
+      "aligned": false
+    },
+    "B25": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    },
+    "B26": {
+      "status": "absent",
+      "absent": [
+        "D364"
+      ],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B27": {
+      "status": "window",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {
+        "D379": {
+          "missing": [
+            "same fields as the packet list",
+            "hex dump of each packet"
+          ],
+          "first_possible_start": 20
+        }
+      },
+      "aligned": false
+    },
+    "B28": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B29": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B30": {
+      "status": "absent",
+      "absent": [
+        "D264"
+      ],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B31": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B32": {
+      "status": "absent",
+      "absent": [
+        "D254"
+      ],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B33": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B34": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    },
+    "B35": {
+      "status": "absent",
+      "absent": [
+        "D354"
+      ],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": false
+    },
+    "B36": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B37": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    },
+    "B38": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    },
+    "B39": {
+      "status": "covered",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": true
+    },
+    "B40": {
+      "status": "unanswerable",
+      "absent": [],
+      "over_budget": [],
+      "omitted": {},
+      "aligned": null
+    }
+  }
+}

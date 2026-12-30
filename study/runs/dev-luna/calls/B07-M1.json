@@ -1,0 +1,37 @@
+{
+  "request": "c95aea9e207204a9c9ed29d7468c11f49ab2c2c085468f06ab648f142165cef3",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Main Toolbar provides buttons for common Wireshark actions, such as starting or stopping a capture, opening files, and navigating packets. The Filter Toolbar is for entering and applying display filters to show only packets that match specified criteria.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 50,
+      "total": 108,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 30800,
+    "ms": 1021,
+    "attempts": [
+      {
+        "id": "fb8d633ebc7a48108e6a8bae2cdd436b",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 50,
+          "total": 108,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -724600,
+        "nanousd": 30800,
+        "ms": 1019
+      }
+    ],
+    "request": "c95aea9e207204a9c9ed29d7468c11f49ab2c2c085468f06ab648f142165cef3"
+  }
+}

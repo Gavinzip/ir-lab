@@ -1,0 +1,37 @@
+{
+  "request": "edd32385e384107896a1e71f2367af6ae6fbe2908ecc9f8aaea444f7226b62af",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies the Capture File Properties dialog.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1309,
+      "output": 27,
+      "total": 1336,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1444000,
+    "ms": 1532,
+    "attempts": [
+      {
+        "id": "0c6a1945f3f544d4a034602103a06ae2",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1309,
+          "output": 27,
+          "total": 1336,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11618000,
+        "nanousd": 1444000,
+        "ms": 1524
+      }
+    ],
+    "request": "edd32385e384107896a1e71f2367af6ae6fbe2908ecc9f8aaea444f7226b62af"
+  }
+}

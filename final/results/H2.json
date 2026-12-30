@@ -1,0 +1,80 @@
+{
+  "id": "H2",
+  "phase": "held",
+  "answers": [
+    {
+      "text": "Each line in the Packet Bytes pane represents a row of data from the packet's payload. Each row typically displays the offset (the byte's position in the packet), the hexadecimal representation of the data, and the ASCII representation. Non-printable bytes are displayed as a single dot (.) to indicate characters that cannot be rendered in standard text format.",
+      "usage": {
+        "prompt_tokens": 70,
+        "completion_tokens": 71,
+        "total_tokens": 141
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "H2",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 0,
+      "grounded": null
+    },
+    {
+      "text": "Each line in the Wireshark Packet Bytes pane contains the data offset, sixteen hexadecimal bytes, and sixteen ASCII bytes [D274]. Non-printable bytes are replaced with a period (“.”) [D274].",
+      "usage": {
+        "prompt_tokens": 1752,
+        "completion_tokens": 47,
+        "total_tokens": 1799
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "H2",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D274",
+        "D398",
+        "D269",
+        "D280",
+        "D154"
+      ],
+      "validation": "valid",
+      "cited": [
+        "D274"
+      ],
+      "evidence_sha256": "fc0eddeb97777bd5eee9cdf9427c8d2c9fb5c6d4c0678c11538c10e898abf220",
+      "correct": 1,
+      "grounded": 1
+    },
+    {
+      "text": "Each line in the Wireshark Packet Bytes pane contains the data offset, sixteen hexadecimal bytes, and sixteen ASCII bytes [D274]. Non-printable bytes are replaced with a period (“.”) [D274].",
+      "usage": {
+        "prompt_tokens": 1752,
+        "completion_tokens": 47,
+        "total_tokens": 1799
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "H2",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D274",
+        "D398",
+        "D269",
+        "D280",
+        "D154"
+      ],
+      "validation": "valid",
+      "cited": [
+        "D274"
+      ],
+      "evidence_sha256": "fc0eddeb97777bd5eee9cdf9427c8d2c9fb5c6d4c0678c11538c10e898abf220",
+      "correct": 1,
+      "grounded": 1
+    }
+  ],
+  "review": "D274 explicitly states both sixteen-byte fields, offset and period. M1 omits the counts."
+}

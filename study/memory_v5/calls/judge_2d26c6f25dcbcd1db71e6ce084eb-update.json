@@ -1,0 +1,37 @@
+{
+  "request": "d737e435851f62fa4caa0ef207b1483064b86aa949d48b4baa90efca4b6596fd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both the frozen columns and the renamed menu item, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1189,
+      "output": 36,
+      "total": 1225,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1369000,
+    "ms": 1704,
+    "attempts": [
+      {
+        "id": "190a5c58f62044e79623b3a1f7a82341",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1189,
+          "output": 36,
+          "total": 1225,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11515000,
+        "nanousd": 1369000,
+        "ms": 1688
+      }
+    ],
+    "request": "d737e435851f62fa4caa0ef207b1483064b86aa949d48b4baa90efca4b6596fd"
+  }
+}

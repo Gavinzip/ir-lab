@@ -1,0 +1,37 @@
+{
+  "request": "3e2759a43e9965a7ce59a544b22ae4aff4261b67d85ff95988e3ba8eab90e216",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer separately covers both navigation keys and accurately describes the binary display option.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1279,
+      "output": 31,
+      "total": 1310,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1434000,
+    "ms": 1861,
+    "attempts": [
+      {
+        "id": "01b4069f4f4c48dcbc5b99d7a94b7f00",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1279,
+          "output": 31,
+          "total": 1310,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11630000,
+        "nanousd": 1434000,
+        "ms": 1839
+      }
+    ],
+    "request": "3e2759a43e9965a7ce59a544b22ae4aff4261b67d85ff95988e3ba8eab90e216"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "880f0378e1ddd609035239e348a82695ba07038079f4c4b5b978b561bc86bf78",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The left side shows contextual information, such as capture file details, selected packet fields, and expert information. The right side shows packet statistics (captured, displayed, marked, or dropped packets) and the active configuration profile.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 74,
+      "total": 132,
+      "cached": 0,
+      "reasoning": 23
+    },
+    "nanousd": 3424000,
+    "ms": 4626,
+    "attempts": [
+      {
+        "id": "6291af39a1024a0d8bbcffdda23f2932",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 74,
+          "total": 132,
+          "cached": 0,
+          "reasoning": 23
+        },
+        "held": 0,
+        "delta": -57000000,
+        "nanousd": 3424000,
+        "ms": 4623
+      }
+    ],
+    "request": "880f0378e1ddd609035239e348a82695ba07038079f4c4b5b978b561bc86bf78"
+  }
+}

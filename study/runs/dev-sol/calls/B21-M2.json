@@ -1,0 +1,37 @@
+{
+  "request": "da916557ca7503b2f7f86f4af191edb91dc9f539d5bbaa3b68f18c63e868f39a",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The Packet List pane shows a summary of each captured packet [D168]. The Packet Diagram pane shows the protocols and top-level protocol fields of the selected packet as textbook-style diagrams [D280].",
+    "finished": true,
+    "usage": {
+      "input": 1650,
+      "output": 43,
+      "total": 1693,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3730000,
+    "ms": 1524,
+    "attempts": [
+      {
+        "id": "b417b5cb324345f6b0848c7916b4d137",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1650,
+          "output": 43,
+          "total": 1693,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24958000,
+        "nanousd": 3730000,
+        "ms": 1521
+      }
+    ],
+    "request": "da916557ca7503b2f7f86f4af191edb91dc9f539d5bbaa3b68f18c63e868f39a"
+  }
+}

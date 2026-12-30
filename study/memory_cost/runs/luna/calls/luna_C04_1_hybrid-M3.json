@@ -1,0 +1,37 @@
+{
+  "request": "9f25517e22aa22a683ee6cc4e44aa7be450f0cfc9093ca56da3dbe27d72a7c7f",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Applying shifts to all packets changes timestamps for every packet, including ignored packets and those hidden by the current display filter; Wireshark cannot shift only selected packets. [D453] The title bar shows an asterisk to indicate unsaved changes. [D453] Starting with Wireshark 4.2.0, saving writes the corrected timestamps to the capture file. [D453] On closing without saving, Wireshark prompts to save, unless that warning is disabled in preferences. [D453]",
+    "finished": true,
+    "usage": {
+      "input": 1587,
+      "output": 107,
+      "total": 1694,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 212200,
+    "ms": 1168,
+    "attempts": [
+      {
+        "id": "d9cbb005ca864c50a9f30937f669f9c4",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1587,
+          "output": 107,
+          "total": 1694,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1251600,
+        "nanousd": 212200,
+        "ms": 1160
+      }
+    ],
+    "request": "9f25517e22aa22a683ee6cc4e44aa7be450f0cfc9093ca56da3dbe27d72a7c7f"
+  }
+}

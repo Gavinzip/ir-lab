@@ -1,0 +1,29 @@
+{% set stats=study_metrics() %}
+{% set study=stats.official %}
+<section id="overview" class="overview">
+<div><p class="eyebrow">正式實驗　/　{{current|length}} 題</p><h2>三種方法各答對 {{study.M1.accuracy}} 題</h2>
+<p>加入檢索後，A01 補回按鈕的作用，A02 卻漏掉目標文件。兩題的得失抵銷。</p>
+<a href="#row-A01">對照 A01</a>　<a href="#row-A02">對照 A02</a></div>
+<div><p class="eyebrow">依固定規則初判　·　待人工核讀</p>
+{% for m,name in [('M1','直接回答'),('M2','檢索與技能'),('M3','加入記憶')] %}
+{% set r=study[m] %}
+<div class="scoreline"><b>{{m}} {{name}}</b><span>正確 {{r.accuracy}}</span><span>{{'有據 '+r.grounded if m!='M1' else '無檢索'}}</span></div>
+{% endfor %}<small>有據率只計可回答的 6 題。</small></div>
+</section>
+<div class="duo">
+<section class="paper"><p class="eyebrow">開發集　/　每款 120 答</p><h2>四款 GPT 怎麼選？</h2>
+<div class="actions filters"><button data-chart="right">答對題數</button><button data-chart="cost">費用 USD</button></div>
+{% for name in ['astra','sol','terra','luna'] %}
+{% set batch=stats['dev-'+name] %}
+{% set n=namespace(correct=0) %}{% for r in batch.values() %}{% set n.correct=n.correct+r.accuracy.split('/')[0]|int %}{% endfor %}
+{% set fee=batch.values()|sum(attribute='usd') %}
+<div class="bar"><span>{{name|capitalize}}</span><meter min="0" max="120" value="{{n.correct}}" data-right="{{n.correct}}" data-cost="{{'%.5f'|format(fee)}}" aria-label="{{name}}"></meter><b>{{n.correct}}</b></div>
+{% endfor %}<p class="hint">三種方法合計，費用含四次反思。切換指標可看成本差距。</p></section>
+<section class="paper"><p class="eyebrow">消融實驗　/　同一批 40 題</p><h2>多加一層，有進步嗎？</h2>
+<p class="hint">各層答對題數 · GPT-6.3 Astra</p>
+{% for key,label in [('E1','檢索'),('E2','脈絡'),('E3','技能'),('E4','記憶')] %}
+{% set v=stats['ablation-astra'][key].accuracy.split('/')[0] %}
+<div class="bar"><span>{{key}} {{label}}</span><meter min="0" max="40" value="{{v}}" aria-label="{{key}}"></meter><b>{{v}}</b></div>
+{% endfor %}<p class="hint">差異都在 B07，不能據此推論技能通常會降低正確率。</p></section>
+</div>
+<p class="actions"><a href="#official">逐題回答</a><a href="#batches">用量明細</a><a href="{{url_for('qa.learn')}}#frozen">記憶日誌</a><a href="#baseline">Gemma 初版</a></p>

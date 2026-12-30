@@ -1,0 +1,37 @@
+{
+  "request": "cb0b1f993cf3256bdbc5d505a1b184897c7923f824db8c7d69ba54a2769a6106",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "It selects packet 5, packets 10 through 15 inclusive, and every packet from 20 through the end of the capture [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 34,
+      "total": 1593,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3458000,
+    "ms": 1494,
+    "attempts": [
+      {
+        "id": "39c46b52b67d4defb9fe210b6aa8f371",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 34,
+          "total": 1593,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24300000,
+        "nanousd": 3458000,
+        "ms": 1490
+      }
+    ],
+    "request": "cb0b1f993cf3256bdbc5d505a1b184897c7923f824db8c7d69ba54a2769a6106"
+  }
+}

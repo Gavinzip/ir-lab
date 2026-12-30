@@ -1,0 +1,37 @@
+{
+  "request": "3063c151f7dda6c467b52e67fc6614961b464bb1beb4c8ab0e37551eb9b0a814",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "One-packet time shifting uses one packet’s specified absolute date and time to calculate offsets for all packets [D453]. Two-packet shifting uses two packets as references to calculate the offsets for all packets [D453]. The supplied text doesn’t explain how the two-reference calculation differs.",
+    "finished": true,
+    "usage": {
+      "input": 1589,
+      "output": 61,
+      "total": 1650,
+      "cached": 1586,
+      "reasoning": 0
+    },
+    "nanousd": 46660,
+    "ms": 931,
+    "attempts": [
+      {
+        "id": "9efaa25afa6b4c5aaa9d87dbaeb7e900",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1589,
+          "output": 61,
+          "total": 1650,
+          "cached": 1586,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1398440,
+        "nanousd": 46660,
+        "ms": 927
+      }
+    ],
+    "request": "3063c151f7dda6c467b52e67fc6614961b464bb1beb4c8ab0e37551eb9b0a814"
+  }
+}

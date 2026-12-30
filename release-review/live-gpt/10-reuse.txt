@@ -1,0 +1,28 @@
+練習區最近一次回答
+
+01　檢索
+5 篇文件
+02　技能
+比較異同
+03　記憶
+L1
+04　生成
+已回應
+05　引用
+編號有效
+
+Compare how Wireshark display filters and the packet diagram affect the view of captured packets.
+
+M3　／　檢索 5 篇 · 5.9 ms
+
+回答
+
+Display filters control which captured packets are visible, hiding those that do not match criteria such as protocol, field presence, or field values [D403]. The packet diagram controls how a selected packet is presented, showing its protocols and top-level protocol fields as a series of diagrams [D280].
+
+文件編號已核對。請展開引文確認語意。 D403 D280
+
+gpt-6.3-astra · 1806 輸入 ＋ 62 輸出 · 1868 tokens · 2678 ms · US$ 0.016928 · 驗證 valid
+
+技能　evidence-based-comparison · 觸發詞「Compare」
+
+記憶　L1 · 來自 Q3273ee3136　Distinguish which items are included from what each item contains, and cite examples for each side separately.

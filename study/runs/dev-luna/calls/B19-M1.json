@@ -1,0 +1,37 @@
+{
+  "request": "651174d8ac905ac0a827c69d7c077eb45d47b505787615121de429c6059ae725",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The left side generally shows status messages or details about the current selection. The right side generally shows packet counts—such as captured, displayed, and marked packets—and the active profile.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 331,
+      "total": 389,
+      "cached": 0,
+      "reasoning": 289
+    },
+    "nanousd": 171300,
+    "ms": 2244,
+    "attempts": [
+      {
+        "id": "ec458564d3eb46f991d4c08d37701d5c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 331,
+          "total": 389,
+          "cached": 0,
+          "reasoning": 289
+        },
+        "held": 0,
+        "delta": -583700,
+        "nanousd": 171300,
+        "ms": 2241
+      }
+    ],
+    "request": "651174d8ac905ac0a827c69d7c077eb45d47b505787615121de429c6059ae725"
+  }
+}

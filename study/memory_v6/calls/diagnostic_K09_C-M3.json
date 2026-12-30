@@ -1,0 +1,37 @@
+{
+  "request": "69fbabfd0f5a9f84077e0e7ab6198ca21c321b83a97ff9025b2889fd036ab342",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Check for Updates is available on Windows and macOS. [D248] By default, Wireshark checks for new versions and notifies users when they are available. [D147]",
+    "finished": true,
+    "usage": {
+      "input": 1441,
+      "output": 42,
+      "total": 1483,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1651000,
+    "ms": 1789,
+    "attempts": [
+      {
+        "id": "3b6aa69ba3ad412cbd702aa50c7ccf6a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1441,
+          "output": 42,
+          "total": 1483,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12180000,
+        "nanousd": 1651000,
+        "ms": 1767
+      }
+    ],
+    "request": "69fbabfd0f5a9f84077e0e7ab6198ca21c321b83a97ff9025b2889fd036ab342"
+  }
+}

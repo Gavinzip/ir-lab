@@ -1,0 +1,37 @@
+{
+  "request": "82e4af78cf47627f4baf9a5198ebad750827041c8d82108c5bf1bb514f8e2c38",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the performance cost and both activities, supported by D196.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1244,
+      "output": 32,
+      "total": 1276,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1404000,
+    "ms": 1601,
+    "attempts": [
+      {
+        "id": "2d00f61505974ce5b0d29ce9cdc69045",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1244,
+          "output": 32,
+          "total": 1276,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11845000,
+        "nanousd": 1404000,
+        "ms": 1582
+      }
+    ],
+    "request": "82e4af78cf47627f4baf9a5198ebad750827041c8d82108c5bf1bb514f8e2c38"
+  }
+}

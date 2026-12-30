@@ -1,0 +1,121 @@
+{
+  "id": "B16",
+  "phase": "dev",
+  "question": "Where in the Wireshark window does the Find Packet toolbar appear?",
+  "docs": [
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.27752987649098193
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.22489923962916572
+    },
+    {
+      "id": "D428",
+      "title": "6.8. Finding Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "excerpt": "Edit → Find Next ( Ctrl + N ) and Edit → Find Previous ( Ctrl + B ). Matching fields are highlighted in the protocol tree. While a search is active, the status bar can show a match counter such as [3 of 57] before the description of the selected field. If no matches are found, Wireshark shows a message in the status bar. Find in selected Packet is available only when a single packet is selected. If the selection is cleared or includes more than one packet, the checkbox is disabled and any in-packet highlighting is removed. Click Cancel on the toolbar or press Esc to close the Find Packet toolbar and clear the highlighting. 6.8.3. Finding Text in the Single-Packet Window When you view a packet in a separate window (see Figure 6.2, “Viewing a packet in a separate window” ), you can search within that window’s",
+      "score": 0.19174482039685156
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.19114900674761448
+    },
+    {
+      "id": "D403",
+      "title": "6.3. Filtering Packets While Viewing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html",
+      "excerpt": "6.3. Filtering Packets While Viewing Chapter 6. Working With Captured Packets Next 6.3. Filtering Packets While Viewing Wireshark has two filtering languages: capture filters and display filters . Capture filters are used for filtering when capturing packets and are discussed in Section 4.10, “Filtering while capturing” . Display filters are used for filtering which packets are displayed and are discussed below. For more information about display filter syntax, see the wireshark-filter(4) man page. Display filters allow you to concentrate on the packets you are interested in while hiding the currently uninteresting ones. They allow you to only display packets based on: Protocol The presence of a field The values of fields A comparison between fields …​ and a lot more! To only display packets containing a particular protocol, type the protocol name in the display filter toolbar of the Wireshark window and press enter to apply the filter. Figure 6.8,",
+      "score": 0.18307994671670505
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "The Find Packet toolbar appears between the main toolbar and the packet list. [D433]",
+      "finished": true,
+      "usage": {
+        "input": 1640,
+        "output": 55,
+        "total": 1695,
+        "cached": 1637,
+        "reasoning": 31
+      },
+      "nanousd": 359850,
+      "ms": 1696,
+      "attempts": [
+        {
+          "id": "e4841e76a18d4d27b37b1dda1776c40e",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1640,
+            "output": 55,
+            "total": 1695,
+            "cached": 1637,
+            "reasoning": 31
+          },
+          "held": 0,
+          "delta": -13889150,
+          "nanousd": 359850,
+          "ms": 1691
+        }
+      ],
+      "request": "573d0696d664d9acf586e53c9fcdce89c90d5633c6c1556e4a0b72da6c88af3f",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D433"
+      ],
+      "documents": [
+        "D433",
+        "D300",
+        "D428",
+        "D154",
+        "D403"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D433 explicitly compares the two toolbars and gives both boundaries.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

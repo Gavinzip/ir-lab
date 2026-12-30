@@ -1,0 +1,37 @@
+{
+  "request": "9acbebbb9e2db291f96ded391914f2eb301dc0fc9fa74414fb51ee5026fae544",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Summary line: Prints one line per packet, showing the columns from the Packet List pane (e.g., packet number, time, source, destination, protocol, length, and info).\n\nBytes: Prints the raw packet data as a hexadecimal dump with byte offsets and corresponding ASCII characters.\n\nSelecting both prints the summary line followed by the byte dump for each packet.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 75,
+      "total": 134,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3472000,
+    "ms": 2730,
+    "attempts": [
+      {
+        "id": "fef5096ad7e54bf9b88a3e206fda6524",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 75,
+          "total": 134,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -56976000,
+        "nanousd": 3472000,
+        "ms": 2727
+      }
+    ],
+    "request": "9acbebbb9e2db291f96ded391914f2eb301dc0fc9fa74414fb51ee5026fae544"
+  }
+}

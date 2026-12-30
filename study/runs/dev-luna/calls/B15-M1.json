@@ -1,0 +1,37 @@
+{
+  "request": "411688a3491924e2c77d85e1480b3d57f5f04ce80e2ca90717d8f8749dfa316e",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Windows installer uses the `.exe` extension, and the official macOS disk image uses `.dmg`. Both are signed by the Wireshark Foundation.",
+    "finished": true,
+    "usage": {
+      "input": 62,
+      "output": 211,
+      "total": 273,
+      "cached": 0,
+      "reasoning": 173
+    },
+    "nanousd": 111700,
+    "ms": 1526,
+    "attempts": [
+      {
+        "id": "9611110aafe74bc886ec00c59e46264c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 62,
+          "output": 211,
+          "total": 273,
+          "cached": 0,
+          "reasoning": 173
+        },
+        "held": 0,
+        "delta": -647300,
+        "nanousd": 111700,
+        "ms": 1523
+      }
+    ],
+    "request": "411688a3491924e2c77d85e1480b3d57f5f04ce80e2ca90717d8f8749dfa316e"
+  }
+}

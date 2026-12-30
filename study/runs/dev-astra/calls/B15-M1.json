@@ -1,0 +1,37 @@
+{
+  "request": "5d42da8e648bc3736babb6031a48e7697dc22b2d806a904f3e1d5470f1ab4afe",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Windows: .exe installer, signed by the Wireshark Foundation.\nmacOS: .dmg disk image, signed by the Wireshark Foundation.",
+    "finished": true,
+    "usage": {
+      "input": 62,
+      "output": 131,
+      "total": 193,
+      "cached": 0,
+      "reasoning": 94
+    },
+    "nanousd": 5736000,
+    "ms": 3840,
+    "attempts": [
+      {
+        "id": "6b6dc0042ec441eea3a09cba0ddd5e4e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 62,
+          "output": 131,
+          "total": 193,
+          "cached": 0,
+          "reasoning": 94
+        },
+        "held": 0,
+        "delta": -55008000,
+        "nanousd": 5736000,
+        "ms": 3838
+      }
+    ],
+    "request": "5d42da8e648bc3736babb6031a48e7697dc22b2d806a904f3e1d5470f1ab4afe"
+  }
+}

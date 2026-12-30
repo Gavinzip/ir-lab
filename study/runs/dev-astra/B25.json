@@ -1,0 +1,236 @@
+{
+  "id": "B25",
+  "phase": "held",
+  "question": "Who won the 2024 Wireshark Packet Diagram design award at NUK?",
+  "docs": [
+    {
+      "id": "D280",
+      "title": "3.21. The “Packet Diagram” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDiagramPaneSection.html",
+      "excerpt": "3.21. The “Packet Diagram” Pane Chapter 3. User Interface Next 3.21. The “Packet Diagram” Pane The packet diagram pane shows the current packet (selected in the “Packet List” pane) as a diagram, similar to ones used in textbooks and IETF RFCs. Figure 3.20. The “Packet Diagram” pane This pane shows the protocols and top-level protocol fields of the packet selected in the “Packet List” pane as a series of diagrams. There is a context menu (right mouse click) available. For details see Figure 6.7, “Pop-up menu of the “Packet Diagram” pane” . Prev Up Next 3.20. The “Packet Bytes” Pane Home 3.22. The Statusbar",
+      "score": 0.1286548831146168
+    },
+    {
+      "id": "D744",
+      "title": "cmospwd | Kali Linux Tools",
+      "url": "https://www.kali.org/tools/cmospwd/",
+      "excerpt": "Packages and Binaries: cmospwd Decrypt BIOS passwords from CMOS CmosPwd is a cross-platform tool to decrypt password stored in CMOS used to access a computer’s BIOS setup. This application should work out of the box on most modern systems, but some more esoteric BIOSes may not be supported or may require additional steps. Installed size: 65 KB How to install: sudo apt install cmospwd Dependencies: libc6 cmospwd A cmos/bios password recovery tool root@kali:~# cmospwd -h CmosPwd - BIOS Cracker 5.0, October 2007, Copyright 1996-2007 GRENIER Christophe, [email protected] http://www.cgsecurity.org/ Usage: cmospwd [/k[de|fr]] [/d] cmospwd [/k[de|fr]] [/d] /[wlr] cmos_backup_file write/load/restore cmospwd /k kill cmos cmospwd [/k[de|fr]] /m[01]* execute selected module /kfr french AZERTY keyboard, /kde german QWERTZ keyboard /d to dump cmos /m0010011 to execute module 3,6 and 7 NB: For Award BIOS, passwords are differents than original, but work.",
+      "score": 0.11244858623525944
+    },
+    {
+      "id": "D078",
+      "title": "TCP/IP Reference | Nmap Network Scanning",
+      "url": "https://nmap.org/book/tcpip-ref.html",
+      "excerpt": "TCP/IP Reference This book assumes basic familiarity with TCP/IP and networking concepts. You won't find a primer on the OSI seven-layer model or a rundown of the Berkeley Socket API within these pages. For a comprehensive guide to TCP/IP, I recommend “ The TCP/IP Guide ” by Charles Kozierok or the old classic “ TCP/IP Illustrated, Volume I ” by W. Richard Stevens. While TCP/IP familiarity is expected, even the best of us occasionally forget byte offsets for packet header fields and flags. This section provides quick reference diagrams and field descriptions for the IPv4, TCP, UDP, and ICMP protocols. These beautiful diagrams are used by permission of author Matt Baxter. Figure 1. IPv4 header Figure 2. TCP header Figure 3. UDP header Figure 4. ICMP header",
+      "score": 0.09251937983161201
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.08782777452496018
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.07899903745450773
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 58,
+        "output": 8,
+        "total": 66,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 784000,
+      "ms": 1457,
+      "attempts": [
+        {
+          "id": "5a4058f1294f4d649e39eea3077df7c2",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 58,
+            "output": 8,
+            "total": 66,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59536000,
+          "nanousd": 784000,
+          "ms": 1453
+        }
+      ],
+      "request": "ddfd2e6dcaed10c6e088f0b82aa08d6ede4446b46dc074aaa8f33b1e7a98156a",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1610,
+        "output": 8,
+        "total": 1618,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13200000,
+      "ms": 2109,
+      "attempts": [
+        {
+          "id": "0ff4751d842a470c9c15aaef11e07775",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1610,
+            "output": 8,
+            "total": 1618,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98416000,
+          "nanousd": 13200000,
+          "ms": 2104
+        }
+      ],
+      "request": "c81122360efe75bef8b5a831903fa002cb1df026d14202f37d2555c09d5f7621",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D280",
+        "D744",
+        "D078",
+        "D154",
+        "D017"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1610,
+        "output": 8,
+        "total": 1618,
+        "cached": 1299,
+        "reasoning": 0
+      },
+      "nanousd": 3327600,
+      "ms": 1605,
+      "attempts": [
+        {
+          "id": "9e21b1d127c64d4d8e62a49996f5661d",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1610,
+            "output": 8,
+            "total": 1618,
+            "cached": 1299,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108288400,
+          "nanousd": 3327600,
+          "ms": 1601
+        }
+      ],
+      "request": "c81122360efe75bef8b5a831903fa002cb1df026d14202f37d2555c09d5f7621",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D280",
+        "D744",
+        "D078",
+        "D154",
+        "D017"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "The corpus supplies no such award record. All methods correctly refused to infer a winner.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

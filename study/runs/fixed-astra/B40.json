@@ -1,0 +1,130 @@
+{
+  "id": "B40",
+  "phase": "dev",
+  "question": "Compare the default Wireshark update behavior with the schedule chosen by NUK laboratory 307.",
+  "docs": [
+    {
+      "id": "D554",
+      "title": "Comparing Results | Nmap Network Scanning",
+      "url": "https://nmap.org/book/zenmap-compare.html",
+      "excerpt": "at a time. Figure 12.16. Comparison tool The first step in performing a comparison is selecting two scans to compare, which are called the “ A scan ” and the “ B scan ” . The combo boxes allow you to choose from open scans. Or click the “ Open ” buttons to get scan results from a file. To compare results from the recent scans database, you must first open those scans using the search interface (see the section called “Searching Saved Results” ). The order of the two scans matters. Comparison is always done “ from ” the A scan “ to ” the B scan, regardless of the times recorded in the files. Once the two results have been chosen the comparison begins immediately. Figure 12.17 shows a comparison between two scans of several Internet hosts, run a few days apart. Figure 12.17. Comparison output The diff",
+      "score": 0.06928426476142827
+    },
+    {
+      "id": "D594",
+      "title": "Output to a Database | Nmap Network Scanning",
+      "url": "https://nmap.org/book/output-formats-output-to-database.html",
+      "excerpt": "Output to a Database A common desire is to output Nmap results to a database for easier queries and tracking. This allows users from an individual penetration tester to an international enterprise to store all of their scan results and easily compare them. The enterprise might run large scans daily and schedule queries to mail administrators of newly open ports or available machines. The penetration tester might learn of a new vulnerability and search all of his old scan results for the affected application so that he can warn the relevant clients. Researchers may scan millions of IP addresses and keep the results in a database for easy real-time queries. While these goals are laudable, Nmap offers no direct database output functionality. Not only are there too many different database types for me to support them all, but users' needs vary so dramatically that no single database schema is suitable.",
+      "score": 0.06431874367814584
+    },
+    {
+      "id": "D328",
+      "title": "Port Selection Data and Strategies | Nmap Network Scanning",
+      "url": "https://nmap.org/book/performance-port-selection.html",
+      "excerpt": "of them are almost never open. I spent a summer conducting large-scale scans to determine the prevalence of each TCP and UDP port. The results include data from scanning tens of millions of Internet IP addresses as well as enterprise networks scanned from within. This section provides empirical results you can rely on to strike the right balance between speed and effectiveness in your scans. While more than a hundred thousand (total) TCP and UDP ports exist, the vast majority of open ports fall within a much smaller set. According to our research, the top 10 TCP ports and top 1,075 UDP ports represent half of the open ports for their protocol. To catch 90% of the open ports, you need to scan 576 TCP ports and 11,307 UDP ports. By default, Nmap scans the top 1,000 ports for each scan protocol requested. This catches roughly 93% of the TCP",
+      "score": 0.06333615647259101
+    },
+    {
+      "id": "D217",
+      "title": "3.10. The “Analyze” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseAnalyzeMenuSection.html",
+      "excerpt": "3.10. The “Analyze” Menu Chapter 3. User Interface Next 3.10. The “Analyze” Menu The Wireshark Analyze menu contains the fields shown in Table 3.8, “Analyze menu items” . Figure 3.8. The “Analyze” Menu Table 3.8. Analyze menu items Menu Item Accelerator Description Display Filters…​ Displays a dialog box that allows you to create and edit display filters. You can name filters, and you can save them for future use. See Section 6.6, “Defining And Saving Filters” . Display Filter Macros…​ Shows a dialog box that allows you to create and edit display filter macros. You can name filter macros, and you can save them for future use. See Section 6.7, “Defining And Saving Filter Macros” . Display Filter Expression…​ Shows a dialog box that allows you to build a display filter expression to apply. This shows possible fields and their applicable relations and values, and allows you to search by",
+      "score": 0.05747015625900237
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.056160529542742414
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "range",
+          "format"
+        ],
+        "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1400,
+        "output": 8,
+        "total": 1408,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 11520000,
+      "ms": 1488,
+      "attempts": [
+        {
+          "id": "440e889e5bf64e39968610b68fe2de93",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1400,
+            "output": 8,
+            "total": 1408,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100352000,
+          "nanousd": 11520000,
+          "ms": 1483
+        }
+      ],
+      "request": "50afde3bafdbd428fc5c7944ac45b1ec9871a7d37b03fc58ced70841a01858a0",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D554",
+        "D594",
+        "D328",
+        "D217",
+        "D107"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 0,
+        "grounded": null
+      }
+    },
+    "feedback": "No lab schedule. L1 does not address update policy.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

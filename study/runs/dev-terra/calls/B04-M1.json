@@ -1,0 +1,37 @@
+{
+  "request": "e5fc42bf6622d89598c3ab423d2834cd6bb4b7a116c5f1ff726b23b3a0b34691",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "New versions are usually released every four to eight weeks.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 129,
+      "total": 185,
+      "cached": 0,
+      "reasoning": 112
+    },
+    "nanousd": 701000,
+    "ms": 2513,
+    "attempts": [
+      {
+        "id": "c46b311325b744b2b75546cf4987aa02",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 129,
+          "total": 185,
+          "cached": 0,
+          "reasoning": 112
+        },
+        "held": 0,
+        "delta": -6854000,
+        "nanousd": 701000,
+        "ms": 2511
+      }
+    ],
+    "request": "e5fc42bf6622d89598c3ab423d2834cd6bb4b7a116c5f1ff726b23b3a0b34691"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "bbc4345e0586d28d368c2cf28df76cde4031c7b43b3ab030ea6e742f42773eb4",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Dropping one capture file onto the main window replaces the currently loaded capture without merging it [D359]. Dropping multiple files makes Wireshark try to merge packets from the dropped files in chronological order into a newly created temporary file [D359]. File → Merge is disabled when no capture file is loaded [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1614,
+      "output": 69,
+      "total": 1683,
+      "cached": 1299,
+      "reasoning": 0
+    },
+    "nanousd": 1449900,
+    "ms": 1817,
+    "attempts": [
+      {
+        "id": "b5caf01aa9404081b573bbbf549820d3",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1614,
+          "output": 69,
+          "total": 1683,
+          "cached": 1299,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27562100,
+        "nanousd": 1449900,
+        "ms": 1807
+      }
+    ],
+    "request": "bbc4345e0586d28d368c2cf28df76cde4031c7b43b3ab030ea6e742f42773eb4"
+  }
+}

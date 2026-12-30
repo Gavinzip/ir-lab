@@ -1,0 +1,37 @@
+{
+  "request": "0bcb51e115c75ca490dc06595771720cd742ea75731a1462f701b509d9f4e778",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "- Selected packet: Limits export or printing to the selected packet. [D384]\n- Backspace: In the packet detail, jumps to the parent node. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1372,
+      "output": 40,
+      "total": 1412,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1572000,
+    "ms": 1477,
+    "attempts": [
+      {
+        "id": "1ac41c32a60140b3a7c88fea78e5e03d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1372,
+          "output": 40,
+          "total": 1412,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11973000,
+        "nanousd": 1572000,
+        "ms": 1441
+      }
+    ],
+    "request": "0bcb51e115c75ca490dc06595771720cd742ea75731a1462f701b509d9f4e778"
+  }
+}

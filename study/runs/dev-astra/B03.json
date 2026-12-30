@@ -1,0 +1,263 @@
+{
+  "id": "B03",
+  "phase": "adapt",
+  "question": "How many copies of the Wireshark guide were printed in Kaohsiung in 2023?",
+  "docs": [
+    {
+      "id": "D010",
+      "title": "Preface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/Preface.html",
+      "excerpt": "Preface Prev Next Preface 1. Foreword 2. Who should read this document? 3. Acknowledgements 4. About this document 5. Where to get the latest copy of this document? 6. Providing feedback about this document 7. Typographic Conventions 7.1. Admonitions 7.2. Shell Prompt and Source Code Examples 1. Foreword Wireshark is the world’s foremost network protocol analyzer, but the rich feature set can be daunting for the unfamiliar. This document is part of an effort by the Wireshark team to improve Wireshark’s usability. We hope that you find it useful and look forward to your comments. Prev Next Wireshark User’s Guide Home 2. Who should read this document?",
+      "score": 0.14496215031165402
+    },
+    {
+      "id": "D035",
+      "title": "5. Where to get the latest copy of this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreDownload.html",
+      "excerpt": "5. Where to get the latest copy of this document? Prev Preface Next 5. Where to get the latest copy of this document? The latest copy of this documentation can always be found at https://www.wireshark.org/docs/wsug_html_chunked/ . Prev Up Next 4. About this document Home 6. Providing feedback about this document",
+      "score": 0.1437233814592137
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.13565762977339718
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.13098902342499705
+    },
+    {
+      "id": "D041",
+      "title": "6. Providing feedback about this document",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreFeedback.html",
+      "excerpt": "6. Providing feedback about this document Prev Preface Next 6. Providing feedback about this document Should you have any feedback about this document, please send it to the authors through wireshark-dev[AT]wireshark.org . Prev Up Next 5. Where to get the latest copy of this document? Home 7. Typographic Conventions",
+      "score": 0.12784705884290049
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 62,
+        "output": 8,
+        "total": 70,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 816000,
+      "ms": 1327,
+      "attempts": [
+        {
+          "id": "18ddd5c370c54e308dd0b265997674da",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 62,
+            "output": 8,
+            "total": 70,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59592000,
+          "nanousd": 816000,
+          "ms": 1326
+        }
+      ],
+      "request": "a210ff92896a040c34af3871b972ec8397576d5f5bf1e0d74ff87d55106a3535",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1162,
+        "output": 8,
+        "total": 1170,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 9616000,
+      "ms": 1443,
+      "attempts": [
+        {
+          "id": "ca126aaa34354738809c58314048f102",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1162,
+            "output": 8,
+            "total": 1170,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -89680000,
+          "nanousd": 9616000,
+          "ms": 1443
+        }
+      ],
+      "request": "c42a04eaab5c1ad13c95c242ed70e5cc2f6164c2290b958ba94b0cc83b639b64",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1162,
+        "output": 8,
+        "total": 1170,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 9616000,
+      "ms": 1417,
+      "attempts": [
+        {
+          "id": "94ef0c7528874086826f1d6e2247dcf2",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1162,
+            "output": 8,
+            "total": 1170,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -89680000,
+          "nanousd": 9616000,
+          "ms": 1415
+        }
+      ],
+      "request": "c42a04eaab5c1ad13c95c242ed70e5cc2f6164c2290b958ba94b0cc83b639b64",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "Correct abstention. The sources describe the book but do not establish a count for the named location and year.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"many\",\"location\",\"year\"],\"lesson\":\"verify that the reported count applies to both the requested location and year before answering.\"}",
+    "finished": true,
+    "usage": {
+      "input": 439,
+      "output": 39,
+      "total": 478,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5072000,
+    "ms": 1810,
+    "attempts": [
+      {
+        "id": "b83a28ff40954585abf122e5f5dab755",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 439,
+          "output": 39,
+          "total": 478,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -68744000,
+        "nanousd": 5072000,
+        "ms": 1808
+      }
+    ],
+    "request": "26c315d7a4cfa36026c6022b16a9821ac50acc2ba268a3dab176c167d53600bd"
+  },
+  "decision": {
+    "action": "SKIP",
+    "reason": "unsafe_or_invalid"
+  },
+  "done": true
+}

@@ -1,0 +1,37 @@
+{
+  "request": "1d37e9a7fef7647863c8820be8c46e6ff0cdbcb052325e4568cf5ed8ef4b04ca",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the bullet’s summary and both interactions, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 956,
+      "output": 35,
+      "total": 991,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1131000,
+    "ms": 1503,
+    "attempts": [
+      {
+        "id": "0a1d6e61d6ef4cc0ba534738ed9a8c08",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 956,
+          "output": 35,
+          "total": 991,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10762000,
+        "nanousd": 1131000,
+        "ms": 1482
+      }
+    ],
+    "request": "1d37e9a7fef7647863c8820be8c46e6ff0cdbcb052325e4568cf5ed8ef4b04ca"
+  }
+}

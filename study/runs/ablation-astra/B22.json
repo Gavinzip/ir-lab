@@ -1,0 +1,316 @@
+{
+  "id": "B22",
+  "phase": "held",
+  "question": "When printing packets in Wireshark which dialog control sets page size and orientation?",
+  "docs": [
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the same fields as the packet list. Details Print details for each packet. Bytes Print a hex dump of each packet. Packet Range Select the packets to be printed. See Section 5.9, “The “Packet Range” Frame” for details. Page Setup…​ lets you select the page size and orientation. Print…​ prints to your default printer. Cancel will close the dialog without printing. Help will display this section of the “User’s Guide”. Prev Up Next 5.7. Exporting Data Home 5.9. The “Packet Range”",
+      "score": 0.2951819105890239
+    },
+    {
+      "id": "D359",
+      "title": "5.4. Merging Capture Files",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html",
+      "excerpt": "5.4. Merging Capture Files Chapter 5. File Input, Output, And Printing Next 5.4. Merging Capture Files Sometimes you need to merge several capture files into one. For example, this can be useful if you have captured simultaneously from multiple interfaces at once (e.g., using multiple instances of Wireshark). There are three ways to merge capture files using Wireshark: Use the File → Merge menu to open the “Merge” dialog. See Section 5.4.1, “The “Merge Capture File” Dialog Box” for details. This menu item will be disabled unless you have loaded a capture file. Use drag and drop to drop multiple files on the main window. Wireshark will try to merge the packets in chronological order from the dropped files into a newly created temporary file. If you drop a single file, it will simply replace the existing capture. Use the mergecap tool from the command line to merge capture files.",
+      "score": 0.1432432529168493
+    },
+    {
+      "id": "D369",
+      "title": "5.6. File Sets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html",
+      "excerpt": "5.6. File Sets Chapter 5. File Input, Output, And Printing Next 5.6. File Sets When using the “Multiple Files” option while doing a capture (see: Section 4.8, “Capture files and file modes” ), the capture data is spread over several capture files, called a file set. As it can become tedious to work with a file set by hand, Wireshark provides some features to handle these file sets in a convenient way. How does Wireshark detect the files of a file set? A filename in a file set uses the format Prefix_DateTime_NumberSuffix (or, prior to Wireshark 4.4.0, Prefix_Number_DateTimeSuffix) which might look something like test_20250714183910_00001.pcap . All files of a file set share the same prefix (e.g., “test”) and suffix (e.g., “.pcap”) and a varying middle part. Files are also allowed to have a second compression suffix of types that Wireshark can open; the compression suffix does not have to match",
+      "score": 0.1343571138923085
+    },
+    {
+      "id": "D182",
+      "title": "3.5. The “File” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "excerpt": "files in a file set. It pops up the Wireshark List File Set dialog box (which is discussed further in Section 5.6, “File Sets” ). File Set → Next File If the currently loaded file is part of a file set, jump to the next file in the set. If it isn’t part of a file set or just the last file in that set, this item is greyed out. File Set → Previous File If the currently loaded file is part of a file set, jump to the previous file in the set. If it isn’t part of a file set or just the first file in that set, this item is greyed out. Export Specified Packets…​ This menu item allows you to export all (or some) of the packets in the capture file to file. It pops up the Wireshark Export dialog box (which is discussed further in",
+      "score": 0.12652418473039626
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.12238644197951863
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The “Page Setup…” control in the Print dialog lets you select the page size and orientation. [D379]",
+      "finished": true,
+      "usage": {
+        "input": 1318,
+        "output": 27,
+        "total": 1345,
+        "cached": 1246,
+        "reasoning": 0
+      },
+      "nanousd": 2154400,
+      "ms": 1723,
+      "attempts": [
+        {
+          "id": "981930b1064f40938ce23b381f38cdc1",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1318,
+            "output": 27,
+            "total": 1345,
+            "cached": 1246,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100709600,
+          "nanousd": 2154400,
+          "ms": 1719
+        }
+      ],
+      "request": "a4bfa2bc758af7fb1be1e7fd7f3e3bb630f2b53a6a490ffbfc57e131e0294b4f",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D379"
+      ],
+      "documents": [
+        "D379",
+        "D359",
+        "D369",
+        "D182",
+        "D300"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The “Page Setup…” control in the Print dialog lets you select the page size and orientation [D379].",
+      "finished": true,
+      "usage": {
+        "input": 1466,
+        "output": 26,
+        "total": 1492,
+        "cached": 1246,
+        "reasoning": 0
+      },
+      "nanousd": 3298400,
+      "ms": 2000,
+      "attempts": [
+        {
+          "id": "37a646802c2a4b4cb8b78c219b7d4d55",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1466,
+            "output": 26,
+            "total": 1492,
+            "cached": 1246,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -105429600,
+          "nanousd": 3298400,
+          "ms": 1993
+        }
+      ],
+      "request": "c153b253a9804f85951ee5e2c2131ce70e8156ad3417a69bce2e0cc7e29aef6d",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D379"
+      ],
+      "documents": [
+        "D379",
+        "D359",
+        "D369",
+        "D182",
+        "D300"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The “Page Setup…” control in the Print dialog lets you select the page size and orientation [D379].",
+      "finished": true,
+      "usage": {
+        "input": 1557,
+        "output": 26,
+        "total": 1583,
+        "cached": 1246,
+        "reasoning": 0
+      },
+      "nanousd": 4026400,
+      "ms": 1516,
+      "attempts": [
+        {
+          "id": "4a0306b813be406c858f88a25d2f3e59",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1557,
+            "output": 26,
+            "total": 1583,
+            "cached": 1246,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108581600,
+          "nanousd": 4026400,
+          "ms": 1508
+        }
+      ],
+      "request": "cab7b99e69bda8407f31975320aab9ce568fc4b7388002d1176c2678ffb6d0c7",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D379"
+      ],
+      "documents": [
+        "D379",
+        "D359",
+        "D369",
+        "D182",
+        "D300"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The “Page Setup…” control in the Print dialog box lets you select the page size and orientation [D379].",
+      "finished": true,
+      "usage": {
+        "input": 1557,
+        "output": 27,
+        "total": 1584,
+        "cached": 1246,
+        "reasoning": 0
+      },
+      "nanousd": 4066400,
+      "ms": 1947,
+      "attempts": [
+        {
+          "id": "bebf50922ef34d3e974ab24d2f342bb1",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1557,
+            "output": 27,
+            "total": 1584,
+            "cached": 1246,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108541600,
+          "nanousd": 4066400,
+          "ms": 1939
+        }
+      ],
+      "request": "cab7b99e69bda8407f31975320aab9ce568fc4b7388002d1176c2678ffb6d0c7",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D379"
+      ],
+      "documents": [
+        "D379",
+        "D359",
+        "D369",
+        "D182",
+        "D300"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D379 supports Page Setup.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

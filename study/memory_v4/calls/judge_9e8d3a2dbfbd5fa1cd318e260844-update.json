@@ -1,0 +1,37 @@
+{
+  "request": "0906a71735a14d20a5db33393579b49469079435dea33f379229208499b4a63e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the bullet’s summary and both hover and click actions, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 958,
+      "output": 38,
+      "total": 996,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1148000,
+    "ms": 2138,
+    "attempts": [
+      {
+        "id": "ca431f840d9346e0807372c5070c3f85",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 958,
+          "output": 38,
+          "total": 996,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10757000,
+        "nanousd": 1148000,
+        "ms": 2123
+      }
+    ],
+    "request": "0906a71735a14d20a5db33393579b49469079435dea33f379229208499b4a63e"
+  }
+}

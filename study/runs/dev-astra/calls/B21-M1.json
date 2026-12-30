@@ -1,0 +1,37 @@
+{
+  "request": "0b907d0db73ffc249e25bdc702f7b1d4213ee3f396b43e7692146d536b5a2e81",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Packet List pane: Displays a summary of each captured packet, including its number, timestamp, source, destination, protocol, length, and other information.\n\nPacket Diagram pane: Displays a graphical representation of the selected packet’s structure, showing protocol fields, their sizes, and their positions within the packet.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 63,
+      "total": 120,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2976000,
+    "ms": 2509,
+    "attempts": [
+      {
+        "id": "061b814621e043e5bcd049e066d2e200",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 63,
+          "total": 120,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57424000,
+        "nanousd": 2976000,
+        "ms": 2506
+      }
+    ],
+    "request": "0b907d0db73ffc249e25bdc702f7b1d4213ee3f396b43e7692146d536b5a2e81"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "8f2d175abe622edd7532c8b083a838e894981e0836ff47172993dea7831bd899",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "F1.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 7,
+      "total": 65,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 186000,
+    "ms": 1083,
+    "attempts": [
+      {
+        "id": "6e614f0e6e5f489b99764ee113fa9e8b",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 7,
+          "total": 65,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14906000,
+        "nanousd": 186000,
+        "ms": 1080
+      }
+    ],
+    "request": "8f2d175abe622edd7532c8b083a838e894981e0836ff47172993dea7831bd899"
+  }
+}

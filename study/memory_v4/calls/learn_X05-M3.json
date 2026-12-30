@@ -1,0 +1,37 @@
+{
+  "request": "8edd1394a5a65cbb8b55f90e0fc05e1aa8f8c6648d75c56d1bb6f3c33a6171a5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Open shows a file-open dialog for loading a capture file for viewing. Import from Hex Dump shows an import dialog for a text file containing a hex dump [D182]; Wireshark writes the described data to a temporary libpcap capture file [D364].",
+    "finished": true,
+    "usage": {
+      "input": 1600,
+      "output": 57,
+      "total": 1657,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1885000,
+    "ms": 2129,
+    "attempts": [
+      {
+        "id": "0085b6d9f5024a7292d829ad690e7282",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1600,
+          "output": 57,
+          "total": 1657,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12611000,
+        "nanousd": 1885000,
+        "ms": 2101
+      }
+    ],
+    "request": "8edd1394a5a65cbb8b55f90e0fc05e1aa8f8c6648d75c56d1bb6f3c33a6171a5"
+  }
+}

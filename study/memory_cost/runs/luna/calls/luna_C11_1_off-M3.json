@@ -1,0 +1,37 @@
+{
+  "request": "b86b78d52deb2faab0d8c7bc07df571177756c195bce4fd7c56b80d28f7c0e6a",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Below the configured maximum, each “Next file” switch creates a new file. Once the limit is reached, each switch replaces the oldest file, forming a ring buffer. [D325]\n\nFile Sets are identified by matching the current file’s prefix and suffix among files in its directory. [D369] Multiple sets with the same prefix and suffix may be mistaken for one set; renaming files or spreading them across directories can prevent Wireshark from finding all members of a set. [D369]",
+    "finished": true,
+    "usage": {
+      "input": 1115,
+      "output": 105,
+      "total": 1220,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 164000,
+    "ms": 1214,
+    "attempts": [
+      {
+        "id": "e6a6c22c52934029a7cce83578b55faf",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1115,
+          "output": 105,
+          "total": 1220,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1097300,
+        "nanousd": 164000,
+        "ms": 1202
+      }
+    ],
+    "request": "b86b78d52deb2faab0d8c7bc07df571177756c195bce4fd7c56b80d28f7c0e6a"
+  }
+}

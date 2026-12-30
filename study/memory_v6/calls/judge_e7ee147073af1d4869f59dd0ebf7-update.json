@@ -1,0 +1,37 @@
+{
+  "request": "686f3c4df60b5909204ba7cc3c07cc37fd0d4aab25ffcba6ca7181535efbb26d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly states that the relative offset is entered in hours, minutes, and seconds.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1166,
+      "output": 35,
+      "total": 1201,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1341000,
+    "ms": 1358,
+    "attempts": [
+      {
+        "id": "dc2b1a7ef3074c8abd2318aa6221162e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1166,
+          "output": 35,
+          "total": 1201,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11368000,
+        "nanousd": 1341000,
+        "ms": 1338
+      }
+    ],
+    "request": "686f3c4df60b5909204ba7cc3c07cc37fd0d4aab25ffcba6ca7181535efbb26d"
+  }
+}

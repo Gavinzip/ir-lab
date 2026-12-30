@@ -1,0 +1,37 @@
+{
+  "request": "14ee5f866a6f1abf08f41d1dab6f15d57eb8fbfb9ae617ef445b9c29fa96c572",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "At any given time, at least two branches are supported; preferably, exactly two are supported. [D073] Each release has a minimum support lifetime of 18 months. [D073] Support may be extended to 24 or 30 months. [D073] For X.Y, support ends when the later of its minimum lifetime or the release of X.Y+4 occurs. [D073]",
+    "finished": true,
+    "usage": {
+      "input": 1191,
+      "output": 86,
+      "total": 1277,
+      "cached": 1188,
+      "reasoning": 0
+    },
+    "nanousd": 55180,
+    "ms": 1770,
+    "attempts": [
+      {
+        "id": "18fc8a4061144360914a15066aacc11e",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1191,
+          "output": 86,
+          "total": 1277,
+          "cached": 1188,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1238720,
+        "nanousd": 55180,
+        "ms": 1759
+      }
+    ],
+    "request": "14ee5f866a6f1abf08f41d1dab6f15d57eb8fbfb9ae617ef445b9c29fa96c572"
+  }
+}

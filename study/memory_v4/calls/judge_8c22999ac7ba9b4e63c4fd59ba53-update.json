@@ -1,0 +1,37 @@
+{
+  "request": "eb2bd087ad75ead7e3b0727fe7700a920ba6c8a20d21adcd3e5e0ec08d27b320",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both controls’ disabled and selected-filter behavior, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1122,
+      "output": 35,
+      "total": 1157,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1297000,
+    "ms": 1674,
+    "attempts": [
+      {
+        "id": "14e916bad6904c27b40f94ef0348c7cd",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1122,
+          "output": 35,
+          "total": 1157,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11455000,
+        "nanousd": 1297000,
+        "ms": 1643
+      }
+    ],
+    "request": "eb2bd087ad75ead7e3b0727fe7700a920ba6c8a20d21adcd3e5e0ec08d27b320"
+  }
+}

@@ -1,0 +1,50 @@
+question,kind,document,rank,url,start,end_exclusive,phrase
+C01,required,D359,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html,198,229,disabled unless you have loaded
+C01,required,D359,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html,322,369,try to merge the packets in chronological order
+C01,required,D359,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html,400,428,newly created temporary file
+C01,required,D359,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html,465,500,simply replace the existing capture
+C02,required,D354,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOSaveSection.html,210,256,"With Zstandard 1.4.0 or newer, negative levels"
+C02,required,D354,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOSaveSection.html,560,588,applies when TShark rewrites
+C02,required,D354,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOSaveSection.html,710,801,"Editcap, Mergecap and Dumpcap use the library default level and do not read this preference"
+C02,required,D354,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOSaveSection.html,806,843,does not change TShark’s live capture
+C03,required,D384,4,https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html,405,424,Only marked packets
+C03,required,D384,4,https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html,464,517,First to last marked Lets you mark an inclusive range
+C03,required,D389,2,https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketFormatSection.html,446,492,column headers before each packet summary line
+C03,required,D389,2,https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketFormatSection.html,741,802,expanded in the same way as the most recently selected packet
+C04,required,D453,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html,15,130,"Time shifts are applied to all packets in the capture, including ignored packets and packets that are not displayed"
+C04,required,D453,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html,510,547,an * beside its name in the title bar
+C04,required,D453,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html,549,632,"Beginning with Wireshark 4.2.0, saving the file will write the corrected timestamps"
+C04,required,D453,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html,716,746,dialog will prompt you to save
+C04,required,D453,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html,788,844,unless that warning has been disabled in the preferences
+C05,required,D073,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html,383,433,At least two (and preferably exactly two) branches
+C05,required,D073,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html,509,529,minimum of 18 months
+C05,required,D073,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html,539,575,might be extended to 24 or 30 months
+C05,required,D073,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html,706,754,"version X.Y+4 is released, whichever comes later"
+C06,required,D384,3,https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html,405,424,Only marked packets
+C06,required,D384,3,https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html,781,818,Don’t export or print ignored packets
+C06,required,D438,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkMarkPacketSection.html,105,155,"black background, regardless of the coloring rules"
+C06,required,D438,1,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkMarkPacketSection.html,339,375,lost when the capture file is closed
+C06,required,D443,2,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkIgnorePacketSection.html,248,318,"white background and grey foreground, regardless of the coloring rules"
+C06,required,D443,2,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkIgnorePacketSection.html,414,450,lost when the capture file is closed
+C07,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,162,190,Prefix_DateTime_NumberSuffix
+C07,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,196,250,"prior to Wireshark 4.4.0, Prefix_Number_DateTimeSuffix"
+C07,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,341,362,share the same prefix
+C07,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,465,523,second compression suffix of types that Wireshark can open
+C07,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,529,570,compression suffix does not have to match
+C07,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,648,697,directory where the currently loaded file resides
+C08,required,D274,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketBytesPaneSection.html,507,597,"holding down the Ctrl button while moving the mouse, the highlighted field will not change"
+C08,required,D274,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketBytesPaneSection.html,621,653,context menu (right mouse click)
+C08,required,D274,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketBytesPaneSection.html,723,765,stored in the selected profile recent file
+C08,required,D428,3,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html,699,796,"includes more than one packet, the checkbox is disabled and any in-packet highlighting is removed"
+C09,required,D203,2,https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html,579,649,"selected field doesn’t correspond to a packet, this item is greyed out"
+C09,required,D269,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html,373,454,generate additional protocol information which isn’t present in the captured data
+C09,required,D269,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html,476,503,enclosed in square brackets
+C09,required,D269,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html,653,693,detects a relationship to another packet
+C09,required,D269,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html,764,796,underlined and displayed in blue
+C09,required,D269,1,https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html,805,848,"double-click on a link, Wireshark will jump"
+C10,distractor,D073,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html,114,150,might be extended to 24 or 30 months
+C11,required,D325,2,https://www.wireshark.org/docs/wsug_html_chunked/ChCapCaptureFiles.html,685,712,newly created file if value
+C11,required,D325,2,https://www.wireshark.org/docs/wsug_html_chunked/ChCapCaptureFiles.html,759,795,otherwise it will replace the oldest
+C11,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,294,365,"same prefix and suffix, Wireshark will detect them as a single file set"
+C11,required,D369,1,https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html,381,465,renamed or spread over several directories the mechanism will fail to find all files
+C12,distractor,D428,3,https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html,491,533,can show a match counter such as [3 of 57]

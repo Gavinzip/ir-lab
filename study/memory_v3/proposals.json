@@ -1,0 +1,113 @@
+{
+  "candidates": [
+    {
+      "id": "V1",
+      "family": "effects",
+      "observations": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "sources": [
+        "A01",
+        "B18",
+        "B36"
+      ],
+      "skill": "both",
+      "lesson": "Check each alternative for its immediate action, resulting state and secondary effects, cite each separately and abstain from unsupported distinctions.",
+      "apply_when": "contrasting the effects of alternative operations or opposing control states",
+      "avoid_when": "asking only about available choices or prerequisites for an operation",
+      "keywords": [
+        "changes",
+        "effects",
+        "resets",
+        "clears",
+        "applies",
+        "checking",
+        "unchecking",
+        "opens"
+      ],
+      "avoid": [
+        "prerequisites",
+        "requirements",
+        "availability",
+        "limitations"
+      ]
+    },
+    {
+      "id": "V2",
+      "family": "output",
+      "observations": [
+        "supported",
+        "supported",
+        "unsupported_claim"
+      ],
+      "sources": [
+        "B02",
+        "B21",
+        "B07"
+      ],
+      "skill": "comparison",
+      "lesson": "Verify each output role independently, cite selection and content claims separately, and abstain from generalizing beyond the evidence.",
+      "apply_when": "contrasting components that select format or display output",
+      "avoid_when": "only isolated actions suggest a broader component purpose",
+      "keywords": [
+        "output",
+        "selection",
+        "format",
+        "display",
+        "contents",
+        "printed",
+        "panes",
+        "summary"
+      ],
+      "avoid": [
+        "shortcut",
+        "operation",
+        "prerequisite",
+        "exception"
+      ]
+    },
+    {
+      "id": "V3",
+      "family": "conditions",
+      "observations": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "sources": [
+        "A04",
+        "B04",
+        "B05"
+      ],
+      "skill": "both",
+      "lesson": "Check each requested option and limit, preserve prerequisites and degrees of certainty, cite distinct claims separately, and abstain when evidence is insufficient.",
+      "apply_when": "Questions concern conditional availability typical ranges or possible extensions beyond minimum limits",
+      "avoid_when": "Questions concern operational effects or displayed content rather than conditions",
+      "keywords": [
+        "minimum",
+        "maximum",
+        "usually",
+        "possible",
+        "optional",
+        "available",
+        "extended",
+        "depending",
+        "required"
+      ],
+      "avoid": [
+        "displayed",
+        "printed",
+        "exported",
+        "deleted",
+        "modified"
+      ]
+    }
+  ],
+  "decisions": {
+    "effects": "accepted",
+    "output": "accepted",
+    "conditions": "accepted"
+  }
+}

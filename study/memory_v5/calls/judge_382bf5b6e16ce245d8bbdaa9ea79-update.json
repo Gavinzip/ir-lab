@@ -1,0 +1,37 @@
+{
+  "request": "686b552dcd5668bafc6ec22f61ab02165bade4cb96b1b57d5e8888b79a3f3832",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The excerpt supports both the directory limitation and the potential merging of matching file sets.\"}",
+    "finished": true,
+    "usage": {
+      "input": 976,
+      "output": 32,
+      "total": 1008,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1136000,
+    "ms": 1723,
+    "attempts": [
+      {
+        "id": "4a95cc33d5cf423dabad11519971279a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 976,
+          "output": 32,
+          "total": 1008,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10622000,
+        "nanousd": 1136000,
+        "ms": 1655
+      }
+    ],
+    "request": "686b552dcd5668bafc6ec22f61ab02165bade4cb96b1b57d5e8888b79a3f3832"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "8d74dde9f92106de3c2c8f95aa51489283f361835766e2770ea4fead2219e34c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes both counts and the conditions for showing Marked and Dropped, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1366,
+      "output": 40,
+      "total": 1406,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1566000,
+    "ms": 2257,
+    "attempts": [
+      {
+        "id": "dc54865ffea8454783248fb0f603c928",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1366,
+          "output": 40,
+          "total": 1406,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11780000,
+        "nanousd": 1566000,
+        "ms": 2200
+      }
+    ],
+    "request": "8d74dde9f92106de3c2c8f95aa51489283f361835766e2770ea4fead2219e34c"
+  }
+}

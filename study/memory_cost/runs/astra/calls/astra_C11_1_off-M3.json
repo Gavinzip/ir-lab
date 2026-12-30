@@ -1,0 +1,37 @@
+{
+  "request": "e4ad47e86ad89006f38e0c3ce6c0e2ef1799931b5f0a2ad8c1a5edc811d60b0e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Below the ring buffer limit, each “Next file every” switch creates a new file without replacing any file [D325]. Once the limit is reached, each switch replaces the oldest previously used file [D325].\n\nWireshark scans only the current file’s directory and may mistakenly combine separate File Sets with matching prefixes and suffixes into one set [D369]. Conversely, it may miss members of a set if files were renamed or spread across several directories [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1115,
+      "output": 99,
+      "total": 1214,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 12880000,
+    "ms": 3276,
+    "attempts": [
+      {
+        "id": "c4d169a36b80427cb02437d599adcc41",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1115,
+          "output": 99,
+          "total": 1214,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -88048000,
+        "nanousd": 12880000,
+        "ms": 3263
+      }
+    ],
+    "request": "e4ad47e86ad89006f38e0c3ce6c0e2ef1799931b5f0a2ad8c1a5edc811d60b0e"
+  }
+}

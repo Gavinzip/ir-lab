@@ -1,0 +1,37 @@
+{
+  "request": "d800022c90d1eccb691ea157268daa02eb5c1ffe9a37360b51f1499e72f415c5",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"range\",\"units\"],\"lesson\":\"Verify frequency answers preserve both the stated range and its time units, without turning usual timing into a guarantee.\"}",
+    "finished": true,
+    "usage": {
+      "input": 400,
+      "output": 176,
+      "total": 576,
+      "cached": 0,
+      "reasoning": 132
+    },
+    "nanousd": 128000,
+    "ms": 2703,
+    "attempts": [
+      {
+        "id": "eda6e6be885649819a1a58640a5b7e7a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 400,
+          "output": 176,
+          "total": 576,
+          "cached": 0,
+          "reasoning": 132
+        },
+        "held": 0,
+        "delta": -779200,
+        "nanousd": 128000,
+        "ms": 2700
+      }
+    ],
+    "request": "d800022c90d1eccb691ea157268daa02eb5c1ffe9a37360b51f1499e72f415c5"
+  }
+}

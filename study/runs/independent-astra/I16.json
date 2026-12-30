@@ -1,0 +1,240 @@
+{
+  "id": "I16",
+  "phase": "independent",
+  "question": "What shortcut brings up Go to Packet in Wireshark's Go menu?",
+  "docs": [
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.20991552045454737
+    },
+    {
+      "id": "D248",
+      "title": "3.15. The “Help” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseHelpMenuSection.html",
+      "excerpt": "3.15. The “Help” Menu Chapter 3. User Interface Next 3.15. The “Help” Menu The Wireshark Help menu contains the fields shown in Table 3.13, “Help menu items” . Figure 3.13. The “Help” Menu Table 3.13. Help menu items Menu Item Accelerator Description User’s Guide F1 This menu item brings up the Wireshark User’s Guide you’re reading right now. Manual Pages → …​ This menu item starts a Web browser showing one of the locally installed html manual pages. Website This menu item starts a Web browser showing the webpage from: https://www.wireshark.org/ . FAQs This menu item starts a Web browser showing various FAQs. Downloads This menu item starts a Web browser showing the downloads from: https://www.wireshark.org/download.html . Wiki This menu item starts a Web browser showing the front page from: https://wiki.wireshark.org/ . Sample Captures This menu item starts a Web browser showing the sample captures from: https://wiki.wireshark.org/SampleCaptures . Release Notes",
+      "score": 0.1882952349606229
+    },
+    {
+      "id": "D175",
+      "title": "3.4. The Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "excerpt": "The main menu contains the following items: File This menu contains items to open and merge capture files, save, print, or export capture files in whole or in part, and to quit the Wireshark application. See Section 3.5, “The “File” Menu” . Edit This menu contains items to find a packet, set a time reference, or mark one or more packets, handle configuration profiles, and set your preferences; (cut, copy, and paste are not presently implemented). See Section 3.6, “The “Edit” Menu” . View This menu controls the display of the captured data, including colorization of packets, zooming the font, showing a packet in a separate window, expanding and collapsing trees in packet details, …​. See Section 3.7, “The “View” Menu” . Go This menu contains items to go to a specific packet. See Section 3.8, “The “Go” Menu” . Capture This menu allows you to start and stop captures",
+      "score": 0.1833396087673428
+    },
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.16228358880648208
+    },
+    {
+      "id": "D189",
+      "title": "3.6. The “Edit” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseEditMenuSection.html",
+      "excerpt": "3.6. The “Edit” Menu Chapter 3. User Interface Next 3.6. The “Edit” Menu The Wireshark Edit menu contains the fields shown in Table 3.3, “Edit menu items” . Figure 3.4. The “Edit” Menu Table 3.3. Edit menu items Menu Item Accelerator Description Copy These menu items will copy the packet list, packet detail, or properties of the currently selected packet to the clipboard. Find Packet…​ Ctrl + F This menu item brings up a toolbar that allows you to find a packet by many criteria. There is further information on finding packets in Section 6.8, “Finding Packets” . Find Next Ctrl + N This menu item tries to find the next packet matching the settings from “Find Packet…​”. Find Previous Ctrl + B This menu item tries to find the previous packet matching the settings from “Find Packet…​”. Mark/Unmark Selected Ctrl + M This menu item marks the currently selected",
+      "score": 0.15347270255298945
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Ctrl+G",
+      "finished": true,
+      "usage": {
+        "input": 56,
+        "output": 7,
+        "total": 63,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 728000,
+      "ms": 1404,
+      "attempts": [
+        {
+          "id": "9397b8534ad44de384085b0bfbd5ebdf",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 56,
+            "output": 7,
+            "total": 63,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59576000,
+          "nanousd": 728000,
+          "ms": 1398
+        }
+      ],
+      "request": "9b7982f71c2784578e2eb1d0db78b1d6c970b577fe33a2bc8bc452dba2fc02fa",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Ctrl + G [D203].",
+      "finished": true,
+      "usage": {
+        "input": 1622,
+        "output": 11,
+        "total": 1633,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13416000,
+      "ms": 1785,
+      "attempts": [
+        {
+          "id": "d3a169880c9743deb4a857fb3da64bc5",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1622,
+            "output": 11,
+            "total": 1633,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100592000,
+          "nanousd": 13416000,
+          "ms": 1777
+        }
+      ],
+      "request": "c0e4227883e08e0207a925d4230905090aa9839cb0e25750f3439ead7d27a00f",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D203"
+      ],
+      "documents": [
+        "D203",
+        "D248",
+        "D175",
+        "D433",
+        "D189"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Ctrl + G [D203].",
+      "finished": true,
+      "usage": {
+        "input": 1622,
+        "output": 11,
+        "total": 1633,
+        "cached": 1311,
+        "reasoning": 0
+      },
+      "nanousd": 3452400,
+      "ms": 1638,
+      "attempts": [
+        {
+          "id": "744a3afdc5294373a64a11cf2b6bfbcf",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1622,
+            "output": 11,
+            "total": 1633,
+            "cached": 1311,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -110555600,
+          "nanousd": 3452400,
+          "ms": 1628
+        }
+      ],
+      "request": "c0e4227883e08e0207a925d4230905090aa9839cb0e25750f3439ead7d27a00f",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D203"
+      ],
+      "documents": [
+        "D203",
+        "D248",
+        "D175",
+        "D433",
+        "D189"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D203 explicitly lists Ctrl+G.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

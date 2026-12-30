@@ -1,0 +1,37 @@
+{
+  "request": "bef9b439d137a896f54fd784a49619324f89e88a3c876a66cddf47baedb5f4d1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Show bytes as bits displays byte data as binary digits in the Packet Bytes pane. [D398]\n\nWhen saving, the packet types captured can affect which capture formats are available. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1486,
+      "output": 43,
+      "total": 1529,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1701000,
+    "ms": 2195,
+    "attempts": [
+      {
+        "id": "8cbe5ce43f0d4b68ac5d274d1c0c4cf7",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1486,
+          "output": 43,
+          "total": 1529,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11975000,
+        "nanousd": 1701000,
+        "ms": 2169
+      }
+    ],
+    "request": "bef9b439d137a896f54fd784a49619324f89e88a3c876a66cddf47baedb5f4d1"
+  }
+}

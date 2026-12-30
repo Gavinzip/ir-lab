@@ -1,0 +1,37 @@
+{
+  "request": "43d7424837ad2d4fc2c7ce8f05397812f36e1c174c7e314180320e552055e3ae",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Dragging one capture file onto Wireshark replaces the currently open capture file. Dragging several capture files merges them chronologically into a new temporary capture file, replacing the currently open capture.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 130,
+      "total": 186,
+      "cached": 0,
+      "reasoning": 87
+    },
+    "nanousd": 5648000,
+    "ms": 4000,
+    "attempts": [
+      {
+        "id": "435c78681b0b4d61aa86fd20327f6596",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 130,
+          "total": 186,
+          "cached": 0,
+          "reasoning": 87
+        },
+        "held": 0,
+        "delta": -54840000,
+        "nanousd": 5648000,
+        "ms": 3992
+      }
+    ],
+    "request": "43d7424837ad2d4fc2c7ce8f05397812f36e1c174c7e314180320e552055e3ae"
+  }
+}

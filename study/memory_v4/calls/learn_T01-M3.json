@@ -1,0 +1,37 @@
+{
+  "request": "be64ce6bafbcaf385dbdc132182b7ea470f80c899fa5e43e7429aece7a0b81be",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "OK saves the filter settings and closes the dialog [D418]. Cancel closes the dialog without saving any changes [D418].",
+    "finished": true,
+    "usage": {
+      "input": 1579,
+      "output": 29,
+      "total": 1608,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1724000,
+    "ms": 1447,
+    "attempts": [
+      {
+        "id": "91e7fa9283574ccca988eb5a3417ddb5",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1579,
+          "output": 29,
+          "total": 1608,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12962000,
+        "nanousd": 1724000,
+        "ms": 1438
+      }
+    ],
+    "request": "be64ce6bafbcaf385dbdc132182b7ea470f80c899fa5e43e7429aece7a0b81be"
+  }
+}

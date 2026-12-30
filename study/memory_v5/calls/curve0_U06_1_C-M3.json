@@ -1,0 +1,37 @@
+{
+  "request": "740f81f67e40f28055a4b77f83d1a2f9a7243f2d49ed684abe79539785c48d99",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A single reference packet applies a fixed offset, correcting clock skew [D453]. Two reference packets produce a linearly computed correction for all other packets, correcting clock drift [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1497,
+      "output": 41,
+      "total": 1538,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1702000,
+    "ms": 1491,
+    "attempts": [
+      {
+        "id": "4aab114f9a254426888d9845966ca93d",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1497,
+          "output": 41,
+          "total": 1538,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12634000,
+        "nanousd": 1702000,
+        "ms": 1477
+      }
+    ],
+    "request": "740f81f67e40f28055a4b77f83d1a2f9a7243f2d49ed684abe79539785c48d99"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "5fe2ba3d7c89f8f3718f28b184a31d803e8e2fe520807e32de2285d9c7b23983",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Checked: Exports or prints all Packet Bytes tabs, each preceded by its tab label [D389].\n\nUnchecked: Exports or prints only the first tab, containing frame data directly from the capture file. Other tabs, such as decrypted, reassembled, or aligned data, are excluded [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1546,
+      "output": 65,
+      "total": 1611,
+      "cached": 1543,
+      "reasoning": 0
+    },
+    "nanousd": 405150,
+    "ms": 1768,
+    "attempts": [
+      {
+        "id": "e63e9cb92bd54d80919bc7f9d7ab1ede",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1546,
+          "output": 65,
+          "total": 1611,
+          "cached": 1543,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13989850,
+        "nanousd": 405150,
+        "ms": 1764
+      }
+    ],
+    "request": "5fe2ba3d7c89f8f3718f28b184a31d803e8e2fe520807e32de2285d9c7b23983"
+  }
+}

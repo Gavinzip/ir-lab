@@ -1,0 +1,344 @@
+{
+  "id": "B04",
+  "phase": "adapt",
+  "question": "According to Updating Wireshark, how often are new versions usually released?",
+  "docs": [
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "2.8. Updating Wireshark Chapter 2. Building and Installing Wireshark Next 2.8. Updating Wireshark By default, Wireshark on Windows and macOS will check for new versions and notify you when they are available. If you have the Check for updates preference disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered)",
+      "score": 0.2010624565754908
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute your improvements back to the Wireshark team. You gain three benefits by contributing your improvements back to the community: Other people who find your contributions useful will appreciate them, and you will know that you have helped people in the same way that the developers of Wireshark have helped you. The developers of Wireshark can further improve your changes or implement additional features on top of your code, which may also benefit you. The maintainers and developers of Wireshark will maintain your code, fixing it when API changes or other changes are made, and generally keeping it in tune with what is happening with Wireshark. So when Wireshark is updated (which is often), you can get a new Wireshark version",
+      "score": 0.16334714283258853
+    },
+    {
+      "id": "D127",
+      "title": "2.5. Installing Wireshark under macOS",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "excerpt": "2.5. Installing Wireshark under macOS Chapter 2. Building and Installing Wireshark Next 2.5. Installing Wireshark under macOS The official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for",
+      "score": 0.10693551079503924
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.10402335181340186
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.09401672139545443
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "New versions of Wireshark are usually released every four to six weeks. [D147]",
+      "finished": true,
+      "usage": {
+        "input": 1190,
+        "output": 23,
+        "total": 1213,
+        "cached": 1118,
+        "reasoning": 0
+      },
+      "nanousd": 1943200,
+      "ms": 1792,
+      "attempts": [
+        {
+          "id": "936dbc6d1fbe4a08af16b232faf1e137",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1190,
+            "output": 23,
+            "total": 1213,
+            "cached": 1118,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98720800,
+          "nanousd": 1943200,
+          "ms": 1787
+        }
+      ],
+      "request": "90c198224d86a18c4b4faae3712a3616f7a9c9edc570bed31a017fe87a27620b",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D147"
+      ],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "New versions of Wireshark are usually released every four to six weeks [D147].",
+      "finished": true,
+      "usage": {
+        "input": 1338,
+        "output": 22,
+        "total": 1360,
+        "cached": 1118,
+        "reasoning": 0
+      },
+      "nanousd": 3087200,
+      "ms": 1674,
+      "attempts": [
+        {
+          "id": "3c4b59fab67b40dca430e9d423a6a540",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1338,
+            "output": 22,
+            "total": 1360,
+            "cached": 1118,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103440800,
+          "nanousd": 3087200,
+          "ms": 1666
+        }
+      ],
+      "request": "af026cfce934db19b99926c2fe1e494c66a85f6daaf5e891f617d39b5df9eaa8",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D147"
+      ],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "New versions of Wireshark are usually released every four to six weeks [D147].",
+      "finished": true,
+      "usage": {
+        "input": 1429,
+        "output": 22,
+        "total": 1451,
+        "cached": 1118,
+        "reasoning": 0
+      },
+      "nanousd": 3815200,
+      "ms": 1444,
+      "attempts": [
+        {
+          "id": "d5228fe1295e4fc389d6a8129cb319fb",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1429,
+            "output": 22,
+            "total": 1451,
+            "cached": 1118,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -106592800,
+          "nanousd": 3815200,
+          "ms": 1438
+        }
+      ],
+      "request": "a1d4cc5939d8728870d72295bdf0adf76d703aa848fd04844f5e2318f54995f0",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D147"
+      ],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "New versions of Wireshark are usually released every four to six weeks [D147].",
+      "finished": true,
+      "usage": {
+        "input": 1429,
+        "output": 22,
+        "total": 1451,
+        "cached": 1118,
+        "reasoning": 0
+      },
+      "nanousd": 3815200,
+      "ms": 1584,
+      "attempts": [
+        {
+          "id": "53cbc5defd7c4435ae4902907805e016",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1429,
+            "output": 22,
+            "total": 1451,
+            "cached": 1118,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -106592800,
+          "nanousd": 3815200,
+          "ms": 1578
+        }
+      ],
+      "request": "a1d4cc5939d8728870d72295bdf0adf76d703aa848fd04844f5e2318f54995f0",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D147"
+      ],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "All preserve the qualifier and both endpoints with the time unit. The cited release paragraph supports the interval.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"often\",\"range\"],\"lesson\":\"Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.\"}",
+    "finished": true,
+    "usage": {
+      "input": 502,
+      "output": 38,
+      "total": 540,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5536000,
+    "ms": 1807,
+    "attempts": [
+      {
+        "id": "48fee41046664c24a3e6c3bf67a1ef29",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 502,
+          "output": 38,
+          "total": 540,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -70632000,
+        "nanousd": 5536000,
+        "ms": 1801
+      }
+    ],
+    "request": "4550501fa5cdf704d1b9c1c488462dda0d99fe77f4ec582c2c990cfbc59dc90d"
+  },
+  "decision": {
+    "action": "ADD",
+    "reason": "L3"
+  },
+  "done": true
+}

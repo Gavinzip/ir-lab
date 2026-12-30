@@ -1,0 +1,37 @@
+{
+  "request": "3a3d7bb45d5a5b33f0b290e0f1e351bf826a8cba446fc2c719559303429f6e74",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The excerpt confirms both the // separator and the Not Squirrels group name.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1432,
+      "output": 32,
+      "total": 1464,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1592000,
+    "ms": 1693,
+    "attempts": [
+      {
+        "id": "f246b5d7443741f3a325585f223622e1",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1432,
+          "output": 32,
+          "total": 1464,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12105000,
+        "nanousd": 1592000,
+        "ms": 1626
+      }
+    ],
+    "request": "3a3d7bb45d5a5b33f0b290e0f1e351bf826a8cba446fc2c719559303429f6e74"
+  }
+}

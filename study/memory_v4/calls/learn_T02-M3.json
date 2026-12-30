@@ -1,0 +1,37 @@
+{
+  "request": "ac91493e9c248e9f0f1ce25aba805718ff17c6f66c3bb994f92728d7b9a4b61e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "No duplicate keys merges duplicate keys within a JSON object into one key whose value is an array of all their values. [D389]\n\nCompact removes indentation and extra whitespace, significantly reducing output size and improving export performance. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1464,
+      "output": 51,
+      "total": 1515,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1719000,
+    "ms": 2223,
+    "attempts": [
+      {
+        "id": "acd34e260d434027b5107d7b2f15647c",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1464,
+          "output": 51,
+          "total": 1515,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11894000,
+        "nanousd": 1719000,
+        "ms": 2215
+      }
+    ],
+    "request": "ac91493e9c248e9f0f1ce25aba805718ff17c6f66c3bb994f92728d7b9a4b61e"
+  }
+}

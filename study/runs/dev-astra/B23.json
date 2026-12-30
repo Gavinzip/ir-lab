@@ -1,0 +1,240 @@
+{
+  "id": "B23",
+  "phase": "held",
+  "question": "Why might the screenshots in Start Wireshark look different from my own screen?",
+  "docs": [
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.33938612328063683
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.15691326315371376
+    },
+    {
+      "id": "D305",
+      "title": "4.4. The “Capture” Section Of The Welcome Screen",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapInterfaceSection.html",
+      "excerpt": "4.4. The “Capture” Section Of The Welcome Screen Chapter 4. Capturing Live Network Data Next 4.4. The “Capture” Section Of The Welcome Screen When you open Wireshark without starting a capture or opening a capture file it will display the “Welcome Screen,” which lists any recently opened capture files and available capture interfaces. Network activity for each interface will be shown in a sparkline next to the interface name. It is possible to select more than one interface and capture from them simultaneously. Figure 4.1. Capture interfaces on Microsoft Windows Figure 4.2. Capture interfaces on macOS Some interfaces allow or require configuration prior to capture. This will be indicated by a configuration icon ( ) to the left of the interface name. Clicking on the icon will show the configuration dialog for that interface. Hovering over an interface will show any associated IPv4 and IPv6 addresses and its capture filter.",
+      "score": 0.11714724141799075
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.10601002071795694
+    },
+    {
+      "id": "D504",
+      "title": "Why CVE is not available | Metasploit Documentation Penetration Testing Software, Pen Testing Security",
+      "url": "https://docs.metasploit.com/docs/using-metasploit/other/why-cve-is-not-available.html",
+      "excerpt": "Why is a CVE Not Available? This documentation explains why sometimes you might see this message in either msfconsole or module documentation: CVE: Not available This message indicates that, as far as the Metasploit team knows, there is no CVE assigned to that particular module at the moment. There are multiple reasons why this might happen: The vendor does not wish to assign a CVE. There is a delay in the process of assigning a CVE. The module is not meant to target a specific CVE. Likely something generic. We are unable to find a matching CVE because there isn’t enough technical information to verify. The Metasploit team will continue to monitor existing modules without any CVEs, and update them as needed. If you believe the module’s CVE information is inaccurate or out-of-date, please feel free to submit a pull request to us. Thank you! :-)",
+      "score": 0.0952004651539369
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The screenshots in Start Wireshark may have been taken using a different version of Wireshark, operating system, or display configuration. Your available network interfaces, settings, and captured network traffic may also differ.",
+      "finished": true,
+      "usage": {
+        "input": 57,
+        "output": 46,
+        "total": 103,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2296000,
+      "ms": 2083,
+      "attempts": [
+        {
+          "id": "a8b37562874f43b889737efd1ceccb72",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 57,
+            "output": 46,
+            "total": 103,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -58160000,
+          "nanousd": 2296000,
+          "ms": 2080
+        }
+      ],
+      "request": "24248b18cf4f2fd547d56dc48741e914929d01cb525e1f643b7779fc44a86d88",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Wireshark’s appearance can vary depending on your operating platform, window manager, applied styles, and the version of the underlying GUI toolkit [D161]. These visual differences do not affect functionality, so the screenshots should still be easy to understand [D161].",
+      "finished": true,
+      "usage": {
+        "input": 1409,
+        "output": 56,
+        "total": 1465,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13512000,
+      "ms": 2385,
+      "attempts": [
+        {
+          "id": "91ecba11618a406da2ab34f3122f5242",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1409,
+            "output": 56,
+            "total": 1465,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -97024000,
+          "nanousd": 13512000,
+          "ms": 2382
+        }
+      ],
+      "request": "8b57b7b4ec9a605456d4221c38707cd84917cece32dc3833c6e9e67ba9f7e753",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D161"
+      ],
+      "documents": [
+        "D161",
+        "D300",
+        "D305",
+        "D107",
+        "D504"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Wireshark runs on different platforms and window managers, with varying visual styles and versions of the underlying graphical user interface (GUI) toolkit [D161]. These differences affect appearance but not functionality, so the screenshots should still be easy to understand [D161].",
+      "finished": true,
+      "usage": {
+        "input": 1409,
+        "output": 56,
+        "total": 1465,
+        "cached": 1098,
+        "reasoning": 0
+      },
+      "nanousd": 5167200,
+      "ms": 2501,
+      "attempts": [
+        {
+          "id": "e3547dd2391b4c6a88d0c516ada54aa4",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1409,
+            "output": 56,
+            "total": 1465,
+            "cached": 1098,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -105368800,
+          "nanousd": 5167200,
+          "ms": 2497
+        }
+      ],
+      "request": "8b57b7b4ec9a605456d4221c38707cd84917cece32dc3833c6e9e67ba9f7e753",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D161"
+      ],
+      "documents": [
+        "D161",
+        "D300",
+        "D305",
+        "D107",
+        "D504"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D161 gives platform differences as one possible cause, sufficient for this open why question. RAG also correctly mentions styles, window managers and toolkit versions.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

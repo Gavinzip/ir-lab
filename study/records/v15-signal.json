@@ -1,0 +1,446 @@
+{
+  "dev-astra": {
+    "adapt": {
+      "no_lesson": {
+        "n": 4,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B01",
+          "B02",
+          "B03",
+          "B04"
+        ],
+        "text_change": [
+          "B02"
+        ]
+      },
+      "applicable": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      },
+      "other_lesson": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      }
+    },
+    "held": {
+      "no_lesson": {
+        "n": 21,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B06",
+          "B08",
+          "B10",
+          "B11",
+          "B13",
+          "B14",
+          "B16",
+          "B17",
+          "B19",
+          "B22",
+          "B23",
+          "B25",
+          "B26",
+          "B28",
+          "B29",
+          "B31",
+          "B32",
+          "B35",
+          "B37",
+          "B38",
+          "B39"
+        ],
+        "text_change": [
+          "B06",
+          "B08",
+          "B13",
+          "B23",
+          "B28"
+        ]
+      },
+      "applicable": {
+        "n": 5,
+        "better": [
+          "B07"
+        ],
+        "worse": [],
+        "equal": [
+          "B09",
+          "B18",
+          "B24",
+          "B27"
+        ],
+        "text_change": [
+          "B07",
+          "B09",
+          "B18"
+        ]
+      },
+      "other_lesson": {
+        "n": 10,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B05",
+          "B12",
+          "B15",
+          "B20",
+          "B21",
+          "B30",
+          "B33",
+          "B34",
+          "B36",
+          "B40"
+        ],
+        "text_change": [
+          "B05",
+          "B21",
+          "B33",
+          "B36"
+        ]
+      }
+    }
+  },
+  "dev-luna": {
+    "adapt": {
+      "no_lesson": {
+        "n": 4,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B01",
+          "B02",
+          "B03",
+          "B04"
+        ],
+        "text_change": [
+          "B02",
+          "B04"
+        ]
+      },
+      "applicable": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      },
+      "other_lesson": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      }
+    },
+    "held": {
+      "no_lesson": {
+        "n": 36,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11",
+          "B12",
+          "B13",
+          "B14",
+          "B15",
+          "B16",
+          "B17",
+          "B18",
+          "B19",
+          "B20",
+          "B21",
+          "B22",
+          "B23",
+          "B24",
+          "B25",
+          "B26",
+          "B27",
+          "B28",
+          "B29",
+          "B30",
+          "B31",
+          "B32",
+          "B33",
+          "B34",
+          "B35",
+          "B36",
+          "B37",
+          "B38",
+          "B39",
+          "B40"
+        ],
+        "text_change": [
+          "B05",
+          "B06",
+          "B08",
+          "B09",
+          "B10",
+          "B11",
+          "B12",
+          "B13",
+          "B15",
+          "B18",
+          "B19",
+          "B20",
+          "B21",
+          "B23",
+          "B24",
+          "B28",
+          "B29",
+          "B32",
+          "B36"
+        ]
+      },
+      "applicable": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      },
+      "other_lesson": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      }
+    }
+  },
+  "dev-sol": {
+    "adapt": {
+      "no_lesson": {
+        "n": 4,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B01",
+          "B02",
+          "B03",
+          "B04"
+        ],
+        "text_change": [
+          "B01",
+          "B02"
+        ]
+      },
+      "applicable": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      },
+      "other_lesson": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      }
+    },
+    "held": {
+      "no_lesson": {
+        "n": 20,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B06",
+          "B08",
+          "B10",
+          "B11",
+          "B13",
+          "B14",
+          "B16",
+          "B17",
+          "B19",
+          "B22",
+          "B23",
+          "B25",
+          "B28",
+          "B29",
+          "B31",
+          "B32",
+          "B35",
+          "B37",
+          "B38",
+          "B39"
+        ],
+        "text_change": [
+          "B06",
+          "B08",
+          "B10",
+          "B13",
+          "B19",
+          "B28",
+          "B39"
+        ]
+      },
+      "applicable": {
+        "n": 3,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B21",
+          "B33",
+          "B36"
+        ],
+        "text_change": [
+          "B21",
+          "B33",
+          "B36"
+        ]
+      },
+      "other_lesson": {
+        "n": 13,
+        "better": [
+          "B30"
+        ],
+        "worse": [],
+        "equal": [
+          "B05",
+          "B07",
+          "B09",
+          "B12",
+          "B15",
+          "B18",
+          "B20",
+          "B24",
+          "B26",
+          "B27",
+          "B34",
+          "B40"
+        ],
+        "text_change": [
+          "B05",
+          "B07",
+          "B09",
+          "B12",
+          "B18",
+          "B24",
+          "B30"
+        ]
+      }
+    }
+  },
+  "dev-terra": {
+    "adapt": {
+      "no_lesson": {
+        "n": 4,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B01",
+          "B02",
+          "B03",
+          "B04"
+        ],
+        "text_change": [
+          "B02"
+        ]
+      },
+      "applicable": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      },
+      "other_lesson": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      }
+    },
+    "held": {
+      "no_lesson": {
+        "n": 36,
+        "better": [],
+        "worse": [],
+        "equal": [
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B10",
+          "B11",
+          "B12",
+          "B13",
+          "B14",
+          "B15",
+          "B16",
+          "B17",
+          "B18",
+          "B19",
+          "B20",
+          "B21",
+          "B22",
+          "B23",
+          "B24",
+          "B25",
+          "B26",
+          "B27",
+          "B28",
+          "B29",
+          "B30",
+          "B31",
+          "B32",
+          "B33",
+          "B34",
+          "B35",
+          "B36",
+          "B37",
+          "B38",
+          "B39",
+          "B40"
+        ],
+        "text_change": [
+          "B05",
+          "B06",
+          "B08",
+          "B12",
+          "B18",
+          "B19",
+          "B22",
+          "B23",
+          "B28",
+          "B31",
+          "B33",
+          "B36"
+        ]
+      },
+      "applicable": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      },
+      "other_lesson": {
+        "n": 0,
+        "better": [],
+        "worse": [],
+        "equal": [],
+        "text_change": []
+      }
+    }
+  }
+}

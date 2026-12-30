@@ -1,0 +1,37 @@
+{
+  "request": "86d426b0fb2c94db544e75eb8757e9e77dded8a24a9e7d02beb4b3ae2927a555",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"before\",\"why\"],\"lesson\":\"Locate the prerequisite instruction and read adjacent sentences for its stated rationale before concluding evidence is insufficient.\"}",
+    "finished": true,
+    "usage": {
+      "input": 450,
+      "output": 37,
+      "total": 487,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5080000,
+    "ms": 1641,
+    "attempts": [
+      {
+        "id": "49fb6908852a4078b61f77433fbd45d6",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 450,
+          "output": 37,
+          "total": 487,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -69512000,
+        "nanousd": 5080000,
+        "ms": 1632
+      }
+    ],
+    "request": "86d426b0fb2c94db544e75eb8757e9e77dded8a24a9e7d02beb4b3ae2927a555"
+  }
+}

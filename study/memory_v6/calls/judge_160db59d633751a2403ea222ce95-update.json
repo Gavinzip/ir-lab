@@ -1,0 +1,37 @@
+{
+  "request": "08367f39bc8f72a9b46f0580ab6f391216cac74b4c89349533b4fe0c23e8bfbf",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":0,\"supported\":0,\"note\":\"The excerpts support holding the arrow and Show Field Values, but do not state what a single down-arrow press does.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1390,
+      "output": 167,
+      "total": 1557,
+      "cached": 0,
+      "reasoning": 126
+    },
+    "nanousd": 2225000,
+    "ms": 4502,
+    "attempts": [
+      {
+        "id": "4db9e916bee441e8aa5120334759df26",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1390,
+          "output": 167,
+          "total": 1557,
+          "cached": 0,
+          "reasoning": 126
+        },
+        "held": 0,
+        "delta": -11295000,
+        "nanousd": 2225000,
+        "ms": 4458
+      }
+    ],
+    "request": "08367f39bc8f72a9b46f0580ab6f391216cac74b4c89349533b4fe0c23e8bfbf"
+  }
+}

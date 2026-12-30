@@ -1,0 +1,37 @@
+{
+  "request": "266d84ef93c983ec708d8fe09991e6dba1dd3160474bcd4b6a907344fbb28144",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "“First to last marked” selects an inclusive range of packets for export or printing [D384]. “Resize All Columns” uses Shift+Ctrl+R and adjusts all column widths to fit their contents; it can take significant time for large capture files [D196].",
+    "finished": true,
+    "usage": {
+      "input": 1501,
+      "output": 58,
+      "total": 1559,
+      "cached": 1498,
+      "reasoning": 0
+    },
+    "nanousd": 367900,
+    "ms": 1887,
+    "attempts": [
+      {
+        "id": "9fd1f634db354ef094eb5d31117c275f",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1501,
+          "output": 58,
+          "total": 1559,
+          "cached": 1498,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13890100,
+        "nanousd": 367900,
+        "ms": 1862
+      }
+    ],
+    "request": "266d84ef93c983ec708d8fe09991e6dba1dd3160474bcd4b6a907344fbb28144"
+  }
+}

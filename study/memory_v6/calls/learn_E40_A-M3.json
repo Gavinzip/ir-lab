@@ -1,0 +1,37 @@
+{
+  "request": "93945b7fd48898f429789969f5b808fd621e8892550c721b9ed79237efd08cd0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Cancel closes the Display Filters dialog without saving any changes [D418].",
+    "finished": true,
+    "usage": {
+      "input": 1562,
+      "output": 18,
+      "total": 1580,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1652000,
+    "ms": 1214,
+    "attempts": [
+      {
+        "id": "0b89dcbf02fa4e66b5d8ac34334058fd",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1562,
+          "output": 18,
+          "total": 1580,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12840000,
+        "nanousd": 1652000,
+        "ms": 1147
+      }
+    ],
+    "request": "93945b7fd48898f429789969f5b808fd621e8892550c721b9ed79237efd08cd0"
+  }
+}

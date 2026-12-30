@@ -1,0 +1,37 @@
+{
+  "request": "a5937592150251c4b053886b4690eec3289ba0068ccb81ac2947af0c25ad24c1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Links to other packets are blue and underlined. Double-clicking one jumps to the corresponding packet. [D269]",
+    "finished": true,
+    "usage": {
+      "input": 1628,
+      "output": 28,
+      "total": 1656,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1768000,
+    "ms": 1771,
+    "attempts": [
+      {
+        "id": "e7635286161c4338972c54d8e0c1df81",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1628,
+          "output": 28,
+          "total": 1656,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12525000,
+        "nanousd": 1768000,
+        "ms": 1757
+      }
+    ],
+    "request": "a5937592150251c4b053886b4690eec3289ba0068ccb81ac2947af0c25ad24c1"
+  }
+}

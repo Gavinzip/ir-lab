@@ -1,0 +1,237 @@
+{
+  "id": "H01",
+  "phase": "held",
+  "question": "Compare the Stable and Development update channels in Updating Wireshark. Which channel is the default and what does each install?",
+  "docs": [
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "2.8. Updating Wireshark Chapter 2. Building and Installing Wireshark Next 2.8. Updating Wireshark By default, Wireshark on Windows and macOS will check for new versions and notify you when they are available. If you have the Check for updates preference disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered)",
+      "score": 0.31777697960295714
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute your improvements back to the Wireshark team. You gain three benefits by contributing your improvements back to the community: Other people who find your contributions useful will appreciate them, and you will know that you have helped people in the same way that the developers of Wireshark have helped you. The developers of Wireshark can further improve your changes or implement additional features on top of your code, which may also benefit you. The maintainers and developers of Wireshark will maintain your code, fixing it when API changes or other changes are made, and generally keeping it in tune with what is happening with Wireshark. So when Wireshark is updated (which is often), you can get a new Wireshark version",
+      "score": 0.11514388225041935
+    },
+    {
+      "id": "D127",
+      "title": "2.5. Installing Wireshark under macOS",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "excerpt": "2.5. Installing Wireshark under macOS Chapter 2. Building and Installing Wireshark Next 2.5. Installing Wireshark under macOS The official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for",
+      "score": 0.1048215135888517
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.09004081699050244
+    },
+    {
+      "id": "D120",
+      "title": "2.4. Building from source under Windows",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallWinBuild.html",
+      "excerpt": "2.4. Building from source under Windows Chapter 2. Building and Installing Wireshark Next 2.4. Building from source under Windows We strongly recommend using the binary installer for Windows unless you want to start developing Wireshark on the Windows platform. For further information how to obtain sources and build Wireshark for Windows from the sources see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows You may also want to have a look at the Development Wiki ( https://wiki.wireshark.org/Development ) for the latest available development documentation. Prev Up Next 2.3. Installing Wireshark under Windows Home 2.5. Installing Wireshark under macOS",
+      "score": 0.08732409596094667
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "each",
+        "changes"
+      ],
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "source": "A01"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Stable is the default channel. It installs the latest stable release of Wireshark. Development installs the latest development release, which includes new features and changes that may not yet be fully tested.",
+      "finished": true,
+      "usage": {
+        "input": 65,
+        "output": 42,
+        "total": 107,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2200000,
+      "ms": 1799,
+      "attempts": [
+        {
+          "id": "91b879e8e5c545cd8258c6620b537fad",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 65,
+            "output": 42,
+            "total": 107,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -58664000,
+          "nanousd": 2200000,
+          "ms": 1792
+        }
+      ],
+      "request": "fe574764bfc99dc0ba0bc92691c3da8d5c11de66a049bd576b308ecb93706596",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1513,
+        "output": 8,
+        "total": 1521,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12424000,
+      "ms": 1726,
+      "attempts": [
+        {
+          "id": "c1539c11ece54a62b5ce7e53c31fa4d0",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1513,
+            "output": 8,
+            "total": 1521,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101168000,
+          "nanousd": 12424000,
+          "ms": 1716
+        }
+      ],
+      "request": "260815f150fb904aeaf2bdb4032ff86755ea63830802f0c790e16b952eee45a1",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D120"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "each",
+          "changes"
+        ],
+        "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+        "source": "A01"
+      },
+      "memory_cues": [
+        "compare",
+        "each"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1538,
+        "output": 8,
+        "total": 1546,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12624000,
+      "ms": 1326,
+      "attempts": [
+        {
+          "id": "46868387324c4a339b987d433542d268",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1538,
+            "output": 8,
+            "total": 1546,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102104000,
+          "nanousd": 12624000,
+          "ms": 1317
+        }
+      ],
+      "request": "877e8a16754c8226372ff36e767efda47891fa84a53be7751798e506a3f99900",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D120"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 0,
+        "grounded": 0
+      }
+    },
+    "feedback": "M1 omits release candidates and the stable alternative. Both retrieval answers decline. L1 concerns editable controls, not channel availability.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

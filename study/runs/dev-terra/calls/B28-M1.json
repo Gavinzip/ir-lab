@@ -1,0 +1,37 @@
+{
+  "request": "bdd608a0d7c8ec6d276944f943d07218be437d48f57fb272e822604eb34db4a9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A Wireshark menu item may be greyed out when it isn’t applicable to the current state. For example, “Save As” may be unavailable if no capture file is open or there are no packets to save. Depending on the version and capture state, you may need to stop a live capture first.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 162,
+      "total": 222,
+      "cached": 0,
+      "reasoning": 93
+    },
+    "nanousd": 870000,
+    "ms": 2942,
+    "attempts": [
+      {
+        "id": "a0a02c0229b645f2a0b2232e7a9d9ba7",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 162,
+          "total": 222,
+          "cached": 0,
+          "reasoning": 93
+        },
+        "held": 0,
+        "delta": -6681000,
+        "nanousd": 870000,
+        "ms": 2939
+      }
+    ],
+    "request": "bdd608a0d7c8ec6d276944f943d07218be437d48f57fb272e822604eb34db4a9"
+  }
+}

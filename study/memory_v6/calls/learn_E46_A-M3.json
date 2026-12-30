@@ -1,0 +1,37 @@
+{
+  "request": "ba2729ec428b5f4c13a5c7e4210a41be3246dd847f4559bd04486532e9c88b44",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Main window layout: Customize it by changing preference settings [D168].\n\nCopy as Escaped String: Copies the packet bytes to the clipboard as C-style escape sequences [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1441,
+      "output": 40,
+      "total": 1481,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1641000,
+    "ms": 1370,
+    "attempts": [
+      {
+        "id": "e3a51ceee95442a1bbe464facd158fd8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1441,
+          "output": 40,
+          "total": 1481,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12190000,
+        "nanousd": 1641000,
+        "ms": 1349
+      }
+    ],
+    "request": "ba2729ec428b5f4c13a5c7e4210a41be3246dd847f4559bd04486532e9c88b44"
+  }
+}

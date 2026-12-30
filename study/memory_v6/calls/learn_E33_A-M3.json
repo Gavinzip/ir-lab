@@ -1,0 +1,37 @@
+{
+  "request": "57b8615ff0148ac24372d658bdb774b2133e418f0b8febf1132c91bf4a3b1752",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Cancel closes the Print dialog without printing [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1351,
+      "output": 15,
+      "total": 1366,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1426000,
+    "ms": 1149,
+    "attempts": [
+      {
+        "id": "bd1d9570dc154c0ea1a7f8debb789f8b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1351,
+          "output": 15,
+          "total": 1366,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11914000,
+        "nanousd": 1426000,
+        "ms": 1129
+      }
+    ],
+    "request": "57b8615ff0148ac24372d658bdb774b2133e418f0b8febf1132c91bf4a3b1752"
+  }
+}

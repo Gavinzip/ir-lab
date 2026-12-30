@@ -1,0 +1,37 @@
+{
+  "request": "6fccf916c47a03b1fdaeb51ede22cab23ddb7cc182ee309f6c38e28f71d509c8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It imports a text file containing a hex dump and converts the described packet data into a temporary capture file for Wireshark to process. [D182] [D364]",
+    "finished": true,
+    "usage": {
+      "input": 1402,
+      "output": 39,
+      "total": 1441,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1597000,
+    "ms": 1480,
+    "attempts": [
+      {
+        "id": "871bd85fb99846acb311b46dbea6b303",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1402,
+          "output": 39,
+          "total": 1441,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12069000,
+        "nanousd": 1597000,
+        "ms": 1467
+      }
+    ],
+    "request": "6fccf916c47a03b1fdaeb51ede22cab23ddb7cc182ee309f6c38e28f71d509c8"
+  }
+}

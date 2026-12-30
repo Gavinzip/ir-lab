@@ -1,0 +1,37 @@
+{
+  "request": "36c81c9d2955b41c7c2fe6c07f5e7c2954f9d13f8f8a47fdc8146d3a8ff15e3e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark must support at least two branches at any given time, preferably exactly two [D073]. Each release has a minimum support lifetime of 18 months, potentially extended to 24 or 30 months [D073]. If X.Y+4 arrives before X.Y’s minimum lifetime expires, support ends when that lifetime expires [D073]. If X.Y+4 arrives later, support ends when X.Y+4 is released [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1161,
+      "output": 95,
+      "total": 1256,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13088000,
+    "ms": 2530,
+    "attempts": [
+      {
+        "id": "c87ad6c9b7f4436b8077a3b4e7920708",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1161,
+          "output": 95,
+          "total": 1256,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -89016000,
+        "nanousd": 13088000,
+        "ms": 2520
+      }
+    ],
+    "request": "36c81c9d2955b41c7c2fe6c07f5e7c2954f9d13f8f8a47fdc8146d3a8ff15e3e"
+  }
+}

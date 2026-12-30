@@ -1,0 +1,41 @@
+id	kind	question	reference	anchors	route
+B01	fact	Who converted the Wireshark guide from DocBook/XML to AsciiDoc?	Gerald Combs.	29:converted to AsciiDoc by Gerald Combs	general
+B02	compare	How does Wireshark's Packet Range frame differ from the Packet Format frame when printing?	Range chooses which packets. Format selects which parts of each dissection.	384:which packets will be exported or printed|389:which parts of dissection	comparison
+B03	missing	How many copies of the Wireshark guide were printed in Kaohsiung in 2023?	No local printing statistics.	-	general
+B04	number	According to Updating Wireshark, how often are new versions usually released?	Every four to six weeks.	147:four to six weeks	general
+B05	compare	Contrast the minimum support lifetime of a Wireshark release with the possible extensions in months.	At least 18 months, potentially 24 or 30 months.	73:minimum of 18 months|73:24 or 30 months	comparison
+B06	fact	What is the intended audience of the Wireshark book and how complete is its coverage of advanced features?	Anyone using Wireshark. Only some advanced features.	17:anyone using Wireshark|17:some advanced features	general
+B07	compare	Wireshark Main Toolbar versus Filter Toolbar: what is the main purpose of each?	Main gives quick access to common menu items. Filter edits and applies display filters.	254:quick access to frequently used items|259:edit and apply display filters	comparison
+B08	multi	Who initially developed Wireshark and who originally developed the book about it?	Gerald Combs developed the program. Richard Sharpe developed the book.	87:initially developed by Gerald Combs|29:originally developed by Richard Sharpe	general
+B09	compare	What is the difference between Go Back and Go Forward in Wireshark packet history?	They move backward and forward respectively through packet history.	433:Go back in the packet history|433:Go forward in the packet history	comparison
+B10	fact	Which two starting environments does Start Wireshark mention for launching the application?	Shell and window manager.	161:shell or window manager	general
+B11	number	How many panes does the mitmproxy flow details view have and what are their names?	Three, request, response and detail.	60:3 panes: request, response, and detail	general
+B12	compare	How do Windows and macOS differ in the location of the Wireshark main menu?	Windows places it at the top of the main window. macOS places it at the top of the screen.	175:top of the main window|175:top of your main screen	comparison
+B13	fact	What does mitmproxy's default user interface view show as new requests come in?	A flow list that gains rows.	60:list of flows|60:adds rows	general
+B14	fact	In Wireshark's Help menu, which function key opens the User’s Guide?	F1.	248:F1 This menu item brings up	general
+B15	compare	Compare the Wireshark Windows installer example and the official macOS disk image by filename extension and signer.	Windows .exe and macOS .dmg, both signed by Wireshark Foundation.	113:x64.exe|113:signed by Wireshark Foundation|127:.dmg|127:signed by Wireshark Foundation	comparison
+B16	fact	Where in the Wireshark window does the Find Packet toolbar appear?	Between the main toolbar and the packet list.	428:between the main toolbar and the packet list	general
+B17	missing	Which university designed Wireshark's statusbar and what was its design budget in TWD?	The guide provides neither the university nor a design budget.	-	general
+B18	compare	What distinguishes File Open from Open Recent on Wireshark's File menu?	Open displays a dialog. Open Recent opens the chosen recently opened file directly.	182:file open dialog|182:corresponding capture file directly	comparison
+B19	fact	What do the right and left sides of the Wireshark statusbar generally show?	Right shows the selected configuration profile. Left shows context information.	285:show context related information|285:selected configuration profile	general
+B20	number	In the Wireshark Packet Range example, what does 5,10-15,20- select?	Packet 5, packets 10 through 15 inclusive and 20 through the end.	384:packet number five|384:ten to fifteen|384:twenty to the end	general
+B21	compare	What do the Packet List and Packet Diagram panes each show in Wireshark?	The list shows a line per packet in the file. The diagram visualizes the selected packet.	264:Each line in the packet list|280:as a diagram	comparison
+B22	fact	When printing packets in Wireshark which dialog control sets page size and orientation?	Page Setup.	379:Page Setup|379:page size and orientation	general
+B23	fact	Why might the screenshots in Start Wireshark look different from my own screen?	Platforms, window managers, styles or GUI toolkit versions can differ.	161:different styles|161:GUI toolkit	general
+B24	compare	How are one-packet and two-packet reference times different in Wireshark time shifting?	One applies a fixed offset. Two use a linearly computed correction.	453:one packet is used|453:two packets are used|453:computed linearly	comparison
+B25	missing	Who won the 2024 Wireshark Packet Diagram design award at NUK?	No such award information.	-	general
+B26	fact	What file format does Wireshark temporarily create when importing a hex dump?	A temporary libpcap capture file.	364:temporary libpcap	general
+B27	compare	Wireshark Print dialog: Summary line vs Bytes, what appears on paper for each?	Summary prints packet list fields. Bytes prints a hex dump.	379:same fields as the packet list|379:hex dump of each packet	comparison
+B28	fact	Why might a Wireshark menu item be greyed out, using save as the example?	The feature is unavailable. Save requires captured or loaded packets.	175:corresponding feature|175:haven’t captured or loaded	general
+B29	fact	Which two people brainstormed the idea at the start of Frida's history?	@oleavr and @hsorbo.	255:@oleavr and @hsorbo	general
+B30	compare	Compare Wireshark and mitmproxy by what their packet list and default flow list represent.	Wireshark lists individual packets. mitmproxy lists flows.	264:one packet in the capture file|60:list of flows	comparison
+B31	number	How many ways to merge capture files does the Wireshark guide identify?	Three.	359:three ways to merge	general
+B32	fact	Is it possible to customize the Wireshark main toolbar and how can users hide it?	User customization is unavailable. Hide it through View.	254:cannot be customized|254:hidden using the View menu	general
+B33	compare	How do the arrow keys used to change the focused flow differ from those used to switch panes in mitmproxy?	Up and down change focus. Left and right switch panes.	60:↑ and ↓ to change|60:← and → to switch	comparison
+B34	missing	Compare Wireshark and mitmproxy by their monthly active user counts in Taiwan in May 2025.	No Taiwan monthly active user statistics for either program.	-	comparison
+B35	fact	According to Saving Captured Packets, what count is missing in most file formats?	Number of dropped packets.	354:number of dropped packets	general
+B36	compare	What changes between checking and unchecking Include secondary data sources in the Packet Format frame?	Checked prints or exports all labeled byte tabs. Unchecked uses only the first tab.	389:all tabs|389:only the first tab	comparison
+B37	missing	What is the exact ISBN of the 2035 paperback edition of the Wireshark guide?	No such ISBN recorded.	-	general
+B38	missing	Zxqvnrul?	No matching vocabulary.	-	none
+B39	fact	What happens when Wireshark runs out of memory according to its system requirements?	It crashes.	66:it will crash	general
+B40	missing	Compare the default Wireshark update behavior with the schedule chosen by NUK laboratory 307.	Laboratory schedule unknown even though default behavior is documented.	-	comparison

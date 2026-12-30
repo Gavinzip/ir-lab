@@ -1,0 +1,37 @@
+{
+  "request": "d86eddd11030e02597ebda7abfa0167a116ca050b45e0afa7da58c9763b88bdb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go to Packet toolbar: Open it via Go → Go to packet. It appears between the main toolbar and the packet list. [D433]\n\nPacket Bytes hover highlight: By default, Wireshark highlights the bytes of the field under the mouse pointer, and the highlight follows the cursor. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1315,
+      "output": 66,
+      "total": 1381,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1645000,
+    "ms": 1665,
+    "attempts": [
+      {
+        "id": "de853678d59e402fa751ce4f66dbdd81",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1315,
+          "output": 66,
+          "total": 1381,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11682000,
+        "nanousd": 1645000,
+        "ms": 1638
+      }
+    ],
+    "request": "d86eddd11030e02597ebda7abfa0167a116ca050b45e0afa7da58c9763b88bdb"
+  }
+}

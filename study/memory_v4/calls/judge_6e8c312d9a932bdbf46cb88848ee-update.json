@@ -1,0 +1,37 @@
+{
+  "request": "09b3c8454128df49df6e994124af894ac6a596d2b07408eb93a55135fe48d7ae",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the format difference and the dialog’s single-packet scope, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1223,
+      "output": 39,
+      "total": 1262,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1418000,
+    "ms": 3549,
+    "attempts": [
+      {
+        "id": "29e672bd62e04a8fa18fa8d926b133b5",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1223,
+          "output": 39,
+          "total": 1262,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11577000,
+        "nanousd": 1418000,
+        "ms": 3537
+      }
+    ],
+    "request": "09b3c8454128df49df6e994124af894ac6a596d2b07408eb93a55135fe48d7ae"
+  }
+}

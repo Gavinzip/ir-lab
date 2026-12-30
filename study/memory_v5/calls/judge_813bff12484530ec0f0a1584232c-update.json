@@ -1,0 +1,37 @@
+{
+  "request": "747afed37ca3d0ac8e8c9dff50b033817adfe2d24372882497af15373d080ae3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that each tab’s label precedes its contents and only the first tab is printed when cleared.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1165,
+      "output": 39,
+      "total": 1204,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1360000,
+    "ms": 1593,
+    "attempts": [
+      {
+        "id": "ec15d8709e6a469a855c6a3661f3bfad",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1165,
+          "output": 39,
+          "total": 1204,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11480000,
+        "nanousd": 1360000,
+        "ms": 1581
+      }
+    ],
+    "request": "747afed37ca3d0ac8e8c9dff50b033817adfe2d24372882497af15373d080ae3"
+  }
+}

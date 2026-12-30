@@ -1,0 +1,37 @@
+{
+  "request": "2d6ac69a18425a49e89fb34bc90dafd7f26b4ff9673a2de045bc5f667f4065ec",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Tab or Shift + Tab moves between screen elements, such as the toolbars, packet list, and packet detail. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 968,
+      "output": 31,
+      "total": 999,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1123000,
+    "ms": 1727,
+    "attempts": [
+      {
+        "id": "2fe78674360944798f70ec7c679a29c8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 968,
+          "output": 31,
+          "total": 999,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10648000,
+        "nanousd": 1123000,
+        "ms": 1703
+      }
+    ],
+    "request": "2d6ac69a18425a49e89fb34bc90dafd7f26b4ff9673a2de045bc5f667f4065ec"
+  }
+}

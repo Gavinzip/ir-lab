@@ -1,0 +1,37 @@
+{
+  "request": "f4149ade224d2ac92330782d978b71f833026b974d10ce52caee38be2f887929",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both key behaviors are accurately stated and supported by D168.\"}",
+    "finished": true,
+    "usage": {
+      "input": 898,
+      "output": 28,
+      "total": 926,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1038000,
+    "ms": 1669,
+    "attempts": [
+      {
+        "id": "cae82e8516194e57ba3a221daa46e8e7",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 898,
+          "output": 28,
+          "total": 926,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10448000,
+        "nanousd": 1038000,
+        "ms": 1644
+      }
+    ],
+    "request": "f4149ade224d2ac92330782d978b71f833026b974d10ce52caee38be2f887929"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "3018c2346de1a5d32e63364dab839cfee0670334eb539dfac3fbdc3f7cdc12f2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "To keep the highlighted field from changing temporarily, hold Ctrl while moving the mouse. [D274]\n\nTo disable hover highlighting persistently, right-click in the Packet Bytes pane and deactivate it from the context menu. The setting is stored in the selected profile’s recent file. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1301,
+      "output": 62,
+      "total": 1363,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1611000,
+    "ms": 3768,
+    "attempts": [
+      {
+        "id": "40646bea86d64391abb7e77ce0c4384e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1301,
+          "output": 62,
+          "total": 1363,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11957000,
+        "nanousd": 1611000,
+        "ms": 3671
+      }
+    ],
+    "request": "3018c2346de1a5d32e63364dab839cfee0670334eb539dfac3fbdc3f7cdc12f2"
+  }
+}

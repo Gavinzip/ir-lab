@@ -1,0 +1,37 @@
+{
+  "request": "9a9b9bb586d77304a19a298e23dfeaf4e1db3a86ad82cb83b79d779205560442",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Select the packet in the Packet List [D269]. In the Export Packet Dissections dialog, choose “Selected packet” in the Packet Range frame [D384]. In the Packet Format frame, select “Packet details” and choose All collapsed, As displayed, or All expanded for the tree’s export state [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1585,
+      "output": 69,
+      "total": 1654,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1930000,
+    "ms": 1868,
+    "attempts": [
+      {
+        "id": "1ef36776a1d540f6811ba47c4fc1bde3",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1585,
+          "output": 69,
+          "total": 1654,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12643000,
+        "nanousd": 1930000,
+        "ms": 1831
+      }
+    ],
+    "request": "9a9b9bb586d77304a19a298e23dfeaf4e1db3a86ad82cb83b79d779205560442"
+  }
+}

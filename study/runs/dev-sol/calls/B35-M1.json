@@ -1,0 +1,37 @@
+{
+  "request": "ff0695bc84375ce499182bf0f733fe7b943ba3775006026850edb476d95e1e72",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Most file formats don’t record the number of packets dropped during capture.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 18,
+      "total": 76,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 296000,
+    "ms": 945,
+    "attempts": [
+      {
+        "id": "811bef2d83d64951b7e63c75b1fbce93",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 18,
+          "total": 76,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14818000,
+        "nanousd": 296000,
+        "ms": 941
+      }
+    ],
+    "request": "ff0695bc84375ce499182bf0f733fe7b943ba3775006026850edb476d95e1e72"
+  }
+}

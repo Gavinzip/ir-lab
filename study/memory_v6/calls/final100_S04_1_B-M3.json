@@ -1,0 +1,37 @@
+{
+  "request": "82f779b2740345439bff7ebfa8b1f7f660723aea48d70b37d5ac6897b55142dd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Next File is greyed out at the last file in a set; Previous File is greyed out at the first file. Both are greyed out when the loaded capture is outside a set. [D182]",
+    "finished": true,
+    "usage": {
+      "input": 1312,
+      "output": 47,
+      "total": 1359,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1547000,
+    "ms": 1992,
+    "attempts": [
+      {
+        "id": "bdd22ef0cc9a405d8be66f40604e8455",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1312,
+          "output": 47,
+          "total": 1359,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11556000,
+        "nanousd": 1547000,
+        "ms": 1957
+      }
+    ],
+    "request": "82f779b2740345439bff7ebfa8b1f7f660723aea48d70b37d5ac6897b55142dd"
+  }
+}

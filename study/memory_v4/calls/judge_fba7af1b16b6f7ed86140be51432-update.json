@@ -1,0 +1,37 @@
+{
+  "request": "75660483bad8fde0f0082df3d712733fb17d3a0e44d53cbf5097b3582788349a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both the save prompt and the preference to disable it.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1000,
+      "output": 31,
+      "total": 1031,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1155000,
+    "ms": 1502,
+    "attempts": [
+      {
+        "id": "a2f83b76f4e54cafb0bc3802be4ac531",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1000,
+          "output": 31,
+          "total": 1031,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10801000,
+        "nanousd": 1155000,
+        "ms": 1492
+      }
+    ],
+    "request": "75660483bad8fde0f0082df3d712733fb17d3a0e44d53cbf5097b3582788349a"
+  }
+}

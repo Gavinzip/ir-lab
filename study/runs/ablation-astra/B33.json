@@ -1,0 +1,328 @@
+{
+  "id": "B33",
+  "phase": "held",
+  "question": "How do the arrow keys used to change the focused flow differ from those used to switch panes in mitmproxy?",
+  "docs": [
+    {
+      "id": "D060",
+      "title": "User Interface",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-userinterface/",
+      "excerpt": "of mitmproxy. 00:14 mitmproxy adds rows to the view as new requests come in. 00:18 Let’s generate some requests using curl in a separate terminal. 00:23 Use curl’s --proxy option to configure mitmproxy as a proxy. 00:31 We use the text-based weather service wttr.in . 00:46 You see the requests to wttr.in in the list of flows. 01:12 mitmproxy is controlled using keyboard shortcuts. 01:17 Use your arrow keys ↑ and ↓ to change the focused flow ( >> ). 01:21 The focused flow ( >> ) is used as a target for various commands. 01:30 One such command shows the flow details, it is bound to ENTER . 01:36 Press ENTER to view the details of the focused flow. 01:42 The flow details view has 3 panes: request, response, and detail. 01:47 Use your arrow keys ← and → to switch between panes. 01:52 Press q to exit the",
+      "score": 0.33100309249991827
+    },
+    {
+      "id": "D074",
+      "title": "Modify Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-modifyrequests/",
+      "excerpt": "Press i to prepopulate mitmproxy’s command prompt, enter the flow filter ~u /Dunedin & ~q , and press ENTER . 00:22 Let’s generate a request using curl in a separate terminal. 00:40 We now want to modify the intercepted request. 01:08 Put the focus ( >> ) on the intercepted flow. This is already the case in our example. 01:12 Press ENTER to open the details view for the intercepted flow. 01:19 Press e to edit the intercepted flow. 01:25 mitmproxy asks which part to modify. 01:29 Select path by using your arrow keys and press ENTER . 01:33 mitmproxy shows all path components line by line, in our example its just Dunedin . 01:41 Press ENTER to modify the selected path component. 01:48 Replace Dunedin with Innsbruck . 01:54 Press ESC to confirm your change. 02:04 Press q to go back to the flow details view. 02:08 Press a",
+      "score": 0.2234413986148815
+    },
+    {
+      "id": "D264",
+      "title": "3.18. The “Packet List” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketListPaneSection.html",
+      "excerpt": "the preferences. See Section 11.6, “Preferences” . The default columns will show: No. The number of the packet in the capture file. This number won’t change, even if a display filter is used. Time The timestamp of the packet. The presentation format of this timestamp can be changed, see Section 6.12, “Time Display Formats And Time References” . Delta The delta time from the previous displayed packet. Source The address where this packet is coming from. Destination The address where this packet is going to. Protocol The protocol name in a short (perhaps abbreviated) version. Length The length of each packet. Info Additional information about the packet content. The first column shows how each packet is related to the selected packet. For example, in the image above the first packet is selected, which is a DNS request. Wireshark shows a rightward arrow for the request itself, followed by a leftward",
+      "score": 0.18771741501933495
+    },
+    {
+      "id": "D081",
+      "title": "Replay Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-replayrequests/",
+      "excerpt": "Replay Requests Another powerful feature of mitmproxy is replaying previous flows. Two types of replays are supported: Client-side Replay: mitmproxy replays previous client requests, i.e., sends the same request to the server again. Server-side Replay: mitmproxy replays server responses for requests that match an earlier recorded request. In this tutorial we focus on the more common use case of client-side replays. See the docs for more info on server-side replay . Video Content Welcome to the mitmproxy tutorial. In this lesson we cover replaying requests. 00:00 Let’s generate a request that we can replay. We use curl in a separate terminal. 00:15 We now want to replay the this request. 00:43 Put the focus ( >> ) on the request that should be replayed. This is already the case in our example. 00:47 Press r to replay the request. 00:56 Note that no new rows are added for replayed flows,",
+      "score": 0.16114125035214194
+    },
+    {
+      "id": "D067",
+      "title": "Intercept Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-interceptrequests/",
+      "excerpt": "00:00 We first need to configure mitmproxy to intercept requests. 00:16 Press i to prepopulate mitmproxy’s command prompt with set intercept '' . 00:21 We use the flow filter expression ~u <regex> to only intercept specific URLs. 00:30 Additionally, we use the filter ~q to only intercept requests, but not responses. 00:37 We combine both flow filters using & . 00:44 Enter ~u /Dunedin & ~q between the quotes of the set intercept command and press ENTER . 00:47 The bottom bar shows that the interception has been configured. 01:02 Let’s generate a request using curl in a separate terminal. 01:08 You see a new line in in the list of flows. 01:36 The new flow is displayed in red to indicate that it has been intercepted. 01:40 Put the focus ( >> ) on the intercepted flow. This is already the case in our example. 01:46 Press a to",
+      "score": 0.1498111066596267
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Use ↑ and ↓ to change the focused flow in the flow list [D060]. Use ← and → to switch between the request, response, and detail panes in the flow details view [D060].",
+      "finished": true,
+      "usage": {
+        "input": 1335,
+        "output": 45,
+        "total": 1380,
+        "cached": 1263,
+        "reasoning": 0
+      },
+      "nanousd": 2881200,
+      "ms": 2245,
+      "attempts": [
+        {
+          "id": "83c9d8cbf0264998b7d4bb02d9fa9da1",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1335,
+            "output": 45,
+            "total": 1380,
+            "cached": 1263,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -99862800,
+          "nanousd": 2881200,
+          "ms": 2239
+        }
+      ],
+      "request": "ef3e11a598c2d159d0f6f9ab7d34b0c118e37d76b54aa55a4baa6250ed291fa8",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Use the up and down arrow keys (↑ and ↓) to change the focused flow in the flow list [D060]. Use the left and right arrow keys (← and →) to switch between the request, response, and detail panes in the flow details view [D060].",
+      "finished": true,
+      "usage": {
+        "input": 1483,
+        "output": 61,
+        "total": 1544,
+        "cached": 1263,
+        "reasoning": 0
+      },
+      "nanousd": 4705200,
+      "ms": 1937,
+      "attempts": [
+        {
+          "id": "f72c50a5a2de4b51ac06b445d4266528",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1483,
+            "output": 61,
+            "total": 1544,
+            "cached": 1263,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103902800,
+          "nanousd": 4705200,
+          "ms": 1929
+        }
+      ],
+      "request": "d7232cdcf82572014dd8688ad95b07c17546bb6fd61738e5f9b67e1b7087e089",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Use the up and down arrow keys (↑ and ↓) to change the focused flow in the flow list [D060]. Use the left and right arrow keys (← and →) to switch between the request, response, and detail panes in the flow details view [D060].",
+      "finished": true,
+      "usage": {
+        "input": 1578,
+        "output": 61,
+        "total": 1639,
+        "cached": 1263,
+        "reasoning": 0
+      },
+      "nanousd": 5465200,
+      "ms": 2468,
+      "attempts": [
+        {
+          "id": "488dc598d46848cba4f7e6266558ee34",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1578,
+            "output": 61,
+            "total": 1639,
+            "cached": 1263,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -107398800,
+          "nanousd": 5465200,
+          "ms": 2459
+        }
+      ],
+      "request": "b0d27db57ba074feaf53ee599a19319e3f41622677f2830c9bd1910fa8904073",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "differ",
+          "difference"
+        ],
+        "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare",
+        "differ"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "The up and down arrow keys (↑ and ↓) change the focused flow (>>) in the flow list [D060]. The left and right arrow keys (← and →) switch between the request, response, and detail panes in the flow details view [D060].",
+      "finished": true,
+      "usage": {
+        "input": 1603,
+        "output": 59,
+        "total": 1662,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15184000,
+      "ms": 2199,
+      "attempts": [
+        {
+          "id": "4a1eb96b90bf465ca28865af75ee63ed",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1603,
+            "output": 59,
+            "total": 1662,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98744000,
+          "nanousd": 15184000,
+          "ms": 2192
+        }
+      ],
+      "request": "0d73475a6f2c7be208f5387878e19f1bafcf35065605b570b0ae3ce28957408d",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 1,
+        "grounded": 1
+      }
+    },
+    "feedback": "D060 supports both pairs of keys. L1 fits their parallel functions.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

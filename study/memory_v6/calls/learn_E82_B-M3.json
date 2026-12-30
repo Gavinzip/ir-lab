@@ -1,0 +1,37 @@
+{
+  "request": "113b099229260d00e154bb6f0c0713a02d3cd53a8eba303220d4a0e93c622940",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Packet Bytes option: Exports or prints the contents of the Packet Bytes pane [D389]. The pane shows packet data as a hex dump, with an offset, sixteen hexadecimal bytes, and sixteen ASCII bytes per line. Non-printable bytes appear as periods [D274].\n\nTyping in the main window: Typing anywhere starts filling in a display filter [D168].",
+    "finished": true,
+    "usage": {
+      "input": 1430,
+      "output": 78,
+      "total": 1508,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1820000,
+    "ms": 1860,
+    "attempts": [
+      {
+        "id": "017a0564520a460b8292f38e677f02f7",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1430,
+          "output": 78,
+          "total": 1508,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12050000,
+        "nanousd": 1820000,
+        "ms": 1834
+      }
+    ],
+    "request": "113b099229260d00e154bb6f0c0713a02d3cd53a8eba303220d4a0e93c622940"
+  }
+}

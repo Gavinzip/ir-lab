@@ -1,0 +1,37 @@
+{
+  "request": "de128cd3ca077c3aeb733431822f3309bfa3631d2afd8e21f41605df9dea323a",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Packet List pane shows a summary of each captured packet in rows, including fields such as packet number, time, source, destination, protocol, and length.\n\nThe Packet Diagram pane visually represents the selected packet’s structure, showing its protocol layers and fields.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 55,
+      "total": 112,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 33200,
+    "ms": 808,
+    "attempts": [
+      {
+        "id": "5b945a6b92c74ed2b0089b147a8ba773",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 55,
+          "total": 112,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -721500,
+        "nanousd": 33200,
+        "ms": 805
+      }
+    ],
+    "request": "de128cd3ca077c3aeb733431822f3309bfa3631d2afd8e21f41605df9dea323a"
+  }
+}

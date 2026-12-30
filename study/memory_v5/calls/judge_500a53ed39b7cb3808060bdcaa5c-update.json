@@ -1,0 +1,37 @@
+{
+  "request": "f01dc88c0b140a7bcacf86c9dbf5369e872bd91b3c63cee983e16f160c5de40d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the inclusive packet range, keyboard shortcut, and column-resizing effect, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1430,
+      "output": 170,
+      "total": 1600,
+      "cached": 0,
+      "reasoning": 130
+    },
+    "nanousd": 2280000,
+    "ms": 4341,
+    "attempts": [
+      {
+        "id": "41a53146a9c447e3ab64083ec11b0355",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1430,
+          "output": 170,
+          "total": 1600,
+          "cached": 0,
+          "reasoning": 130
+        },
+        "held": 0,
+        "delta": -11412000,
+        "nanousd": 2280000,
+        "ms": 4327
+      }
+    ],
+    "request": "f01dc88c0b140a7bcacf86c9dbf5369e872bd91b3c63cee983e16f160c5de40d"
+  }
+}

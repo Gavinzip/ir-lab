@@ -1,0 +1,37 @@
+{
+  "request": "462c1387c0b7849ef74bc0507645091617be32ff34240199a1e0e68b6e5bad9f",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Go Back moves backward through Wireshark’s packet history [D433]. Go Forward moves forward through that history [D433]. Both work like the Back and Forward buttons in a web browser [D433].",
+    "finished": true,
+    "usage": {
+      "input": 1388,
+      "output": 46,
+      "total": 1434,
+      "cached": 1073,
+      "reasoning": 0
+    },
+    "nanousd": 4789200,
+    "ms": 1844,
+    "attempts": [
+      {
+        "id": "feae9919ec66493992034e16676e957f",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1388,
+          "output": 46,
+          "total": 1434,
+          "cached": 1073,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -102938800,
+        "nanousd": 4789200,
+        "ms": 1838
+      }
+    ],
+    "request": "462c1387c0b7849ef74bc0507645091617be32ff34240199a1e0e68b6e5bad9f"
+  }
+}

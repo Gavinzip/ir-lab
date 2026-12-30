@@ -1,0 +1,37 @@
+{
+  "request": "573d0696d664d9acf586e53c9fcdce89c90d5633c6c1556e4a0b72da6c88af3f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Find Packet toolbar appears between the main toolbar and the packet list. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1640,
+      "output": 55,
+      "total": 1695,
+      "cached": 1637,
+      "reasoning": 31
+    },
+    "nanousd": 359850,
+    "ms": 1696,
+    "attempts": [
+      {
+        "id": "e4841e76a18d4d27b37b1dda1776c40e",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1640,
+          "output": 55,
+          "total": 1695,
+          "cached": 1637,
+          "reasoning": 31
+        },
+        "held": 0,
+        "delta": -13889150,
+        "nanousd": 359850,
+        "ms": 1691
+      }
+    ],
+    "request": "573d0696d664d9acf586e53c9fcdce89c90d5633c6c1556e4a0b72da6c88af3f"
+  }
+}

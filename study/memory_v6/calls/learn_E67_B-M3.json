@@ -1,0 +1,37 @@
+{
+  "request": "da043c6a81467765d749b431b61951fc4a216f4c37e8e5d64abb9e4076a99683",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Open Capture File preview:\n- The size of the selected capture file. [D349]\n- The number of packets in the selected capture file. [D349]\n\nPacket Range:\n- Remove ignored packets excludes ignored packets from export or printing. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 56,
+      "total": 1613,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1837000,
+    "ms": 1569,
+    "attempts": [
+      {
+        "id": "5f8f6a50b5204e6ebf79f0bbd38318ac",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 56,
+          "total": 1613,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12546000,
+        "nanousd": 1837000,
+        "ms": 1549
+      }
+    ],
+    "request": "da043c6a81467765d749b431b61951fc4a216f4c37e8e5d64abb9e4076a99683"
+  }
+}

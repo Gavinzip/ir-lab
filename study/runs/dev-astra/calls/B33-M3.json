@@ -1,0 +1,37 @@
+{
+  "request": "4f59af8f8a6637825e6efe54eaafc7b3b6b67c61dc6d73b9b9e6d5e22dc14307",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Use the up and down arrow keys (↑ and ↓) to change the focused flow in the flow list [D060]. Use the left and right arrow keys (← and →) to switch between the request, response, and detail panes in the flow details view [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1599,
+      "output": 61,
+      "total": 1660,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15232000,
+    "ms": 2150,
+    "attempts": [
+      {
+        "id": "957ec32e1ed7402b9adc0b73470e0545",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1599,
+          "output": 61,
+          "total": 1660,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -98712000,
+        "nanousd": 15232000,
+        "ms": 2145
+      }
+    ],
+    "request": "4f59af8f8a6637825e6efe54eaafc7b3b6b67c61dc6d73b9b9e6d5e22dc14307"
+  }
+}

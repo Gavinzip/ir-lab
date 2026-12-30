@@ -1,0 +1,37 @@
+{
+  "request": "edd3d21c15adab4bbc4d1df9e97527e9d5f46762a350ab208005012d68327ade",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Typing anywhere in the main window starts filling in a display filter. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1074,
+      "output": 21,
+      "total": 1095,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1179000,
+    "ms": 1358,
+    "attempts": [
+      {
+        "id": "81a2aa5563164ff8863ef6f498faab6f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1074,
+          "output": 21,
+          "total": 1095,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11171000,
+        "nanousd": 1179000,
+        "ms": 1335
+      }
+    ],
+    "request": "edd3d21c15adab4bbc4d1df9e97527e9d5f46762a350ab208005012d68327ade"
+  }
+}

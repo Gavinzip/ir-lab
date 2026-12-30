@@ -1,0 +1,37 @@
+{
+  "request": "42d96c68521739cb00cb95317af0683d562b11df70b81fced75ee3045c2e134b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Additional Packet Bytes tabs typically contain data reassembled from multiple packets or decrypted data [D274]. The first tab contains frame data directly from the capture file; the other tabs contain secondary data sources [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1357,
+      "output": 46,
+      "total": 1403,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1587000,
+    "ms": 1542,
+    "attempts": [
+      {
+        "id": "3dde3d57056d45cc8796fef26db22e0a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1357,
+          "output": 46,
+          "total": 1403,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11976000,
+        "nanousd": 1587000,
+        "ms": 1521
+      }
+    ],
+    "request": "42d96c68521739cb00cb95317af0683d562b11df70b81fced75ee3045c2e134b"
+  }
+}

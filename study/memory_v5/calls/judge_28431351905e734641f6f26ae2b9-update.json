@@ -1,0 +1,37 @@
+{
+  "request": "3d65e96c9f20194b659f8c04b9671e4d663e9aabc70050198170b8188f97557d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the icon’s function, dialog, and location, all supported by D285.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1501,
+      "output": 36,
+      "total": 1537,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1681000,
+    "ms": 1712,
+    "attempts": [
+      {
+        "id": "b8f343d37e4f47de859d1bfd9cbead9a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1501,
+          "output": 36,
+          "total": 1537,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11975000,
+        "nanousd": 1681000,
+        "ms": 1671
+      }
+    ],
+    "request": "3d65e96c9f20194b659f8c04b9671e4d663e9aabc70050198170b8188f97557d"
+  }
+}

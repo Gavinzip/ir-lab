@@ -1,0 +1,247 @@
+{
+  "id": "I20",
+  "phase": "independent",
+  "question": "Compare the purpose of a tip and a note in the Wireshark typographic conventions.",
+  "docs": [
+    {
+      "id": "D041",
+      "title": "6. Providing feedback about this document",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreFeedback.html",
+      "excerpt": "6. Providing feedback about this document Prev Preface Next 6. Providing feedback about this document Should you have any feedback about this document, please send it to the authors through wireshark-dev[AT]wireshark.org . Prev Up Next 5. Where to get the latest copy of this document? Home 7. Typographic Conventions",
+      "score": 0.33679303893155155
+    },
+    {
+      "id": "D047",
+      "title": "7. Typographic Conventions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PrefaceTypographicConventions.html",
+      "excerpt": "7. Typographic Conventions Prev Preface Next 7. Typographic Conventions The following table shows the typographic conventions that are used in this guide. Table 1. Typographic Conventions Style Description Example Italic File names, folder names, and extensions C:\\Development\\wireshark . Monospace Commands, flags, and environment variables CMake’s -G option. Bold Monospace Commands that should be run by the user Run cmake -G Ninja .. . Button Dialog and window buttons Press Launch to go to the Moon. Key Keyboard shortcut Press Ctrl + Down to move to the next packet. Menu Menu item Select Go → Next Packet to move to the next packet. 7.1. Admonitions Important and notable items are marked as follows: This is a warning You should pay attention to a warning, otherwise data loss might occur. This is a caution Act carefully (i.e., exercise care). This is important information RTFM - Read The Fine Manual This is a",
+      "score": 0.24048583628773512
+    },
+    {
+      "id": "D010",
+      "title": "Preface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/Preface.html",
+      "excerpt": "Preface Prev Next Preface 1. Foreword 2. Who should read this document? 3. Acknowledgements 4. About this document 5. Where to get the latest copy of this document? 6. Providing feedback about this document 7. Typographic Conventions 7.1. Admonitions 7.2. Shell Prompt and Source Code Examples 1. Foreword Wireshark is the world’s foremost network protocol analyzer, but the rich feature set can be daunting for the unfamiliar. This document is part of an effort by the Wireshark team to improve Wireshark’s usability. We hope that you find it useful and look forward to your comments. Prev Next Wireshark User’s Guide Home 2. Who should read this document?",
+      "score": 0.2258187175075777
+    },
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.15227994286243113
+    },
+    {
+      "id": "D053",
+      "title": "Chapter 1. Introduction",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html",
+      "excerpt": "of computers you like, without worrying about license keys or fees or such. In addition, all source code is freely available under the GPL. Because of that, it is very easy for people to add new protocols to Wireshark, either as plugins, or built into the source, and they often do! 1.1.8. What Wireshark is not Here are some things Wireshark does not provide: Wireshark isn’t an intrusion detection system. It will not warn you when someone does strange things on your network that he/she isn’t allowed to do. However, if strange things happen, Wireshark might help you figure out what is really going on. Wireshark will not manipulate things on the network, it will only “measure” things from it. Wireshark doesn’t send packets on the network or do other active things (except domain name resolution, but that can be disabled). Prev Next 7. Typographic Conventions Home 1.2. Where To",
+      "score": 0.10665096323220434
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "A tip suggests how to use Wireshark more efficiently, while a note highlights common mistakes or details that might not be obvious.",
+      "finished": true,
+      "usage": {
+        "input": 59,
+        "output": 93,
+        "total": 152,
+        "cached": 0,
+        "reasoning": 61
+      },
+      "nanousd": 4192000,
+      "ms": 3461,
+      "attempts": [
+        {
+          "id": "75df3a944a574fad96fc721e23e387a6",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 59,
+            "output": 93,
+            "total": 152,
+            "cached": 0,
+            "reasoning": 61
+          },
+          "held": 0,
+          "delta": -56280000,
+          "nanousd": 4192000,
+          "ms": 3455
+        }
+      ],
+      "request": "c4558d68680e41fb5e367654875a769c17ba4ee2c4d7da52af2ffac91a89e763",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1344,
+        "output": 8,
+        "total": 1352,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 11072000,
+      "ms": 2270,
+      "attempts": [
+        {
+          "id": "001692fbb5404e74a6c960dab447e2c9",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1344,
+            "output": 8,
+            "total": 1352,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -96136000,
+          "nanousd": 11072000,
+          "ms": 2261
+        }
+      ],
+      "request": "6bbe4cef19b41df74ecf105ec44f9dfbd4edcf59d2f5f7f50924b6f7225af22d",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D041",
+        "D047",
+        "D010",
+        "D161",
+        "D053"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "differ",
+          "compare",
+          "difference"
+        ],
+        "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1365,
+        "output": 8,
+        "total": 1373,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 11240000,
+      "ms": 1705,
+      "attempts": [
+        {
+          "id": "e2d3342e44fd489cbf3a10cc706af684",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1365,
+            "output": 8,
+            "total": 1373,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -97048000,
+          "nanousd": 11240000,
+          "ms": 1695
+        }
+      ],
+      "request": "55a73625a93dcef4a4edec0cee8c1265e6f2a2bfa1a39dbfa5e2d3f3405e9974",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D041",
+        "D047",
+        "D010",
+        "D161",
+        "D053"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 1,
+        "grounded": 0
+      }
+    },
+    "feedback": "M1 distinguishes practical efficiency from mistakes or overlooked details. Both others decline despite a relevant comparison strategy in M3.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

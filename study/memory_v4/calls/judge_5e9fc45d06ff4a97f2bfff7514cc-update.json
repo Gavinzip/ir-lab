@@ -1,0 +1,37 @@
+{
+  "request": "0814799585183045a7bdcff69214695ba6fa0f4a5ed6f1298bdf7e3d6aaa9c19",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt states that the 0 key resets the preview zoom level.\"}",
+    "finished": true,
+    "usage": {
+      "input": 971,
+      "output": 31,
+      "total": 1002,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1126000,
+    "ms": 3001,
+    "attempts": [
+      {
+        "id": "f7ccc93f02824776b0003aab0aaddaf6",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 971,
+          "output": 31,
+          "total": 1002,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10631000,
+        "nanousd": 1126000,
+        "ms": 2991
+      }
+    ],
+    "request": "0814799585183045a7bdcff69214695ba6fa0f4a5ed6f1298bdf7e3d6aaa9c19"
+  }
+}

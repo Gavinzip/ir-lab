@@ -1,0 +1,37 @@
+{
+  "request": "2b8effab64a59c174c8fca2345399438011b3f55869da08307c23204e198d01f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both the separator and group name are directly supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1432,
+      "output": 30,
+      "total": 1462,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1582000,
+    "ms": 1610,
+    "attempts": [
+      {
+        "id": "a2586652293d4f5eb237b0d6bb2a167b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1432,
+          "output": 30,
+          "total": 1462,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12115000,
+        "nanousd": 1582000,
+        "ms": 1568
+      }
+    ],
+    "request": "2b8effab64a59c174c8fca2345399438011b3f55869da08307c23204e198d01f"
+  }
+}

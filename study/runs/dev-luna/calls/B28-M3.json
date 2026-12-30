@@ -1,0 +1,37 @@
+{
+  "request": "f1c369d98144a2e007df605f54e2b99999a7d75e4a4c93521c0ff30199d5f456",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Wireshark greys out menu items when the corresponding feature isn’t available; for example, saving a capture file is unavailable until you have captured or loaded packets [D175]. The Save item is also greyed out if the current capture has already been saved, and you must stop a live capture before saving it [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1575,
+      "output": 71,
+      "total": 1646,
+      "cached": 1572,
+      "reasoning": 0
+    },
+    "nanousd": 51520,
+    "ms": 797,
+    "attempts": [
+      {
+        "id": "c9f4729ff9a34b3c96ad200a5454ceca",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1575,
+          "output": 71,
+          "total": 1646,
+          "cached": 1572,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1368180,
+        "nanousd": 51520,
+        "ms": 792
+      }
+    ],
+    "request": "f1c369d98144a2e007df605f54e2b99999a7d75e4a4c93521c0ff30199d5f456"
+  }
+}

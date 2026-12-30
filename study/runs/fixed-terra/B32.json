@@ -1,0 +1,119 @@
+{
+  "id": "B32",
+  "phase": "dev",
+  "question": "Is it possible to customize the Wireshark main toolbar and how can users hide it?",
+  "docs": [
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.17630517510780877
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.1603292406062899
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.1515374992199779
+    },
+    {
+      "id": "D196",
+      "title": "3.7. The “View” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseViewMenuSection.html",
+      "excerpt": "3.7. The “View” Menu Chapter 3. User Interface Next 3.7. The “View” Menu The Wireshark View menu contains the fields shown in Table 3.4, “View menu items” . Figure 3.5. The “View” Menu Table 3.4. View menu items Menu Item Accelerator Description Main Toolbar This menu item hides or shows the main toolbar, see Section 3.16, “The “Main” Toolbar” . Filter Toolbar This menu item hides or shows the filter toolbar, see Section 3.17, “The “Filter” Toolbar” . Wireless Toolbar This menu item hides or shows the wireless toolbar. May not be present on some platforms. Statusbar This menu item hides or shows the statusbar, see Section 3.22, “The Statusbar” . Packet List This menu item hides or shows the packet list pane, see Section 3.18, “The “Packet List” Pane” . Packet Details This menu item hides or shows the packet details pane, see Section 3.19, “The “Packet Details” Pane”",
+      "score": 0.13538666531365257
+    },
+    {
+      "id": "D428",
+      "title": "6.8. Finding Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "excerpt": "6.8. Finding Packets Chapter 6. Working With Captured Packets Next 6.8. Finding Packets You can easily find packets once you have captured some packets or have read in a previously saved capture file. Simply select Edit → Find Packet…​ in the main menu. Wireshark will open a toolbar between the main toolbar and the packet list shown in Figure 6.12, “The “Find Packet” toolbar” . The same toolbar can also search within the currently selected packet: see Section 6.8.2, “Finding Text in the Selected Packet” . 6.8.1. The “Find Packet” Toolbar Figure 6.12. The “Find Packet” toolbar You can search using the following criteria: Display filter Enter a display filter string into the text entry field and click the Find button. + For example, to find the three-way handshake for a connection from host 192.168.0.1, use the following filter string: ip.src==192.168.0.1 and tcp.flags.syn==1 The value to be found will be",
+      "score": 0.13041258385350335
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1723,
+        "output": 22,
+        "total": 1745,
+        "cached": 1720,
+        "reasoning": 12
+      },
+      "nanousd": 199000,
+      "ms": 1580,
+      "attempts": [
+        {
+          "id": "96e601f68482401991fee1c56e15060a",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1723,
+            "output": 22,
+            "total": 1745,
+            "cached": 1720,
+            "reasoning": 12
+          },
+          "held": 0,
+          "delta": -14121000,
+          "nanousd": 199000,
+          "ms": 1575
+        }
+      ],
+      "request": "623aba4a1aa6e7a054a8d4a5c7644c10c9e1587ca123342408b981408b60ae63",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D433",
+        "D300",
+        "D154",
+        "D196",
+        "D428"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "Two decline. Luna opens with an unsupported yes and then admits uncertainty. D196 only establishes visibility.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

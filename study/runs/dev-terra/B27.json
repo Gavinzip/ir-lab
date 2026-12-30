@@ -1,0 +1,214 @@
+{
+  "id": "B27",
+  "phase": "held",
+  "question": "Wireshark Print dialog: Summary line vs Bytes, what appears on paper for each?",
+  "docs": [
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "5.8. Printing Packets Chapter 5. File Input, Output, And Printing Next 5.8. Printing Packets To print packets, select the File → Print…​ menu item. Wireshark will display the “Print” dialog box as shown below. It’s easy to waste paper doing this Printed output can contain lots of text, particularly if you print packet details and bytes. 5.8.1. The “Print” Dialog Box Figure 5.16. The “Print” dialog box The “Print” dialog box shows a preview area which shows the result of changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the",
+      "score": 0.2681998054022039
+    },
+    {
+      "id": "D602",
+      "title": "exploitdb-papers | Kali Linux Tools",
+      "url": "https://www.kali.org/tools/exploitdb-papers/",
+      "excerpt": "Packages and Binaries: exploitdb-papers The Exploit Database’s archive of papers & ezines Searchable papers & ezines archives from The Exploit Database. https://www.exploit-db.com/papers Installed size: 2.74 GB How to install: sudo apt install exploitdb-papers Dependencies: kali-defaults exploitdb-papers root@kali:~# exploitdb-papers -h > exploitdb-papers ~ The Exploit Database's archive of papers & ezines /usr/share/exploitdb-papers |-- docs `-- papers",
+      "score": 0.19147060567885146
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.11142509203985103
+    },
+    {
+      "id": "D359",
+      "title": "5.4. Merging Capture Files",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html",
+      "excerpt": "5.4. Merging Capture Files Chapter 5. File Input, Output, And Printing Next 5.4. Merging Capture Files Sometimes you need to merge several capture files into one. For example, this can be useful if you have captured simultaneously from multiple interfaces at once (e.g., using multiple instances of Wireshark). There are three ways to merge capture files using Wireshark: Use the File → Merge menu to open the “Merge” dialog. See Section 5.4.1, “The “Merge Capture File” Dialog Box” for details. This menu item will be disabled unless you have loaded a capture file. Use drag and drop to drop multiple files on the main window. Wireshark will try to merge the packets in chronological order from the dropped files into a newly created temporary file. If you drop a single file, it will simply replace the existing capture. Use the mergecap tool from the command line to merge capture files.",
+      "score": 0.10542049975229771
+    },
+    {
+      "id": "D418",
+      "title": "6.6. Defining And Saving Filters",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html",
+      "excerpt": "6.6. Defining And Saving Filters Chapter 6. Working With Captured Packets Next 6.6. Defining And Saving Filters You create pre-defined filters that appear in the capture and display filter bookmark menus ( ). This can save time in remembering and retyping some of the more complex filters you use. To create or edit capture filters, select Manage Capture Filters from the capture filter bookmark menu or Capture → Capture Filters…​ from the main menu. Display filters can be created or edited by selecting Manage Display Filters from the display filter bookmark menu or Analyze → Display Filters…​ from the main menu. Wireshark will open the corresponding dialog as shown in Figure 6.10, “The “Capture Filters” and “Display Filters” dialog boxes” . The two dialogs look and work similar to one another. Both are described here, and the differences are noted as needed. Figure 6.10. The “Capture Filters” and “Display Filters”",
+      "score": 0.10171852977256879
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Summary line: One line per packet, showing the configured packet-list columns, such as time, source, destination, protocol, length, and info.\n\nBytes: The packet’s raw data, printed as hexadecimal bytes with offsets and an ASCII representation.",
+      "finished": true,
+      "usage": {
+        "input": 59,
+        "output": 118,
+        "total": 177,
+        "cached": 0,
+        "reasoning": 63
+      },
+      "nanousd": 649000,
+      "ms": 2568,
+      "attempts": [
+        {
+          "id": "67d62c3717bc482691473bca785df005",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 59,
+            "output": 118,
+            "total": 177,
+            "cached": 0,
+            "reasoning": 63
+          },
+          "held": 0,
+          "delta": -6907000,
+          "nanousd": 649000,
+          "ms": 2565
+        }
+      ],
+      "request": "30cb49f412cbbcdfa90c0275912600a90240d2a7a631e305c6ce0fb68b4daad9",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "vs",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1466,
+        "output": 22,
+        "total": 1488,
+        "cached": 0,
+        "reasoning": 12
+      },
+      "nanousd": 1576000,
+      "ms": 1358,
+      "attempts": [
+        {
+          "id": "25cf587da3df4cc48229c427e7097810",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1466,
+            "output": 22,
+            "total": 1488,
+            "cached": 0,
+            "reasoning": 12
+          },
+          "held": 0,
+          "delta": -12289000,
+          "nanousd": 1576000,
+          "ms": 1353
+        }
+      ],
+      "request": "1218114efe23d36aafea79a0751de69a24488ef2047fb41be281eef0e3eeaf69",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D379",
+        "D602",
+        "D300",
+        "D359",
+        "D418"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "vs",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1466,
+        "output": 22,
+        "total": 1488,
+        "cached": 1463,
+        "reasoning": 12
+      },
+      "nanousd": 186150,
+      "ms": 1545,
+      "attempts": [
+        {
+          "id": "bd2824b19fae42d6b7ae5cd0f7164cbf",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1466,
+            "output": 22,
+            "total": 1488,
+            "cached": 1463,
+            "reasoning": 12
+          },
+          "held": 0,
+          "delta": -13678850,
+          "nanousd": 186150,
+          "ms": 1541
+        }
+      ],
+      "request": "1218114efe23d36aafea79a0751de69a24488ef2047fb41be281eef0e3eeaf69",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D379",
+        "D602",
+        "D300",
+        "D359",
+        "D418"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "D379 was retrieved but the excerpt omitted both the list-field description and the hex dump wording. The direct answers provide both. All retrieval answers declined.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

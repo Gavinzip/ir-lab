@@ -1,0 +1,132 @@
+{
+  "id": "B24",
+  "phase": "dev",
+  "question": "How are one-packet and two-packet reference times different in Wireshark time shifting?",
+  "docs": [
+    {
+      "id": "D453",
+      "title": "6.13. Time Shifting Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html",
+      "excerpt": "or because the capture was originally saved with timestamps in local time (perhaps even to a capture file format that only writes times in local time, or only writes the time of day but not the date). One common use is to synchronize timestamps between captures made on different machines with relative clock skew or clock drift before merging them. Selecting Edit → Time Shift…​ from the main menu opens the \"Time Shift\" dialog. Figure 6.15. The “Time Shift” dialog Shift all packets by…​ Apply a fixed offset, entered as a relative time in hours, minutes, and seconds, to the timestamps for all packets. This is useful for correcting small known errors or timezones. Set the time for packet…​ Apply offsets based on one or, if the box is checked, two given packets to the timestamps for all packets. Enter the packet number and absolute date and time for the",
+      "score": 0.25128181729476784
+    },
+    {
+      "id": "D189",
+      "title": "3.6. The “Edit” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseEditMenuSection.html",
+      "excerpt": "Displayed Packets Ctrl + Shift + M This menu item marks all displayed packets. Unmark All Displayed Packets Ctrl + Alt + M This menu item unmarks all displayed packets. Next Mark Ctrl + Shift + N Find the next marked packet. Previous Mark Ctrl + Shift + B Find the previous marked packet. Ignore/Unignore Selected Ctrl + D This menu item marks the currently selected packet as ignored. See Section 6.11, “Ignoring Packets” for details. Ignore All Displayed Ctrl + Shift + D This menu item marks all displayed packets as ignored. Unignore All Displayed Ctrl + Alt + D This menu item unmarks all ignored packets. Set/Unset Time Reference Ctrl + T This menu item sets a time reference on the currently selected packet. See Section 6.12.1, “Packet Time Referencing” for more information about the time referenced packets. Unset All Time References Ctrl + Alt + T This",
+      "score": 0.20056970229715004
+    },
+    {
+      "id": "D196",
+      "title": "3.7. The “View” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseViewMenuSection.html",
+      "excerpt": "Since Previous Captured Packet: 1.123456 Selecting this tells Wireshark to display time stamps in seconds since previous captured packet format, see Section 6.12, “Time Display Formats And Time References” . Time Display Format → Seconds Since Previous Displayed Packet: 1.123456 Selecting this tells Wireshark to display time stamps in seconds since previous displayed packet format, see Section 6.12, “Time Display Formats And Time References” . Time Display Format → Automatic (File Format Precision) Selecting this tells Wireshark to display time stamps with the precision given by the capture file format used, see Section 6.12, “Time Display Formats And Time References” . The fields “Automatic”, “Seconds” and “…​seconds” are mutually exclusive. Time Display Format → Seconds: 0 Selecting this tells Wireshark to display time stamps with a precision of one second, see Section 6.12, “Time Display Formats And Time References” . Time Display Format → …​seconds: 0…​. Selecting this tells Wireshark",
+      "score": 0.1511927296432817
+    },
+    {
+      "id": "D393",
+      "title": "Chapter 6. Working With Captured Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html",
+      "excerpt": "First Packet” Command 6.9.6. The “Go to Last Packet” Command 6.10. Marking Packets 6.11. Ignoring Packets 6.12. Time Display Formats And Time References 6.12.1. Packet Time Referencing 6.13. Time Shifting Packets 6.1. Viewing Packets You Have Captured Once you have captured some packets or you have opened a previously saved capture file, you can view the packets that are displayed in the packet list pane by simply clicking on a packet in the packet list pane, which will bring up the selected packet in the tree view and byte view panes. You can then expand any part of the tree to view detailed information about each protocol in each packet. Clicking on an item in the tree will highlight the corresponding bytes in the byte view. An example with a TCP packet selected is shown in Figure 6.1, “Wireshark with a TCP packet selected for viewing” . It also has",
+      "score": 0.14220264601115445
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "3.3. The Main window Chapter 3. User Interface Next 3.3. The Main window Let’s look at Wireshark’s user interface. Figure 3.1, “The Main window” shows Wireshark as you would usually see it after some packets are captured or loaded (how to do this will be described later). Figure 3.1. The Main window Wireshark’s main window consists of parts that are commonly known from many other GUI programs. The menu (see Section 3.4, “The Menu” ) is used to start actions. The main toolbar (see Section 3.16, “The “Main” Toolbar” ) provides quick access to frequently used items from the menu. The filter toolbar (see Section 3.17, “The “Filter” Toolbar” ) allows users to set display filters to filter which packets are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By",
+      "score": 0.141239380130733
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "How are one-packet and two-packet reference times different",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "range",
+          "format"
+        ],
+        "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "With one reference packet, Wireshark applies offsets to all packet timestamps based on that packet’s specified absolute time [D453]. With two reference packets, you enable the checkbox and provide two packets as the basis for adjusting all packet timestamps [D453].",
+      "finished": true,
+      "usage": {
+        "input": 1614,
+        "output": 71,
+        "total": 1685,
+        "cached": 0,
+        "reasoning": 14
+      },
+      "nanousd": 15752000,
+      "ms": 3938,
+      "attempts": [
+        {
+          "id": "3f530937cb174049afed89e36072f64f",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1614,
+            "output": 71,
+            "total": 1685,
+            "cached": 0,
+            "reasoning": 14
+          },
+          "held": 0,
+          "delta": -100984000,
+          "nanousd": 15752000,
+          "ms": 3934
+        }
+      ],
+      "request": "52a832e6df2ba5234112282e6d2193c0b74d871b9b598e5a0853d5b9e6ed891c",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D453"
+      ],
+      "documents": [
+        "D453",
+        "D189",
+        "D196",
+        "D393",
+        "D168"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 0
+      }
+    },
+    "feedback": "D453 supports the inputs, but no answer provides the linear correction. L1 does not explain computation.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

@@ -1,0 +1,37 @@
+{
+  "request": "6059201259920dd208d651d3c722773c8f5513ae1b7a6a5a298864246e44e7ea",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wiki Protocol Page opens the wiki page for the selected protocol in your web browser. [D398]\n\nBookmarks in the Filter toolbar lets you manage or select saved filters. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 41,
+      "total": 1600,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1764000,
+    "ms": 2011,
+    "attempts": [
+      {
+        "id": "6921fdc976674412a6f42d529e6ba2c5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 41,
+          "total": 1600,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12698000,
+        "nanousd": 1764000,
+        "ms": 1961
+      }
+    ],
+    "request": "6059201259920dd208d651d3c722773c8f5513ae1b7a6a5a298864246e44e7ea"
+  }
+}

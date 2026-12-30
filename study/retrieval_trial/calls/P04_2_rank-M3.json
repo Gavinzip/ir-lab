@@ -1,0 +1,37 @@
+{
+  "request": "08bf5a3b1acf019a8e736bd6d51e6b059a0946d93b4857d9c9b664507e33fbb4",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "No. Editing a valid display filter only checks its syntax; it does not immediately apply it [D259]. Press Enter/Return or click the Apply button to activate it [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1597,
+      "output": 42,
+      "total": 1639,
+      "cached": 1286,
+      "reasoning": 0
+    },
+    "nanousd": 4682400,
+    "ms": 1998,
+    "attempts": [
+      {
+        "id": "b7baa384664f43d78ae20d59c4431f43",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1597,
+          "output": 42,
+          "total": 1639,
+          "cached": 1286,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -113069600,
+        "nanousd": 4682400,
+        "ms": 1988
+      }
+    ],
+    "request": "08bf5a3b1acf019a8e736bd6d51e6b059a0946d93b4857d9c9b664507e33fbb4"
+  }
+}

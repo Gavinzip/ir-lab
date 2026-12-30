@@ -1,0 +1,37 @@
+{
+  "request": "2d261a66639936a92216ecce8e71a4e2978a3e8a7e9033dd4f3aa2f89eabb855",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Captured includes all captured packets for export or printing, regardless of the current display filter [D384]. Displayed, the default option, includes only packets that match the current display filter [D384]. Both options can be further limited to selected packets, marked packets, or a specified range [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1536,
+      "output": 65,
+      "total": 1601,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14888000,
+    "ms": 1948,
+    "attempts": [
+      {
+        "id": "6e84fdbd33914fc9ab78cbd96bf46365",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1536,
+          "output": 65,
+          "total": 1601,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -99168000,
+        "nanousd": 14888000,
+        "ms": 1940
+      }
+    ],
+    "request": "2d261a66639936a92216ecce8e71a4e2978a3e8a7e9033dd4f3aa2f89eabb855"
+  }
+}

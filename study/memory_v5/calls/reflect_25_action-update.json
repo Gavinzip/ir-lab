@@ -1,0 +1,37 @@
+{
+  "request": "46016689622eb5227879286a01970bc50593ef8bea162038f5330ca03ea5b4e8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Verify the action’s main function, target and scope against the cited source, and cite the evidence directly.",
+    "finished": true,
+    "usage": {
+      "input": 301,
+      "output": 52,
+      "total": 353,
+      "cached": 0,
+      "reasoning": 25
+    },
+    "nanousd": 561000,
+    "ms": 2092,
+    "attempts": [
+      {
+        "id": "fd1b039f9d5c4ff0aa570a3c7652ae8b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 301,
+          "output": 52,
+          "total": 353,
+          "cached": 0,
+          "reasoning": 25
+        },
+        "held": 0,
+        "delta": -8177000,
+        "nanousd": 561000,
+        "ms": 2078
+      }
+    ],
+    "request": "46016689622eb5227879286a01970bc50593ef8bea162038f5330ca03ea5b4e8"
+  }
+}

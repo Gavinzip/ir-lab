@@ -1,0 +1,37 @@
+{
+  "request": "dd8ee6f99a09fbb5317b7c10baec6d649c1795b8e96e5ff9c468bbb1445483be",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that corresponding menu items are hidden and identifies the web browser preference.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1218,
+      "output": 33,
+      "total": 1251,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1383000,
+    "ms": 1751,
+    "attempts": [
+      {
+        "id": "a215177bfa2142c481d3ad4ad2076189",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1218,
+          "output": 33,
+          "total": 1251,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11229000,
+        "nanousd": 1383000,
+        "ms": 1673
+      }
+    ],
+    "request": "dd8ee6f99a09fbb5317b7c10baec6d649c1795b8e96e5ff9c468bbb1445483be"
+  }
+}

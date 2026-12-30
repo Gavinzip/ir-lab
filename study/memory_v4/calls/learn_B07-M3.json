@@ -1,0 +1,37 @@
+{
+  "request": "dd66eaa94ec9d15612f5a064333cfac6d6a7bf273a0202d26fe85fe4e519323a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Main Toolbar provides quick access to frequently used menu items [D254]. The Filter Toolbar lets you quickly edit and apply display filters [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1707,
+      "output": 34,
+      "total": 1741,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1877000,
+    "ms": 1407,
+    "attempts": [
+      {
+        "id": "d5fa6fad92ea49efb5b7c6abd3a55111",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1707,
+          "output": 34,
+          "total": 1741,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12589000,
+        "nanousd": 1877000,
+        "ms": 1399
+      }
+    ],
+    "request": "dd66eaa94ec9d15612f5a064333cfac6d6a7bf273a0202d26fe85fe4e519323a"
+  }
+}

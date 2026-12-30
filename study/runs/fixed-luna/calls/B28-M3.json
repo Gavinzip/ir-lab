@@ -1,0 +1,37 @@
+{
+  "request": "f1c369d98144a2e007df605f54e2b99999a7d75e4a4c93521c0ff30199d5f456",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Menu items are greyed out when the corresponding feature isn’t available; for example, Save As may be unavailable if you haven’t captured or loaded any packets [D175]. Save is also greyed out after the current capture has already been saved, and you can’t save a live capture until you stop it [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1575,
+      "output": 70,
+      "total": 1645,
+      "cached": 1572,
+      "reasoning": 0
+    },
+    "nanousd": 51020,
+    "ms": 1025,
+    "attempts": [
+      {
+        "id": "9929acc9569e475cbd4135d98ea9f33e",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1575,
+          "output": 70,
+          "total": 1645,
+          "cached": 1572,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1368680,
+        "nanousd": 51020,
+        "ms": 1022
+      }
+    ],
+    "request": "f1c369d98144a2e007df605f54e2b99999a7d75e4a4c93521c0ff30199d5f456"
+  }
+}

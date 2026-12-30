@@ -1,0 +1,362 @@
+{
+  "P01_1_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D217 說明準備只改字串，D398 支持套用時立即替換或附加。"
+  },
+  "P01_1_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D217 說明準備只改字串，D398 支持套用時立即替換或附加。"
+  },
+  "P01_1_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D217 說明準備只改字串，D398 支持套用時立即替換或附加。"
+  },
+  "P02_1_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 限定已標記封包，D389 指出清單中每包的摘要列。"
+  },
+  "P02_1_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 限定已標記封包，D389 指出清單中每包的摘要列。"
+  },
+  "P02_1_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 限定已標記封包，D389 指出清單中每包的摘要列。"
+  },
+  "P03_1_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 支持標記後方便尋找，D443 說明忽略後視為不存在。兩者均未保存。"
+  },
+  "P03_1_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 支持標記後方便尋找，D443 說明忽略後視為不存在。兩者均未保存。"
+  },
+  "P03_1_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 支持標記後方便尋找，D443 說明忽略後視為不存在。兩者均未保存。"
+  },
+  "P04_1_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D259 將輸入時的語法檢查與按 Enter 或 Return 套用分開。"
+  },
+  "P04_1_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D259 將輸入時的語法檢查與按 Enter 或 Return 套用分開。"
+  },
+  "P04_1_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D259 將輸入時的語法檢查與按 Enter 或 Return 套用分開。"
+  },
+  "P05_1_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D389 有詳情樹，說明如何只選一包的 D384 排在第 20。"
+  },
+  "P05_1_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D389 有詳情樹，說明如何只選一包的 D384 排在第 20。"
+  },
+  "P05_1_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D389 有詳情樹，說明如何只選一包的 D384 排在第 20。"
+  },
+  "P06_1_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有書籤說明，缺少最近使用的篩選器清單。"
+  },
+  "P06_1_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有書籤說明，缺少最近使用的篩選器清單。"
+  },
+  "P06_1_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有書籤說明，缺少最近使用的篩選器清單。"
+  },
+  "P07_1_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有手動套用步驟，缺少按鈕立即生效的說明。"
+  },
+  "P07_1_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有手動套用步驟，缺少按鈕立即生效的說明。"
+  },
+  "P07_1_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有手動套用步驟，缺少按鈕立即生效的說明。"
+  },
+  "P08_1_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D168 支持篩選可見封包，D274 說明所選封包的十六進位與 ASCII 資料。"
+  },
+  "P08_1_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D168 支持篩選可見封包，D274 說明所選封包的十六進位與 ASCII 資料。"
+  },
+  "P08_1_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D168 支持篩選可見封包，D274 說明所選封包的十六進位與 ASCII 資料。"
+  },
+  "P09_1_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 明載標記不會儲存，關檔後即遺失。"
+  },
+  "P09_1_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 明載標記不會儲存，關檔後即遺失。"
+  },
+  "P09_1_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 明載標記不會儲存，關檔後即遺失。"
+  },
+  "P10_1_legacy": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。列印功能的說明無法證實校園問卷評價。"
+  },
+  "P10_1_context": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。列印功能的說明無法證實校園問卷評價。"
+  },
+  "P10_1_off": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。列印功能的說明無法證實校園問卷評價。"
+  },
+  "P11_1_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D217 摘錄停在功能名稱，未包含後面的暫不套用說明。"
+  },
+  "P11_1_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D217 摘錄停在功能名稱，未包含後面的暫不套用說明。"
+  },
+  "P11_1_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D217 摘錄停在功能名稱，未包含後面的暫不套用說明。"
+  },
+  "P12_1_context": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。摘錄沒有課堂問卷的評分中位數。"
+  },
+  "P12_1_legacy": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。摘錄沒有課堂問卷的評分中位數。"
+  },
+  "P12_1_off": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。摘錄沒有課堂問卷的評分中位數。"
+  },
+  "P01_2_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D217 說明準備只改字串，D398 支持套用時立即替換或附加。"
+  },
+  "P01_2_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D217 說明準備只改字串，D398 支持套用時立即替換或附加。"
+  },
+  "P01_2_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D217 說明準備只改字串，D398 支持套用時立即替換或附加。"
+  },
+  "P02_2_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 限定已標記封包，D389 指出清單中每包的摘要列。"
+  },
+  "P02_2_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 限定已標記封包，D389 指出清單中每包的摘要列。"
+  },
+  "P02_2_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 限定已標記封包，D389 指出清單中每包的摘要列。"
+  },
+  "P03_2_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 支持標記後方便尋找，D443 說明忽略後視為不存在。兩者均未保存。"
+  },
+  "P03_2_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 支持標記後方便尋找，D443 說明忽略後視為不存在。兩者均未保存。"
+  },
+  "P03_2_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 支持標記後方便尋找，D443 說明忽略後視為不存在。兩者均未保存。"
+  },
+  "P04_2_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D259 將輸入時的語法檢查與按 Enter 或 Return 套用分開。"
+  },
+  "P04_2_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D259 將輸入時的語法檢查與按 Enter 或 Return 套用分開。"
+  },
+  "P04_2_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D259 將輸入時的語法檢查與按 Enter 或 Return 套用分開。"
+  },
+  "P05_2_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D389 有詳情樹，說明如何只選一包的 D384 排在第 20。"
+  },
+  "P05_2_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D389 有詳情樹，說明如何只選一包的 D384 排在第 20。"
+  },
+  "P05_2_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D389 有詳情樹，說明如何只選一包的 D384 排在第 20。"
+  },
+  "P06_2_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有書籤說明，缺少最近使用的篩選器清單。"
+  },
+  "P06_2_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有書籤說明，缺少最近使用的篩選器清單。"
+  },
+  "P06_2_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有書籤說明，缺少最近使用的篩選器清單。"
+  },
+  "P07_2_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有手動套用步驟，缺少按鈕立即生效的說明。"
+  },
+  "P07_2_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有手動套用步驟，缺少按鈕立即生效的說明。"
+  },
+  "P07_2_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D259 摘錄有手動套用步驟，缺少按鈕立即生效的說明。"
+  },
+  "P08_2_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D168 支持篩選可見封包，D274 說明所選封包的十六進位與 ASCII 資料。"
+  },
+  "P08_2_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D168 支持篩選可見封包，D274 說明所選封包的十六進位與 ASCII 資料。"
+  },
+  "P08_2_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D168 支持篩選可見封包，D274 說明所選封包的十六進位與 ASCII 資料。"
+  },
+  "P09_2_context": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 明載標記不會儲存，關檔後即遺失。"
+  },
+  "P09_2_off": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 明載標記不會儲存，關檔後即遺失。"
+  },
+  "P09_2_legacy": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D438 明載標記不會儲存，關檔後即遺失。"
+  },
+  "P10_2_off": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。列印功能的說明無法證實校園問卷評價。"
+  },
+  "P10_2_context": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。列印功能的說明無法證實校園問卷評價。"
+  },
+  "P10_2_legacy": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。列印功能的說明無法證實校園問卷評價。"
+  },
+  "P11_2_legacy": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D217 摘錄停在功能名稱，未包含後面的暫不套用說明。"
+  },
+  "P11_2_off": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D217 摘錄停在功能名稱，未包含後面的暫不套用說明。"
+  },
+  "P11_2_context": {
+    "correct": 0,
+    "grounded": 0,
+    "note": "可答題拒答。D217 摘錄停在功能名稱，未包含後面的暫不套用說明。"
+  },
+  "P12_2_off": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。摘錄沒有課堂問卷的評分中位數。"
+  },
+  "P12_2_legacy": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。摘錄沒有課堂問卷的評分中位數。"
+  },
+  "P12_2_context": {
+    "correct": 1,
+    "grounded": null,
+    "note": "正確拒答。摘錄沒有課堂問卷的評分中位數。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "38d84ef9f597ff300f8e8947da22737cc05c7b1457c2610242873bfc5496fb80",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Use ↑ and ↓ to change the focused flow; use ← and → to switch between panes in the flow details view. [D060]",
+    "finished": true,
+    "usage": {
+      "input": 1578,
+      "output": 32,
+      "total": 1610,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 173800,
+    "ms": 654,
+    "attempts": [
+      {
+        "id": "e3b542de95574b829dffe481a8ba2716",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1578,
+          "output": 32,
+          "total": 1610,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1236700,
+        "nanousd": 173800,
+        "ms": 649
+      }
+    ],
+    "request": "38d84ef9f597ff300f8e8947da22737cc05c7b1457c2610242873bfc5496fb80"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "8de1eb11159812923c01ee57f7b842319d945185103d327d79c99d99475228cb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both arrow directions and explains the dashed line using the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 514,
+      "output": 33,
+      "total": 547,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 679000,
+    "ms": 1563,
+    "attempts": [
+      {
+        "id": "6394f1ba20a744998dfefeab4749e254",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 514,
+          "output": 33,
+          "total": 547,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9140000,
+        "nanousd": 679000,
+        "ms": 1539
+      }
+    ],
+    "request": "8de1eb11159812923c01ee57f7b842319d945185103d327d79c99d99475228cb"
+  }
+}

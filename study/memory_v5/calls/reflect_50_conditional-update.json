@@ -1,0 +1,37 @@
+{
+  "request": "eadd28e87ef48ccd8662e9fd125eef1a916583fb62ae95db739994799bc1340a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Compare each conditional action separately, verify its specific effect and relevant exceptions, cite supporting evidence for each, and abstain when evidence is insufficient.",
+    "finished": true,
+    "usage": {
+      "input": 642,
+      "output": 32,
+      "total": 674,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 802000,
+    "ms": 3183,
+    "attempts": [
+      {
+        "id": "bcd5e10e469f4e2390fe8cfd60c9f501",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 642,
+          "output": 32,
+          "total": 674,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9506000,
+        "nanousd": 802000,
+        "ms": 3167
+      }
+    ],
+    "request": "eadd28e87ef48ccd8662e9fd125eef1a916583fb62ae95db739994799bc1340a"
+  }
+}

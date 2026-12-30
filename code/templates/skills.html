@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}技能路由{% endblock %}
+{% block content %}
+<section class="search-hero is-compact">
+<div><p class="eyebrow">SKILLS　/　ROUTER</p><h1>技能路由</h1>
+<p class="hero-description">先檢索，再依問題選一個技能。這裡只跑本機規則，不呼叫 GPT。</p></div>
+<form id="probe" class="search-form">
+<label for="prompt" class="sr-only">測試英文問題</label>
+<div class="search-bar"><input id="prompt" required name="q" value="{{q}}" maxlength="512" placeholder="輸入英文問題或點選下方範例"><button>測試路由</button></div>
+</form><div class="examples">直接測試 {% for k,e in examples %}<a href="{{url_for('skills',q=e)}}">{{k}}</a>{% endfor %}</div>
+</section>
+{% set skill,rule,signal=selected %}
+{% if error %}<p role="alert">{{error}}</p>{% elif q %}
+<section class="routing outcome"><div><p class="eyebrow">檢索 {{docs|length}} 篇</p>
+<p lang="en" class="asked">{{q}}</p>
+<h2>{{'沒有相符文件' if not skill else '比較異同' if skill.endswith('comparison') else '一般回答'}}</h2>
+<p>{% if signal %}原題出現 <mark>{{signal}}</mark>，符合比較規則。{% elif skill %}原題未出現比較訊號，使用一般回答。{% else %}沒有載入技能。請換一個關鍵字再試。{% endif %}</p><code>{{skill or 'none'}}</code></div>
+{% if skill %}<a class="cta" href="{{url_for('qa.ask',q=q)}}">帶入文件問答</a>{% endif %}</section>
+{% endif %}
+<div class="duo">
+{% for name,text in guides %}
+<article class="paper {{'chosen' if skill==name}}"><p class="eyebrow">0{{loop.index}}　/　<span class="skill-state">{{'已選用' if skill==name else '技能說明'}}</span></p>
+<h2>{{'一般回答' if loop.first else '比較異同'}}</h2><code>{{name}}</code>
+<p>{{'定位每一項必要事實，核對日期、版本與單位，並在各項主張旁標註來源。' if loop.first else '沿同一個面向比較，分別找出雙方的依據。文中沒提到的特性，不能就此判定不存在。'}}</p>
+<p class="hint">{{'適用於定義、操作說明與數值查詢。' if loop.first else '常見訊號有 compare、difference 和 versus。'}}</p>
+<details><summary>檢視 SKILL.md 原文</summary><p class="study-guide">{{text}}</p></details>
+</article>{% endfor %}</div>
+{% endblock %}

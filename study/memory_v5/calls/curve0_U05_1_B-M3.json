@@ -1,0 +1,37 @@
+{
+  "request": "48fa19680a07796c36992ff73c19df561a2a165d358b6d43e8d928bf4c62324d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The separate window continues to show the originally selected packet, allowing you to compare it with another packet [D393]. It shows only that packet’s details and bytes [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1547,
+      "output": 60,
+      "total": 1607,
+      "cached": 0,
+      "reasoning": 18
+    },
+    "nanousd": 1847000,
+    "ms": 2345,
+    "attempts": [
+      {
+        "id": "d000c4b5a54642279540a2057cac32cf",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1547,
+          "output": 60,
+          "total": 1607,
+          "cached": 0,
+          "reasoning": 18
+        },
+        "held": 0,
+        "delta": -12636000,
+        "nanousd": 1847000,
+        "ms": 2331
+      }
+    ],
+    "request": "48fa19680a07796c36992ff73c19df561a2a165d358b6d43e8d928bf4c62324d"
+  }
+}

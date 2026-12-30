@@ -1,0 +1,37 @@
+{
+  "request": "dd3303bcc3ffccfa4ee0d6a4775e1687476d89b603bedfb52471b7dc12a681eb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes the plotted data and provides the documented I/O Graphs example.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1137,
+      "output": 33,
+      "total": 1170,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1302000,
+    "ms": 1835,
+    "attempts": [
+      {
+        "id": "5bce39b542094f94881cf3700162d0b0",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1137,
+          "output": 33,
+          "total": 1170,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10929000,
+        "nanousd": 1302000,
+        "ms": 1786
+      }
+    ],
+    "request": "dd3303bcc3ffccfa4ee0d6a4775e1687476d89b603bedfb52471b7dc12a681eb"
+  }
+}

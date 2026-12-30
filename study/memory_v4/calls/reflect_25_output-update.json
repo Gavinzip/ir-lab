@@ -1,0 +1,37 @@
+{
+  "request": "e99b22903524e47abf97b58d76d12286b396a9ac5296403a049850c773f0bac2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Check that each role, state, location, count, and exception matches its cited source, and abstain from unsupported details.",
+    "finished": true,
+    "usage": {
+      "input": 522,
+      "output": 29,
+      "total": 551,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 667000,
+    "ms": 1393,
+    "attempts": [
+      {
+        "id": "a378728508b1478abe5281f562a6df94",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 522,
+          "output": 29,
+          "total": 551,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9213000,
+        "nanousd": 667000,
+        "ms": 1384
+      }
+    ],
+    "request": "e99b22903524e47abf97b58d76d12286b396a9ac5296403a049850c773f0bac2"
+  }
+}

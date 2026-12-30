@@ -1,0 +1,386 @@
+{
+  "C01": [
+    {
+      "id": "D359",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html",
+      "title": "5.4. Merging Capture Files",
+      "excerpt": "three ways to merge capture files using Wireshark: Use the File → Merge menu to open the “Merge” dialog. See Section 5.4.1, “The “Merge Capture File” Dialog Box” for details. This menu item will be disabled unless you have loaded a capture file. Use drag and drop to drop multiple files on the main window. Wireshark will try to merge the packets in chronological order from the dropped files into a newly created temporary file. If you drop a single file, it will simply replace the existing capture. Use the mergecap tool from the command line to merge capture files. This tool provides the most options to merge capture files. See Section D.9, “ mergecap : Merging multiple capture files into one” for details. 5.4.1. The “Merge Capture File” Dialog Box This lets you select a file to be merged into the currently loaded file. If your current data has"
+    },
+    {
+      "id": "D248",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseHelpMenuSection.html",
+      "title": "3.15. The “Help” Menu",
+      "excerpt": "browser showing the sample captures from: https://wiki.wireshark.org/SampleCaptures . Release Notes This menu item starts a Web browser showing the Release Notes of the current version. About Wireshark This menu item brings up an information window that provides various detailed information items on Wireshark, such as how it’s built, the plugins loaded, the used folders, …​ Check for Updates → …​ This menu item starts the updater utility that checks whether there’s an new version of Wireshark available. This item is only available on Windows and macOS. Note Opening a Web browser might be unsupported in your version of Wireshark. If this is the case the corresponding menu items will be hidden. If calling a Web browser fails on your machine, nothing happens, or the browser starts but no page is shown, have a look at the web browser setting in the preferences dialog. Prev Up Next 3.14. The “Tools” Menu"
+    },
+    {
+      "id": "D182",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "title": "3.5. The “File” Menu",
+      "excerpt": "Section 5.2.1, “The “Open Capture File” Dialog Box” . Open Recent This lets you open recently opened capture files. Clicking on one of the submenu items will open the corresponding capture file directly. Merge…​ This menu item lets you merge a capture file into the currently loaded one. It is discussed in more detail in Section 5.4, “Merging Capture Files” . Import from Hex Dump…​ This menu item brings up the import file dialog … with the -w <capfile> option), Wireshark pops up the Save Capture File As dialog box (which is discussed further in Section 5.3.1, “The “Save Capture File As” Dialog Box” ). If you have already saved the current capture, this menu item will be greyed out. You cannot save a live capture while the capture is in progress. You must stop the capture in order to save. Save As…​ Shift + Ctrl + S This menu"
+    },
+    {
+      "id": "D168",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "title": "3.3. The Main window",
+      "excerpt": "The Main window Let’s look at Wireshark’s user interface. Figure 3.1, “The Main window” shows Wireshark as you would usually see it after some packets are captured or loaded (how to do this will be described later). Figure 3.1. The Main window Wireshark’s main window consists of parts that are commonly known from many other GUI programs. The menu (see Section 3.4, “The Menu” ) is used to start actions. The main toolbar (see … changing preference settings. See Section 11.6, “Preferences” for details. 3.3.1. Main Window Navigation Packet list and detail navigation can be done entirely from the keyboard. Table 3.1, “Keyboard Navigation” shows a list of keystrokes that will let you quickly move around a capture file. See Table 3.6, “Go menu items” for additional navigation keystrokes. Table 3.1. Keyboard Navigation Accelerator Description Tab or Shift + Tab Move between screen elements, e.g., from the toolbars to the"
+    },
+    {
+      "id": "D175",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "title": "3.4. The Menu",
+      "excerpt": "3.4. The Menu Chapter 3. User Interface Next 3.4. The Menu Wireshark’s main menu is located either at the top of the main window (Windows, Linux) or at the top of your main screen (macOS). An example is shown in Figure 3.2, “The Menu” . Note Some menu items will be disabled (greyed out) if the corresponding feature isn’t available. For example, you cannot save a capture file if you haven’t captured or loaded any packets. Figure 3.2. The Menu The main menu contains the following items: File This menu contains items to open and merge capture files, save, print, or export capture files in whole or in part, and to quit the Wireshark application. See Section 3.5, “The “File” Menu” . Edit This menu contains items to find a packet, set a time reference, or mark one or more packets, handle configuration profiles, and set your preferences; (cut, copy,"
+    }
+  ],
+  "C02": [
+    {
+      "id": "D354",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOSaveSection.html",
+      "title": "5.3. Saving Captured Packets",
+      "excerpt": "sets the Zstandard level for saved and exported captures. The default is 3. Levels 1 through 22 are supported; 0 selects the library default (3). Higher levels use more CPU and memory to produce smaller files. With Zstandard 1.4.0 or newer, negative levels select fast compression: -1 corresponds to the Zstandard command-line option --fast=1 , -5 to --fast=5 , and so on. More negative levels favor speed over compression ratio. The minimum accepted level depends on the Zstandard library. Older libraries accept only nonnegative levels. This preference also applies when TShark rewrites a capture, for example: tshark -r input.pcapng -w output.pcapng.zst --compress zstd -o capture.zstd_compression_level:-1 Editcap, Mergecap and Dumpcap use the library default level and do not read this preference. It does not change TShark’s live capture compression level. 5.3.2. Output File Formats Wireshark can save the packet data in its native file format (pcapng) and in the file formats"
+    },
+    {
+      "id": "D359",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html",
+      "title": "5.4. Merging Capture Files",
+      "excerpt": "merge several capture files into one. For example, this can be useful if you have captured simultaneously from multiple interfaces at once (e.g., using multiple instances of Wireshark). There are three ways to merge capture files using Wireshark: Use the File → Merge menu to open the “Merge” dialog. See Section 5.4.1, “The “Merge Capture File” Dialog Box” for details. This menu item will be disabled unless you have loaded a capture file. Use drag and drop to drop multiple files on the main window. Wireshark will try to merge the packets in chronological order from the dropped files into a newly created temporary file. If you drop a single file, it will simply replace the existing capture. Use the mergecap tool from the command line to merge capture files. This tool provides the most options to merge capture files. See Section D.9, “ mergecap : Merging multiple capture files"
+    },
+    {
+      "id": "D796",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D296",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "title": "4.2. Prerequisites",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing"
+    },
+    {
+      "id": "D315",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapManageInterfacesSection.html",
+      "title": "4.6. The “Manage Interfaces” Dialog Box",
+      "excerpt": "4.6. The “Manage Interfaces” Dialog Box Chapter 4. Capturing Live Network Data Next 4.6. The “Manage Interfaces” Dialog Box Figure 4.6. The “Manage Interfaces” dialog box The “Manage Interfaces” dialog box initially shows the “Local Interfaces” tab, which lets you manage the following: Show Whether or not to show or hide this interface in the welcome screen and the “Capture Options” dialog. Friendly Name A name for the interface that is human readable. Interface Name … i.e., it is not secure at all. Password authentication Lets you specify the username and password required to connect to the Remote Packet Capture Protocol service. Each interface can optionally be hidden. In contrast to the local interfaces, they are not saved in the preferences file. Note Make sure you have outside access to port 2002 on the target platform. This is the default port used by the Remote Packet Capture Protocol service. To"
+    }
+  ],
+  "C03": [
+    {
+      "id": "D438",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkMarkPacketSection.html",
+      "title": "6.10. Marking Packets",
+      "excerpt": "6.10. Marking Packets You can mark packets in the “Packet List” pane. A marked packet will be shown with black background, regardless of the coloring rules set. Marking a packet can be useful to find it later while analyzing in a large capture file. Marked packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. You can use packet marking to control the output of packets when saving, exporting, or printing. To do so, an option in the packet range is available, see Section 5.9, “The “Packet Range” Frame” . There are several ways to mark and unmark packets. From the Edit menu you can select from the following: Mark/Unmark Selected toggles the marked state of the current selection. This option is also available in the packet list context menu. Mark All Displayed set the mark state of"
+    },
+    {
+      "id": "D389",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketFormatSection.html",
+      "title": "5.10. The Packet Format Frame",
+      "excerpt": "format frame is also a part of the “ Export Packet Dissections ” and “ Print ” dialog boxes. You can use it to specify which parts of dissection are exported or printed. Figure 5.18. The “Packet Format” frame Each of the settings below corresponds to the packet list, packet detail, and packet bytes in the main window. Packet summary line Export or print each summary line as shown in the “Packet List” pane. Include column headings Include the column headers before each packet summary line. Packet details Export or print the contents of the “Packet Details” tree. All collapsed Export or print as if the “Packet Details” tree is in the “all collapsed” state. As displayed Export or print each packet as if its “Packet Details” tree were expanded in the same way as the most recently selected packet. All expanded Export or print as if the “Packet Details”"
+    },
+    {
+      "id": "D189",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseEditMenuSection.html",
+      "title": "3.6. The “Edit” Menu",
+      "excerpt": "next packet matching the settings from “Find Packet…​”. Find Previous Ctrl + B This menu item tries to find the previous packet matching the settings from “Find Packet…​”. Mark/Unmark Selected Ctrl + M This menu item marks the currently selected packet. See Section 6.10, “Marking Packets” for details. Mark All Displayed Packets Ctrl + Shift + M This menu item marks all displayed packets. Unmark All Displayed Packets Ctrl + Alt + M This … allows you to adjust the timestamps of some or all packets. Packet Comment…​ Ctrl + Alt + C Opens the “Packet Comment” dialog, which lets you add a comment to a single packet. Note that the ability to save packet comments depends on your file format. E.g., pcapng supports comments, pcap does not. Delete All Packet Comments This will delete all comments from all packets. Note that the ability to save capture comments depends on"
+    },
+    {
+      "id": "D384",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "title": "5.9. The “Packet Range” Frame",
+      "excerpt": "“Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a range of packets, e.g., 5,10-15,20- will process the packet number five, the packets from packet number ten to fifteen (inclusive) and every packet from number twenty to the end of the capture. Remove ignored packets Don’t export or print ignored packets. See Section 6.11, “Ignoring Packets” . Prev Up Next 5.8. Printing Packets Home 5.10. The Packet Format Frame"
+    },
+    {
+      "id": "D269",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html",
+      "title": "3.19. The “Packet Details” Pane",
+      "excerpt": "packet selected in the “Packet List” pane. The protocol summary lines (subtree labels) and fields of the packet are shown in a tree which can be expanded and collapsed. There is a context menu (right mouse click) available. See details in Figure 6.5, “Pop-up menu of the “Packet Details” pane” . Some protocol fields have special meanings. Generated fields. Wireshark itself will generate additional protocol information which isn’t present in the captured data. This information is enclosed in square brackets (“[” and “]”). Generated information includes response times, TCP analysis, IP geolocation information, and checksum validation. Links. If Wireshark detects a relationship to another packet in the capture file it will generate a link to that packet. Links are underlined and displayed in blue. If you double-click on a link, Wireshark will jump to the corresponding packet. Prev Up Next 3.18. The “Packet List” Pane Home 3.20. The “Packet Bytes”"
+    }
+  ],
+  "C04": [
+    {
+      "id": "D453",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html",
+      "title": "6.13. Time Shifting Packets",
+      "excerpt": "to all packets Time shifts are applied to all packets in the capture, including ignored packets and packets that are not displayed due to the current filter. Wireshark does not have a method to adjust the timestamps of individual or selected packets. The offset currently applied to time shifted packets is in the frame.offset_shift field, which can be viewed in the packet details. Figure 6.16. A Time Shifted Packet After time shifts are applied, the file will have unsaved changes, which are indicated with an * beside its name in the title bar. Beginning with Wireshark 4.2.0, saving the file will write the corrected timestamps to the capture file. If you attempt to close the capture file without saving it, a dialog will prompt you to save in order to prevent losing your changes (unless that warning has been disabled in the preferences .) Prev Up Next 6.12. Time Display"
+    },
+    {
+      "id": "D189",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseEditMenuSection.html",
+      "title": "3.6. The “Edit” Menu",
+      "excerpt": "menu item marks the currently selected packet as ignored. See Section 6.11, “Ignoring Packets” for details. Ignore All Displayed Ctrl + Shift + D This menu item marks all displayed packets as ignored. Unignore All Displayed Ctrl + Alt + D This menu item unmarks all ignored packets. Set/Unset Time Reference Ctrl + T This menu item sets a time reference on the currently selected packet. See Section 6.12.1, “Packet Time Referencing” for more information … + Shift + T Opens the “Time Shift” dialog, which allows you to adjust the timestamps of some or all packets. Packet Comment…​ Ctrl + Alt + C Opens the “Packet Comment” dialog, which lets you add a comment to a single packet. Note that the ability to save packet comments depends on your file format. E.g., pcapng supports comments, pcap does not. Delete All Packet Comments This will delete all comments from all"
+    },
+    {
+      "id": "D428",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "title": "6.8. Finding Packets",
+      "excerpt": "selected field. If no matches are found, Wireshark shows a message in the status bar. Find in selected Packet is available only when a single packet is selected. If the selection is cleared or includes more than one packet, the checkbox is disabled and any in-packet highlighting is removed. Click Cancel on the toolbar or press Esc to close the Find Packet toolbar and clear the highlighting. 6.8.3. Finding Text in the Single-Packet Window When … and Find and Cancel buttons. Enter a search string or regular expression, then click Find or press Enter to move to the next match. Press Shift + Enter to move to the previous match. Matching fields are highlighted in the protocol tree. Uncheck Find in Packet or click Cancel to close the find bar and clear the highlighting. Prev Up Next 6.7. Defining And Saving Filter Macros Home 6.9. Go To A Specific Packet"
+    },
+    {
+      "id": "D443",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkIgnorePacketSection.html",
+      "title": "6.11. Ignoring Packets",
+      "excerpt": "6.11. Ignoring Packets Chapter 6. Working With Captured Packets Next 6.11. Ignoring Packets You can ignore packets in the “Packet List” pane. Wireshark will then pretend that they not exist in the capture file. An ignored packet will be shown with white background and grey foreground, regardless of the coloring rules set. Ignored packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. There are several ways to ignore and unignore packets. From the Edit menu you can select from the following: Ignore/Unignore Selected toggles the ignored state of the current selection. This option is also available in the packet list context menu. Ignore All Displayed set the ignored state of all displayed packets. Unignore All Displayed reset the ignored state of all packets. Prev Up Next 6.10. Marking Packets Home 6.12. Time Display Formats And Time References"
+    },
+    {
+      "id": "D217",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseAnalyzeMenuSection.html",
+      "title": "3.10. The “Analyze” Menu",
+      "excerpt": "The “Analyze” Menu The Wireshark Analyze menu contains the fields shown in Table 3.8, “Analyze menu items” . Figure 3.8. The “Analyze” Menu Table 3.8. Analyze menu items Menu Item Accelerator Description Display Filters…​ Displays a dialog box that allows you to create and edit display filters. You can name filters, and you can save them for future use. See Section 6.6, “Defining And Saving Filters” . Display Filter Macros…​ Shows a dialog box that … name and description. See Section 6.5, “The “Display Filter Expression” Dialog Box” . Apply as Column Shift + Ctrl + I Adds the selected protocol item in the packet details pane as a column to the packet list. Apply as Filter Change the current display filter and apply it immediately. Depending on the chosen menu item, the current display filter string will be replaced or appended to by the selected protocol field in the"
+    }
+  ],
+  "C05": [
+    {
+      "id": "D073",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html",
+      "title": "1.4. Release Life Cycle",
+      "excerpt": "Old Stable release is an older official version of Wireshark which is still supported. You may be required to use one of these, for example if your organization has strict software approval policies. The Development version is used for testing new features. Use this if you need one of those features. The Stable and Old Stable release lifetimes conform to the following guidelines: At least two (and preferably exactly two) branches will be supported at any given time. Each release shall be supported for a minimum of 18 months. Support might be extended to 24 or 30 months, e.g. for releases preceding a major change. Support for release X.Y ends when it reaches the end of its minimum lifetime or when version X.Y+4 is released, whichever comes later . Depending on the pacing of major releases and their lifetimes we might have an “ Old Old Stable ” branch in"
+    },
+    {
+      "id": "D147",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "title": "2.8. Updating Wireshark",
+      "excerpt": "disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered) release branches. The Development channel installs development and release candidate packages when they are available, and stable releases otherwise. To configure your release channel, go to Preferences → Advanced and search for “update.channel”. See Section 11.6, “Preferences” for details. Prev"
+    },
+    {
+      "id": "D066",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "title": "1.3. System Requirements",
+      "excerpt": "https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark should support any version of Windows that is still within its extended support lifetime . At the time of writing this includes Windows 11, 10, Server 2022, Server 2019, and Server 2016. It also requires the following: The Universal C Runtime. This is included … branch to support Windows Vista and Windows Server 2008 sans R2 Wireshark 1.12 was the last release branch to support Windows Server 2003. Wireshark 1.10 was the last release branch to officially support Windows XP. See the Wireshark release lifecycle section for more details. 1.3.2. macOS Wireshark supports macOS 11 and later. Similar to Windows, supported macOS versions depend on third party libraries and on Apple’s requirements. Wireshark 4.4 was the last release branch to"
+    },
+    {
+      "id": "D253",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D846",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    }
+  ],
+  "C06": [
+    {
+      "id": "D438",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkMarkPacketSection.html",
+      "title": "6.10. Marking Packets",
+      "excerpt": "6.10. Marking Packets You can mark packets in the “Packet List” pane. A marked packet will be shown with black background, regardless of the coloring rules set. Marking a packet can be useful to find it later while analyzing in a large capture file. Marked packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. You can use packet marking to control the output of packets when saving, exporting, or printing. To do so, an option in the packet range is available, see Section 5.9, “The “Packet Range” Frame” . There are several ways to mark and unmark packets. From the Edit menu you can select from the following: Mark/Unmark Selected toggles the marked state of the current selection. This option is also available in the packet list context menu. Mark All Displayed set the mark state of"
+    },
+    {
+      "id": "D443",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkIgnorePacketSection.html",
+      "title": "6.11. Ignoring Packets",
+      "excerpt": "6.11. Ignoring Packets Chapter 6. Working With Captured Packets Next 6.11. Ignoring Packets You can ignore packets in the “Packet List” pane. Wireshark will then pretend that they not exist in the capture file. An ignored packet will be shown with white background and grey foreground, regardless of the coloring rules set. Ignored packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. There are several ways to ignore and unignore packets. From the Edit menu you can select from the following: Ignore/Unignore Selected toggles the ignored state of the current selection. This option is also available in the packet list context menu. Ignore All Displayed set the ignored state of all displayed packets. Unignore All Displayed reset the ignored state of all packets. Prev Up Next 6.10. Marking Packets Home 6.12. Time Display Formats And Time References"
+    },
+    {
+      "id": "D384",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "title": "5.9. The “Packet Range” Frame",
+      "excerpt": "“Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a range of packets, e.g., 5,10-15,20- will process the packet number five, the packets from packet number ten to fifteen (inclusive) and every packet from number twenty to the end of the capture. Remove ignored packets Don’t export or print ignored packets. See Section 6.11, “Ignoring Packets” . Prev Up Next 5.8. Printing Packets Home 5.10. The Packet Format Frame"
+    },
+    {
+      "id": "D403",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html",
+      "title": "6.3. Filtering Packets While Viewing",
+      "excerpt": "6.3. Filtering Packets While Viewing Chapter 6. Working With Captured Packets Next 6.3. Filtering Packets While Viewing Wireshark has two filtering languages: capture filters and display filters . Capture filters are used for filtering when capturing packets and are discussed in Section 4.10, “Filtering while capturing” . Display filters are used for filtering which packets are displayed and are discussed below. For more information about display filter syntax, see the wireshark-filter(4) man page. Display filters … packets remain in the capture file. The display filter only changes the display of the capture file but not its content! To remove the filter, click on the Clear button to the right of the display filter field. All packets will become visible again. Display filters can be very powerful and are discussed in further detail in Section 6.4, “Building Display Filter Expressions” It’s also possible to create display filters with the Display Filter"
+    },
+    {
+      "id": "D296",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "title": "4.2. Prerequisites",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing"
+    }
+  ],
+  "C07": [
+    {
+      "id": "D369",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html",
+      "title": "5.6. File Sets",
+      "excerpt": "provides some features to handle these file sets in a convenient way. How does Wireshark detect the files of a file set? A filename in a file set uses the format Prefix_DateTime_NumberSuffix (or, prior to Wireshark 4.4.0, Prefix_Number_DateTimeSuffix) which might look something like test_20250714183910_00001.pcap . All files of a file set share the same prefix (e.g., “test”) and suffix (e.g., “.pcap”) and a varying middle part. Files are also allowed to have a second compression suffix of types that Wireshark can open; the compression suffix does not have to match for all files in a set. To find the files of a file set, Wireshark scans the directory where the currently loaded file resides and checks for files matching the filename pattern (prefix and suffix) of the currently loaded file. This simple mechanism usually works well but has its drawbacks. If several file sets were captured with the same prefix"
+    },
+    {
+      "id": "D127",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "title": "2.5. Installing Wireshark under macOS",
+      "excerpt": "Wireshark Next 2.5. Installing Wireshark under macOS The official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for more details. Prev Up Next 2.4. Building from source under"
+    },
+    {
+      "id": "D315",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapManageInterfacesSection.html",
+      "title": "4.6. The “Manage Interfaces” Dialog Box",
+      "excerpt": "The Remote Packet Capture Protocol service must first be running on the target platform before Wireshark can connect to it. On Linux or Unix you can capture (and do so more securely) through an SSH tunnel. To add a new remote capture interface, click + and specify the following: Host The IP address or host name of the target platform where the Remote Packet Capture Protocol service is listening. The drop-down list contains the … i.e., it is not secure at all. Password authentication Lets you specify the username and password required to connect to the Remote Packet Capture Protocol service. Each interface can optionally be hidden. In contrast to the local interfaces, they are not saved in the preferences file. Note Make sure you have outside access to port 2002 on the target platform. This is the default port used by the Remote Packet Capture Protocol service. To remove"
+    },
+    {
+      "id": "D107",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows"
+    },
+    {
+      "id": "D799",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    }
+  ],
+  "C08": [
+    {
+      "id": "D274",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketBytesPaneSection.html",
+      "title": "3.20. The “Packet Bytes” Pane",
+      "excerpt": "Wireshark has reassembled some packets into a single chunk of data. (See Section 7.8, “Packet Reassembly” for details). In this case you can see each data source by clicking its corresponding tab at the bottom of the pane. The default mode for viewing will highlight the bytes for a field where the mouse pointer is hovering above. The highlight will follow the mouse cursor as it moves. If this highlighting is not required or wanted, there are two methods for deactivating the functionality: Temporary By holding down the Ctrl button while moving the mouse, the highlighted field will not change. Permanently Using the context menu (right mouse click) the hover highlighting may be activated/deactivated. This setting is stored in the selected profile recent file. Figure 3.19. The “Packet Bytes” pane with tabs Additional tabs typically contain data reassembled from multiple packets or decrypted data. Prev Up Next 3.19. The “Packet"
+    },
+    {
+      "id": "D546",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D428",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "title": "6.8. Finding Packets",
+      "excerpt": "Multiple occurrences , and Search backward options are not used in this mode. Enter a search string or regular expression in the search field, then click Find or press Enter to move to the next match. Press Shift + Enter to move to the previous match. You can also use Edit → Find Next ( Ctrl + N ) and Edit → Find Previous ( Ctrl + B ). Matching fields are highlighted in the protocol tree. While a search is active, the status bar can show a match counter such as [3 of 57] before the description of the selected field. If no matches are found, Wireshark shows a message in the status bar. Find in selected Packet is available only when a single packet is selected. If the selection is cleared or includes more than one packet, the checkbox is disabled and any in-packet highlighting is removed. Click"
+    },
+    {
+      "id": "D384",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "title": "5.9. The “Packet Range” Frame",
+      "excerpt": "” dialog boxes. You can use it to specify which packets will be exported or printed. Figure 5.17. The “Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a range of packets, e.g., 5,10-15,20- will process the packet number five, the packets from packet number ten to fifteen (inclusive) and every packet from number twenty to the end of the capture. Remove ignored packets Don’t export or print ignored"
+    },
+    {
+      "id": "D285",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStatusbarSection.html",
+      "title": "3.22. The Statusbar",
+      "excerpt": "between the text areas to change the size. Figure 3.21. The initial Statusbar This statusbar is shown while no capture file is loaded, e.g., when Wireshark is started. Figure 3.22. The Statusbar with a loaded capture file The colorized bullet…​ on the left shows the highest expert information level found in the currently loaded capture file. Hovering the mouse over this icon will show a description of the expert info level, and clicking the icon … The edit icon…​ on the left side lets you add a comment to the capture file using the Capture File Properties dialog. The left side…​ shows the capture file name by default. It also shows field information when hovering over and selecting items in the packet detail and packet bytes panes, as well as general notifications. The middle…​ shows the current number of packets in the capture file. The following values are displayed: Packets"
+    }
+  ],
+  "C09": [
+    {
+      "id": "D269",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html",
+      "title": "3.19. The “Packet Details” Pane",
+      "excerpt": "selected in the “Packet List” pane. The protocol summary lines (subtree labels) and fields of the packet are shown in a tree which can be expanded and collapsed. There is a context menu (right mouse click) available. See details in Figure 6.5, “Pop-up menu of the “Packet Details” pane” . Some protocol fields have special meanings. Generated fields. Wireshark itself will generate additional protocol information which isn’t present in the captured data. This information is enclosed in square brackets (“[” and “]”). Generated information includes response times, TCP analysis, IP geolocation information, and checksum validation. Links. If Wireshark detects a relationship to another packet in the capture file it will generate a link to that packet. Links are underlined and displayed in blue. If you double-click on a link, Wireshark will jump to the corresponding packet. Prev Up Next 3.18. The “Packet List” Pane Home 3.20. The “Packet Bytes” Pane"
+    },
+    {
+      "id": "D203",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "title": "3.8. The “Go” Menu",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous"
+    },
+    {
+      "id": "D443",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkIgnorePacketSection.html",
+      "title": "6.11. Ignoring Packets",
+      "excerpt": "6.11. Ignoring Packets Chapter 6. Working With Captured Packets Next 6.11. Ignoring Packets You can ignore packets in the “Packet List” pane. Wireshark will then pretend that they not exist in the capture file. An ignored packet will be shown with white background and grey foreground, regardless of the coloring rules set. Ignored packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. There are several ways to ignore and unignore packets. From the Edit menu you can select from the following: Ignore/Unignore Selected toggles the ignored state of the current selection. This option is also available in the packet list context menu. Ignore All Displayed set the ignored state of all displayed packets. Unignore All Displayed reset the ignored state of all packets. Prev Up Next 6.10. Marking Packets Home 6.12. Time Display Formats And Time References"
+    },
+    {
+      "id": "D182",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "title": "3.5. The “File” Menu",
+      "excerpt": "file for viewing. It is discussed in more detail in Section 5.2.1, “The “Open Capture File” Dialog Box” . Open Recent This lets you open recently opened capture files. Clicking on one of the submenu items will open the corresponding capture file directly. Merge…​ This menu item lets you merge a capture file into the currently loaded one. It is discussed in more detail in Section 5.4, “Merging Capture Files” . Import from Hex Dump…​ … this item is greyed out. Export Specified Packets…​ This menu item allows you to export all (or some) of the packets in the capture file to file. It pops up the Wireshark Export dialog box (which is discussed further in Section 5.7, “Exporting Data” ). Export Packet Dissections…​ Ctrl + H These menu items allow you to export the currently selected bytes in the packet bytes pane to a text file in a number"
+    },
+    {
+      "id": "D393",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html",
+      "title": "Chapter 6. Working With Captured Packets",
+      "excerpt": "Chapter 6. Working With Captured Packets Prev Next Chapter 6. Working With Captured Packets 6.1. Viewing Packets You Have Captured 6.2. Pop-up Menus 6.2.1. Pop-up Menu Of The “Packet List” Column Header 6.2.2. Pop-up Menu Of The “Packet List” Pane 6.2.3. Pop-up Menu Of The “Packet Details” Pane 6.2.4. Pop-up Menu Of The “Packet Bytes” Pane 6.2.5. Pop-up Menu Of The “Packet Diagram” Pane 6.3. Filtering Packets While Viewing 6.4. Building Display Filter Expressions 6.4.1. … . Figure 6.2. Viewing a packet in a separate window Along with double-clicking the packet list and using the main menu there are a number of other ways to open a new packet window: Hold down the shift key and double-click on a frame link in the packet details. From Table 6.2, “The menu items of the “Packet List” pop-up menu” . From Table 6.3, “The menu items of the “Packet Details” pop-up menu”"
+    }
+  ],
+  "C10": [
+    {
+      "id": "D073",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html",
+      "title": "1.4. Release Life Cycle",
+      "excerpt": "branches will be supported at any given time. Each release shall be supported for a minimum of 18 months. Support might be extended to 24 or 30 months, e.g. for releases preceding a major change. Support for release X.Y ends when it reaches the end of its minimum lifetime or when version X.Y+4 is released, whichever comes later . Depending on the pacing of major releases and their lifetimes we might have an “ Old Old Stable ” branch in addition to the Stable and Old Stable ones. See End of Support planning for support life cycle information specific to each release. A more detailed description can be found in the Release Policy . 1.4.1. Staying Current Wireshark releases are announced on the wireshark-announce mailing list. Automated checks for new releases can be done using one of our Windows or macOS Appcast files . 1.4.2. Release Numbers To understand the"
+    },
+    {
+      "id": "D066",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "title": "1.3. System Requirements",
+      "excerpt": "https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark should support any version of Windows that is still within its extended support lifetime . At the time of writing this includes Windows 11, 10, Server 2022, Server 2019, and Server 2016. It also requires the following: The Universal C Runtime. This is included with … Windows Server 2008 R2. Wireshark 2.2 was the last release branch to support Windows Vista and Windows Server 2008 sans R2 Wireshark 1.12 was the last release branch to support Windows Server 2003. Wireshark 1.10 was the last release branch to officially support Windows XP. See the Wireshark release lifecycle section for more details. 1.3.2. macOS Wireshark supports macOS 11 and later. Similar to Windows, supported macOS versions depend on third party libraries and"
+    },
+    {
+      "id": "D513",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D209",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D101",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterBuildInstall.html",
+      "title": "Chapter 2. Building and Installing Wireshark",
+      "excerpt": "Components 2.3.2. Additional Tasks 2.3.3. Install Location 2.3.4. Installing Npcap 2.3.5. Windows installer command line options 2.3.6. Manual Npcap Installation 2.3.7. Update Npcap 2.3.8. Uninstall Wireshark 2.3.9. Uninstall Npcap 2.4. Building from source under Windows 2.5. Installing Wireshark under macOS 2.6. Installing the binaries under UNIX 2.6.1. Installing from RPMs under Red Hat and alike 2.6.2. Installing from debs under Debian, Ubuntu and other Debian derivatives 2.6.3. Installing from portage under Gentoo Linux 2.6.4. Installing from packages under FreeBSD 2.7. Building from source under UNIX or Linux 2.8. Updating Wireshark 2.1. Introduction As with all things there must be a beginning and so it is with Wireshark. To use Wireshark you must first install it. If you are running Windows or macOS you can download an official release at https://www.wireshark.org/download.html , install it, and skip the rest of this chapter. If you are running another operating system such as Linux"
+    }
+  ],
+  "C11": [
+    {
+      "id": "D369",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html",
+      "title": "5.6. File Sets",
+      "excerpt": "of a file set, Wireshark scans the directory where the currently loaded file resides and checks for files matching the filename pattern (prefix and suffix) of the currently loaded file. This simple mechanism usually works well but has its drawbacks. If several file sets were captured with the same prefix and suffix, Wireshark will detect them as a single file set. If files were renamed or spread over several directories the mechanism will fail to find all files of a set. The following features in the File → File Set submenu are available to work with file sets in a convenient way: The “List Files” dialog box will list the files Wireshark has recognized as being part of the current file set. Next File closes the current and opens the next file in the file set. Previous File closes the current and opens the previous file in the file set."
+    },
+    {
+      "id": "D325",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCaptureFiles.html",
+      "title": "4.8. Capture files and file modes",
+      "excerpt": "file…​” “Use a ring buffer…​” Mode Resulting filename(s) used - - - Single temporary file wireshark_<interface name>XXXXXX.pcap[ng] (<interface name> is the \"friendly name\" of the capture interface if available and the system name if not, when capturing on a single interface, and \"N_interfaces\" where N is the number of interfaces, when capturing on multiple interfaces; XXXXXX is a unique 6 character alphanumeric sequence.) foo.cap - - Single named file foo.cap foo.cap x - Multiple files, … ring buffer Much like “Multiple files continuous”, reaching one of the multiple files switch conditions (one of the “Next file every …​” values) will switch to the next file. This will be a newly created file if value of “Ring buffer with n files” is not reached, otherwise it will replace the oldest of the formerly used files (thus forming a “ring”). This mode will limit the maximum disk usage, even for an unlimited"
+    },
+    {
+      "id": "D543",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D310",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCaptureOptions.html",
+      "title": "4.5. The “Capture Options” Dialog Box",
+      "excerpt": "Create a new file automatically…​ Sets the conditions for switching to a new capture file. A new capture file can be created based on the following conditions: The number of packets in the capture file. The size of the capture file. The duration of the capture file. The wall clock time. Use a ring buffer with Multiple files only. Form a ring buffer of the capture files with the given number of files. More details about capture files can be found in Section 4.8, “Capture files and file modes” . Figure 4.5. The “Capture Options” options tab The “Options” tab shows the following information: Display Options Update list of packets in real-time Updates the packet list pane in real time during capture. If you do not enable this, Wireshark will not display any packets until you stop the capture. When you check this, Wireshark captures in a separate process and"
+    },
+    {
+      "id": "D625",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    }
+  ],
+  "C12": [
+    {
+      "id": "D712",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D716",
+      "url": "",
+      "title": "Withheld external result",
+      "excerpt": ""
+    },
+    {
+      "id": "D428",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "title": "6.8. Finding Packets",
+      "excerpt": "details of the currently selected packet. The Search in , Multiple occurrences , and Search backward options are not used in this mode. Enter a search string or regular expression in the search field, then click Find or press Enter to move to the next match. Press Shift + Enter to move to the previous match. You can also use Edit → Find Next ( Ctrl + N ) and Edit → Find Previous ( Ctrl + B ). Matching fields are highlighted in the protocol tree. While a search is active, the status bar can show a match counter such as [3 of 57] before the description of the selected field. If no matches are found, Wireshark shows a message in the status bar. Find in selected Packet is available only when a single packet is selected. If the selection is cleared or includes more than one packet, the"
+    },
+    {
+      "id": "D296",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "title": "4.2. Prerequisites",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing"
+    },
+    {
+      "id": "D379",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "title": "5.8. Printing Packets",
+      "excerpt": "5.8. Printing Packets Chapter 5. File Input, Output, And Printing Next 5.8. Printing Packets To print packets, select the File → Print…​ menu item. Wireshark will display the “Print” dialog box as shown below. It’s easy to waste paper doing this Printed output can contain lots of text, particularly if you print packet details and bytes. 5.8.1. The “Print” Dialog Box Figure 5.16. The “Print” dialog box The “Print” dialog box shows a preview area … Print details for each packet. Bytes Print a hex dump of each packet. Packet Range Select the packets to be printed. See Section 5.9, “The “Packet Range” Frame” for details. Page Setup…​ lets you select the page size and orientation. Print…​ prints to your default printer. Cancel will close the dialog without printing. Help will display this section of the “User’s Guide”. Prev Up Next 5.7. Exporting Data Home 5.9. The “Packet Range” Frame"
+    }
+  ]
+}

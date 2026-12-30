@@ -1,0 +1,37 @@
+{
+  "request": "5d6a4e4aa8f27b4fa39c2a5ed790bd37fd3bee85df48bdfb5c7c70c46e1a2c3e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Recent lists recently applied filters for selection [D259]. Bookmarks lets you manage or select saved filters [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1535,
+      "output": 28,
+      "total": 1563,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13400000,
+    "ms": 2043,
+    "attempts": [
+      {
+        "id": "813ff42199534c008cadf20e68472701",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1535,
+          "output": 28,
+          "total": 1563,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -102200000,
+        "nanousd": 13400000,
+        "ms": 2037
+      }
+    ],
+    "request": "5d6a4e4aa8f27b4fa39c2a5ed790bd37fd3bee85df48bdfb5c7c70c46e1a2c3e"
+  }
+}

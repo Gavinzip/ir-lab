@@ -1,0 +1,37 @@
+{
+  "request": "ba71f2cea1342d003f9c4fa02b375037f7283ed34eff394768b333bb2c309264",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Macro Name for the macro name, and Macro Expression for the filter macro. [D423]",
+    "finished": true,
+    "usage": {
+      "input": 1555,
+      "output": 23,
+      "total": 1578,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1670000,
+    "ms": 1653,
+    "attempts": [
+      {
+        "id": "b54448679e2c4233a07cf1f61432608a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1555,
+          "output": 23,
+          "total": 1578,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12800000,
+        "nanousd": 1670000,
+        "ms": 1631
+      }
+    ],
+    "request": "ba71f2cea1342d003f9c4fa02b375037f7283ed34eff394768b333bb2c309264"
+  }
+}

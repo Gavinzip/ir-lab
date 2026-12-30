@@ -1,0 +1,37 @@
+{
+  "request": "96756eff2e576783479d7e4c958f5a2e2d0dacf47c87049e918c2bcd75712bf1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both the default printer and Help descriptions.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1204,
+      "output": 28,
+      "total": 1232,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1344000,
+    "ms": 1554,
+    "attempts": [
+      {
+        "id": "14b38fb84b6d45d298460d9e0ee25174",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1204,
+          "output": 28,
+          "total": 1232,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11686000,
+        "nanousd": 1344000,
+        "ms": 1542
+      }
+    ],
+    "request": "96756eff2e576783479d7e4c958f5a2e2d0dacf47c87049e918c2bcd75712bf1"
+  }
+}

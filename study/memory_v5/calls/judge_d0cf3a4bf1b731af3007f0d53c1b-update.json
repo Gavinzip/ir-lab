@@ -1,0 +1,37 @@
+{
+  "request": "d7d0b5f6c8eb9e5a486540b85f00b361d3a2931514fb0d98aa8e16d50777dadc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both options, preservation of all values, and Compact’s size and performance benefits, supported by D389.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1175,
+      "output": 41,
+      "total": 1216,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1380000,
+    "ms": 1530,
+    "attempts": [
+      {
+        "id": "6e64038c003b4947b851bba259aa24de",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1175,
+          "output": 41,
+          "total": 1216,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11574000,
+        "nanousd": 1380000,
+        "ms": 1506
+      }
+    ],
+    "request": "d7d0b5f6c8eb9e5a486540b85f00b361d3a2931514fb0d98aa8e16d50777dadc"
+  }
+}

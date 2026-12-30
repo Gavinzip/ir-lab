@@ -1,0 +1,37 @@
+{
+  "request": "e247d23f2102b815a15d0a92ff34d4ef1e4ab1f7093fa75ddeb6dbe4ede42e28",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpts support importing a text hex dump and writing its packet data to a temporary capture file.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1260,
+      "output": 36,
+      "total": 1296,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1440000,
+    "ms": 1659,
+    "attempts": [
+      {
+        "id": "ad8adc06df5b4490a3e0e78b33c40f38",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1260,
+          "output": 36,
+          "total": 1296,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11572000,
+        "nanousd": 1440000,
+        "ms": 1645
+      }
+    ],
+    "request": "e247d23f2102b815a15d0a92ff34d4ef1e4ab1f7093fa75ddeb6dbe4ede42e28"
+  }
+}

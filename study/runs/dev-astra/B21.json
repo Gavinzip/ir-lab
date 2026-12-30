@@ -1,0 +1,253 @@
+{
+  "id": "B21",
+  "phase": "held",
+  "question": "What do the Packet List and Packet Diagram panes each show in Wireshark?",
+  "docs": [
+    {
+      "id": "D280",
+      "title": "3.21. The “Packet Diagram” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDiagramPaneSection.html",
+      "excerpt": "3.21. The “Packet Diagram” Pane Chapter 3. User Interface Next 3.21. The “Packet Diagram” Pane The packet diagram pane shows the current packet (selected in the “Packet List” pane) as a diagram, similar to ones used in textbooks and IETF RFCs. Figure 3.20. The “Packet Diagram” pane This pane shows the protocols and top-level protocol fields of the packet selected in the “Packet List” pane as a series of diagrams. There is a context menu (right mouse click) available. For details see Figure 6.7, “Pop-up menu of the “Packet Diagram” pane” . Prev Up Next 3.20. The “Packet Bytes” Pane Home 3.22. The Statusbar",
+      "score": 0.4008778675170138
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.25571555854562145
+    },
+    {
+      "id": "D274",
+      "title": "3.20. The “Packet Bytes” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketBytesPaneSection.html",
+      "excerpt": "3.20. The “Packet Bytes” Pane Chapter 3. User Interface Next 3.20. The “Packet Bytes” Pane The packet bytes pane shows the data of the current packet (selected in the “Packet List” pane) in a hexdump style. Figure 3.18. The “Packet Bytes” pane The “Packet Bytes” pane shows a canonical hex dump of the packet data. Each line contains the data offset, sixteen hexadecimal bytes, and sixteen ASCII bytes. Non-printable bytes are replaced with a period (“.”). Depending on the packet data, sometimes more than one page is available, e.g. when Wireshark has reassembled some packets into a single chunk of data. (See Section 7.8, “Packet Reassembly” for details). In this case you can see each data source by clicking its corresponding tab at the bottom of the pane. The default mode for viewing will highlight the bytes for a field where the mouse pointer is hovering above. The highlight will",
+      "score": 0.24905664912208292
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By clicking on packets in this pane you control what is displayed in the other two panes. The packet details pane (see Section 3.19, “The “Packet Details” Pane” ) displays the packet selected in the packet list pane in more detail. The packet bytes pane (see Section 3.20, “The “Packet Bytes” Pane” ) displays the data from the packet selected in the packet list pane, and highlights the field selected in the packet details pane. The packet diagram pane (see Section 3.21, “The “Packet Diagram” Pane” ) displays the packet selected in the packet list as a textbook-style diagram. The statusbar (see Section 3.22, “The Statusbar” ) shows some detailed information about the current program state and the captured data. Tip",
+      "score": 0.24734507687994947
+    },
+    {
+      "id": "D269",
+      "title": "3.19. The “Packet Details” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html",
+      "excerpt": "3.19. The “Packet Details” Pane Chapter 3. User Interface Next 3.19. The “Packet Details” Pane The packet details pane shows the current packet (selected in the “Packet List” pane) in a more detailed form. Figure 3.17. The “Packet Details” pane This pane shows the protocols and protocol fields of the packet selected in the “Packet List” pane. The protocol summary lines (subtree labels) and fields of the packet are shown in a tree which can be expanded and collapsed. There is a context menu (right mouse click) available. See details in Figure 6.5, “Pop-up menu of the “Packet Details” pane” . Some protocol fields have special meanings. Generated fields. Wireshark itself will generate additional protocol information which isn’t present in the captured data. This information is enclosed in square brackets (“[” and “]”). Generated information includes response times, TCP analysis, IP geolocation information, and checksum validation. Links. If Wireshark detects",
+      "score": 0.23223916268230702
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Packet List pane: Displays a summary of each captured packet, including its number, timestamp, source, destination, protocol, length, and other information.\n\nPacket Diagram pane: Displays a graphical representation of the selected packet’s structure, showing protocol fields, their sizes, and their positions within the packet.",
+      "finished": true,
+      "usage": {
+        "input": 57,
+        "output": 63,
+        "total": 120,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2976000,
+      "ms": 2509,
+      "attempts": [
+        {
+          "id": "061b814621e043e5bcd049e066d2e200",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 57,
+            "output": 63,
+            "total": 120,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -57424000,
+          "nanousd": 2976000,
+          "ms": 2506
+        }
+      ],
+      "request": "0b907d0db73ffc249e25bdc702f7b1d4213ee3f396b43e7692146d536b5a2e81",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "What do the Packet List and Packet Diagram panes each",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The Packet List pane displays a summary of each captured packet [D168]. The Packet Diagram pane displays the selected packet’s protocols and top-level protocol fields as a series of textbook-style diagrams [D280].",
+      "finished": true,
+      "usage": {
+        "input": 1650,
+        "output": 45,
+        "total": 1695,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15000000,
+      "ms": 1948,
+      "attempts": [
+        {
+          "id": "793318247650485aa8ec403f3c1bb0e4",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1650,
+            "output": 45,
+            "total": 1695,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -99768000,
+          "nanousd": 15000000,
+          "ms": 1945
+        }
+      ],
+      "request": "f81738271a18673a78c92593eff1131c6b1a29771422364a4ad5e0206f0e5e34",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D168",
+        "D280"
+      ],
+      "documents": [
+        "D280",
+        "D154",
+        "D274",
+        "D168",
+        "D269"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "What do the Packet List and Packet Diagram panes each",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "differ",
+          "compare",
+          "difference"
+        ],
+        "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "The Packet List pane shows a summary of each captured packet [D168]. The Packet Diagram pane shows the selected packet’s protocols and top-level protocol fields as a series of textbook-style diagrams [D280].",
+      "finished": true,
+      "usage": {
+        "input": 1671,
+        "output": 45,
+        "total": 1716,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15168000,
+      "ms": 1618,
+      "attempts": [
+        {
+          "id": "8167025038b344ba8d3ac790a29e6517",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1671,
+            "output": 45,
+            "total": 1716,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100680000,
+          "nanousd": 15168000,
+          "ms": 1614
+        }
+      ],
+      "request": "d59fb15a0610594cdae21396f95466091cd6d7fe1cdb1908fe3ce2c807a8a278",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D168",
+        "D280"
+      ],
+      "documents": [
+        "D280",
+        "D154",
+        "D274",
+        "D168",
+        "D269"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "D168 substitutes for the absent D264 and supports summaries and selection. D280 covers the diagram. No inference from examples is needed.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

@@ -1,0 +1,37 @@
+{
+  "request": "749ff44bf20c3aed1da2c3b669f15859dd516453cd225dc5d41537b015e49e89",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Enter 5,10-15,20- in the Range field [D384]. The default primary selection is Displayed, which includes only packets matching the current display filter [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1106,
+      "output": 43,
+      "total": 1149,
+      "cached": 1103,
+      "reasoning": 0
+    },
+    "nanousd": 273150,
+    "ms": 2046,
+    "attempts": [
+      {
+        "id": "9b755b697a5d408aa9c8c7c1002d0a1f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1106,
+          "output": 43,
+          "total": 1149,
+          "cached": 1103,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12163850,
+        "nanousd": 273150,
+        "ms": 2025
+      }
+    ],
+    "request": "749ff44bf20c3aed1da2c3b669f15859dd516453cd225dc5d41537b015e49e89"
+  }
+}

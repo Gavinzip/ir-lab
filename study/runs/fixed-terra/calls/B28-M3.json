@@ -1,0 +1,37 @@
+{
+  "request": "c8c9d85ce64c8f394318bfb89f3510d263f35b07cb2347c13295a3ebd12d734d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A menu item is greyed out when its feature isn’t available. For example, you can’t save a capture if you haven’t captured or loaded any packets [D175]. Save is also greyed out if the current capture has already been saved, and a live capture must be stopped before it can be saved [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1575,
+      "output": 71,
+      "total": 1646,
+      "cached": 1572,
+      "reasoning": 0
+    },
+    "nanousd": 436600,
+    "ms": 1787,
+    "attempts": [
+      {
+        "id": "197d2c6a3a5e461a86fd40a2a17582e5",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1575,
+          "output": 71,
+          "total": 1646,
+          "cached": 1572,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13763400,
+        "nanousd": 436600,
+        "ms": 1783
+      }
+    ],
+    "request": "c8c9d85ce64c8f394318bfb89f3510d263f35b07cb2347c13295a3ebd12d734d"
+  }
+}

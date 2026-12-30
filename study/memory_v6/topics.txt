@@ -1,0 +1,45 @@
+168|main window layout customization|customized by changing preference settings
+168|Tab and Shift + Tab in Keyboard Navigation|Move between screen elements
+168|pressing and holding the down arrow in the packet list|Move to the next packet or detail item. Holding the key down will move more quickly.
+168|the Backspace key in the packet detail|jumps to the parent node
+168|typing anywhere in the main window|start filling in a display filter
+264|the Packet List Info field|Additional information about the packet content
+264|the Packet List Protocol field|protocol name in a short (perhaps abbreviated) version
+264|the Packet List Destination field|address where this packet is going to
+264|the Packet List Source field|address where this packet is coming from
+264|the first column relating packets to the selected packet|shows how each packet is related to the selected packet
+274|the default mouse hover highlight in Packet Bytes|The highlight will follow the mouse cursor as it moves
+274|additional Packet Bytes tabs and their two usual data sources|data reassembled from multiple packets or decrypted data
+398|the clipboard format of Copy as a Hex Stream|an unpunctuated list of hex digits
+398|the result of Copy as Escaped String|C-style escape sequences
+398|how the Show bytes as bits option renders byte data|Display the byte data as binary digits
+398|the Show Field Values item on a packet diagram|Display current value for each field on the packet diagram
+398|the purpose of the Wiki Protocol Page command|Open the wiki page for the selected protocol
+398|the purpose of Filter Field Reference in the pop-up menu|Open the filter field reference web page for the selected protocol
+398|what Align Center does for the chosen column|Center-align values in this column
+398|the scope of Pin Row to Top when the display filter changes|regardless of scroll position or display filter
+349|how Cancel affects file loading in Open Capture File|not load a capture file
+349|two examples of file preview information in Open Capture File|size and the number of packets
+349|what the Read filter field does while opening a file|This filter will be used when opening the new file
+349|the default file format of the libpcap library|pcap. The default format used by the libpcap
+354|converting capture files from one format to another|opening a capture and saving it as a different format
+354|the Save dialog behavior for filenames without a file extension|append the standard file extension
+354|the Cancel button of Save Capture File As|without saving any packets
+354|what affects available capture formats when saving|depending on the packet types captured
+259|what the Recent control lists in the Filter toolbar|list of recently applied filters
+259|what the Bookmarks control manages in the Filter toolbar|Manage or select saved filters
+259|why applying a display filter on large capture files may require patience|might take quite a long time
+379|the contents of a printed summary line|same fields as the packet list
+379|the Cancel button in the Print dialog|close the dialog without printing
+379|what changes in the Print preview area reflect|result of changing the packet format settings
+384|the behavior of Remove ignored packets in Packet Range|Don’t export or print ignored packets
+384|the scope of the Selected packet option in Packet Range|Only the selected packet
+389|the content of the Packet Format Packet Bytes option|contents of the “Packet Bytes” pane
+413|how the Range field describes collections of integers|A range of integers or a group of ranges
+413|the search scope of Display Filter Expression Search|full or partial field name or description
+418|how the Display Filters dialog Cancel button affects edits|without saving any changes
+423|how to confirm edits to a Display Filter Macro|click the OK button in the bottom-right corner
+428|the color of a failed syntax check for the Find Packet display filter|if it fails, it will turn red
+433|the location of the Go to Packet toolbar|between the main toolbar and the packet list
+438|the benefit of marking a packet in a large file|useful to find it later
+453|the units of a relative offset in Shift all packets|hours, minutes, and seconds

@@ -1,0 +1,37 @@
+{
+  "request": "9ee3eb7ce70fbec34f3ddac400df4c1bab4bcc4a38827a251c17e546322c87fd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies pcap (*.pcap) as the libpcap library’s default format.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1315,
+      "output": 37,
+      "total": 1352,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1500000,
+    "ms": 1726,
+    "attempts": [
+      {
+        "id": "5c928f100e38448f9e0aabfc3940c57d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1315,
+          "output": 37,
+          "total": 1352,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11555000,
+        "nanousd": 1500000,
+        "ms": 1701
+      }
+    ],
+    "request": "9ee3eb7ce70fbec34f3ddac400df4c1bab4bcc4a38827a251c17e546322c87fd"
+  }
+}

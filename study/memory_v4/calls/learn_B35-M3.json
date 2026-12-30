@@ -1,0 +1,37 @@
+{
+  "request": "8bded7770bb01ac0aa2a87333ce8ab4e821d986af853c07daba56850279557ab",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Most file formats don’t record the number of dropped packets. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1562,
+      "output": 20,
+      "total": 1582,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1662000,
+    "ms": 1986,
+    "attempts": [
+      {
+        "id": "c1bb24936fc04d2cbd5a64ebeee82405",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1562,
+          "output": 20,
+          "total": 1582,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12619000,
+        "nanousd": 1662000,
+        "ms": 1972
+      }
+    ],
+    "request": "8bded7770bb01ac0aa2a87333ce8ab4e821d986af853c07daba56850279557ab"
+  }
+}

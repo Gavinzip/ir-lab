@@ -1,0 +1,37 @@
+{
+  "request": "82844f32dd01fd7018773f1c9adb32fb3d080a390a41855232460c7a107678bc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Print prints to your default printer. Help displays the Printing Packets section of the User’s Guide. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1590,
+      "output": 28,
+      "total": 1618,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1730000,
+    "ms": 1256,
+    "attempts": [
+      {
+        "id": "72f868a881c54c159f88b0514768c420",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1590,
+          "output": 28,
+          "total": 1618,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12948000,
+        "nanousd": 1730000,
+        "ms": 1246
+      }
+    ],
+    "request": "82844f32dd01fd7018773f1c9adb32fb3d080a390a41855232460c7a107678bc"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "928c4deecf7869aa7ae51240155fbdaea84e3c03823ac5ef6a10c8daf00a1027",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A pinned packet row remains visible in a separate strip above the packet list regardless of changes to the display filter or scroll position. A fixed maximum number of rows can be pinned at once. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1380,
+      "output": 45,
+      "total": 1425,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1605000,
+    "ms": 1659,
+    "attempts": [
+      {
+        "id": "c1ab86830d42483f9aafeca97a67cf15",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1380,
+          "output": 45,
+          "total": 1425,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12212000,
+        "nanousd": 1605000,
+        "ms": 1639
+      }
+    ],
+    "request": "928c4deecf7869aa7ae51240155fbdaea84e3c03823ac5ef6a10c8daf00a1027"
+  }
+}

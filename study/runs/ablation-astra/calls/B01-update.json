@@ -1,0 +1,37 @@
+{
+  "request": "b3dda2520dacd3c544051e723e963f8eed10b9e870d7f8ea1d2d0ee243dc16e3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"SKIP\"}",
+    "finished": true,
+    "usage": {
+      "input": 400,
+      "output": 10,
+      "total": 410,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3600000,
+    "ms": 1992,
+    "attempts": [
+      {
+        "id": "1c289b8ac3b94323ae8647938c799b68",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 400,
+          "output": 10,
+          "total": 410,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -68768000,
+        "nanousd": 3600000,
+        "ms": 1986
+      }
+    ],
+    "request": "b3dda2520dacd3c544051e723e963f8eed10b9e870d7f8ea1d2d0ee243dc16e3"
+  }
+}

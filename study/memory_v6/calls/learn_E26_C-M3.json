@@ -1,0 +1,37 @@
+{
+  "request": "6f861d2f49ff21ecbe5b46577aed43637b799946518ca7731d2da9ac9a616bf7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "If you don’t provide a file extension, Wireshark appends the standard extension for the selected file format. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1506,
+      "output": 31,
+      "total": 1537,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1661000,
+    "ms": 1617,
+    "attempts": [
+      {
+        "id": "ca100e6bc1f14ce3bf7af2f499f9cc9c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1506,
+          "output": 31,
+          "total": 1537,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12434000,
+        "nanousd": 1661000,
+        "ms": 1597
+      }
+    ],
+    "request": "6f861d2f49ff21ecbe5b46577aed43637b799946518ca7731d2da9ac9a616bf7"
+  }
+}

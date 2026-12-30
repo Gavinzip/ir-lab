@@ -1,0 +1,327 @@
+{
+  "n": 40,
+  "before": 36,
+  "after": 40,
+  "records": [
+    {
+      "id": "B01",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B02",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ"
+    },
+    {
+      "id": "B03",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B04",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B05",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Contrast"
+    },
+    {
+      "id": "B06",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B07",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "versus"
+    },
+    {
+      "id": "B08",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B09",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference"
+    },
+    {
+      "id": "B10",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B11",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B12",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ"
+    },
+    {
+      "id": "B13",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B14",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B15",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare"
+    },
+    {
+      "id": "B16",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B17",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B18",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "distinguishes"
+    },
+    {
+      "id": "B19",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B20",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B21",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "What do the Packet List and Packet Diagram panes each"
+    },
+    {
+      "id": "B22",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B23",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B24",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "How are one-packet and two-packet reference times different"
+    },
+    {
+      "id": "B25",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B26",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B27",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "vs"
+    },
+    {
+      "id": "B28",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B29",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B30",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare"
+    },
+    {
+      "id": "B31",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B32",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B33",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ"
+    },
+    {
+      "id": "B34",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare"
+    },
+    {
+      "id": "B35",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B36",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-comparison",
+      "rule": "transition",
+      "matched": "changes between"
+    },
+    {
+      "id": "B37",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B38",
+      "expected": null,
+      "original": null,
+      "actual": null,
+      "rule": "no_documents",
+      "matched": ""
+    },
+    {
+      "id": "B39",
+      "expected": "evidence-based-answering",
+      "original": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "rule": "default",
+      "matched": ""
+    },
+    {
+      "id": "B40",
+      "expected": "evidence-based-comparison",
+      "original": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare"
+    }
+  ]
+}

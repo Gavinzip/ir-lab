@@ -1,0 +1,236 @@
+{
+  "id": "I05",
+  "phase": "independent",
+  "question": "Which city purchased the most Wireshark guide translations in 2024?",
+  "docs": [
+    {
+      "id": "D015",
+      "title": "Nmap Network Scanning—The Official Nmap Project Guide to Network Discovery and Security Scanning",
+      "url": "https://nmap.org/book/",
+      "excerpt": "English, though several translations are in the works. Key facts: The ISBN is 978-0-9799587-1-7 (ISBN-10 is 0-9799587-1-7) and suggested retail prices are $49.95 in the U.S., £34.95 in the U.K., and €39.95 in Europe. Like most books, it costs less online (as little as $32.97 - see purchasing options ). It is 468 pages long. The official release date was January 1, 2009, though Amazon managed to beat that by a couple weeks. About half of the content is available in the free online edition . Chapters exclusive to the print edition include “Detecting and Subverting Firewalls and Intrusion Detection Systems”, “Optimizing Nmap Performance”, “Port Scanning Techniques and Algorithms”, “Host Discovery (Ping Scanning)”, and more. The solution selections which provide detailed instructions on the best way to solve common networking tasks are also exclusive to the printed book. The final table of contents and cover art are available. Insecure.Com LLC",
+      "score": 0.09109116259302283
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.07283120123415868
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.06622880517240128
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.06315811482672351
+    },
+    {
+      "id": "D120",
+      "title": "2.4. Building from source under Windows",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallWinBuild.html",
+      "excerpt": "2.4. Building from source under Windows Chapter 2. Building and Installing Wireshark Next 2.4. Building from source under Windows We strongly recommend using the binary installer for Windows unless you want to start developing Wireshark on the Windows platform. For further information how to obtain sources and build Wireshark for Windows from the sources see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows You may also want to have a look at the Development Wiki ( https://wiki.wireshark.org/Development ) for the latest available development documentation. Prev Up Next 2.3. Installing Wireshark under Windows Home 2.5. Installing Wireshark under macOS",
+      "score": 0.06164225467312363
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 56,
+        "output": 8,
+        "total": 64,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 768000,
+      "ms": 1679,
+      "attempts": [
+        {
+          "id": "c70e35c831d342edb119b92cc8eb0ee3",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 56,
+            "output": 8,
+            "total": 64,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59592000,
+          "nanousd": 768000,
+          "ms": 1671
+        }
+      ],
+      "request": "d10431a27a0e825356144ccc9981c6dbb629c8fa904c4862f95f164837b6c539",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1442,
+        "output": 8,
+        "total": 1450,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 11856000,
+      "ms": 1571,
+      "attempts": [
+        {
+          "id": "e45c27e70a0d4811a49f98013fbbb7fe",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1442,
+            "output": 8,
+            "total": 1450,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98440000,
+          "nanousd": 11856000,
+          "ms": 1562
+        }
+      ],
+      "request": "5d9153f478e55adc080b37e794f08e7f206a49a8d8068069dcf0fb4c3efc9b30",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D015",
+        "D296",
+        "D017",
+        "D141",
+        "D120"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1442,
+        "output": 8,
+        "total": 1450,
+        "cached": 1131,
+        "reasoning": 0
+      },
+      "nanousd": 3260400,
+      "ms": 1598,
+      "attempts": [
+        {
+          "id": "178bd988e5a84491a34265587ee98a8b",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1442,
+            "output": 8,
+            "total": 1450,
+            "cached": 1131,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -107035600,
+          "nanousd": 3260400,
+          "ms": 1589
+        }
+      ],
+      "request": "5d9153f478e55adc080b37e794f08e7f206a49a8d8068069dcf0fb4c3efc9b30",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D015",
+        "D296",
+        "D017",
+        "D141",
+        "D120"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No sales data by city are available. All correctly decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

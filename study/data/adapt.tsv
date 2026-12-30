@@ -1,0 +1,5 @@
+id	kind	question	reference	anchors	route
+A01	compare	Compare Clear and Apply in the Wireshark filter toolbar. What does each do to the display filter?	Clear resets the filter and clears the edit area. Apply makes the edited value the new display filter.	259:Reset the current display filter|259:Apply the current value	comparison
+A02	fact	What should readers consult before sending mail to the Wireshark mailing lists, and why?	Read the FAQ because common questions may already be answered, saving time.	94:be sure to read the FAQ|94:save yourself and others	general
+A03	missing	How many signups did the Wireshark mailing lists receive from universities in northern Taiwan in 2022?	No regional subscription records or counts are documented.	-	general
+A04	fact	Which compression libraries can be chosen when saving Wireshark capture files, and what suffix is used for Zstandard?	Depending on the build, gzip, LZ4 and Zstandard. Zstandard uses .zst.	354:gzip, LZ4, or Zstandard|354:.zst suffix	general

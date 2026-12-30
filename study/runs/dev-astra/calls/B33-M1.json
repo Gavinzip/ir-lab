@@ -1,0 +1,37 @@
+{
+  "request": "ef800e829dd03807af4cdcaac361c54ec7d851d944f5abf527f9000cf292e4bc",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Use the Up and Down arrow keys to change the focused flow, and the Left and Right arrow keys to switch panes.",
+    "finished": true,
+    "usage": {
+      "input": 64,
+      "output": 58,
+      "total": 122,
+      "cached": 0,
+      "reasoning": 28
+    },
+    "nanousd": 2832000,
+    "ms": 2374,
+    "attempts": [
+      {
+        "id": "0e7a8d98655740feafa39ca01dbbbb7d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 64,
+          "output": 58,
+          "total": 122,
+          "cached": 0,
+          "reasoning": 28
+        },
+        "held": 0,
+        "delta": -57840000,
+        "nanousd": 2832000,
+        "ms": 2370
+      }
+    ],
+    "request": "ef800e829dd03807af4cdcaac361c54ec7d851d944f5abf527f9000cf292e4bc"
+  }
+}

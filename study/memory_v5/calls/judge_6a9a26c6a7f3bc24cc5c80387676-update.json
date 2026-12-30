@@ -1,0 +1,37 @@
+{
+  "request": "4591cccf030a90be4655028b471bdff38d5653e7d8556dc514b599d5116243b7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly states that entries for protocols absent from the selected packet are disabled.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1162,
+      "output": 33,
+      "total": 1195,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1327000,
+    "ms": 1741,
+    "attempts": [
+      {
+        "id": "f48794480d4840cbbb5e0baee96fdf2b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1162,
+          "output": 33,
+          "total": 1195,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11465000,
+        "nanousd": 1327000,
+        "ms": 1689
+      }
+    ],
+    "request": "4591cccf030a90be4655028b471bdff38d5653e7d8556dc514b599d5116243b7"
+  }
+}

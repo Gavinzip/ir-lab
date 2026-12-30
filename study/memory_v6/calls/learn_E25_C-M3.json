@@ -1,0 +1,37 @@
+{
+  "request": "a415921aeb3eec0a7673a5dfcb6ef56c924a31799792f144198ac24b9b0e1620",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark can read and write capture files in its native pcapng format and formats used by many other packet capture programs [D349].",
+    "finished": true,
+    "usage": {
+      "input": 1410,
+      "output": 76,
+      "total": 1486,
+      "cached": 0,
+      "reasoning": 41
+    },
+    "nanousd": 1790000,
+    "ms": 2143,
+    "attempts": [
+      {
+        "id": "e7e7f2f19bfc468da1ba5bda134cc0d5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1410,
+          "output": 76,
+          "total": 1486,
+          "cached": 0,
+          "reasoning": 41
+        },
+        "held": 0,
+        "delta": -11956000,
+        "nanousd": 1790000,
+        "ms": 2125
+      }
+    ],
+    "request": "a415921aeb3eec0a7673a5dfcb6ef56c924a31799792f144198ac24b9b0e1620"
+  }
+}

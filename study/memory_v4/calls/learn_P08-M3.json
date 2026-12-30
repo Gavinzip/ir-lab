@@ -1,0 +1,37 @@
+{
+  "request": "1e5880651b7b82f678003027fab3fe30978e71af719c1cbb1b0dd70d5be6cd0a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Display filters control which packets are visible without changing the capture file [D403]. The Packet Bytes pane displays the data of the packet selected in the Packet List, in hex dump form [D274].",
+    "finished": true,
+    "usage": {
+      "input": 1552,
+      "output": 44,
+      "total": 1596,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1772000,
+    "ms": 1919,
+    "attempts": [
+      {
+        "id": "aad2b553f0e042158ebc5c75cccf9143",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1552,
+          "output": 44,
+          "total": 1596,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12647000,
+        "nanousd": 1772000,
+        "ms": 1885
+      }
+    ],
+    "request": "1e5880651b7b82f678003027fab3fe30978e71af719c1cbb1b0dd70d5be6cd0a"
+  }
+}

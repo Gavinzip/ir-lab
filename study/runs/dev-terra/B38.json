@@ -1,0 +1,166 @@
+{
+  "id": "B38",
+  "phase": "held",
+  "question": "Zxqvnrul?",
+  "docs": [],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 48,
+        "output": 26,
+        "total": 74,
+        "cached": 0,
+        "reasoning": 16
+      },
+      "nanousd": 178000,
+      "ms": 1632,
+      "attempts": [
+        {
+          "id": "d46586d02ce8461d92bac08ebcce7831",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 48,
+            "output": 26,
+            "total": 74,
+            "cached": 0,
+            "reasoning": 16
+          },
+          "held": 0,
+          "delta": -7309000,
+          "nanousd": 178000,
+          "ms": 1628
+        }
+      ],
+      "request": "10689188d23960550d4ee2fa4c8e10a58609698401930eafa457291b42fcc69b",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 27,
+        "total": 264,
+        "cached": 0,
+        "reasoning": 17
+      },
+      "nanousd": 372000,
+      "ms": 1286,
+      "attempts": [
+        {
+          "id": "cbe829d43f854a7e85486b288effb043",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 27,
+            "total": 264,
+            "cached": 0,
+            "reasoning": 17
+          },
+          "held": 0,
+          "delta": -8036000,
+          "nanousd": 372000,
+          "ms": 1280
+        }
+      ],
+      "request": "f1bc0a2527d0a4269ff5467278fc70458771806b080d6ea7156326231ed404cc",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "M3": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 21,
+        "total": 258,
+        "cached": 0,
+        "reasoning": 11
+      },
+      "nanousd": 342000,
+      "ms": 1339,
+      "attempts": [
+        {
+          "id": "e9d87074687f45089342c6b2e242fd6e",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 21,
+            "total": 258,
+            "cached": 0,
+            "reasoning": 11
+          },
+          "held": 0,
+          "delta": -8066000,
+          "nanousd": 342000,
+          "ms": 1334
+        }
+      ],
+      "request": "f1bc0a2527d0a4269ff5467278fc70458771806b080d6ea7156326231ed404cc",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No matching documents, no skill, and no lesson. All three answers explicitly decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

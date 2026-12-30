@@ -1,0 +1,90 @@
+{
+  "rows": 24,
+  "checked": 0,
+  "pending": 24,
+  "disagreements": [],
+  "by_phase": {
+    "adapt/M1": {
+      "original_correct": {
+        "n": 2,
+        "d": 4,
+        "rate": 0.5
+      },
+      "original_grounded": null,
+      "checked": 0,
+      "human_correct": null,
+      "human_grounded": null
+    },
+    "adapt/M2": {
+      "original_correct": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "original_grounded": {
+        "n": 2,
+        "d": 3,
+        "rate": 0.666667
+      },
+      "checked": 0,
+      "human_correct": null,
+      "human_grounded": null
+    },
+    "adapt/M3": {
+      "original_correct": {
+        "n": 4,
+        "d": 4,
+        "rate": 1.0
+      },
+      "original_grounded": {
+        "n": 2,
+        "d": 3,
+        "rate": 0.666667
+      },
+      "checked": 0,
+      "human_correct": null,
+      "human_grounded": null
+    },
+    "held/M1": {
+      "original_correct": {
+        "n": 1,
+        "d": 4,
+        "rate": 0.25
+      },
+      "original_grounded": null,
+      "checked": 0,
+      "human_correct": null,
+      "human_grounded": null
+    },
+    "held/M2": {
+      "original_correct": {
+        "n": 3,
+        "d": 4,
+        "rate": 0.75
+      },
+      "original_grounded": {
+        "n": 1,
+        "d": 3,
+        "rate": 0.333333
+      },
+      "checked": 0,
+      "human_correct": null,
+      "human_grounded": null
+    },
+    "held/M3": {
+      "original_correct": {
+        "n": 3,
+        "d": 4,
+        "rate": 0.75
+      },
+      "original_grounded": {
+        "n": 1,
+        "d": 3,
+        "rate": 0.333333
+      },
+      "checked": 0,
+      "human_correct": null,
+      "human_grounded": null
+    }
+  }
+}

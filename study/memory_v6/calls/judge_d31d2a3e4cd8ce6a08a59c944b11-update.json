@@ -1,0 +1,37 @@
+{
+  "request": "67f887e5792eb54ec002aa9de5157b5688d6c488f37b719309bc2b073545f945",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the clipboard format and is supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 973,
+      "output": 31,
+      "total": 1004,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1128000,
+    "ms": 1423,
+    "attempts": [
+      {
+        "id": "a58735b5fa944616a1affcba5f86d140",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 973,
+          "output": 31,
+          "total": 1004,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10551000,
+        "nanousd": 1128000,
+        "ms": 1397
+      }
+    ],
+    "request": "67f887e5792eb54ec002aa9de5157b5688d6c488f37b719309bc2b073545f945"
+  }
+}

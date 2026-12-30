@@ -1,0 +1,33 @@
+[
+  {
+    "id": "L1",
+    "keywords": [
+      "compare",
+      "differ",
+      "difference"
+    ],
+    "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+    "source": "B02"
+  },
+  {
+    "id": "L2",
+    "keywords": [
+      "count",
+      "many",
+      "location",
+      "year"
+    ],
+    "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+    "source": "B03"
+  },
+  {
+    "id": "L3",
+    "keywords": [
+      "frequency",
+      "often",
+      "range"
+    ],
+    "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+    "source": "B04"
+  }
+]

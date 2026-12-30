@@ -1,0 +1,37 @@
+{
+  "request": "102b66d2268502d7cde1a7f2a74f3b27b37823cfa90b890b1836f63e879175b3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark’s packet list shows individual captured network packets, with one row per packet. mitmproxy’s default flow list shows application-layer exchanges, typically one row per HTTP request and its corresponding response. A single mitmproxy flow can span multiple packets in Wireshark.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 60,
+      "total": 120,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2880000,
+    "ms": 2265,
+    "attempts": [
+      {
+        "id": "2c7bfce1a6d64133a93f592777b37bdc",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 60,
+          "total": 120,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57664000,
+        "nanousd": 2880000,
+        "ms": 2262
+      }
+    ],
+    "request": "102b66d2268502d7cde1a7f2a74f3b27b37823cfa90b890b1836f63e879175b3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "aaee1840ff48a56a24ea0342d0509da8092c6cfe40c189869d1208aad1f29c26",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"which\",\"formats\"],\"lesson\":\"Check whether available choices depend on build or configuration, and preserve that qualification when listing them.\"}",
+    "finished": true,
+    "usage": {
+      "input": 505,
+      "output": 37,
+      "total": 542,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5520000,
+    "ms": 2106,
+    "attempts": [
+      {
+        "id": "68e44647054448ebbfe197a6db283800",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 505,
+          "output": 37,
+          "total": 542,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -70632000,
+        "nanousd": 5520000,
+        "ms": 2098
+      }
+    ],
+    "request": "aaee1840ff48a56a24ea0342d0509da8092c6cfe40c189869d1208aad1f29c26"
+  }
+}

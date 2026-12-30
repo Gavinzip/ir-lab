@@ -1,0 +1,37 @@
+{
+  "request": "599d7ea87587140dbbfa5b6f72d54c414dc9b3f10f87dce90de816456d088cda",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Stable and Old Stable Wireshark releases are supported for at least 18 months [D073]. Support may be extended to 24 or 30 months, an additional 6 or 12 months respectively [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1519,
+      "output": 49,
+      "total": 1568,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1764000,
+    "ms": 1799,
+    "attempts": [
+      {
+        "id": "716a9081f6d5472fb1eefedc5fe715d1",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1519,
+          "output": 49,
+          "total": 1568,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12735000,
+        "nanousd": 1764000,
+        "ms": 1796
+      }
+    ],
+    "request": "599d7ea87587140dbbfa5b6f72d54c414dc9b3f10f87dce90de816456d088cda"
+  }
+}

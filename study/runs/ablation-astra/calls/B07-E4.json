@@ -1,0 +1,37 @@
+{
+  "request": "655e43488e87b64fd3686c9e8dd7989a1d5eb347b44d9670d6c19908f361bda2",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Main Toolbar: Provides quick access to Wireshark commands, such as starting a packet capture using the first toolbar button [D300].\n\nFilter Toolbar: Lets you apply display filters to control which packets are shown, such as entering “tcp” to display only TCP packets [D403].",
+    "finished": true,
+    "usage": {
+      "input": 1678,
+      "output": 61,
+      "total": 1739,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15864000,
+    "ms": 2249,
+    "attempts": [
+      {
+        "id": "75aa5984721244e5a0bde7d6196aa4ae",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1678,
+          "output": 61,
+          "total": 1739,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -99976000,
+        "nanousd": 15864000,
+        "ms": 2242
+      }
+    ],
+    "request": "655e43488e87b64fd3686c9e8dd7989a1d5eb347b44d9670d6c19908f361bda2"
+  }
+}

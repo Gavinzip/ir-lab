@@ -1,0 +1,37 @@
+{
+  "request": "657b450762b1744cddcd10b47eb125ebdcfc3c778a3af721d98f650f301408a8",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "No duplicate keys merges duplicate keys in a JSON object into a single key whose value is an array containing all the original values [D389].\n\nCompact (no indentation) removes indentation and extra whitespace from the JSON output, significantly reducing output size and improving export performance [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1467,
+      "output": 59,
+      "total": 1526,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14096000,
+    "ms": 2089,
+    "attempts": [
+      {
+        "id": "89a471c901084f0abd87b7a47430e69a",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1467,
+          "output": 59,
+          "total": 1526,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -95040000,
+        "nanousd": 14096000,
+        "ms": 2081
+      }
+    ],
+    "request": "657b450762b1744cddcd10b47eb125ebdcfc3c778a3af721d98f650f301408a8"
+  }
+}

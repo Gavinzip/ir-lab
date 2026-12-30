@@ -1,0 +1,37 @@
+{
+  "request": "55603b3b048a325699e18e80598cc43f6e1275c8f359f71d92df53a2acc7aa01",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "You can start Wireshark from your shell or window manager. [D161]",
+    "finished": true,
+    "usage": {
+      "input": 1180,
+      "output": 21,
+      "total": 1201,
+      "cached": 1108,
+      "reasoning": 0
+    },
+    "nanousd": 1859200,
+    "ms": 1664,
+    "attempts": [
+      {
+        "id": "1ca6ea4f2e7547a184563d45bc2fceeb",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1180,
+          "output": 21,
+          "total": 1201,
+          "cached": 1108,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -98124800,
+        "nanousd": 1859200,
+        "ms": 1658
+      }
+    ],
+    "request": "55603b3b048a325699e18e80598cc43f6e1275c8f359f71d92df53a2acc7aa01"
+  }
+}

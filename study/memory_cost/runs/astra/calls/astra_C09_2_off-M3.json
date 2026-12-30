@@ -1,0 +1,37 @@
+{
+  "request": "6d5933e57914993383f1e9da706935e6330f9c06d774572272d0d3acb662ea8a",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Generated information is additional protocol information Wireshark creates that isn’t present in the captured data. It appears in square brackets [D269]. Links are generated when Wireshark detects a relationship to another packet in the capture file. They appear blue and underlined [D269]. Double-clicking a link jumps to the corresponding packet [D269]. The Go menu greys out Go to Linked Packet when the currently selected protocol field doesn’t correspond to a packet [D203].",
+    "finished": true,
+    "usage": {
+      "input": 1656,
+      "output": 100,
+      "total": 1756,
+      "cached": 1341,
+      "reasoning": 0
+    },
+    "nanousd": 7056400,
+    "ms": 2714,
+    "attempts": [
+      {
+        "id": "d85d0fd76af1409fafb8fe7d18deb8db",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1656,
+          "output": 100,
+          "total": 1756,
+          "cached": 1341,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109167600,
+        "nanousd": 7056400,
+        "ms": 2703
+      }
+    ],
+    "request": "6d5933e57914993383f1e9da706935e6330f9c06d774572272d0d3acb662ea8a"
+  }
+}

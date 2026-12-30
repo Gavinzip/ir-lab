@@ -1,0 +1,37 @@
+{
+  "request": "d140057f08b5d83bbc61d2eea695e3a21756075c3a229d2d88af4ae3c57e5091",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer identifies the format and gives the epoch date and time accurately, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1140,
+      "output": 36,
+      "total": 1176,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1320000,
+    "ms": 1445,
+    "attempts": [
+      {
+        "id": "33a75eab3dd64dadaa0e996fce1b64e9",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1140,
+          "output": 36,
+          "total": 1176,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10952000,
+        "nanousd": 1320000,
+        "ms": 1420
+      }
+    ],
+    "request": "d140057f08b5d83bbc61d2eea695e3a21756075c3a229d2d88af4ae3c57e5091"
+  }
+}

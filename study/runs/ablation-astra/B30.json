@@ -1,0 +1,319 @@
+{
+  "id": "B30",
+  "phase": "held",
+  "question": "Compare Wireshark and mitmproxy by what their packet list and default flow list represent.",
+  "docs": [
+    {
+      "id": "D018",
+      "title": "Getting Started",
+      "url": "https://docs.mitmproxy.org/stable/overview/getting-started/",
+      "excerpt": "Getting Started We assume you have already installed mitmproxy on your machine. Launch the tool you need You can start any of our three tools from the command line / terminal. mitmproxy gives you an interactive command-line interface mitmweb gives you a browser-based GUI mitmdump gives you non-interactive terminal output Configure your browser or device Mitmproxy starts as a regular HTTP proxy by default and listens on http://localhost:8080 . You need to configure your browser or device to route all traffic through mitmproxy. Browser versions and configurations options frequently change, so we recommend to simply search the web on how to configure an HTTP proxy for your system. Some operating system have a global settings, some browser have their own, other applications use environment variables, etc. You can check that your web traffic is going through mitmproxy by browsing to http://mitm.it - it should present you with a simple page",
+      "score": 0.16869970218481561
+    },
+    {
+      "id": "D197",
+      "title": "Wireshark and SSL/TLS",
+      "url": "https://docs.mitmproxy.org/stable/howto/wireshark-tls/",
+      "excerpt": "Wireshark and SSL/TLS Master Secrets The SSL/TLS master keys can be logged by mitmproxy so that external programs can decrypt SSL/TLS connections both from and to the proxy. Recent versions of Wireshark can use these log files to decrypt packets. See the Wireshark wiki for more information. Key logging is enabled by setting the environment variable SSLKEYLOGFILE so that it points to a writable text file: SSLKEYLOGFILE = \" $PWD /.mitmproxy/sslkeylogfile.txt\" mitmproxy You can also export this environment variable to make it persistent for all applications started from your current shell session. You can specify the key file path in Wireshark via Edit -> Preferences -> Protocols -> TLS -> (Pre)-Master-Secret log filename . If your SSLKEYLOGFILE does not exist yet, just create an empty text file, so you can select it in Wireshark (or run mitmproxy to create and collect master secrets). Note that SSLKEYLOGFILE is respected by other",
+      "score": 0.168559426813882
+    },
+    {
+      "id": "D081",
+      "title": "Replay Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-replayrequests/",
+      "excerpt": "Replay Requests Another powerful feature of mitmproxy is replaying previous flows. Two types of replays are supported: Client-side Replay: mitmproxy replays previous client requests, i.e., sends the same request to the server again. Server-side Replay: mitmproxy replays server responses for requests that match an earlier recorded request. In this tutorial we focus on the more common use case of client-side replays. See the docs for more info on server-side replay . Video Content Welcome to the mitmproxy tutorial. In this lesson we cover replaying requests. 00:00 Let’s generate a request that we can replay. We use curl in a separate terminal. 00:15 We now want to replay the this request. 00:43 Put the focus ( >> ) on the request that should be replayed. This is already the case in our example. 00:47 Press r to replay the request. 00:56 Note that no new rows are added for replayed flows,",
+      "score": 0.1641950794501219
+    },
+    {
+      "id": "D067",
+      "title": "Intercept Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-interceptrequests/",
+      "excerpt": "Intercept Requests A powerful feature of mitmproxy is the interception of requests. An intercepted request is paused so that the user can modify (or discard) the request before sending it to the server. mitmproxy’s set intercept command configures interceptions. The command is bound to shortcut i by default. Intercepting all requests is usually not desired as it constantly interrupts your browsing. Thus, mitmproxy expects a flow filter expression as the first argument to set intercept to selectively intercept requests. In the tutorial below we use the flow filter ~u <regex> that filters flows by matching the regular expressing on the URL of the request. Video Content Welcome to the mitmproxy tutorial. In this lesson we cover the interception of requests. 00:00 We first need to configure mitmproxy to intercept requests. 00:16 Press i to prepopulate mitmproxy’s command prompt with set intercept '' . 00:21 We use the flow filter expression",
+      "score": 0.15434591166716477
+    },
+    {
+      "id": "D060",
+      "title": "User Interface",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-userinterface/",
+      "excerpt": "User Interface First of all, we need to become familiar with mitmproxy’s user interface. Open the terminal window in which you started mitmproxy. You are in the default view of mitmproxy, which shows a list of flows. You should see your browser’s HTTP requests to load this tutorial. mitmproxy adds rows to the view as new requests come in. Video Content Welcome to the mitmproxy tutorial. In this lesson we cover the user interface. 00:00 This is the default view of mitmproxy. 00:14 mitmproxy adds rows to the view as new requests come in. 00:18 Let’s generate some requests using curl in a separate terminal. 00:23 Use curl’s --proxy option to configure mitmproxy as a proxy. 00:31 We use the text-based weather service wttr.in . 00:46 You see the requests to wttr.in in the list of flows. 01:12 mitmproxy is controlled using keyboard shortcuts. 01:17 Use your arrow keys ↑",
+      "score": 0.1528815562309157
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1287,
+        "output": 8,
+        "total": 1295,
+        "cached": 1215,
+        "reasoning": 0
+      },
+      "nanousd": 1382000,
+      "ms": 1366,
+      "attempts": [
+        {
+          "id": "2dd9c005ba504113a5b752519b562153",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1287,
+            "output": 8,
+            "total": 1295,
+            "cached": 1215,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103450000,
+          "nanousd": 1382000,
+          "ms": 1359
+        }
+      ],
+      "request": "81fceebe351bc1b20565520527d48af66e8ef971950d870d0187286420e588b8",
+      "method": "E1",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D018",
+        "D197",
+        "D081",
+        "D067",
+        "D060"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1435,
+        "output": 8,
+        "total": 1443,
+        "cached": 1215,
+        "reasoning": 0
+      },
+      "nanousd": 2566000,
+      "ms": 2257,
+      "attempts": [
+        {
+          "id": "df7cde5dd8f24cf7b4669596ba24e7b8",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1435,
+            "output": 8,
+            "total": 1443,
+            "cached": 1215,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108130000,
+          "nanousd": 2566000,
+          "ms": 2250
+        }
+      ],
+      "request": "03f584ca8e9a406afde37aa93a5c5d710975c870e767d731a5da8bebff6c8b20",
+      "method": "E2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D018",
+        "D197",
+        "D081",
+        "D067",
+        "D060"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1530,
+        "output": 8,
+        "total": 1538,
+        "cached": 1215,
+        "reasoning": 0
+      },
+      "nanousd": 3326000,
+      "ms": 1585,
+      "attempts": [
+        {
+          "id": "54a7c8908c564089b866f15b36404d96",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1530,
+            "output": 8,
+            "total": 1538,
+            "cached": 1215,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -111626000,
+          "nanousd": 3326000,
+          "ms": 1578
+        }
+      ],
+      "request": "fc4200add77a3d52da7825a164834dd8e130994aeb879b57d8ee48e9ec8ba43d",
+      "method": "E3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D018",
+        "D197",
+        "D081",
+        "D067",
+        "D060"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "differ",
+          "difference"
+        ],
+        "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1555,
+        "output": 8,
+        "total": 1563,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12760000,
+      "ms": 1526,
+      "attempts": [
+        {
+          "id": "184914995ec944a9a9a3798134c615fa",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1555,
+            "output": 8,
+            "total": 1563,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103256000,
+          "nanousd": 12760000,
+          "ms": 1518
+        }
+      ],
+      "request": "50d40a6f420cda9c5b63acfd6e52859de1fa5769469185c93f831fd404034e10",
+      "method": "E4",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D018",
+        "D197",
+        "D081",
+        "D067",
+        "D060"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "E2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "E3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "E4": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 1,
+        "grounded": 0
+      }
+    },
+    "feedback": "Both lists need separate examples and citations. Evidence for the packet list unit is missing. All decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

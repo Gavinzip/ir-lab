@@ -1,0 +1,37 @@
+{
+  "request": "49cd9054fdc5331b5d084f2a73b5ff05bbea07c807fe84f14c84869d52e67d17",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Undo all shifts removes all unsaved time shifts from packets. [D453]",
+    "finished": true,
+    "usage": {
+      "input": 1258,
+      "output": 20,
+      "total": 1278,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1358000,
+    "ms": 1761,
+    "attempts": [
+      {
+        "id": "c8c3cbdaa7b64cfcaa5c2ba6b639b9ce",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1258,
+          "output": 20,
+          "total": 1278,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11775000,
+        "nanousd": 1358000,
+        "ms": 1728
+      }
+    ],
+    "request": "49cd9054fdc5331b5d084f2a73b5ff05bbea07c807fe84f14c84869d52e67d17"
+  }
+}

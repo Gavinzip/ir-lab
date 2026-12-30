@@ -1,0 +1,37 @@
+{
+  "request": "33846724a2153c4bc1b93f5ceeb54de09ddc5a64780f8bfef17e14ad89faea96",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both the dialog’s function and the difference in saving comments between formats.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1226,
+      "output": 34,
+      "total": 1260,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1396000,
+    "ms": 1364,
+    "attempts": [
+      {
+        "id": "cb3ee8aa3d95475190972360d7533feb",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1226,
+          "output": 34,
+          "total": 1260,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11619000,
+        "nanousd": 1396000,
+        "ms": 1353
+      }
+    ],
+    "request": "33846724a2153c4bc1b93f5ceeb54de09ddc5a64780f8bfef17e14ad89faea96"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "65ad5423d34a08af7b929ff92da5d776e348c9e6ba1d3323b6d0f3f5eb9a0307",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Undo all shifts removes all unsaved time shifts from packets [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1505,
+      "output": 19,
+      "total": 1524,
+      "cached": 1194,
+      "reasoning": 0
+    },
+    "nanousd": 3725600,
+    "ms": 1606,
+    "attempts": [
+      {
+        "id": "f1bfa772c5a942cd85aeb9ee9d4a7206",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1505,
+          "output": 19,
+          "total": 1524,
+          "cached": 1194,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110098400,
+        "nanousd": 3725600,
+        "ms": 1597
+      }
+    ],
+    "request": "65ad5423d34a08af7b929ff92da5d776e348c9e6ba1d3323b6d0f3f5eb9a0307"
+  }
+}

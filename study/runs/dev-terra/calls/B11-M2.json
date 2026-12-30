@@ -1,0 +1,37 @@
+{
+  "request": "66540358592b78761245d1835fe7ce14f976fde341c7b8895a5256999b94377c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The flow details view has three panes: request, response, and detail. [D060]",
+    "finished": true,
+    "usage": {
+      "input": 1491,
+      "output": 23,
+      "total": 1514,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1606000,
+    "ms": 1335,
+    "attempts": [
+      {
+        "id": "6fc811ff0fdd4af2bd14a04814dea611",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1491,
+          "output": 23,
+          "total": 1514,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12354000,
+        "nanousd": 1606000,
+        "ms": 1332
+      }
+    ],
+    "request": "66540358592b78761245d1835fe7ce14f976fde341c7b8895a5256999b94377c"
+  }
+}

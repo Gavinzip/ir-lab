@@ -1,0 +1,37 @@
+{
+  "request": "9219c8c965e269afbf9f371d162ca0788c9d806d5ed0f0ad6788c90593873f65",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers saving versus canceling filter edits and saving macro modifications, with support for each claim.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1454,
+      "output": 37,
+      "total": 1491,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1639000,
+    "ms": 3709,
+    "attempts": [
+      {
+        "id": "08e81224e36244cfb8ac27ab66663f2a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1454,
+          "output": 37,
+          "total": 1491,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12295000,
+        "nanousd": 1639000,
+        "ms": 3660
+      }
+    ],
+    "request": "9219c8c965e269afbf9f371d162ca0788c9d806d5ed0f0ad6788c90593873f65"
+  }
+}

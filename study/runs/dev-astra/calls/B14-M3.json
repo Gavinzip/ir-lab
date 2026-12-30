@@ -1,0 +1,37 @@
+{
+  "request": "9faae98a9cbfa5b1308c9e3f43824c043b7602db2c338819634a383ea89d3962",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "F1 opens Wireshark’s User’s Guide [D248].",
+    "finished": true,
+    "usage": {
+      "input": 1535,
+      "output": 18,
+      "total": 1553,
+      "cached": 1224,
+      "reasoning": 0
+    },
+    "nanousd": 3697600,
+    "ms": 1378,
+    "attempts": [
+      {
+        "id": "bdb687d2d3834fa7852024bab84c3fa3",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1535,
+          "output": 18,
+          "total": 1553,
+          "cached": 1224,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109702400,
+        "nanousd": 3697600,
+        "ms": 1375
+      }
+    ],
+    "request": "9faae98a9cbfa5b1308c9e3f43824c043b7602db2c338819634a383ea89d3962"
+  }
+}

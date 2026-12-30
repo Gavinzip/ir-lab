@@ -1,0 +1,37 @@
+{
+  "request": "fb63d9cf2f81baf4f99a5db7a8c1042aaee3ef5e2b010a0616d7ae944bad6daa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both the Return toggle and the right arrow’s opening behavior.\"}",
+    "finished": true,
+    "usage": {
+      "input": 900,
+      "output": 32,
+      "total": 932,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1060000,
+    "ms": 1796,
+    "attempts": [
+      {
+        "id": "a5c6f00e176e4ba5b892a76c33ab08ab",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 900,
+          "output": 32,
+          "total": 932,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10455000,
+        "nanousd": 1060000,
+        "ms": 1680
+      }
+    ],
+    "request": "fb63d9cf2f81baf4f99a5db7a8c1042aaee3ef5e2b010a0616d7ae944bad6daa"
+  }
+}

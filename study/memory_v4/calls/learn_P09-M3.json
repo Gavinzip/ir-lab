@@ -1,0 +1,37 @@
+{
+  "request": "7ed8bdeb5f9d9a0259b0e1c737935bc3ca7e10172b37c33a9bc590e90b1150d5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Marked packet information is lost when the capture file is closed; it is not stored in the capture file or anywhere else [D438].",
+    "finished": true,
+    "usage": {
+      "input": 1523,
+      "output": 31,
+      "total": 1554,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1678000,
+    "ms": 1912,
+    "attempts": [
+      {
+        "id": "33642fff7dc8481ebf35e193975b04f8",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1523,
+          "output": 31,
+          "total": 1554,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12609000,
+        "nanousd": 1678000,
+        "ms": 1890
+      }
+    ],
+    "request": "7ed8bdeb5f9d9a0259b0e1c737935bc3ca7e10172b37c33a9bc590e90b1150d5"
+  }
+}

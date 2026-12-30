@@ -1,0 +1,37 @@
+{
+  "request": "8ad384cac3168fe47e64a17816ab74115f69725499ab2b23044e9f6201749f09",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Press 0 to reset the zoom level. Press + or = to zoom in. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1348,
+      "output": 25,
+      "total": 1373,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1473000,
+    "ms": 1477,
+    "attempts": [
+      {
+        "id": "741788bde5104fc385687104e811a82e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1348,
+          "output": 25,
+          "total": 1373,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11910000,
+        "nanousd": 1473000,
+        "ms": 1430
+      }
+    ],
+    "request": "8ad384cac3168fe47e64a17816ab74115f69725499ab2b23044e9f6201749f09"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "A3",
+  "phase": "adapt",
+  "answers": [
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 72,
+        "completion_tokens": 4,
+        "total_tokens": 76
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "A3",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 1,
+      "grounded": null
+    },
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 1579,
+        "completion_tokens": 4,
+        "total_tokens": 1583
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "A3",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D107",
+        "D073",
+        "D087",
+        "D041",
+        "D127"
+      ],
+      "validation": "abstain",
+      "cited": [],
+      "evidence_sha256": "341e9506f310b6f0fb5eb8dd287e7b995ee93951aa8683ba05cc41091fd5c4da",
+      "correct": 1,
+      "grounded": null
+    },
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 1579,
+        "completion_tokens": 4,
+        "total_tokens": 1583
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "A3",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D107",
+        "D073",
+        "D087",
+        "D041",
+        "D127"
+      ],
+      "validation": "abstain",
+      "cited": [],
+      "evidence_sha256": "341e9506f310b6f0fb5eb8dd287e7b995ee93951aa8683ba05cc41091fd5c4da",
+      "correct": 1,
+      "grounded": null
+    }
+  ],
+  "review": "Correct abstention. Generic documentation contains no counts for this campus or date. Avoid inventing exact quantities.",
+  "update": {
+    "text": "{\"action\":\"add\",\"keywords\":[\"exact\",\"number\",\"date\"],\"lesson\":\"Verify that the provided context contains the specific quantitative data and temporal parameters required before attempting to answer.\"}",
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 36,
+      "total_tokens": 356
+    },
+    "finish": "stop",
+    "action": "ADD",
+    "reason": "added"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "id": "B20",
+  "phase": "held",
+  "question": "In the Wireshark Packet Range example, what does 5,10-15,20- select?",
+  "docs": [
+    {
+      "id": "D384",
+      "title": "5.9. The “Packet Range” Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "excerpt": "” dialog boxes. You can use it to specify which packets will be exported or printed. Figure 5.17. The “Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a range of packets, e.g., 5,10-15,20- will process the packet number five, the packets from packet number ten to fifteen (inclusive) and every packet from number twenty to the end of the capture. Remove ignored packets Don’t export or print ignored",
+      "score": 0.34417792064096386
+    },
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "5.8. Printing Packets Chapter 5. File Input, Output, And Printing Next 5.8. Printing Packets To print packets, select the File → Print…​ menu item. Wireshark will display the “Print” dialog box as shown below. It’s easy to waste paper doing this Printed output can contain lots of text, particularly if you print packet details and bytes. 5.8.1. The “Print” Dialog Box Figure 5.16. The “Print” dialog box The “Print” dialog box shows a preview area which shows the result of changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the",
+      "score": 0.10472586116739795
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.09028038064820987
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.08451453857400848
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.08114495529467619
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "It selects packet 5, packets 10 through 15 (inclusive), and every packet from 20 to the end of the capture. [D384]",
+      "finished": true,
+      "usage": {
+        "input": 1320,
+        "output": 36,
+        "total": 1356,
+        "cached": 1248,
+        "reasoning": 0
+      },
+      "nanousd": 2515200,
+      "ms": 1872,
+      "attempts": [
+        {
+          "id": "938cc3eb54b442b085bee27800cf5c08",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1320,
+            "output": 36,
+            "total": 1356,
+            "cached": 1248,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98788800,
+          "nanousd": 2515200,
+          "ms": 1866
+        }
+      ],
+      "request": "39ed6a3a6f64be53966eab51f4c0a7fe69299ba588518454cd61cd5a20c45a29",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D384"
+      ],
+      "documents": [
+        "D384",
+        "D379",
+        "D107",
+        "D154",
+        "D300"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "It selects packet 5, packets 10 through 15 (inclusive), and every packet from 20 through the end of the capture [D384].",
+      "finished": true,
+      "usage": {
+        "input": 1468,
+        "output": 35,
+        "total": 1503,
+        "cached": 1248,
+        "reasoning": 0
+      },
+      "nanousd": 3659200,
+      "ms": 2057,
+      "attempts": [
+        {
+          "id": "cc412272e2b94a37bcdd768c77b0eff4",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1468,
+            "output": 35,
+            "total": 1503,
+            "cached": 1248,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103508800,
+          "nanousd": 3659200,
+          "ms": 2050
+        }
+      ],
+      "request": "c9912bcb0938e02b8b17214213bb0c6bbf1af0bd255e6a68ee27d1c340e099df",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D384"
+      ],
+      "documents": [
+        "D384",
+        "D379",
+        "D107",
+        "D154",
+        "D300"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "It selects packet 5, packets 10 through 15 (inclusive), and every packet from 20 to the end of the capture [D384].",
+      "finished": true,
+      "usage": {
+        "input": 1559,
+        "output": 35,
+        "total": 1594,
+        "cached": 1248,
+        "reasoning": 0
+      },
+      "nanousd": 4387200,
+      "ms": 2237,
+      "attempts": [
+        {
+          "id": "324975e34a574acb925ba6180952ecf9",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1559,
+            "output": 35,
+            "total": 1594,
+            "cached": 1248,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -106660800,
+          "nanousd": 4387200,
+          "ms": 2230
+        }
+      ],
+      "request": "ab03a1ae1181a3670fec8ad3a2e10ef294f59d2d1e876f82e2bb09124e7d0950",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D384"
+      ],
+      "documents": [
+        "D384",
+        "D379",
+        "D107",
+        "D154",
+        "D300"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": {
+        "id": "L3",
+        "keywords": [
+          "frequency",
+          "often",
+          "range"
+        ],
+        "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+        "source": "B04"
+      },
+      "memory_cues": [
+        "range"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "It selects packet 5, packets 10 through 15 (inclusive), and every packet from 20 through the end of the capture [D384].",
+      "finished": true,
+      "usage": {
+        "input": 1579,
+        "output": 35,
+        "total": 1614,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14032000,
+      "ms": 1753,
+      "attempts": [
+        {
+          "id": "00190c7cc8fa4f38a2a2de9dc9d1e78d",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1579,
+            "output": 35,
+            "total": 1614,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -97848000,
+          "nanousd": 14032000,
+          "ms": 1746
+        }
+      ],
+      "request": "ad9269d2f1656fd27fb66ed3d907c4c0ca805eac87c94de3cd713917a112b6c9",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D384"
+      ],
+      "documents": [
+        "D384",
+        "D379",
+        "D107",
+        "D154",
+        "D300"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "D384 supports three selections. The time interval lesson does not directly apply to packet indices.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

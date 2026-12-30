@@ -1,0 +1,37 @@
+{
+  "request": "fe99773da398ba1c9a732e92109eb1df8a9c5c89301ecbc26d3988b0a012ad14",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Ctrl + Alt + C opens Packet Comment, which targets a single packet. [D189] pcapng supports saving packet comments; pcap does not. [D189]",
+    "finished": true,
+    "usage": {
+      "input": 1333,
+      "output": 40,
+      "total": 1373,
+      "cached": 1330,
+      "reasoning": 0
+    },
+    "nanousd": 269500,
+    "ms": 1576,
+    "attempts": [
+      {
+        "id": "5d1d56a08f984924b5882ef7d189c465",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1333,
+          "output": 40,
+          "total": 1373,
+          "cached": 1330,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13077500,
+        "nanousd": 269500,
+        "ms": 1561
+      }
+    ],
+    "request": "fe99773da398ba1c9a732e92109eb1df8a9c5c89301ecbc26d3988b0a012ad14"
+  }
+}

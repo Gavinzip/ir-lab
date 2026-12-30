@@ -1,0 +1,37 @@
+{
+  "request": "22f2f302b4412397ff3f5a59bc0ff93a522cfef48657604d683f43dd76e234a9",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Marked packets prints only marked packets [D384]. First to last marked prints the inclusive range between the first and last marked packets, including any unmarked packets in between that meet the other Packet Range settings [D384].\n\nAs displayed prints each packet’s Packet Details tree using the expansion state of the most recently selected packet [D389]. Include column headings prints the Packet List column headers before each packet summary line [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1606,
+      "output": 89,
+      "total": 1695,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 4102000,
+    "ms": 1987,
+    "attempts": [
+      {
+        "id": "f09d471d51904dc4b562cd3e0d0087c0",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1606,
+          "output": 89,
+          "total": 1695,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25502000,
+        "nanousd": 4102000,
+        "ms": 1974
+      }
+    ],
+    "request": "22f2f302b4412397ff3f5a59bc0ff93a522cfef48657604d683f43dd76e234a9"
+  }
+}

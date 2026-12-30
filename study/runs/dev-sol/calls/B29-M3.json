@@ -1,0 +1,37 @@
+{
+  "request": "b7f84e73a99292ba85f5154435ca7f2009da41451d3ae95f19afd99acbea171f",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "@oleavr and @hsorbo brainstormed the idea that led to Frida [D255].",
+    "finished": true,
+    "usage": {
+      "input": 1013,
+      "output": 25,
+      "total": 1038,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2276000,
+    "ms": 1375,
+    "attempts": [
+      {
+        "id": "8164fde0f48f41d3a19ab3ad5ef0bbde",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1013,
+          "output": 25,
+          "total": 1038,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -21932000,
+        "nanousd": 2276000,
+        "ms": 1370
+      }
+    ],
+    "request": "b7f84e73a99292ba85f5154435ca7f2009da41451d3ae95f19afd99acbea171f"
+  }
+}

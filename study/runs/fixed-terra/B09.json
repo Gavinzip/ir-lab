@@ -1,0 +1,133 @@
+{
+  "id": "B09",
+  "phase": "dev",
+  "question": "What is the difference between Go Back and Go Forward in Wireshark packet history?",
+  "docs": [
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.2750550059040305
+    },
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.1739882553895479
+    },
+    {
+      "id": "D977",
+      "title": "Introduction | Kali Linux Documentation",
+      "url": "https://www.kali.org/docs/introduction/",
+      "excerpt": "What is Kali Linux & Kali's features Introduction Kali Linux Image Overview What is Kali Linux? Should I Use Kali Linux? Which Image Should I Download? Downloading Kali Linux Download Kali Linux Images Securely Kali's Default Credentials Kali Undercover Kali Press Release Kali Linux History Kali ARM History Kali NetHunter History",
+      "score": 0.16491007789931444
+    },
+    {
+      "id": "D254",
+      "title": "3.16. The “Main” Toolbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainToolbarSection.html",
+      "excerpt": "capture file to whatever file you would like. See Section 5.3.1, “The “Save Capture File As” Dialog Box” for details. If you currently have a temporary capture file open, the “Save” icon will be shown instead. Close File → Close Closes the current capture. If you have not saved the capture, you will be asked to save it first. Reload View → Reload Reloads the current capture file. Find Packet…​ Edit → Find Packet…​ Find a packet based on different criteria. See Section 6.8, “Finding Packets” for details. Go Back Go → Go Back Jump back in the packet history. Hold down the Alt key ( Option on macOS) to go back in the selection history. Go Forward Go → Go Forward Jump forward in the packet history. Hold down the Alt key ( Option on macOS) to go forward in the selection history. Go to Packet…​ Go → Go",
+      "score": 0.1567690348202084
+    },
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.14002399208426586
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "range",
+          "format"
+        ],
+        "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.1-terra",
+      "text": "Go Back moves backward in packet history; Go Forward moves forward. Both work like browser page-history controls [D433].\n\nHolding Alt (Option on macOS) changes either command to navigate selection history instead [D254].",
+      "finished": true,
+      "usage": {
+        "input": 1413,
+        "output": 48,
+        "total": 1461,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 1653000,
+      "ms": 1692,
+      "attempts": [
+        {
+          "id": "123198cc0c524079bca193e1c6ee6216",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1413,
+            "output": 48,
+            "total": 1461,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -11951000,
+          "nanousd": 1653000,
+          "ms": 1687
+        }
+      ],
+      "request": "3d6cc6371d2b1fae86b36755739b66c2cd85b66fb088feffc4687415da0e10e8",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D433",
+        "D254"
+      ],
+      "documents": [
+        "D433",
+        "D203",
+        "D977",
+        "D254",
+        "D161"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "D433 gives both directions. D254 supports the modifier behavior. Both controls navigate rather than changing presentation.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

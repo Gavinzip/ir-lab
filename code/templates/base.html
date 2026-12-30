@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{% block title %}資安文件搜尋{% endblock %} | IR Lab</title>
+  <link rel="icon" href="{{ url_for('static', filename='icon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{url_for('static',filename='reading.css')}}">
+  <link rel="stylesheet" href="{{url_for('static',filename='finder.css')}}">
+  <script defer src="{{url_for('static',filename='reading.js')}}"></script>
+  <script defer src="{{url_for('static',filename='finder.js')}}"></script>
+  <link rel="stylesheet" href="{{url_for('static',filename='archive.css')}}">
+  <link rel="stylesheet" href="{{url_for('static',filename='cover.css')}}">
+  <script type="module" src="{{url_for('static',filename='catalog.js')}}"></script>
+  <link rel="stylesheet" href="{{url_for('static',filename='ranking.css')}}">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="top"><a class="brand" href="{{url_for('home')}}"><img src="{{url_for('static',filename='icon.svg')}}" width="35" height="35" alt=""><b>IR Lab</b></a>
+  {% if q or doc or checks %}<a class="again" href="{{url_for('home')}}">重新搜尋</a>{% else %}{% block holding %}{% endblock %}{% endif %}</header>
+  <main class="shell" id="main">{% block content %}{% endblock %}</main>
+  <dialog id="reader" aria-labelledby="reader-title">
+    <header><b id="reader-title">核對原文</b><button type="button" autofocus aria-label="關閉原文">關閉 ×</button></header>
+    <div class="reader-content"></div>
+  </dialog>
+</body>
+</html>

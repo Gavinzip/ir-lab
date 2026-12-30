@@ -1,0 +1,37 @@
+{
+  "request": "fa9ebe5e7a6b5a1f962f1cb579c012f10eebff5a953b6baa758415ff4778136a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "At a “Next file every” switch, Wireshark creates a new file if the ring buffer’s file limit has not been reached; once it has, the oldest previously used file is replaced [D325].\n\nFor File Sets, Wireshark scans the loaded file’s directory for matching prefixes and suffixes. It can mistakenly combine separate sets with the same prefix and suffix, or fail to find all members if files were renamed or spread across directories [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1115,
+      "output": 98,
+      "total": 1213,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1605000,
+    "ms": 2936,
+    "attempts": [
+      {
+        "id": "22f61b9bb02a47d5b6c5ad3cf7f6d5d5",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1115,
+          "output": 98,
+          "total": 1213,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11011000,
+        "nanousd": 1605000,
+        "ms": 2923
+      }
+    ],
+    "request": "fa9ebe5e7a6b5a1f962f1cb579c012f10eebff5a953b6baa758415ff4778136a"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "e8f09360aa1241248037666045e76d0f9796e96adc80e2fa932e18edf00a64d4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Recent control lists recently applied filters for selection. [D259]\n\nIn Find Packet, a failed display filter syntax check turns the entry field’s background red. [D428]",
+    "finished": true,
+    "usage": {
+      "input": 1521,
+      "output": 40,
+      "total": 1561,
+      "cached": 1518,
+      "reasoning": 0
+    },
+    "nanousd": 278900,
+    "ms": 1801,
+    "attempts": [
+      {
+        "id": "eb71c276c088456989350f581622db1e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1521,
+          "output": 40,
+          "total": 1561,
+          "cached": 1518,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14219100,
+        "nanousd": 278900,
+        "ms": 1779
+      }
+    ],
+    "request": "e8f09360aa1241248037666045e76d0f9796e96adc80e2fa932e18edf00a64d4"
+  }
+}

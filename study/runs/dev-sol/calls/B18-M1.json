@@ -1,0 +1,37 @@
+{
+  "request": "10e82393440f2eac0e6a7a8fccfe1431d44d8e769e7e200c34e98deae0ada4c7",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Open lets you browse for a capture file. Open Recent lists capture files you’ve opened before so you can reopen one without browsing.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 30,
+      "total": 86,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 412000,
+    "ms": 1287,
+    "attempts": [
+      {
+        "id": "f6eeaaef8269499487d3d26603976120",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 30,
+          "total": 86,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14682000,
+        "nanousd": 412000,
+        "ms": 1285
+      }
+    ],
+    "request": "10e82393440f2eac0e6a7a8fccfe1431d44d8e769e7e200c34e98deae0ada4c7"
+  }
+}

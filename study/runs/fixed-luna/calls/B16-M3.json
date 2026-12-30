@@ -1,0 +1,37 @@
+{
+  "request": "ae3984c9743e54c50e94615aba3c779f998a522e269a9ff273429906cb8c8115",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "It appears between the main toolbar and the packet list. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1640,
+      "output": 19,
+      "total": 1659,
+      "cached": 1637,
+      "reasoning": 0
+    },
+    "nanousd": 26170,
+    "ms": 612,
+    "attempts": [
+      {
+        "id": "f577158cca654e2eb7684b71c5f9dbb1",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1640,
+          "output": 19,
+          "total": 1659,
+          "cached": 1637,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1398430,
+        "nanousd": 26170,
+        "ms": 607
+      }
+    ],
+    "request": "ae3984c9743e54c50e94615aba3c779f998a522e269a9ff273429906cb8c8115"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "eb749fdf871ecebedd3379f9353925a5f0d32ded6b14dd5fd68325eae81f0ded",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "No, the main toolbar cannot be customized. [D254] To hide it, select View → Main Toolbar. [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1704,
+      "output": 31,
+      "total": 1735,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1859000,
+    "ms": 1649,
+    "attempts": [
+      {
+        "id": "fd3f88777b474b959ccacd1e10958601",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1704,
+          "output": 31,
+          "total": 1735,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12570000,
+        "nanousd": 1859000,
+        "ms": 1616
+      }
+    ],
+    "request": "eb749fdf871ecebedd3379f9353925a5f0d32ded6b14dd5fd68325eae81f0ded"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "I23",
+  "phase": "independent",
+  "question": "How do the Go to Packet toolbar and Go to Corresponding Packet differ in choosing a destination?",
+  "docs": [
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.24155186311656482
+    },
+    {
+      "id": "D254",
+      "title": "3.16. The “Main” Toolbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainToolbarSection.html",
+      "excerpt": "3.16. The “Main” Toolbar Chapter 3. User Interface Next 3.16. The “Main” Toolbar The main toolbar provides quick access to frequently used items from the menu. This toolbar cannot be customized by the user, but it can be hidden using the View menu if the space on the screen is needed to show more packet data. Items in the toolbar will be enabled or disabled (greyed out) similar to their corresponding menu items. For example, the image below shows the main window toolbar after a file has been opened. Various file-related buttons are enabled, but the stop capture button is disabled because a capture is not in progress. Figure 3.14. The “Main” toolbar Table 3.14. Main toolbar items Toolbar Icon Toolbar Item Menu Item Description Start Capture → Start Starts capturing packets with the same options as the last capture or the default options if none were set ( Section",
+      "score": 0.16206634086916666
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.1181380573676549
+    },
+    {
+      "id": "D428",
+      "title": "6.8. Finding Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "excerpt": "6.2, “Viewing a packet in a separate window” ), you can search within that window’s protocol tree without using the main Find Packet toolbar. Check Find in Packet in the row of options below the protocol tree, or select Edit → Find in Packet ( Ctrl + Alt + F ). Wireshark opens a find bar above the protocol tree. The find bar provides String and Regular Expression search, a Case sensitive option, a match counter, and Find and Cancel buttons. Enter a search string or regular expression, then click Find or press Enter to move to the next match. Press Shift + Enter to move to the previous match. Matching fields are highlighted in the protocol tree. Uncheck Find in Packet or click Cancel to close the find bar and clear the highlighting. Prev Up Next 6.7. Defining And Saving Filter Macros Home 6.9. Go To A Specific Packet",
+      "score": 0.11735074116732908
+    },
+    {
+      "id": "D259",
+      "title": "3.17. The “Filter” Toolbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFilterToolbarSection.html",
+      "excerpt": "3.17. The “Filter” Toolbar Chapter 3. User Interface Next 3.17. The “Filter” Toolbar The filter toolbar lets you quickly edit and apply display filters. More information on display filters is available in Section 6.3, “Filtering Packets While Viewing” . Figure 3.15. The “Filter” toolbar Table 3.15. Filter toolbar items Toolbar Icon Name Description Bookmarks Manage or select saved filters . Filter Input The area to enter or edit a display filter string, see Section 6.4, “Building Display Filter Expressions” . A syntax check of your filter string is done while you are typing. The background will turn red if you enter an incomplete or invalid string, and will become green when you enter a valid string. After you’ve changed something in this field, don’t forget to press the Apply button (or the Enter/Return key), to apply this filter string to the display. This field is also where the current applied",
+      "score": 0.1147750832960355
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The Go to Packet toolbar lets you manually enter a packet number as the destination. Go to Corresponding Packet automatically jumps to the packet linked to the selected protocol field, such as a request’s matching response.",
+      "finished": true,
+      "usage": {
+        "input": 60,
+        "output": 45,
+        "total": 105,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2280000,
+      "ms": 2077,
+      "attempts": [
+        {
+          "id": "5441d00ec7d5450b8c518f91204a5ca3",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 60,
+            "output": 45,
+            "total": 105,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -58312000,
+          "nanousd": 2280000,
+          "ms": 2069
+        }
+      ],
+      "request": "61bc1736f48fd3f5c0333cbde11c8706fe1f58ff81f99e492811ad4bd4fa7c48",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1643,
+        "output": 8,
+        "total": 1651,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13464000,
+      "ms": 1725,
+      "attempts": [
+        {
+          "id": "8e7d078270df4b6895646fc06f79887c",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1643,
+            "output": 8,
+            "total": 1651,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101184000,
+          "nanousd": 13464000,
+          "ms": 1717
+        }
+      ],
+      "request": "127f4961dada4041a3cfd262abdbd6f87ce01535482cdad6ac1e6807257026ff",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D433",
+        "D254",
+        "D154",
+        "D428",
+        "D259"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "differ",
+          "compare",
+          "difference"
+        ],
+        "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare",
+        "differ"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1664,
+        "output": 8,
+        "total": 1672,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13632000,
+      "ms": 1779,
+      "attempts": [
+        {
+          "id": "bcaa48a61fef45a08aea255cbdb392a3",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1664,
+            "output": 8,
+            "total": 1672,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102096000,
+          "nanousd": 13632000,
+          "ms": 1769
+        }
+      ],
+      "request": "14018e6cc0529b426f0c352090620dd315a5e6db2f3bd7b992704cd3e1f8c063",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D433",
+        "D254",
+        "D154",
+        "D428",
+        "D259"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 1,
+        "grounded": 0
+      }
+    },
+    "feedback": "M1 distinguishes number entry from a selected field link. L1 fits contrasting the two commands, yet both evidence methods decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

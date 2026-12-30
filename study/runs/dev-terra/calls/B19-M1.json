@@ -1,0 +1,37 @@
+{
+  "request": "859bce3f0cf813e099fa0385f54b892e39754c60637ced95653da43546dd3d3e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The left side generally shows contextual information, such as the capture file name or details about the selected packet. The right side shows packet statistics and the active configuration profile.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 135,
+      "total": 193,
+      "cached": 0,
+      "reasoning": 96
+    },
+    "nanousd": 733000,
+    "ms": 2804,
+    "attempts": [
+      {
+        "id": "7fbb5360f8494fd4b4a11b0d98aecd91",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 135,
+          "total": 193,
+          "cached": 0,
+          "reasoning": 96
+        },
+        "held": 0,
+        "delta": -6820000,
+        "nanousd": 733000,
+        "ms": 2801
+      }
+    ],
+    "request": "859bce3f0cf813e099fa0385f54b892e39754c60637ced95653da43546dd3d3e"
+  }
+}

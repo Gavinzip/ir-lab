@@ -1,0 +1,37 @@
+{
+  "request": "0654637d8c430bda50d3c7367214e54445406d4f5fe8a68ff488e94530cc7904",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Find Next uses Ctrl + N to find the next matching packet [D189]. Find Previous uses Ctrl + B to find the previous matching packet [D189]. Both reuse the settings from “Find Packet…” [D189].",
+    "finished": true,
+    "usage": {
+      "input": 1348,
+      "output": 49,
+      "total": 1397,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1593000,
+    "ms": 2037,
+    "attempts": [
+      {
+        "id": "2d80b31255d44b4bb22d82cbd782532a",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1348,
+          "output": 49,
+          "total": 1397,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11800000,
+        "nanousd": 1593000,
+        "ms": 2024
+      }
+    ],
+    "request": "0654637d8c430bda50d3c7367214e54445406d4f5fe8a68ff488e94530cc7904"
+  }
+}

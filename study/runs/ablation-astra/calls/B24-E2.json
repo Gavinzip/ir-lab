@@ -1,0 +1,37 @@
+{
+  "request": "d3a0f26297df347c71178fbb83c5d363338cd1b16bd227641ba45e0d47ff4de3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "With one-packet time shifting, Wireshark adjusts all packet timestamps using one reference packet. With two-packet time shifting, you check the optional box and provide two reference packets, allowing Wireshark to calculate offsets based on both [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1494,
+      "output": 76,
+      "total": 1570,
+      "cached": 1274,
+      "reasoning": 19
+    },
+    "nanousd": 5309600,
+    "ms": 2785,
+    "attempts": [
+      {
+        "id": "11da8f623b1240ad86a2e13d156a66f0",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1494,
+          "output": 76,
+          "total": 1570,
+          "cached": 1274,
+          "reasoning": 19
+        },
+        "held": 0,
+        "delta": -106066400,
+        "nanousd": 5309600,
+        "ms": 2778
+      }
+    ],
+    "request": "d3a0f26297df347c71178fbb83c5d363338cd1b16bd227641ba45e0d47ff4de3"
+  }
+}

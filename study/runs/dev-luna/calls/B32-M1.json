@@ -1,0 +1,37 @@
+{
+  "request": "62e0098dfa549bfe40dcf67e5d07d62de5aa8ce7b292bd837cd36f98610f01b5",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Yes. Right-click the main toolbar and choose “Customize Toolbar” to add, remove, or rearrange buttons. To hide it, use View → Toolbars → Main Toolbar and clear the checkbox.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 591,
+      "total": 650,
+      "cached": 0,
+      "reasoning": 545
+    },
+    "nanousd": 301400,
+    "ms": 3638,
+    "attempts": [
+      {
+        "id": "91d33598cded417ea191358de105703a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 591,
+          "total": 650,
+          "cached": 0,
+          "reasoning": 545
+        },
+        "held": 0,
+        "delta": -454200,
+        "nanousd": 301400,
+        "ms": 3634
+      }
+    ],
+    "request": "62e0098dfa549bfe40dcf67e5d07d62de5aa8ce7b292bd837cd36f98610f01b5"
+  }
+}

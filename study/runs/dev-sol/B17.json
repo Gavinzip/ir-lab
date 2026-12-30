@@ -1,0 +1,225 @@
+{
+  "id": "B17",
+  "phase": "held",
+  "question": "Which university designed Wireshark's statusbar and what was its design budget in TWD?",
+  "docs": [
+    {
+      "id": "D285",
+      "title": "3.22. The Statusbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStatusbarSection.html",
+      "excerpt": "3.22. The Statusbar Chapter 3. User Interface Next 3.22. The Statusbar The statusbar displays informational messages. In general, the left side will show context related information, the middle part will show information about the current capture file, and the right side will show the selected configuration profile. Drag the handles between the text areas to change the size. Figure 3.21. The initial Statusbar This statusbar is shown while no capture file is loaded, e.g., when Wireshark is started. Figure 3.22. The Statusbar with a loaded capture file The colorized bullet…​ on the left shows the highest expert information level found in the currently loaded capture file. Hovering the mouse over this icon will show a description of the expert info level, and clicking the icon will bring up the Expert Information dialog box. For a detailed description of this dialog and each expert level, see Section 7.4, “Expert Information” .",
+      "score": 0.15324026297418478
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.108086861668618
+    },
+    {
+      "id": "D280",
+      "title": "3.21. The “Packet Diagram” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDiagramPaneSection.html",
+      "excerpt": "3.21. The “Packet Diagram” Pane Chapter 3. User Interface Next 3.21. The “Packet Diagram” Pane The packet diagram pane shows the current packet (selected in the “Packet List” pane) as a diagram, similar to ones used in textbooks and IETF RFCs. Figure 3.20. The “Packet Diagram” pane This pane shows the protocols and top-level protocol fields of the packet selected in the “Packet List” pane as a series of diagrams. There is a context menu (right mouse click) available. For details see Figure 6.7, “Pop-up menu of the “Packet Diagram” pane” . Prev Up Next 3.20. The “Packet Bytes” Pane Home 3.22. The Statusbar",
+      "score": 0.0999472186842891
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "to do this will be described later). Figure 3.1. The Main window Wireshark’s main window consists of parts that are commonly known from many other GUI programs. The menu (see Section 3.4, “The Menu” ) is used to start actions. The main toolbar (see Section 3.16, “The “Main” Toolbar” ) provides quick access to frequently used items from the menu. The filter toolbar (see Section 3.17, “The “Filter” Toolbar” ) allows users to set display filters to filter which packets are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By clicking on packets in this pane you control what is displayed in the other two panes. The packet details pane (see Section 3.19, “The “Packet Details” Pane” ) displays the packet selected in the packet list pane in more detail.",
+      "score": 0.09618341369004783
+    },
+    {
+      "id": "D291",
+      "title": "Chapter 4. Capturing Live Network Data",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterCapture.html",
+      "excerpt": "the running capture 4.11.2. Restart a running capture 4.1. Introduction Capturing live network data is one of the major features of Wireshark. The Wireshark capture engine provides the following features: Capture from different kinds of network hardware such as Ethernet or 802.11. Simultaneously capture from multiple network interfaces. Stop the capture on different triggers such as the amount of captured data, elapsed time, or the number of packets. Simultaneously show decoded packets while Wireshark is capturing. Filter packets, reducing the amount of data to be captured. See Section 4.10, “Filtering while capturing” . Save packets in multiple files while doing a long-term capture, optionally rotating through a fixed number of files (a “ringbuffer”). See Section 4.8, “Capture files and file modes” . The capture engine still lacks the following feature(s): Stop capturing (or perform some other action) depending on the captured data. Prev Next 3.22. The Statusbar Home 4.2. Prerequisites",
+      "score": 0.09558068973427233
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 60,
+        "output": 8,
+        "total": 68,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 200000,
+      "ms": 911,
+      "attempts": [
+        {
+          "id": "acad3bb4a82247e786ef77d94e754190",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 60,
+            "output": 8,
+            "total": 68,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -14924000,
+          "nanousd": 200000,
+          "ms": 908
+        }
+      ],
+      "request": "087cbb6aff95a2ebbba6a194c6b0264777dec9862f99886dbd875c607aff3b58",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1645,
+        "output": 8,
+        "total": 1653,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 3370000,
+      "ms": 942,
+      "attempts": [
+        {
+          "id": "164ef1632c914960b5de5f764e7372cd",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1645,
+            "output": 8,
+            "total": 1653,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -25222000,
+          "nanousd": 3370000,
+          "ms": 939
+        }
+      ],
+      "request": "8e2da44a63cbe64249a8e3b2f1332a74cbbc55c8dd24a5943289fdaa3bbd1b93",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D285",
+        "D154",
+        "D280",
+        "D168",
+        "D291"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1645,
+        "output": 8,
+        "total": 1653,
+        "cached": 1334,
+        "reasoning": 0
+      },
+      "nanousd": 835400,
+      "ms": 1095,
+      "attempts": [
+        {
+          "id": "993479c446eb4806931b84d2f2e1fc7a",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1645,
+            "output": 8,
+            "total": 1653,
+            "cached": 1334,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -27756600,
+          "nanousd": 835400,
+          "ms": 1092
+        }
+      ],
+      "request": "8e2da44a63cbe64249a8e3b2f1332a74cbbc55c8dd24a5943289fdaa3bbd1b93",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D285",
+        "D154",
+        "D280",
+        "D168",
+        "D291"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No evidence establishes the proposed university or funding. Each answer correctly declined without guessing.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

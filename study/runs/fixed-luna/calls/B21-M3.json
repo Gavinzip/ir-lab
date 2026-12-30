@@ -1,0 +1,37 @@
+{
+  "request": "e1c2aec1a617b547e34ef52b0acdcc28ecee35bb49875bdb76b3859e36804a8d",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Packet List pane displays a summary of each captured packet [D168]. The Packet Diagram pane shows the selected packet as a textbook-style diagram, depicting its protocols and top-level protocol fields [D280].",
+    "finished": true,
+    "usage": {
+      "input": 1675,
+      "output": 45,
+      "total": 1720,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 190000,
+    "ms": 1041,
+    "attempts": [
+      {
+        "id": "960345a31ce041719c99cba99fd8cf1e",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1675,
+          "output": 45,
+          "total": 1720,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1258100,
+        "nanousd": 190000,
+        "ms": 1036
+      }
+    ],
+    "request": "e1c2aec1a617b547e34ef52b0acdcc28ecee35bb49875bdb76b3859e36804a8d"
+  }
+}

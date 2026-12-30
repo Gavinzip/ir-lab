@@ -1,0 +1,121 @@
+{
+  "id": "B29",
+  "phase": "dev",
+  "question": "Which two people brainstormed the idea at the start of Frida's history?",
+  "docs": [
+    {
+      "id": "D255",
+      "title": "History | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/history/",
+      "excerpt": "History Frida was born after @oleavr and @hsorbo had been casually brainstorming about how they wish they could turn tedious manual reverse-engineering into something much more fun, productive, and interactive. Having built oSpy and other custom tools to scratch reverse-engineering itches, @oleavr started piecing together frida-gum , a generic cross-platform code-instrumentation library for C. At the time it was limited to hooking functions and providing some tools to help developers write unit-tests for memory leaks and profiling on an extremely granular level. Later it was further improved and used to create Frida. The component frida-core would take care of all the nitty gritty details of injecting shared libraries into arbitrary processes, and maintaining a live two-way channel with the injected code running inside those processes. Inside that payload, frida-gum would take care of hooking functions and providing a scripting runtime using the excellent QuickJS engine. Later, in their not-so-ample spare",
+      "score": 0.18864583316124944
+    },
+    {
+      "id": "D198",
+      "title": "Swift API | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/swift-api/",
+      "excerpt": "Swift API Getting Started Download the Swift release from https://github.com/frida/frida/releases. See the C or JS API pages for similar documentation for now. Please click “ ” above and add an example. Thanks! Back Next",
+      "score": 0.11727591758537095
+    },
+    {
+      "id": "D977",
+      "title": "Introduction | Kali Linux Documentation",
+      "url": "https://www.kali.org/docs/introduction/",
+      "excerpt": "What is Kali Linux & Kali's features Introduction Kali Linux Image Overview What is Kali Linux? Should I Use Kali Linux? Which Image Should I Download? Downloading Kali Linux Download Kali Linux Images Securely Kali's Default Credentials Kali Undercover Kali Press Release Kali Linux History Kali ARM History Kali NetHunter History",
+      "score": 0.10869788998088409
+    },
+    {
+      "id": "D129",
+      "title": "frida-ps | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/frida-ps/",
+      "excerpt": "frida-ps This is a command-line tool for listing processes, which is very useful when interacting with a remote system. You can acquire device id from frida-ls-devices tool. # Connect Frida to an iPad over USB and list running processes $ frida-ps -U # List running applications $ frida-ps -Ua # List installed applications $ frida-ps -Uai # Connect Frida to the specific device $ frida-ps -D 0216027d1d6d3a03 Back Next",
+      "score": 0.10614860202076826
+    },
+    {
+      "id": "D096",
+      "title": "Linux | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/examples/linux/",
+      "excerpt": "Linux Linux on Docker In order to run Frida using Linux in Docker, you will need to start the container without seccomp, e.g: docker run --security-opt seccomp:unconfined -it <image name> /bin/bash The above will create a container based off of the image you specified, disable seccomp, and run an interactive shell. You can then use frida-trace to test out Frida. Back Next",
+      "score": 0.09458804907829346
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "The idea was brainstormed by @oleavr and @hsorbo. [D255]",
+      "finished": true,
+      "usage": {
+        "input": 1013,
+        "output": 23,
+        "total": 1036,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 112800,
+      "ms": 873,
+      "attempts": [
+        {
+          "id": "556ccecfe2994671b5828cd29f3886de",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1013,
+            "output": 23,
+            "total": 1036,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1097500,
+          "nanousd": 112800,
+          "ms": 869
+        }
+      ],
+      "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "Both public handles match the opening of D255.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

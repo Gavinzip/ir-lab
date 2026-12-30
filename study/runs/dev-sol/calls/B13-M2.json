@@ -1,0 +1,37 @@
+{
+  "request": "758ea5528f9fc1dd6ef80f2938508a4f2c84957b253d8a0717aefb15b2466d1b",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Mitmproxy’s default view shows a list of flows and adds a new row for each incoming HTTP request [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1455,
+      "output": 29,
+      "total": 1484,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3200000,
+    "ms": 1057,
+    "attempts": [
+      {
+        "id": "62597a8e5d4c4df1a8721a2755b0728e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1455,
+          "output": 29,
+          "total": 1484,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24868000,
+        "nanousd": 3200000,
+        "ms": 1054
+      }
+    ],
+    "request": "758ea5528f9fc1dd6ef80f2938508a4f2c84957b253d8a0717aefb15b2466d1b"
+  }
+}

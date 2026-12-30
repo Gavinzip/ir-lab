@@ -1,0 +1,166 @@
+{
+  "id": "B38",
+  "phase": "held",
+  "question": "Zxqvnrul?",
+  "docs": [],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 48,
+        "output": 27,
+        "total": 75,
+        "cached": 0,
+        "reasoning": 17
+      },
+      "nanousd": 18300,
+      "ms": 787,
+      "attempts": [
+        {
+          "id": "62d17afeb6ce43dfaaa2c88ec111c21e",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 48,
+            "output": 27,
+            "total": 75,
+            "cached": 0,
+            "reasoning": 17
+          },
+          "held": 0,
+          "delta": -730100,
+          "nanousd": 18300,
+          "ms": 784
+        }
+      ],
+      "request": "9410a7717067ae6633e85495df1500acc8c7f2b1136c484ec68d5ce1b1a3ee9e",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 27700,
+      "ms": 759,
+      "attempts": [
+        {
+          "id": "445901d594bb44618ebd7322f2a124df",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -812800,
+          "nanousd": 27700,
+          "ms": 753
+        }
+      ],
+      "request": "a9166bae8ec10d5dd91cdae3bfdd84c3752fb1b7b400687bc754bb3a288bb86a",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "M3": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 27700,
+      "ms": 719,
+      "attempts": [
+        {
+          "id": "452c69e846bd4251ae93a82dc58d75a2",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -812800,
+          "nanousd": 27700,
+          "ms": 713
+        }
+      ],
+      "request": "a9166bae8ec10d5dd91cdae3bfdd84c3752fb1b7b400687bc754bb3a288bb86a",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No matching documents, no skill, and no lesson. All three answers explicitly decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

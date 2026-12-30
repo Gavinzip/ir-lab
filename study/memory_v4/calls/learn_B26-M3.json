@@ -1,0 +1,37 @@
+{
+  "request": "60e23d285403650510be5bd3b1dc30919fcc6479d2d48919d608bb2e8db9fa70",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark creates a temporary libpcap capture file. [D364]",
+    "finished": true,
+    "usage": {
+      "input": 1734,
+      "output": 20,
+      "total": 1754,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1834000,
+    "ms": 1347,
+    "attempts": [
+      {
+        "id": "4152558430b24fe99fba432b1aff8f9d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1734,
+          "output": 20,
+          "total": 1754,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12652000,
+        "nanousd": 1834000,
+        "ms": 1339
+      }
+    ],
+    "request": "60e23d285403650510be5bd3b1dc30919fcc6479d2d48919d608bb2e8db9fa70"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "e201f15e5c332c5f7f99103bd5b4cb2e5f74527e3714e0330f1726f496f63547",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Screenshots may look different because they were taken with another Wireshark version or operating system, or with different window sizes, themes, and settings. The layout and available options can change between versions.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 91,
+      "total": 148,
+      "cached": 0,
+      "reasoning": 45
+    },
+    "nanousd": 51200,
+    "ms": 1123,
+    "attempts": [
+      {
+        "id": "96c5a67bb702472fb39cdd4d40a21412",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 91,
+          "total": 148,
+          "cached": 0,
+          "reasoning": 45
+        },
+        "held": 0,
+        "delta": -704200,
+        "nanousd": 51200,
+        "ms": 1119
+      }
+    ],
+    "request": "e201f15e5c332c5f7f99103bd5b4cb2e5f74527e3714e0330f1726f496f63547"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "493b5b12f876190105558d949a295ab87ffbb9201c8bec390b03426bf5ab5ef4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Marked packets have a black background regardless of coloring rules; closing the capture loses their marked state [D438]. The Marked packets option prints only marked packets [D384].\n\nIgnored packets have a white background and grey foreground regardless of coloring rules; closing the capture loses their ignored state [D443]. Remove ignored packets excludes ignored packets from printing [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1542,
+      "output": 76,
+      "total": 1618,
+      "cached": 1539,
+      "reasoning": 0
+    },
+    "nanousd": 459950,
+    "ms": 2163,
+    "attempts": [
+      {
+        "id": "714c7e5fc9174e21881823ce53df7cea",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1542,
+          "output": 76,
+          "total": 1618,
+          "cached": 1539,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13996050,
+        "nanousd": 459950,
+        "ms": 2151
+      }
+    ],
+    "request": "493b5b12f876190105558d949a295ab87ffbb9201c8bec390b03426bf5ab5ef4"
+  }
+}

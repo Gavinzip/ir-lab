@@ -1,0 +1,37 @@
+{
+  "request": "0dfdab33d6862b62dd3a70035bcc850c2c6f5230886c4ef2a75607d5c0dc44a5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark may ask you to save the capture file before quitting. You can disable this prompt with a preference setting. [D182]",
+    "finished": true,
+    "usage": {
+      "input": 1357,
+      "output": 32,
+      "total": 1389,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1517000,
+    "ms": 1659,
+    "attempts": [
+      {
+        "id": "1c97b596c8394d048703f645f3732dd1",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1357,
+          "output": 32,
+          "total": 1389,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11961000,
+        "nanousd": 1517000,
+        "ms": 1647
+      }
+    ],
+    "request": "0dfdab33d6862b62dd3a70035bcc850c2c6f5230886c4ef2a75607d5c0dc44a5"
+  }
+}

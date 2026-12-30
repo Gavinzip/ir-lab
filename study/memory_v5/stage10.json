@@ -1,0 +1,369 @@
+{
+  "experience": [
+    {
+      "key": "learn_L72",
+      "id": "L72",
+      "arm": "D",
+      "question": "Compare the main tasks of View → Reset coloring and Analyze → Enabled Protocols in Wireshark.",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "cb6d2ad90e51bddb4ecfadfab7b986b0d194c77a4fb0bd65f83017b1938a3038",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "comparison",
+      "memory": "",
+      "request": "fdf2c1489ad654518d770dacf28ed29965e13b0c91d0588561979763006e974f",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_L79",
+      "id": "L79",
+      "arm": "D",
+      "question": "Compare the main tasks of Go → Next Packet and Help → Manual Pages in Wireshark.",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "50c0b4261d3075d4259be7c36ee831a4c1b32bf4fb7d20e75749a333bc296cb2",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "comparison",
+      "memory": "",
+      "request": "51044226dbc2d29bde546d3e33251a2ee5dadafd2d0d24510527036c18b3cee0",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_L50",
+      "id": "L50",
+      "arm": "D",
+      "question": "If I select Packet List column header → Resize To Contents in Wireshark, what does that command do?",
+      "answer": "It resizes the column to fit its values. [D398]",
+      "status": "valid",
+      "cited": [
+        "D398"
+      ],
+      "coverage": "complete",
+      "evidence": "09d4aaefc9e148ddc8cd5b4c5dc9582c5658680f8a95715837383cee514d83a2",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditional",
+      "memory": "",
+      "request": "fd0b4cb3ad5957e67f3ebf07747213095a629fff258905d0a869135edabca3ac",
+      "judge": "judge_676ba0bdb73a8e191c5f0911f0e3",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states the command’s behavior and cites the supporting excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_L86",
+      "id": "L86",
+      "arm": "D",
+      "question": "Compare the main tasks of Analyze → Display Filters and File → Import from Hex Dump in Wireshark.",
+      "answer": "Analyze → Display Filters creates or edits predefined display filters for the bookmark menu [D418]. File → Import from Hex Dump reads packet data from a hex dump into a temporary capture file, with options for the input format and encapsulation [D364].",
+      "status": "valid",
+      "cited": [
+        "D418",
+        "D364"
+      ],
+      "coverage": "document",
+      "evidence": "84ca7b52a9d513a70363058982ace890d4ccb249b212ce77a1b07e9d4247dba0",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "comparison",
+      "memory": "",
+      "request": "c48ca3b726a41a9558c8cc08af998138205b11421c602950759cc055ae9a0f72",
+      "judge": "judge_9ffa752e67c2371359296d987046",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately compares both commands’ main tasks, and the cited excerpts support each claim.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_L58",
+      "id": "L58",
+      "arm": "D",
+      "question": "If I select Edit → Copy rather than Go → Next Packet in Wireshark, what would each do?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "0e4ae7c1cddf0efc9c69269b6ff5adcc0959d98051aaaa5b16c7414af1872fa7",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditional",
+      "memory": "",
+      "request": "05f5a20daecd5e248002cae4ab8580812a70591afbb334530285d6e78dc314d0",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_L46",
+      "id": "L46",
+      "arm": "D",
+      "question": "If I select Help → Manual Pages in Wireshark, what does that command do?",
+      "answer": "It opens a web browser displaying one of the locally installed HTML manual pages. [D248]",
+      "status": "valid",
+      "cited": [
+        "D248"
+      ],
+      "coverage": "complete",
+      "evidence": "9ad5a9db4d460e3a4f8dc0c9ee68204191b965f1ad960f61c54f5a893e34a088",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditional",
+      "memory": "",
+      "request": "68f16605b9ae41bf18a42059ec1354f8d2ee2ff04aac778408933ca8fa723c30",
+      "judge": "judge_169fc4039cb3590b583e597b1547",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately matches the cited Help menu description.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_L19",
+      "id": "L19",
+      "arm": "D",
+      "question": "What is the main function of View → Packet List in Wireshark?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "7f3479d9ea9641c05adec34f21448cc3beb92cbae1bd5a37ed0a239d04f07caa",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "action",
+      "memory": "",
+      "request": "6b9c5d92e3f0245b7db4adc7e8a481af3058a519aee3a3a9d053ce4411a0fa19",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_L14",
+      "id": "L14",
+      "arm": "D",
+      "question": "What is the main function of Edit → Unset All Time References in Wireshark?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "span",
+      "evidence": "b2908a118c8eeaabf7df58ec5a4c2100cc18345d987ec1eac944fe86f1d134b6",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "action",
+      "memory": "",
+      "request": "66c5e8db3de7640957e656a2857a45d991ca2397c0b801db832cf59b925960b1",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_span"
+    },
+    {
+      "key": "learn_L56",
+      "id": "L56",
+      "arm": "D",
+      "question": "If I select File → Export Specified Packets rather than View → Supported Protocols in Wireshark, what would each do?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "9f7cc4badc2885a92fc9a0963ef181f9c1775a400edf5e375acf2a0fd88eac9a",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditional",
+      "memory": "",
+      "request": "d83b21171b12c2b4bea54136480f63a0c703a4b03f6aa020d27109aa0009959b",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    },
+    {
+      "key": "learn_L05",
+      "id": "L05",
+      "arm": "D",
+      "question": "What is the main function of File → List Files in Wireshark?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "document",
+      "evidence": "b57e566a739c0f08227b5372d446fd7f9502260c76dc039b68f19e61a6b76335",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "action",
+      "memory": "",
+      "request": "e2d53ba5a2a5ab73982e3791e190b5924d44bc021fd42fbd9227a05b9885454a",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_document"
+    }
+  ],
+  "proposals": {
+    "action": {
+      "status": "too_few",
+      "family": "action"
+    },
+    "conditional": {
+      "status": "candidate",
+      "family": "conditional",
+      "id": "conditional_10",
+      "lesson": "Verify that the described action matches the cited source, including any conditions or exceptions, and abstain when unsupported.",
+      "sources": [
+        "L46",
+        "L50"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "G17",
+          "G18",
+          "G19",
+          "G20",
+          "G21",
+          "G22",
+          "G23",
+          "G24"
+        ]
+      }
+    },
+    "comparison": {
+      "status": "too_few",
+      "family": "comparison"
+    }
+  },
+  "search": {
+    "action": {
+      "n": 3,
+      "coverage": {
+        "original": 0,
+        "sentences": 1,
+        "titles": 3
+      },
+      "candidate": "titles",
+      "proposed": "titles",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05",
+          "G06",
+          "G07",
+          "G08"
+        ]
+      }
+    },
+    "conditional": {
+      "n": 4,
+      "coverage": {
+        "original": 2,
+        "sentences": 2,
+        "titles": 4
+      },
+      "candidate": "titles",
+      "proposed": "titles",
+      "previous": "original",
+      "action": "rollback",
+      "changes": {
+        "gain": [],
+        "loss": [
+          "G18",
+          "G22"
+        ],
+        "wrong": [
+          "G18",
+          "G22"
+        ],
+        "recovered": [],
+        "different_input": [
+          "G17",
+          "G18",
+          "G19",
+          "G20",
+          "G21",
+          "G22",
+          "G23",
+          "G24"
+        ]
+      }
+    },
+    "comparison": {
+      "n": 3,
+      "coverage": {
+        "original": 0,
+        "sentences": 0,
+        "titles": 2
+      },
+      "candidate": "titles",
+      "proposed": "titles",
+      "previous": "original",
+      "action": "rollback",
+      "changes": {
+        "gain": [
+          "G12"
+        ],
+        "loss": [
+          "G10",
+          "G15"
+        ],
+        "wrong": [
+          "G10",
+          "G15"
+        ],
+        "recovered": [
+          "G12"
+        ],
+        "different_input": [
+          "G09",
+          "G10",
+          "G11",
+          "G12",
+          "G13",
+          "G14",
+          "G15",
+          "G16"
+        ]
+      }
+    }
+  },
+  "state": {
+    "bank": {},
+    "policy": {
+      "action": "original",
+      "conditional": "original",
+      "comparison": "original"
+    }
+  },
+  "signature": "e24e6712926eb2759cbfc2b90c1d29d1b6124b806ed4e5b9ff4297e0c162b276"
+}

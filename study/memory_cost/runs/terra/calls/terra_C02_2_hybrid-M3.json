@@ -1,0 +1,37 @@
+{
+  "request": "4c10c3f9699b29c1ba4c690184c28f0242f8d7a1f53354aa6a88e10a6334a6c1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The preference applies to Wireshark’s saved and exported captures and to TShark when rewriting a capture, but it does not change TShark’s live-capture compression level [D354].\n\nEditcap, Mergecap and Dumpcap do not read the preference; they use the Zstandard library default level [D354].\n\nNegative levels require Zstandard 1.4.0 or newer [D354].",
+    "finished": true,
+    "usage": {
+      "input": 1376,
+      "output": 87,
+      "total": 1463,
+      "cached": 1373,
+      "reasoning": 0
+    },
+    "nanousd": 506650,
+    "ms": 2006,
+    "attempts": [
+      {
+        "id": "2b1afd07b5064d76a183b6f8a5944216",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1376,
+          "output": 87,
+          "total": 1463,
+          "cached": 1373,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13156350,
+        "nanousd": 506650,
+        "ms": 1995
+      }
+    ],
+    "request": "4c10c3f9699b29c1ba4c690184c28f0242f8d7a1f53354aa6a88e10a6334a6c1"
+  }
+}

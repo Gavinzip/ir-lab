@@ -1,0 +1,37 @@
+{
+  "request": "ef2a0f028caded471d4ce00275621ae3d262d8249464a08add39c7ef58e43b6b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both grouping and the directory-scanning limitation, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 790,
+      "output": 35,
+      "total": 825,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 965000,
+    "ms": 1699,
+    "attempts": [
+      {
+        "id": "2ca91f43f31b4765a4f9bd02910e376e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 790,
+          "output": 35,
+          "total": 825,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10173000,
+        "nanousd": 965000,
+        "ms": 1662
+      }
+    ],
+    "request": "ef2a0f028caded471d4ce00275621ae3d262d8249464a08add39c7ef58e43b6b"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "e10c80d73405febfaebeeada0f9af2419ecdd1e99d1dd9f7890b2eb85b59ec53",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Undo all shifts restores all packet timestamps to their original values, reversing all time shifts applied to the capture.",
+    "finished": true,
+    "usage": {
+      "input": 54,
+      "output": 41,
+      "total": 95,
+      "cached": 0,
+      "reasoning": 14
+    },
+    "nanousd": 2072000,
+    "ms": 2320,
+    "attempts": [
+      {
+        "id": "3a30d1061a70477e9cf40834108155f8",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 54,
+          "output": 41,
+          "total": 95,
+          "cached": 0,
+          "reasoning": 14
+        },
+        "held": 0,
+        "delta": -58184000,
+        "nanousd": 2072000,
+        "ms": 2314
+      }
+    ],
+    "request": "e10c80d73405febfaebeeada0f9af2419ecdd1e99d1dd9f7890b2eb85b59ec53"
+  }
+}

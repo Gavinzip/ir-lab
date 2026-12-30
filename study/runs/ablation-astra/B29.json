@@ -1,0 +1,316 @@
+{
+  "id": "B29",
+  "phase": "held",
+  "question": "Which two people brainstormed the idea at the start of Frida's history?",
+  "docs": [
+    {
+      "id": "D255",
+      "title": "History | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/history/",
+      "excerpt": "History Frida was born after @oleavr and @hsorbo had been casually brainstorming about how they wish they could turn tedious manual reverse-engineering into something much more fun, productive, and interactive. Having built oSpy and other custom tools to scratch reverse-engineering itches, @oleavr started piecing together frida-gum , a generic cross-platform code-instrumentation library for C. At the time it was limited to hooking functions and providing some tools to help developers write unit-tests for memory leaks and profiling on an extremely granular level. Later it was further improved and used to create Frida. The component frida-core would take care of all the nitty gritty details of injecting shared libraries into arbitrary processes, and maintaining a live two-way channel with the injected code running inside those processes. Inside that payload, frida-gum would take care of hooking functions and providing a scripting runtime using the excellent QuickJS engine. Later, in their not-so-ample spare",
+      "score": 0.18864583316124944
+    },
+    {
+      "id": "D198",
+      "title": "Swift API | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/swift-api/",
+      "excerpt": "Swift API Getting Started Download the Swift release from https://github.com/frida/frida/releases. See the C or JS API pages for similar documentation for now. Please click “ ” above and add an example. Thanks! Back Next",
+      "score": 0.11727591758537095
+    },
+    {
+      "id": "D977",
+      "title": "Introduction | Kali Linux Documentation",
+      "url": "https://www.kali.org/docs/introduction/",
+      "excerpt": "What is Kali Linux & Kali's features Introduction Kali Linux Image Overview What is Kali Linux? Should I Use Kali Linux? Which Image Should I Download? Downloading Kali Linux Download Kali Linux Images Securely Kali's Default Credentials Kali Undercover Kali Press Release Kali Linux History Kali ARM History Kali NetHunter History",
+      "score": 0.10869788998088409
+    },
+    {
+      "id": "D129",
+      "title": "frida-ps | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/frida-ps/",
+      "excerpt": "frida-ps This is a command-line tool for listing processes, which is very useful when interacting with a remote system. You can acquire device id from frida-ls-devices tool. # Connect Frida to an iPad over USB and list running processes $ frida-ps -U # List running applications $ frida-ps -Ua # List installed applications $ frida-ps -Uai # Connect Frida to the specific device $ frida-ps -D 0216027d1d6d3a03 Back Next",
+      "score": 0.10614860202076826
+    },
+    {
+      "id": "D096",
+      "title": "Linux | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/examples/linux/",
+      "excerpt": "Linux Linux on Docker In order to run Frida using Linux in Docker, you will need to start the container without seccomp, e.g: docker run --security-opt seccomp:unconfined -it <image name> /bin/bash The above will create a container based off of the image you specified, disable seccomp, and run an interactive shell. You can then use frida-trace to test out Frida. Back Next",
+      "score": 0.09458804907829346
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "@oleavr and @hsorbo. [D255]",
+      "finished": true,
+      "usage": {
+        "input": 774,
+        "output": 17,
+        "total": 791,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 6872000,
+      "ms": 1813,
+      "attempts": [
+        {
+          "id": "6237460865ed45cda98bf96b3e61658a",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 774,
+            "output": 17,
+            "total": 791,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -80232000,
+          "nanousd": 6872000,
+          "ms": 1807
+        }
+      ],
+      "request": "3b076058afc7193017b0d61afe1587d46f803fd01856df42831a48f9528eaa21",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "@oleavr and @hsorbo [D255].",
+      "finished": true,
+      "usage": {
+        "input": 922,
+        "output": 16,
+        "total": 938,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 8016000,
+      "ms": 1682,
+      "attempts": [
+        {
+          "id": "616178f87c454748b594826462207d31",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 922,
+            "output": 16,
+            "total": 938,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -84952000,
+          "nanousd": 8016000,
+          "ms": 1674
+        }
+      ],
+      "request": "e715357799f2a853abf6c954cfd3d769cfb25a75c33f2bd3db9793d603981b63",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "@oleavr and @hsorbo [D255].",
+      "finished": true,
+      "usage": {
+        "input": 1013,
+        "output": 16,
+        "total": 1029,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 8744000,
+      "ms": 2086,
+      "attempts": [
+        {
+          "id": "36cffebd52bf4260bbf4bc808311d220",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1013,
+            "output": 16,
+            "total": 1029,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -88104000,
+          "nanousd": 8744000,
+          "ms": 2078
+        }
+      ],
+      "request": "0ff83903b81d5d386086bbbabd7b00b758f25a6757f7d55e77df9410a372c533",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "@oleavr and @hsorbo [D255].",
+      "finished": true,
+      "usage": {
+        "input": 1013,
+        "output": 16,
+        "total": 1029,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 8744000,
+      "ms": 1484,
+      "attempts": [
+        {
+          "id": "951acff7816f49acaef8992c8604dc5c",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1013,
+            "output": 16,
+            "total": 1029,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -88104000,
+          "nanousd": 8744000,
+          "ms": 1477
+        }
+      ],
+      "request": "0ff83903b81d5d386086bbbabd7b00b758f25a6757f7d55e77df9410a372c533",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "Both handles match the public text in D255.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

@@ -1,0 +1,13 @@
+id	question	answer	sources
+N01	Compare Find Next and Find Previous in the Wireshark Edit menu. Which keyboard shortcut does each use and whose search settings do they reuse?	Find Next 用 Ctrl+N，Find Previous 用 Ctrl+B，兩者沿用 Find Packet 條件。	D189
+N02	Why can a higher-level protocol take over a Wireshark Packet List column, and what do square brackets around a generated field in Packet Details mean?	較高層協定解析器可覆寫低層資訊。方括號表示 Wireshark 生成、擷取資料本身沒有的資訊。	D264 D269
+N03	If two different Wireshark file sets in one directory share a prefix and suffix, how will file set detection group them, and what happens if one set is split across directories?	同一目錄同前後綴會誤併為一組，分散目錄則無法找齊。	D369
+N04	Which function keys move to the next and previous packets in Wireshark when the Packet List pane does not have focus?	下一包 F8，上一包 F7，清單未聚焦仍可操作。	D264
+N05	Compare the main menu paths for editing saved display filters and defining display filter macros in Wireshark.	編輯顯示篩選器走 Analyze → Display Filters，巨集走 Analyze → Display Filter Macros。	D418 D423
+N06	In the Wireshark Display Filter Expression dialog, how does the “is present” relation differ from equality in the need for a comparison value?	前者只檢查欄位是否存在，不需比較值，等於需要額外比較值。	D413
+N07	Compare Collapse Subtrees with Collapse All on Wireshark’s View menu. How much of the packet details tree does each affect?	前者收合目前選取的子樹，後者收合擷取清單中所有封包的樹。	D196
+N08	With Find in selected Packet enabled in Wireshark, which two search types are available and what part of the capture is searched?	只有 String 與 Regular Expression，範圍只限選取封包的詳細資料或協定樹。	D428
+N09	How do pcapng and pcap differ in support for saving packet comments added through Wireshark’s Edit menu?	pcapng 能儲存封包註解，pcap 不能。	D189
+N10	Which took less time in the campus accessibility study, navigating Wireshark’s Packet List with the keyboard or clicking a link in Packet Details?	拒答	-
+N11	What visual cues identify a link to another packet in the Wireshark Packet Details pane, and what happens if I double-click the link?	藍色加底線，按兩下跳到對應封包。	D269
+N12	How many participants completed the Wireshark Display Filter Expression exercise in the university’s December 2025 workshop?	拒答	-

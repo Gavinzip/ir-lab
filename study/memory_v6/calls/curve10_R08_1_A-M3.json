@@ -1,0 +1,37 @@
+{
+  "request": "26849c2449ec003d8f0efb7de8d504e429e2869de5cba87d49b473168ba6a80e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The macOS installation package is distributed as a disk image (.dmg) containing the application bundle [D127]. Since Wireshark 1.8, captures are saved by default in pcapng format; earlier versions used libpcap [D354].",
+    "finished": true,
+    "usage": {
+      "input": 1492,
+      "output": 57,
+      "total": 1549,
+      "cached": 1489,
+      "reasoning": 0
+    },
+    "nanousd": 362450,
+    "ms": 1616,
+    "attempts": [
+      {
+        "id": "e64fce8415854ad7b31e8f630c500296",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1492,
+          "output": 57,
+          "total": 1549,
+          "cached": 1489,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13313550,
+        "nanousd": 362450,
+        "ms": 1591
+      }
+    ],
+    "request": "26849c2449ec003d8f0efb7de8d504e429e2869de5cba87d49b473168ba6a80e"
+  }
+}

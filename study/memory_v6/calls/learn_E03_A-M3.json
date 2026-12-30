@@ -1,0 +1,37 @@
+{
+  "request": "14a52e43829b2ca9ac7f33eec66516bf9a3f77962c7a730782154d1db29929ac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Holding down the down arrow moves rapidly through the packet list. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1029,
+      "output": 20,
+      "total": 1049,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1129000,
+    "ms": 1792,
+    "attempts": [
+      {
+        "id": "f74076b9df90498fb3697afa1b7dbfa5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1029,
+          "output": 20,
+          "total": 1049,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11002000,
+        "nanousd": 1129000,
+        "ms": 1771
+      }
+    ],
+    "request": "14a52e43829b2ca9ac7f33eec66516bf9a3f77962c7a730782154d1db29929ac"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "a30b4891cc3fab718716f7c95f4773145e30dac54b402d44666f17bbed90ca08",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "A Wireshark release is supported for at least 18 months. Support may be extended to 24 or 30 months—6 or 12 months beyond the minimum.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 39,
+      "total": 98,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 508000,
+    "ms": 1627,
+    "attempts": [
+      {
+        "id": "6aef387511ee4b44b7be7d6ae0c7a969",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 39,
+          "total": 98,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14644000,
+        "nanousd": 508000,
+        "ms": 1625
+      }
+    ],
+    "request": "a30b4891cc3fab718716f7c95f4773145e30dac54b402d44666f17bbed90ca08"
+  }
+}

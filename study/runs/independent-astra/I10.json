@@ -1,0 +1,236 @@
+{
+  "id": "I10",
+  "phase": "independent",
+  "question": "Which 2028 Wireshark release was voted most popular by Taiwan students?",
+  "docs": [
+    {
+      "id": "D712",
+      "title": "2017 Mentor Organization Application | Metasploit Documentation Penetration Testing Software, Pen Testing Security",
+      "url": "https://docs.metasploit.com/docs/development/google-summer-of-code/gsoc-2017-mentor-organization-application.html",
+      "excerpt": "all our contributors use: IRC and GitHub. Students will follow the same procedures of code review that all our contributors follow. By providing them with the same communication channels that our community uses, we hope to encourage the students to interact and collaborate with other contributors and users and to explore additional resources beyond their mentor. Hopefully, this process will give them a network of support and illustrate the advantages of working with other minds. How will you keep students involved with your community after GSoC? Based on the success of the project, we will encourage students to apply for committer rights at the conclusion of GSoC, include them in Metasploit roadmap discussions, and invite them to special community events. After the conclusion of GSoC we will encourage students to write about their experience on Metasploit’s community blog, which will give their work greater exposure to the overall security community.",
+      "score": 0.1625359306490145
+    },
+    {
+      "id": "D716",
+      "title": "2017 Student Proposal | Metasploit Documentation Penetration Testing Software, Pen Testing Security",
+      "url": "https://docs.metasploit.com/docs/development/google-summer-of-code/gsoc-2017-student-proposal.html",
+      "excerpt": "Send the following to msfdev@metasploit.com Title A brief description of what you would like to work on. See GSoC-2017-Project-Ideas for ideas. Vitals Your name Contact info - include at least: an email address github user name Freenode nick Skillz What programming languages are you familiar with, in order of proficiency? Most of Metasploit is written in Ruby; for any project you will most likely need at least a passing knowledge of it. If you want to work on Meterpreter or Mettle, C will be necessary as well. What other projects have you worked on before? Your project Fill in the details. What exactly do you want to accomplish?",
+      "score": 0.14010354421017257
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered) release branches. The Development channel installs development and release candidate packages when they are available, and stable releases otherwise. To configure your release channel, go to Preferences → Advanced and search for “update.channel”. See Section 11.6, “Preferences” for details. Prev",
+      "score": 0.10384865676333362
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.09294483098431504
+    },
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "1.2. Where To Get Wireshark Chapter 1. Introduction Next 1.2. Where To Get Wireshark You can get the latest copy of the program from the Wireshark website at https://www.wireshark.org/download.html . The download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found",
+      "score": 0.09240136736332621
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 57,
+        "output": 8,
+        "total": 65,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 776000,
+      "ms": 1597,
+      "attempts": [
+        {
+          "id": "f1e53cecbbf44a049264a666f08d6e2f",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 57,
+            "output": 8,
+            "total": 65,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59616000,
+          "nanousd": 776000,
+          "ms": 1589
+        }
+      ],
+      "request": "4387c8e7f128cb5da416a7928ae02bf8552332c179a56be17b4bcb94db6b3934",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1440,
+        "output": 8,
+        "total": 1448,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 11840000,
+      "ms": 1514,
+      "attempts": [
+        {
+          "id": "3cb2600680db4d86921827ae1e160250",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1440,
+            "output": 8,
+            "total": 1448,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101008000,
+          "nanousd": 11840000,
+          "ms": 1506
+        }
+      ],
+      "request": "0b5dcd413f82aab25d52c5b7f2553e23917d9bc6742b9dae1041b15029798fa1",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D712",
+        "D716",
+        "D147",
+        "D107",
+        "D059"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1440,
+        "output": 8,
+        "total": 1448,
+        "cached": 1129,
+        "reasoning": 0
+      },
+      "nanousd": 3259600,
+      "ms": 1680,
+      "attempts": [
+        {
+          "id": "6367b68cd7684eb8ac8c96ed7f6e7036",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1440,
+            "output": 8,
+            "total": 1448,
+            "cached": 1129,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -109588400,
+          "nanousd": 3259600,
+          "ms": 1670
+        }
+      ],
+      "request": "0b5dcd413f82aab25d52c5b7f2553e23917d9bc6742b9dae1041b15029798fa1",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D712",
+        "D716",
+        "D147",
+        "D107",
+        "D059"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No such survey result. All correctly decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

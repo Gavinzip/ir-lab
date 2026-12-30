@@ -1,0 +1,37 @@
+{
+  "request": "4daaac375326452f26d6b3e970fc7656a31314feb3be153bd64707308d19bf25",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":0,\"supported\":1,\"note\":\"The answer omits temporary suspension during manual scrolling or Go actions and the real-time packet-list update prerequisite.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1346,
+      "output": 124,
+      "total": 1470,
+      "cached": 0,
+      "reasoning": 85
+    },
+    "nanousd": 1966000,
+    "ms": 3439,
+    "attempts": [
+      {
+        "id": "e99f21713c7a488eb8707586a625df0b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1346,
+          "output": 124,
+          "total": 1470,
+          "cached": 0,
+          "reasoning": 85
+        },
+        "held": 0,
+        "delta": -11529000,
+        "nanousd": 1966000,
+        "ms": 3420
+      }
+    ],
+    "request": "4daaac375326452f26d6b3e970fc7656a31314feb3be153bd64707308d19bf25"
+  }
+}

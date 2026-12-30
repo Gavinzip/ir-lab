@@ -1,0 +1,37 @@
+{
+  "request": "61bc1736f48fd3f5c0333cbde11c8706fe1f58ff81f99e492811ad4bd4fa7c48",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Go to Packet toolbar lets you manually enter a packet number as the destination. Go to Corresponding Packet automatically jumps to the packet linked to the selected protocol field, such as a request’s matching response.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 45,
+      "total": 105,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2280000,
+    "ms": 2077,
+    "attempts": [
+      {
+        "id": "5441d00ec7d5450b8c518f91204a5ca3",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 45,
+          "total": 105,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58312000,
+        "nanousd": 2280000,
+        "ms": 2069
+      }
+    ],
+    "request": "61bc1736f48fd3f5c0333cbde11c8706fe1f58ff81f99e492811ad4bd4fa7c48"
+  }
+}

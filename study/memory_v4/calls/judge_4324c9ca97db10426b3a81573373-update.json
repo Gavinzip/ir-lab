@@ -1,0 +1,37 @@
+{
+  "request": "820f8de11823fb5b72e5470819b9de5f0bb73f7a27e93426a27dba0bd7a9be89",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers branch counts, support durations, and both timing cases, all supported by D073.\"}",
+    "finished": true,
+    "usage": {
+      "input": 922,
+      "output": 37,
+      "total": 959,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1107000,
+    "ms": 2057,
+    "attempts": [
+      {
+        "id": "9f6d11c534534f3a985497bddd9d1683",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 922,
+          "output": 37,
+          "total": 959,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10563000,
+        "nanousd": 1107000,
+        "ms": 2045
+      }
+    ],
+    "request": "820f8de11823fb5b72e5470819b9de5f0bb73f7a27e93426a27dba0bd7a9be89"
+  }
+}

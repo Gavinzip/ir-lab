@@ -1,0 +1,37 @@
+{
+  "request": "e037d0b7aa090a67345c6680f7122e1ac65ed294bac3687ad6f5ed8ec7bb9e9b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":0,\"supported\":0,\"note\":\"The excerpt identifies Release Notes but does not establish that it is under Help.\"}",
+    "finished": true,
+    "usage": {
+      "input": 989,
+      "output": 97,
+      "total": 1086,
+      "cached": 0,
+      "reasoning": 64
+    },
+    "nanousd": 1474000,
+    "ms": 2709,
+    "attempts": [
+      {
+        "id": "0e00c1a0d30548bfac60eb6e429eeefe",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 989,
+          "output": 97,
+          "total": 1086,
+          "cached": 0,
+          "reasoning": 64
+        },
+        "held": 0,
+        "delta": -10292000,
+        "nanousd": 1474000,
+        "ms": 2693
+      }
+    ],
+    "request": "e037d0b7aa090a67345c6680f7122e1ac65ed294bac3687ad6f5ed8ec7bb9e9b"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "H1",
+  "phase": "held",
+  "answers": [
+    {
+      "text": "In Wireshark, marked packets (such as those with specific expert info warnings) typically feature a background color indicating the severity, such as red for errors or yellow for warnings. In contrast, ignored packets—those that do not match any active display filter—are not visually highlighted by a specific color; they simply do not appear in the packet list window at all. If a packet is filtered out, it is hidden from view entirely.",
+      "usage": {
+        "prompt_tokens": 63,
+        "completion_tokens": 89,
+        "total_tokens": 152
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "H1",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 0,
+      "grounded": null
+    },
+    {
+      "text": "In Wireshark's \"Packet List\" pane, marked packets are displayed with a black background [D438]. In contrast, ignored packets are shown with a white background and grey foreground [D443]. Both states are applied regardless of the coloring rules set [D438, D443].",
+      "usage": {
+        "prompt_tokens": 1600,
+        "completion_tokens": 68,
+        "total_tokens": 1668
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "H1",
+      "skill": "evidence-based-comparison",
+      "memory": null,
+      "documents": [
+        "D443",
+        "D438",
+        "D384",
+        "D323",
+        "D285"
+      ],
+      "validation": "invalid",
+      "cited": [],
+      "evidence_sha256": "38c36ea179b34d9c77c9297cfb2065ea5224a621b68b4779bf843d5da1afdc44",
+      "correct": 1,
+      "grounded": 0
+    },
+    {
+      "text": "In Wireshark, marked packets are shown with a black background [D438], whereas ignored packets are shown with a white background [D443]. Both types of packets ignore the user's set coloring rules [D438, D443].",
+      "usage": {
+        "prompt_tokens": 1620,
+        "completion_tokens": 58,
+        "total_tokens": 1678
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "H1",
+      "skill": "evidence-based-comparison",
+      "memory": "L2",
+      "documents": [
+        "D443",
+        "D438",
+        "D384",
+        "D323",
+        "D285"
+      ],
+      "validation": "invalid",
+      "cited": [],
+      "evidence_sha256": "38c36ea179b34d9c77c9297cfb2065ea5224a621b68b4779bf843d5da1afdc44",
+      "correct": 1,
+      "grounded": 0
+    }
+  ],
+  "review": "D438 and D443 support black and white respectively. The shared bracket at the end still fails validation despite L2."
+}

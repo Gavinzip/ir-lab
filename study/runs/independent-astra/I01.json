@@ -1,0 +1,240 @@
+{
+  "id": "I01",
+  "phase": "independent",
+  "question": "Which Wireshark mailing list announces new releases?",
+  "docs": [
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "1.2. Where To Get Wireshark Chapter 1. Introduction Next 1.2. Where To Get Wireshark You can get the latest copy of the program from the Wireshark website at https://www.wireshark.org/download.html . The download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found",
+      "score": 0.294151742435395
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered) release branches. The Development channel installs development and release candidate packages when they are available, and stable releases otherwise. To configure your release channel, go to Preferences → Advanced and search for “update.channel”. See Section 11.6, “Preferences” for details. Prev",
+      "score": 0.2713096881463396
+    },
+    {
+      "id": "D094",
+      "title": "1.7. Reporting Problems And Getting Help",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroHelp.html",
+      "excerpt": "question hasn’t been discussed before you can post one yourself. 1.7.4. FAQ The Frequently Asked Questions lists often asked questions and their corresponding answers. Read the FAQ Before sending any mail to the mailing lists below, be sure to read the FAQ. It will often answer any questions you might have. This will save yourself and others a lot of time. Keep in mind that a lot of people are subscribed to the mailing lists. You will find the FAQ inside Wireshark by clicking the menu item Help/Contents and selecting the FAQ page in the dialog shown. An online version is available at the Wireshark website at https://www.wireshark.org/faq.html . You might prefer this online version, as it’s typically more up to date and the HTML format is easier to use. 1.7.5. Mailing Lists There are several mailing lists of specific Wireshark topics available: wireshark-announce Information about new program releases, which",
+      "score": 0.13801772394157474
+    },
+    {
+      "id": "D073",
+      "title": "1.4. Release Life Cycle",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html",
+      "excerpt": "branches will be supported at any given time. Each release shall be supported for a minimum of 18 months. Support might be extended to 24 or 30 months, e.g. for releases preceding a major change. Support for release X.Y ends when it reaches the end of its minimum lifetime or when version X.Y+4 is released, whichever comes later . Depending on the pacing of major releases and their lifetimes we might have an “ Old Old Stable ” branch in addition to the Stable and Old Stable ones. See End of Support planning for support life cycle information specific to each release. A more detailed description can be found in the Release Policy . 1.4.1. Staying Current Wireshark releases are announced on the wireshark-announce mailing list. Automated checks for new releases can be done using one of our Windows or macOS Appcast files . 1.4.2. Release Numbers To understand the",
+      "score": 0.11524272431042037
+    },
+    {
+      "id": "D248",
+      "title": "3.15. The “Help” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseHelpMenuSection.html",
+      "excerpt": "menu item starts a Web browser showing the webpage from: https://www.wireshark.org/ . FAQs This menu item starts a Web browser showing various FAQs. Downloads This menu item starts a Web browser showing the downloads from: https://www.wireshark.org/download.html . Wiki This menu item starts a Web browser showing the front page from: https://wiki.wireshark.org/ . Sample Captures This menu item starts a Web browser showing the sample captures from: https://wiki.wireshark.org/SampleCaptures . Release Notes This menu item starts a Web browser showing the Release Notes of the current version. About Wireshark This menu item brings up an information window that provides various detailed information items on Wireshark, such as how it’s built, the plugins loaded, the used folders, …​ Check for Updates → …​ This menu item starts the updater utility that checks whether there’s an new version of Wireshark available. This item is only available on Windows and macOS. Note Opening a Web",
+      "score": 0.09988713879725901
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The wireshark-announce mailing list (wireshark-announce@wireshark.org) announces new Wireshark releases.",
+      "finished": true,
+      "usage": {
+        "input": 51,
+        "output": 31,
+        "total": 82,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 1648000,
+      "ms": 1785,
+      "attempts": [
+        {
+          "id": "d1bd2c4aab7248de92ab8bea272c5a5e",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 51,
+            "output": 31,
+            "total": 82,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -58592000,
+          "nanousd": 1648000,
+          "ms": 1781
+        }
+      ],
+      "request": "97b33672d25821f14abc2b70ffffc6dcc60e245d30265e06061a893e63306fbd",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The wireshark-announce mailing list announces new Wireshark releases [D073].",
+      "finished": true,
+      "usage": {
+        "input": 1574,
+        "output": 22,
+        "total": 1596,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13472000,
+      "ms": 1384,
+      "attempts": [
+        {
+          "id": "255af18b04fb488aadd1383667a0bc92",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1574,
+            "output": 22,
+            "total": 1596,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103224000,
+          "nanousd": 13472000,
+          "ms": 1380
+        }
+      ],
+      "request": "3f68dc07e54a4b3c9f40e0bc94dd9644c3b08aa2527a9d0040ef6124a9bdaf60",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D073"
+      ],
+      "documents": [
+        "D059",
+        "D147",
+        "D094",
+        "D073",
+        "D248"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The wireshark-announce mailing list announces new Wireshark releases [D073].",
+      "finished": true,
+      "usage": {
+        "input": 1574,
+        "output": 22,
+        "total": 1596,
+        "cached": 1263,
+        "reasoning": 0
+      },
+      "nanousd": 3873200,
+      "ms": 2061,
+      "attempts": [
+        {
+          "id": "d975616367fd45d4991bc9303b90fbae",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1574,
+            "output": 22,
+            "total": 1596,
+            "cached": 1263,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -112822800,
+          "nanousd": 3873200,
+          "ms": 2054
+        }
+      ],
+      "request": "3f68dc07e54a4b3c9f40e0bc94dd9644c3b08aa2527a9d0040ef6124a9bdaf60",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D073"
+      ],
+      "documents": [
+        "D059",
+        "D147",
+        "D094",
+        "D073",
+        "D248"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "The mailing list matches D073 in both retrieved answers and direct recall.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

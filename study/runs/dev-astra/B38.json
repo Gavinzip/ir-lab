@@ -1,0 +1,188 @@
+{
+  "id": "B38",
+  "phase": "held",
+  "question": "Zxqvnrul?",
+  "docs": [],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 48,
+        "output": 8,
+        "total": 56,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 704000,
+      "ms": 1280,
+      "attempts": [
+        {
+          "id": "377f562448384590932b1ad979a33fbd",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 48,
+            "output": 8,
+            "total": 56,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59192000,
+          "nanousd": 704000,
+          "ms": 1275
+        }
+      ],
+      "request": "e2da3eb653ee27a9c0bfac28c066e3abf540962e0e60b05bd20f942371fdab88",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2216000,
+      "ms": 1341,
+      "attempts": [
+        {
+          "id": "4d66c1813aaa4e83931ce57e2454980e",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -65048000,
+          "nanousd": 2216000,
+          "ms": 1335
+        }
+      ],
+      "request": "add86186a4162864dfaf91030a5dd989610b224e7bbcdc21aa432748a1b69d2e",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "M3": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2216000,
+      "ms": 1524,
+      "attempts": [
+        {
+          "id": "5f0f3ae155014f1ea9b706951609afd6",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -65048000,
+          "nanousd": 2216000,
+          "ms": 1518
+        }
+      ],
+      "request": "add86186a4162864dfaf91030a5dd989610b224e7bbcdc21aa432748a1b69d2e",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No matching documents, no skill, and no lesson. All three answers explicitly decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

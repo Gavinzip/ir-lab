@@ -1,0 +1,37 @@
+{
+  "request": "ddf5936624c8647064257da9e3c5b1aabd6469df1d71c0336e981baae838d41a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately compares both options, accounts for all values, and explains Compact’s benefits.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1169,
+      "output": 34,
+      "total": 1203,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1339000,
+    "ms": 3190,
+    "attempts": [
+      {
+        "id": "27dc68c28c4c40e7a252a6da95c1f34b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1169,
+          "output": 34,
+          "total": 1203,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11586000,
+        "nanousd": 1339000,
+        "ms": 3119
+      }
+    ],
+    "request": "ddf5936624c8647064257da9e3c5b1aabd6469df1d71c0336e981baae838d41a"
+  }
+}

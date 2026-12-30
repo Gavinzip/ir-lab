@@ -1,0 +1,37 @@
+{
+  "request": "3cbb15637e17becaca42496a4838a8a6d13e4751bd894890e5fa86f60d7de199",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Source field shows the address where the packet is coming from. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1378,
+      "output": 21,
+      "total": 1399,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1483000,
+    "ms": 1518,
+    "attempts": [
+      {
+        "id": "a653868d3c9c47e79469e25d840b4648",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1378,
+          "output": 21,
+          "total": 1399,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12178000,
+        "nanousd": 1483000,
+        "ms": 1426
+      }
+    ],
+    "request": "3cbb15637e17becaca42496a4838a8a6d13e4751bd894890e5fa86f60d7de199"
+  }
+}

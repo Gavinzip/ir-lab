@@ -1,0 +1,37 @@
+{
+  "request": "fa2e04696c92f109c3f9f3c7c7f8de3ef1d20a0c340adcb1a23241020cf21d05",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "OK saves the filter changes and closes the dialog [D418]. Cancel closes the dialog without saving any changes [D418].",
+    "finished": true,
+    "usage": {
+      "input": 1586,
+      "output": 29,
+      "total": 1615,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13848000,
+    "ms": 1717,
+    "attempts": [
+      {
+        "id": "02eb6bb7cea243e0bbbaf04872b05356",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1586,
+          "output": 29,
+          "total": 1615,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -103776000,
+        "nanousd": 13848000,
+        "ms": 1710
+      }
+    ],
+    "request": "fa2e04696c92f109c3f9f3c7c7f8de3ef1d20a0c340adcb1a23241020cf21d05"
+  }
+}

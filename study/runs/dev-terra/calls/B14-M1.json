@@ -1,0 +1,37 @@
+{
+  "request": "5277b536a8e897000c78fe071279e951bf90f1de01a305496dd39fdb19d21b7c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "F1.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 69,
+      "total": 127,
+      "cached": 0,
+      "reasoning": 60
+    },
+    "nanousd": 403000,
+    "ms": 1850,
+    "attempts": [
+      {
+        "id": "5ddf173d95f544aeb74311379beda783",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 69,
+          "total": 127,
+          "cached": 0,
+          "reasoning": 60
+        },
+        "held": 0,
+        "delta": -7145000,
+        "nanousd": 403000,
+        "ms": 1849
+      }
+    ],
+    "request": "5277b536a8e897000c78fe071279e951bf90f1de01a305496dd39fdb19d21b7c"
+  }
+}

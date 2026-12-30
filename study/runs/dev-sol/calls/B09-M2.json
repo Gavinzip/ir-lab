@@ -1,0 +1,37 @@
+{
+  "request": "1dfb636d8c6e7810b5fb8adf42f130ca763c9cc843df6242aacd9b995d11bd98",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Go Back returns to the previous packet in your navigation history; Go Forward retraces that step after you’ve gone back. They work like a web browser’s Back and Forward buttons, following the order you visited packets rather than their order in the packet list. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1388,
+      "output": 59,
+      "total": 1447,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3366000,
+    "ms": 1492,
+    "attempts": [
+      {
+        "id": "9849f57e5f944659bab66b38e3bd0745",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1388,
+          "output": 59,
+          "total": 1447,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -23562000,
+        "nanousd": 3366000,
+        "ms": 1491
+      }
+    ],
+    "request": "1dfb636d8c6e7810b5fb8adf42f130ca763c9cc843df6242aacd9b995d11bd98"
+  }
+}

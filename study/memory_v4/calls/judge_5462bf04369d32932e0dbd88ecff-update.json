@@ -1,0 +1,37 @@
+{
+  "request": "5c1e121f3c6e136348f7a4622026133b2a043b0ac67d53b620f427fafbc98583",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly states that new versions are usually released every four to six weeks.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1061,
+      "output": 33,
+      "total": 1094,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1226000,
+    "ms": 1820,
+    "attempts": [
+      {
+        "id": "a0125caa945840438fa5e4fbb0438b7d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1061,
+          "output": 33,
+          "total": 1094,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10977000,
+        "nanousd": 1226000,
+        "ms": 1811
+      }
+    ],
+    "request": "5c1e121f3c6e136348f7a4622026133b2a043b0ac67d53b620f427fafbc98583"
+  }
+}

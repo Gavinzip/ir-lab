@@ -1,0 +1,37 @@
+{
+  "request": "e12799c5b9979aca0da4bfeb14878a5e30e1a9757935912dfbf5e4a160fb5355",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Insufficient evidence.",
+    "finished": true,
+    "usage": {
+      "input": 1239,
+      "output": 8,
+      "total": 1247,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2558000,
+    "ms": 929,
+    "attempts": [
+      {
+        "id": "b58aeac0d29a4c448cee44061f2ac053",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1239,
+          "output": 8,
+          "total": 1247,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -22698000,
+        "nanousd": 2558000,
+        "ms": 916
+      }
+    ],
+    "request": "e12799c5b9979aca0da4bfeb14878a5e30e1a9757935912dfbf5e4a160fb5355"
+  }
+}

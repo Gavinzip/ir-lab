@@ -1,0 +1,37 @@
+{
+  "request": "ebe442bc631948ab4babf4edd242c3a766e8ec328ae7142e8757a240a5514e01",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The mitmproxy flow details view has 3 panes: request, response, and detail [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1491,
+      "output": 26,
+      "total": 1517,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 12968000,
+    "ms": 1814,
+    "attempts": [
+      {
+        "id": "366e3db12e4c43c292ebf4b169805768",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1491,
+          "output": 26,
+          "total": 1517,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -98712000,
+        "nanousd": 12968000,
+        "ms": 1812
+      }
+    ],
+    "request": "ebe442bc631948ab4babf4edd242c3a766e8ec328ae7142e8757a240a5514e01"
+  }
+}

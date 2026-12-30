@@ -1,0 +1,37 @@
+{
+  "request": "bb1ea684e77b9e6eb3040bc13c3f52d7a8c52ae3ce1a0f8d059989b58e153664",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both set boundaries and captures outside a set, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1174,
+      "output": 35,
+      "total": 1209,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1349000,
+    "ms": 1887,
+    "attempts": [
+      {
+        "id": "40976259250942a1a2c1fa6404b9f5d5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1174,
+          "output": 35,
+          "total": 1209,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11066000,
+        "nanousd": 1349000,
+        "ms": 1850
+      }
+    ],
+    "request": "bb1ea684e77b9e6eb3040bc13c3f52d7a8c52ae3ce1a0f8d059989b58e153664"
+  }
+}

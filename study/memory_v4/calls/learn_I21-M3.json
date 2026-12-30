@@ -1,0 +1,37 @@
+{
+  "request": "04266a3af100f20df28e53fdb63ef98978ae44d3d1da9f27f8d5c08b40c9c7ff",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror. [D059]",
+    "finished": true,
+    "usage": {
+      "input": 1497,
+      "output": 28,
+      "total": 1525,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1637000,
+    "ms": 1442,
+    "attempts": [
+      {
+        "id": "aa3a16f88aa44886bedd1daab36b6d33",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1497,
+          "output": 28,
+          "total": 1525,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12531000,
+        "nanousd": 1637000,
+        "ms": 1406
+      }
+    ],
+    "request": "04266a3af100f20df28e53fdb63ef98978ae44d3d1da9f27f8d5c08b40c9c7ff"
+  }
+}

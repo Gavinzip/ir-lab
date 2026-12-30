@@ -1,0 +1,37 @@
+{
+  "request": "5f66fd2e1eb8d8968af87953e9bc25d45da7e8da27d94168484c68ba361c3620",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "F1 opens the User’s Guide. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1358,
+      "output": 16,
+      "total": 1374,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1438000,
+    "ms": 1298,
+    "attempts": [
+      {
+        "id": "5434fecd8e574fc684a97a89d4abe720",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1358,
+          "output": 16,
+          "total": 1374,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11959000,
+        "nanousd": 1438000,
+        "ms": 1286
+      }
+    ],
+    "request": "5f66fd2e1eb8d8968af87953e9bc25d45da7e8da27d94168484c68ba361c3620"
+  }
+}

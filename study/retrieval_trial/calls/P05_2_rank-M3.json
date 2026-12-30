@@ -1,0 +1,37 @@
+{
+  "request": "d0ea1cda49048cfbcde357bdf4f856804a86e2272e3809df0e0644130e6e6cb0",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "1. In the Export Packet Dissections dialog, set Packet Range to “Selected packet” to export only the currently selected packet. [D384]\n2. In Packet Format, enable “Packet details” to include the contents of the Packet Details tree. Choose “All expanded” for all fields, “As displayed” to preserve the current expansion state, or “All collapsed” for a collapsed tree. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1573,
+      "output": 89,
+      "total": 1662,
+      "cached": 1262,
+      "reasoning": 0
+    },
+    "nanousd": 6552800,
+    "ms": 2463,
+    "attempts": [
+      {
+        "id": "974c7f5ff4a94c0885300e2b4c3e049c",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1573,
+          "output": 89,
+          "total": 1662,
+          "cached": 1262,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109391200,
+        "nanousd": 6552800,
+        "ms": 2454
+      }
+    ],
+    "request": "d0ea1cda49048cfbcde357bdf4f856804a86e2272e3809df0e0644130e6e6cb0"
+  }
+}

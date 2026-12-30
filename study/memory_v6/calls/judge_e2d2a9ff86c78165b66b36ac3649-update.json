@@ -1,0 +1,37 @@
+{
+  "request": "151ef654b07da37ded3778823fe1fcb3e68ea9f683d277db0f128a79fad690b4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both filter dialog outcomes and saving macro changes, with appropriate citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1457,
+      "output": 33,
+      "total": 1490,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1622000,
+    "ms": 2115,
+    "attempts": [
+      {
+        "id": "1cc5d762ec6d4497a155a60033aaa9dc",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1457,
+          "output": 33,
+          "total": 1490,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12333000,
+        "nanousd": 1622000,
+        "ms": 2093
+      }
+    ],
+    "request": "151ef654b07da37ded3778823fe1fcb3e68ea9f683d277db0f128a79fad690b4"
+  }
+}

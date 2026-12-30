@@ -1,0 +1,37 @@
+{
+  "request": "48d8af0d918ffcba534addb89fd50d372f71277535675594f2b8c5e25ecf2c37",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It displays the selected packet’s protocols and top-level fields as textbook-style diagrams. [D280]",
+    "finished": true,
+    "usage": {
+      "input": 1545,
+      "output": 24,
+      "total": 1569,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1665000,
+    "ms": 1469,
+    "attempts": [
+      {
+        "id": "48c759a9e98c4d5d928105e9216aba56",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1545,
+          "output": 24,
+          "total": 1569,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12132000,
+        "nanousd": 1665000,
+        "ms": 1451
+      }
+    ],
+    "request": "48d8af0d918ffcba534addb89fd50d372f71277535675594f2b8c5e25ecf2c37"
+  }
+}

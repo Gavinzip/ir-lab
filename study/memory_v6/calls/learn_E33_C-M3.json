@@ -1,0 +1,37 @@
+{
+  "request": "c71c1f6f35aa28d4f314f1a02347016bdd5af581a85b8f8ed4d4be4e8d61bbda",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Cancel button closes the Print dialog without printing. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1458,
+      "output": 18,
+      "total": 1476,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1548000,
+    "ms": 1532,
+    "attempts": [
+      {
+        "id": "358aafa28e844bbb879635c48fd4a4a8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1458,
+          "output": 18,
+          "total": 1476,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12408000,
+        "nanousd": 1548000,
+        "ms": 1513
+      }
+    ],
+    "request": "c71c1f6f35aa28d4f314f1a02347016bdd5af581a85b8f8ed4d4be4e8d61bbda"
+  }
+}

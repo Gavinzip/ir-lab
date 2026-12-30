@@ -1,0 +1,37 @@
+{
+  "request": "e3367ca5c202c5c7b05b3be9ed3c14b6799781dcb2621e0851f8a959a6c5e21e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Open (Ctrl+O) displays a file dialog for loading a capture file for viewing [D182]. Open Recent provides a submenu of recently opened capture files; selecting one opens it directly [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1456,
+      "output": 45,
+      "total": 1501,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1681000,
+    "ms": 2261,
+    "attempts": [
+      {
+        "id": "90a1e35751dd45dca82843731c05db56",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1456,
+          "output": 45,
+          "total": 1501,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11929000,
+        "nanousd": 1681000,
+        "ms": 2252
+      }
+    ],
+    "request": "e3367ca5c202c5c7b05b3be9ed3c14b6799781dcb2621e0851f8a959a6c5e21e"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "f485891a26c5809f6954fb2df8e18e303d98bc2153f8e6b09d4333171f14ad99",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the macOS disk image, update comparison, reboot, and preservation of personal settings.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1326,
+      "output": 37,
+      "total": 1363,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1511000,
+    "ms": 1819,
+    "attempts": [
+      {
+        "id": "60c8e175d1d34664abe5edef9ef42353",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1326,
+          "output": 37,
+          "total": 1363,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11892000,
+        "nanousd": 1511000,
+        "ms": 1798
+      }
+    ],
+    "request": "f485891a26c5809f6954fb2df8e18e303d98bc2153f8e6b09d4333171f14ad99"
+  }
+}

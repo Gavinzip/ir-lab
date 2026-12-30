@@ -1,0 +1,37 @@
+{
+  "request": "1c0f471372224531171bbe6ea91c22be419582fd3e8685e23c55dcdbc093a95d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":0,\"supported\":1,\"note\":\"The answer omits that Prepare as Filter can also replace or append to the filter string, depending on the menu choice.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1317,
+      "output": 97,
+      "total": 1414,
+      "cached": 0,
+      "reasoning": 55
+    },
+    "nanousd": 1802000,
+    "ms": 2981,
+    "attempts": [
+      {
+        "id": "fe2ae62d4dc9429fa9532fdc69bdc1ed",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1317,
+          "output": 97,
+          "total": 1414,
+          "cached": 0,
+          "reasoning": 55
+        },
+        "held": 0,
+        "delta": -11374000,
+        "nanousd": 1802000,
+        "ms": 2971
+      }
+    ],
+    "request": "1c0f471372224531171bbe6ea91c22be419582fd3e8685e23c55dcdbc093a95d"
+  }
+}

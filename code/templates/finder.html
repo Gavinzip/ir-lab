@@ -1,0 +1,80 @@
+{% extends 'base.html' %}
+{% from 'reader.html' import annotated %}
+{% macro csrf() %}<input type="hidden" name="csrf" value="{{session.csrf}}">{% endmacro %}
+{% macro cost(r) %}{{r.usage.total}} tokens · US$ {{'%.6f'|format(r.nanousd/1e9)}}{% endmacro %}
+{% block title %}IR Lab · 資安文件搜尋{% endblock %}
+{% block holding %}<span class="holding"><i></i>{{index_size()}} 頁館藏</span>{% endblock %}
+{% block content %}
+{% set active = result or elapsed is defined and elapsed is not none or keyword and q or error %}
+<section class="finder {{'compact' if active}}">
+  {% if not active %}
+  <div class="hero">
+    <h1>資安文件<span>{% if not keyword %}<em>AI</em> {% endif %}搜尋</span></h1>
+    <p class="lead">{{'輸入英文關鍵字，翻閱相關技術手冊。' if keyword else '用英文提問，從技術手冊找答案，逐句核對出處。'}}</p>
+  </div>
+  {% else %}<h1 class="sr-only">{{'搜尋結果' if keyword else '資安文件問答'}}</h1>{% endif %}
+  <div class="composer">
+  <form id="finder" method="{{'get' if keyword else 'post'}}" action="{{url_for('home') if keyword else url_for('qa.learn')}}">
+   {% if not keyword %}{{csrf()}}{% endif %}
+   <textarea rows="2" name="q" id="query" aria-label="{{'英文關鍵字' if keyword else '英文問題'}}" placeholder="{{'例如 packet' if keyword else 'What does the Wireshark status bar show?'}}" maxlength="512" required>{{q or ''}}</textarea>
+   <div class="bottom">
+    <nav aria-label="搜尋方式">
+      <a href="{{url_for('home')}}" {% if not keyword %}aria-current="page"{% endif %}>問 AI</a>
+      <a href="{{url_for('home',mode='baseline')}}" {% if keyword %}aria-current="page"{% endif %}>找文件</a>
+    </nav>
+    {% if keyword %}<button>搜尋 <span>→</span></button>
+    {% elif missing %}<button name="action" value="inspect">查來源 <span>→</span></button>
+    {% else %}<button name="action" value="ask">提問 <span>↑</span></button>{% endif %}
+   </div>
+  </form>
+  </div>
+  <div id="pending" role="status">{% if not keyword %}{{'GPT 離線，可查來源或看已儲存的範例。' if missing else '提問會使用 API 額度。'}}{% endif %}</div>
+  {% if not active and not keyword %}
+  <details class="saved-examples"><summary>查看已儲存的回答</summary>
+  <div class="examples saved" aria-label="已儲存的實答範例">
+  {% for id,label in samples.items() %}<a href="{{url_for('home',example=id)}}"><i></i>{{label}}<span>→</span></a>{% endfor %}
+  </div></details>
+  {% elif not active %}<div class="examples">{% for term in ['packet','display filter'] %}<a href="{{url_for('home',q=term)}}"><i></i>{{term}}<span>→</span></a>{% endfor %}</div>{% endif %}
+  <div class="workbench" hidden>
+    <div class="activity"><i></i><span role="status"></span></div>
+    <div class="matches"></div>
+  </div>
+</section>
+{% if not active and not checks %}{% include 'catalog.html' %}{% endif %}
+{% if error %}<p role="alert">{{error}}</p>{% endif %}
+{% if notice %}<p>{{notice}}</p>{% endif %}
+{% if keyword and q and not error %}
+<section class="response"><h2>相關文件 <small>{{hits|length}} 筆</small></h2>
+ {% for d in hits %}<article class="hit" data-url="{{d.url}}"><a href="{{d.href}}" data-read><small>{{'%02d'|format(loop.index)}}</small>{{d.title or d.url}}</a><p>{{d.snippet_html}}</p></article>
+ {% else %}<p>沒有找到文件，請縮短關鍵字再試。</p>{% endfor %}
+</section>
+{% elif result or elapsed is defined and elapsed is not none %}
+<section class="response" id="answer">
+<div class="answer-copy" aria-live="polite">
+{% if result %}
+ <h2>{{'GPT 回答範例' if example else 'AI 回答'}}<small>{{'比較分析' if skill and skill.endswith('comparison') else '一般問答'}}</small>{% if example %}<small>已儲存</small>{% endif %}</h2>
+ {% if result.validation=='invalid' %}<p>回答未通過引用或格式檢查，已隱藏。請查看下方文件。</p>
+ {% elif result.validation=='abstain' %}<p>文件裡的資訊不足以回答這個問題。可以試著加入產品名稱或功能名稱。</p>
+ {% else %}<p lang="en" class="answer-text">{{annotated(result.text,docs,colored=true)}}</p>{% endif %}
+{% elif not docs %}<h2>找不到相關文件</h2><p>請改用英文產品名稱或功能名稱，例如 Wireshark。</p>
+{% else %}<h2>相關來源</h2><p>以下是這次找到的文件，尚未產生 AI 回答。</p>{% endif %}
+</div>
+{% if docs %}
+  {% include 'ranking.html' %}
+  <div class="answer-tools">
+  {% if learning and result and log and not example %}
+  <details id="feedback" {% if log.get('update') or log.get('decision') or error %}open{% endif %}><summary>{{'回饋結果' if log.get('update') else '提供回饋'}}</summary>
+   {% include 'feedback.html' %}
+  </details>
+  {% endif %}
+  <details id="basis" {% if not result %}open{% endif %}><summary>檢索設定與原始連結</summary>
+   <div class="originals">{% for d in docs %}<a data-paper="{{loop.index}}" href="{{d.url}}" rel="noopener noreferrer" target="_blank">{{d.id}} 原網站 ↗</a>{% endfor %}</div>
+   <p class="technical">系統依問題選擇「{{'比較異同' if skill and skill.endswith('comparison') else '一般問答'}}」。{% if lesson %}{{'本次使用' if result else '可用'}}的提醒來自 {{lesson.source}}　{{lesson.lesson}}{% else %}未使用記憶。{% endif %}</p>
+   <small>{{skill}}{% if result %} · {{result.model}} · {{cost(result)}}{% endif %}</small>
+  </details>
+  </div>
+{% endif %}
+</section>
+{% endif %}
+{% if checks %}<section class="response"><h2>引用檢查</h2><p>這組離線測試只取回 D285。來自其他文件的引用必須擋下。</p>{% for c in checks %}<p>{{c.sample}}　{{'接受' if c.actual=='valid' else '拒絕'}}</p>{% endfor %}</section>{% endif %}
+{% endblock %}

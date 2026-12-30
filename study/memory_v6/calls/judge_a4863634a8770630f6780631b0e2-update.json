@@ -1,0 +1,37 @@
+{
+  "request": "7bc16eba07474de7aba093e8ece12ea86189b81a48a13493f5cf6b9c97f117c8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers CPU, memory, file size, and the library default, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 911,
+      "output": 39,
+      "total": 950,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1106000,
+    "ms": 1978,
+    "attempts": [
+      {
+        "id": "13ee0cf682f34c7895e1b1aa474de044",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 911,
+          "output": 39,
+          "total": 950,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10235000,
+        "nanousd": 1106000,
+        "ms": 1869
+      }
+    ],
+    "request": "7bc16eba07474de7aba093e8ece12ea86189b81a48a13493f5cf6b9c97f117c8"
+  }
+}

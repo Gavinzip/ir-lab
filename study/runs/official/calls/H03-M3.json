@@ -1,0 +1,37 @@
+{
+  "request": "869bffd97132e4ebeebac8276ac6ee22248911d8133ad2cbed9ed0263c3af98b",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Conversations displays a list of traffic exchanges between pairs of endpoints [D224]. Protocol Hierarchy displays a hierarchical tree of protocol statistics [D224].",
+    "finished": true,
+    "usage": {
+      "input": 1604,
+      "output": 34,
+      "total": 1638,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14192000,
+    "ms": 1804,
+    "attempts": [
+      {
+        "id": "0302b8bb4d3847ab9860aede6ac6b0fe",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 1604,
+          "output": 34,
+          "total": 1638,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -103792000,
+        "nanousd": 14192000,
+        "ms": 1796
+      }
+    ],
+    "request": "869bffd97132e4ebeebac8276ac6ee22248911d8133ad2cbed9ed0263c3af98b"
+  }
+}

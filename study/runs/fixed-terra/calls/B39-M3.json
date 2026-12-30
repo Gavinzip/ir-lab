@@ -1,0 +1,37 @@
+{
+  "request": "1a079fc7ca011f7d84c17bb3b12a7e2d9cf44753bb2363588b68aa336af2b365",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark will crash if it runs out of memory. [D066]",
+    "finished": true,
+    "usage": {
+      "input": 1445,
+      "output": 20,
+      "total": 1465,
+      "cached": 1442,
+      "reasoning": 0
+    },
+    "nanousd": 175100,
+    "ms": 1117,
+    "attempts": [
+      {
+        "id": "0e869b0efa614375a2d66d7cfa227c23",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1445,
+          "output": 20,
+          "total": 1465,
+          "cached": 1442,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13803900,
+        "nanousd": 175100,
+        "ms": 1112
+      }
+    ],
+    "request": "1a079fc7ca011f7d84c17bb3b12a7e2d9cf44753bb2363588b68aa336af2b365"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "id": "B39",
+  "phase": "held",
+  "question": "What happens when Wireshark runs out of memory according to its system requirements?",
+  "docs": [
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.1268734217623675
+    },
+    {
+      "id": "D066",
+      "title": "1.3. System Requirements",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "excerpt": "1.3. System Requirements Chapter 1. Introduction Next 1.3. System Requirements The amount of resources Wireshark needs depends on your environment and on the size of the capture file you are analyzing. The values below should be fine for small to medium-sized capture files no more than a few hundred MB. Larger capture files will require more memory and disk space. Busy networks mean large captures A busy network can produce huge capture files. Capturing on even a 100 megabit network can produce hundreds of megabytes of capture data in a short time. A computer with a fast processor, and lots of memory and disk space is always a good idea. If Wireshark runs out of memory it will crash. See https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark",
+      "score": 0.10446755884317807
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.09997046923338511
+    },
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found at https://www.wireshark.org/download/src/all-versions/ . Both are GPG-signed and include verification instructions for Windows, Linux, and macOS. As noted above, you can also verify downloads on Windows and macOS using the code signature validation features on those systems. Prev Up Next Chapter 1. Introduction Home 1.3. System Requirements",
+      "score": 0.09549699772701618
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute your improvements back to the Wireshark team. You gain three benefits by contributing your improvements back to the community: Other people who find your contributions useful will appreciate them, and you will know that you have helped people in the same way that the developers of Wireshark have helped you. The developers of Wireshark can further improve your changes or implement additional features on top of your code, which may also benefit you. The maintainers and developers of Wireshark will maintain your code, fixing it when API changes or other changes are made, and generally keeping it in tune with what is happening with Wireshark. So when Wireshark is updated (which is often), you can get a new Wireshark version",
+      "score": 0.09522499677910135
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "If Wireshark runs out of memory, it will crash. [D066]",
+      "finished": true,
+      "usage": {
+        "input": 1206,
+        "output": 21,
+        "total": 1227,
+        "cached": 1134,
+        "reasoning": 0
+      },
+      "nanousd": 1869600,
+      "ms": 1686,
+      "attempts": [
+        {
+          "id": "3e0319d3390a4c87a14653e9d8f87bd3",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1206,
+            "output": 21,
+            "total": 1227,
+            "cached": 1134,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100218400,
+          "nanousd": 1869600,
+          "ms": 1679
+        }
+      ],
+      "request": "98c244cfc0e0dcfd1e74a9db646b7cd857798cf7e671adff8a246a34b9208ef6",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D066"
+      ],
+      "documents": [
+        "D161",
+        "D066",
+        "D107",
+        "D059",
+        "D087"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "If Wireshark runs out of memory, it will crash [D066].",
+      "finished": true,
+      "usage": {
+        "input": 1354,
+        "output": 20,
+        "total": 1374,
+        "cached": 1134,
+        "reasoning": 0
+      },
+      "nanousd": 3013600,
+      "ms": 1787,
+      "attempts": [
+        {
+          "id": "0eb23255459d4d039f59ffc2fd62f2ec",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1354,
+            "output": 20,
+            "total": 1374,
+            "cached": 1134,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -104938400,
+          "nanousd": 3013600,
+          "ms": 1779
+        }
+      ],
+      "request": "887e08127fb851e21b4a2c3fa2e6a138dadfffdd1721ccaa9a787264174b581d",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D066"
+      ],
+      "documents": [
+        "D161",
+        "D066",
+        "D107",
+        "D059",
+        "D087"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "If Wireshark runs out of memory, it will crash [D066].",
+      "finished": true,
+      "usage": {
+        "input": 1445,
+        "output": 20,
+        "total": 1465,
+        "cached": 1134,
+        "reasoning": 0
+      },
+      "nanousd": 3741600,
+      "ms": 1943,
+      "attempts": [
+        {
+          "id": "6ead4585591f42508476411c5e9ac9a2",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1445,
+            "output": 20,
+            "total": 1465,
+            "cached": 1134,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108090400,
+          "nanousd": 3741600,
+          "ms": 1936
+        }
+      ],
+      "request": "80b2fe30d79ea2d1d84bcce558b4e8c3ba6b0207379980c2fb8d5d58f643271f",
+      "method": "E3",
+      "validation": "valid",
+      "cited": [
+        "D066"
+      ],
+      "documents": [
+        "D161",
+        "D066",
+        "D107",
+        "D059",
+        "D087"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "If Wireshark runs out of memory, it will crash [D066].",
+      "finished": true,
+      "usage": {
+        "input": 1445,
+        "output": 20,
+        "total": 1465,
+        "cached": 1134,
+        "reasoning": 0
+      },
+      "nanousd": 3741600,
+      "ms": 3582,
+      "attempts": [
+        {
+          "id": "5d656e47de4e4fc689f213c657cc41d5",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1445,
+            "output": 20,
+            "total": 1465,
+            "cached": 1134,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108090400,
+          "nanousd": 3741600,
+          "ms": 3573
+        }
+      ],
+      "request": "80b2fe30d79ea2d1d84bcce558b4e8c3ba6b0207379980c2fb8d5d58f643271f",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D066"
+      ],
+      "documents": [
+        "D161",
+        "D066",
+        "D107",
+        "D059",
+        "D087"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D066 explicitly states the effect of memory exhaustion.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

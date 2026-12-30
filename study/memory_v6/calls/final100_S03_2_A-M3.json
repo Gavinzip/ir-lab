@@ -1,0 +1,37 @@
+{
+  "request": "f0d4614397e95627510547328973db21a54e525cba8ae0f84663c29998e76aa8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The DNS request arrow points right, and the response arrow points left. The dashed line continues because later DNS packets use the same port numbers, so Wireshark treats them as part of the same conversation and connects them. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 646,
+      "output": 52,
+      "total": 698,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 906000,
+    "ms": 1846,
+    "attempts": [
+      {
+        "id": "096f9724130840aeb581b346a5761d89",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 646,
+          "output": 52,
+          "total": 698,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9504000,
+        "nanousd": 906000,
+        "ms": 1735
+      }
+    ],
+    "request": "f0d4614397e95627510547328973db21a54e525cba8ae0f84663c29998e76aa8"
+  }
+}

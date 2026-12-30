@@ -1,0 +1,37 @@
+{
+  "request": "309ef554f294c01cc850e82d00fcb97f0e3e98453cb0bad4eb8135c7dbbc811a",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Marked packets: In the packet list, marked packets have a black background regardless of coloring rules [D438]. This option prints only marked packets within the selected scope [D384]. Closing the capture clears the marks [D438].\n\nRemove ignored packets: In the packet list, ignored packets have a white background and grey foreground regardless of coloring rules [D443]. This option excludes ignored packets from printing [D384]. Closing the capture clears the ignored state [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1568,
+      "output": 98,
+      "total": 1666,
+      "cached": 1253,
+      "reasoning": 0
+    },
+    "nanousd": 1735300,
+    "ms": 1934,
+    "attempts": [
+      {
+        "id": "64390c2a6e324cf08ad3e1cc552733eb",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1568,
+          "output": 98,
+          "total": 1666,
+          "cached": 1253,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27474700,
+        "nanousd": 1735300,
+        "ms": 1927
+      }
+    ],
+    "request": "309ef554f294c01cc850e82d00fcb97f0e3e98453cb0bad4eb8135c7dbbc811a"
+  }
+}

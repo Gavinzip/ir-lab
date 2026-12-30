@@ -1,0 +1,37 @@
+{
+  "request": "8cfbfbb70602a4a003426094ba052dc3176794bafea82421e044062391012508",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Checked, the output includes secondary data sources as well as the primary packet data. Unchecked, it includes only the primary packet data.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 328,
+      "total": 386,
+      "cached": 0,
+      "reasoning": 295
+    },
+    "nanousd": 169800,
+    "ms": 2366,
+    "attempts": [
+      {
+        "id": "07aff61c0b5a48838f67f7b2a135185a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 328,
+          "total": 386,
+          "cached": 0,
+          "reasoning": 295
+        },
+        "held": 0,
+        "delta": -588000,
+        "nanousd": 169800,
+        "ms": 2362
+      }
+    ],
+    "request": "8cfbfbb70602a4a003426094ba052dc3176794bafea82421e044062391012508"
+  }
+}

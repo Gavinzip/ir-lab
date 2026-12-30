@@ -1,0 +1,37 @@
+{
+  "request": "282aa853a1990e3035c54d7a78ce013cb1601940c2d1684eb91c812df2151b06",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt directly states that Cancel closes the Print dialog without printing.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1015,
+      "output": 30,
+      "total": 1045,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1165000,
+    "ms": 1326,
+    "attempts": [
+      {
+        "id": "57b65859abcc4414af8a877c746c9368",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1015,
+          "output": 30,
+          "total": 1045,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10780000,
+        "nanousd": 1165000,
+        "ms": 1305
+      }
+    ],
+    "request": "282aa853a1990e3035c54d7a78ce013cb1601940c2d1684eb91c812df2151b06"
+  }
+}

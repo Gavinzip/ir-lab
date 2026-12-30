@@ -1,0 +1,37 @@
+{
+  "request": "ae3984c9743e54c50e94615aba3c779f998a522e269a9ff273429906cb8c8115",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The Find Packet toolbar appears between the main toolbar and the packet list. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1640,
+      "output": 22,
+      "total": 1662,
+      "cached": 1637,
+      "reasoning": 0
+    },
+    "nanousd": 27670,
+    "ms": 650,
+    "attempts": [
+      {
+        "id": "a7346072629841cead5fe8b681e5670e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1640,
+          "output": 22,
+          "total": 1662,
+          "cached": 1637,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1396930,
+        "nanousd": 27670,
+        "ms": 647
+      }
+    ],
+    "request": "ae3984c9743e54c50e94615aba3c779f998a522e269a9ff273429906cb8c8115"
+  }
+}

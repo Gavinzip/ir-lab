@@ -1,0 +1,37 @@
+{
+  "request": "97282414d718839067f6a1fe48939f7df40f87d9a48f54eb7d1854cc4cbad7c8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both the frozen columns and the renamed menu item, supported by D398.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1202,
+      "output": 35,
+      "total": 1237,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1377000,
+    "ms": 1401,
+    "attempts": [
+      {
+        "id": "34190629c3c749d1815f284d26de26c3",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1202,
+          "output": 35,
+          "total": 1237,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11498000,
+        "nanousd": 1377000,
+        "ms": 1380
+      }
+    ],
+    "request": "97282414d718839067f6a1fe48939f7df40f87d9a48f54eb7d1854cc4cbad7c8"
+  }
+}

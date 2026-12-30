@@ -1,0 +1,37 @@
+{
+  "request": "aaf7bbf798f09af1d837bb2032ec7c45491dcf9b6db7b7fec8e3a895fc38cbfe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The right side generally shows the selected configuration profile, while the left side shows context-related information. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1670,
+      "output": 27,
+      "total": 1697,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1805000,
+    "ms": 1623,
+    "attempts": [
+      {
+        "id": "f353425e1e944653b9638c10a9dcc646",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1670,
+          "output": 27,
+          "total": 1697,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12628000,
+        "nanousd": 1805000,
+        "ms": 1612
+      }
+    ],
+    "request": "aaf7bbf798f09af1d837bb2032ec7c45491dcf9b6db7b7fec8e3a895fc38cbfe"
+  }
+}

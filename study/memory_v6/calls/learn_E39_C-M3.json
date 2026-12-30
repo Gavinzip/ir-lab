@@ -1,0 +1,37 @@
+{
+  "request": "57a9b21848cac4289f64066fef3b51d1fba7a6bdd605817c2ab2d92cf94ca61a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Display Filter Expression Search allows you to search possible fields by name and description [D217].",
+    "finished": true,
+    "usage": {
+      "input": 1459,
+      "output": 22,
+      "total": 1481,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1569000,
+    "ms": 1368,
+    "attempts": [
+      {
+        "id": "9cd9e19347644092bb58afa5e18123d7",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1459,
+          "output": 22,
+          "total": 1481,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12636000,
+        "nanousd": 1569000,
+        "ms": 1344
+      }
+    ],
+    "request": "57a9b21848cac4289f64066fef3b51d1fba7a6bdd605817c2ab2d92cf94ca61a"
+  }
+}

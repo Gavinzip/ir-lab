@@ -1,0 +1,37 @@
+{
+  "request": "10a2070c623477394600ff9d53b6fc85ae295c6e36dc17ea873087a63c4bb2a0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Capture File Properties dialog. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1675,
+      "output": 14,
+      "total": 1689,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1745000,
+    "ms": 1429,
+    "attempts": [
+      {
+        "id": "8649e040eb3649c99e1d1e75dfc444db",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1675,
+          "output": 14,
+          "total": 1689,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12850000,
+        "nanousd": 1745000,
+        "ms": 1419
+      }
+    ],
+    "request": "10a2070c623477394600ff9d53b6fc85ae295c6e36dc17ea873087a63c4bb2a0"
+  }
+}

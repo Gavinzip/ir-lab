@@ -1,0 +1,37 @@
+{
+  "request": "bd582505457d3c9fff0a3d178153ea82d783537d3376eb7ceaf0a51b8ac0bd10",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both customization through preferences and resetting the layout to its default size are supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1195,
+      "output": 35,
+      "total": 1230,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1370000,
+    "ms": 1749,
+    "attempts": [
+      {
+        "id": "c9aece9625804476833f7fc7e891db89",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1195,
+          "output": 35,
+          "total": 1230,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11228000,
+        "nanousd": 1370000,
+        "ms": 1665
+      }
+    ],
+    "request": "bd582505457d3c9fff0a3d178153ea82d783537d3376eb7ceaf0a51b8ac0bd10"
+  }
+}

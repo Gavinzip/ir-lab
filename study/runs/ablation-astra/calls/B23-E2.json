@@ -1,0 +1,37 @@
+{
+  "request": "18e822e3f1679884e04f57e5f5f173b485b60ba893b3adaf596a0728ae770f87",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark’s appearance may vary depending on your platform, window manager, visual style, and version of the underlying GUI toolkit [D161]. These differences are cosmetic and do not affect functionality, so the screenshots should still be easy to understand [D161].",
+    "finished": true,
+    "usage": {
+      "input": 1318,
+      "output": 56,
+      "total": 1374,
+      "cached": 1098,
+      "reasoning": 0
+    },
+    "nanousd": 4439200,
+    "ms": 2422,
+    "attempts": [
+      {
+        "id": "9ea285ca378d420a904e36d233155ef7",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1318,
+          "output": 56,
+          "total": 1374,
+          "cached": 1098,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -102216800,
+        "nanousd": 4439200,
+        "ms": 2414
+      }
+    ],
+    "request": "18e822e3f1679884e04f57e5f5f173b485b60ba893b3adaf596a0728ae770f87"
+  }
+}

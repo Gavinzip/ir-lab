@@ -1,0 +1,37 @@
+{
+  "request": "c0e4227883e08e0207a925d4230905090aa9839cb0e25750f3439ead7d27a00f",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Ctrl + G [D203].",
+    "finished": true,
+    "usage": {
+      "input": 1622,
+      "output": 11,
+      "total": 1633,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13416000,
+    "ms": 1785,
+    "attempts": [
+      {
+        "id": "d3a169880c9743deb4a857fb3da64bc5",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1622,
+          "output": 11,
+          "total": 1633,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100592000,
+        "nanousd": 13416000,
+        "ms": 1777
+      }
+    ],
+    "request": "c0e4227883e08e0207a925d4230905090aa9839cb0e25750f3439ead7d27a00f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "43f5309dfa504cc4387ac665feead3f26b01de28b9b29b4da731cb170afb2585",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Info field provides additional information about the packet’s content. Wireshark fills packet-list columns with information from protocol dissectors as it dissects packets. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1377,
+      "output": 39,
+      "total": 1416,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1572000,
+    "ms": 1770,
+    "attempts": [
+      {
+        "id": "21e633520b394ae38d6a0a7de3f6008f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1377,
+          "output": 39,
+          "total": 1416,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12067000,
+        "nanousd": 1572000,
+        "ms": 1750
+      }
+    ],
+    "request": "43f5309dfa504cc4387ac665feead3f26b01de28b9b29b4da731cb170afb2585"
+  }
+}

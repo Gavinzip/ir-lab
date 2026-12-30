@@ -1,0 +1,267 @@
+{
+  "id": "A04",
+  "phase": "adapt",
+  "question": "Which compression libraries can be chosen when saving Wireshark capture files, and what suffix is used for Zstandard?",
+  "docs": [
+    {
+      "id": "D354",
+      "title": "5.3. Saving Captured Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOSaveSection.html",
+      "excerpt": "Wireshark extensions. You can perform the following actions: Type in the name of the file in which you wish to save the captured packets. Select the directory to save the file into. Specify the format of the saved capture file by clicking on the “Save as” drop-down box. You can choose from the types described in Section 5.3.2, “Output File Formats” . Some capture formats may not be available depending on the packet types captured. The Help button will take you to this section of the “User’s Guide”. The compression options compress the capture file as it is being written to disk. Depending on the libraries included in your build, you can choose gzip, LZ4, or Zstandard (zstd). Zstandard captures use a .zst suffix, for example capture.pcapng.zst . Click the Save button to accept your selected file and save it. Click on the Cancel button to go back to Wireshark",
+      "score": 0.20825072762749838
+    },
+    {
+      "id": "D369",
+      "title": "5.6. File Sets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html",
+      "excerpt": "5.6. File Sets Chapter 5. File Input, Output, And Printing Next 5.6. File Sets When using the “Multiple Files” option while doing a capture (see: Section 4.8, “Capture files and file modes” ), the capture data is spread over several capture files, called a file set. As it can become tedious to work with a file set by hand, Wireshark provides some features to handle these file sets in a convenient way. How does Wireshark detect the files of a file set? A filename in a file set uses the format Prefix_DateTime_NumberSuffix (or, prior to Wireshark 4.4.0, Prefix_Number_DateTimeSuffix) which might look something like test_20250714183910_00001.pcap . All files of a file set share the same prefix (e.g., “test”) and suffix (e.g., “.pcap”) and a varying middle part. Files are also allowed to have a second compression suffix of types that Wireshark can open; the compression suffix does not have to match",
+      "score": 0.15805805425123176
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.0876481298040406
+    },
+    {
+      "id": "D715",
+      "title": "exe2hexbat | Kali Linux Tools",
+      "url": "https://www.kali.org/tools/exe2hexbat/",
+      "excerpt": "Packages and Binaries: exe2hexbat Convert EXE to bat A Python script to convert a Windows PE executable file to a batch file and vice versa. Installed size: 37 KB How to install: sudo apt install exe2hexbat Dependencies: python3 exe2hex root@kali:~# exe2hex -h [*] exe2hex v1.5.1 Usage: exe2hex [options] Options: -h, --help show this help message and exit -x EXE The EXE binary file to convert -s Read from STDIN -b BAT BAT output file (DEBUG.exe method - x86) -p POSH PoSh output file (PowerShell method - x86/x64) -e URL encode the output -r TEXT pRefix - text to add before the command on each line -f TEXT suFfix - text to add after the command on each line -l INT Maximum HEX values per line -c Clones and compress the file before converting (-cc for higher compression) -t Create a Expect file, to automate to a Telnet session. -w Create",
+      "score": 0.08661685997938552
+    },
+    {
+      "id": "D210",
+      "title": "3.9. The “Capture” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseCaptureMenuSection.html",
+      "excerpt": "3.9. The “Capture” Menu Chapter 3. User Interface Next 3.9. The “Capture” Menu The Wireshark Capture menu contains the fields shown in Table 3.7, “Capture menu items” . Figure 3.7. The “Capture” Menu Table 3.7. Capture menu items Menu Item Accelerator Description Options…​ Ctrl + K Shows the Capture Options dialog box, which allows you to configure interfaces and capture options. See Section 4.5, “The “Capture Options” Dialog Box” . Start Ctrl + E Immediately starts capturing packets with the same settings as the last time. Stop Ctrl + E Stops the currently running capture. See Section 4.11.1, “Stop the running capture” . Restart Ctrl + R Stops the currently running capture and starts it again with the same options. Capture Filters…​ Shows a dialog box that allows you to create and edit capture filters. You can name filters and save them for future use. See Section 6.6, “Defining And",
+      "score": 0.0823737023896486
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "each",
+        "changes"
+      ],
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "source": "A01"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Wireshark supports gzip, LZ4, and Zstandard (zstd) compression. Zstandard uses the .zst suffix.",
+      "finished": true,
+      "usage": {
+        "input": 64,
+        "output": 90,
+        "total": 154,
+        "cached": 0,
+        "reasoning": 56
+      },
+      "nanousd": 4112000,
+      "ms": 3013,
+      "attempts": [
+        {
+          "id": "5c8ef649808d4b068c7e842a5ec21d05",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 64,
+            "output": 90,
+            "total": 154,
+            "cached": 0,
+            "reasoning": 56
+          },
+          "held": 0,
+          "delta": -56648000,
+          "nanousd": 4112000,
+          "ms": 3005
+        }
+      ],
+      "request": "6ecb067a2eb28d79c1b99abadb93af35ed77f1f4ae8ab8e411d948a2b15f3607",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Depending on the libraries included in your Wireshark build, you can choose gzip, LZ4, or Zstandard (zstd) [D354]. Zstandard uses the .zst suffix, for example, capture.pcapng.zst [D354].",
+      "finished": true,
+      "usage": {
+        "input": 1616,
+        "output": 58,
+        "total": 1674,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15248000,
+      "ms": 3717,
+      "attempts": [
+        {
+          "id": "da2907fb653c4417aabe20a181735ea9",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1616,
+            "output": 58,
+            "total": 1674,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -98408000,
+          "nanousd": 15248000,
+          "ms": 3710
+        }
+      ],
+      "request": "10e694c37cc792f9ea9273948cf14921d992dc477b3081119ad0cdd3b1d06e79",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D354"
+      ],
+      "documents": [
+        "D354",
+        "D369",
+        "D300",
+        "D715",
+        "D210"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Depending on the libraries included in your Wireshark build, you can choose gzip, LZ4, or Zstandard (zstd) [D354]. Zstandard uses the .zst suffix, for example, capture.pcapng.zst [D354].",
+      "finished": true,
+      "usage": {
+        "input": 1616,
+        "output": 58,
+        "total": 1674,
+        "cached": 1305,
+        "reasoning": 0
+      },
+      "nanousd": 5330000,
+      "ms": 2242,
+      "attempts": [
+        {
+          "id": "2237aea15d214c1e86528879bdf143bb",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1616,
+            "output": 58,
+            "total": 1674,
+            "cached": 1305,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108326000,
+          "nanousd": 5330000,
+          "ms": 2232
+        }
+      ],
+      "request": "10e694c37cc792f9ea9273948cf14921d992dc477b3081119ad0cdd3b1d06e79",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D354"
+      ],
+      "documents": [
+        "D354",
+        "D369",
+        "D300",
+        "D715",
+        "D210"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "All name every requested option and suffix. Both evidence answers also retain the build-dependent qualification and support it from one passage. Keep conditional language with lists of choices.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"which\",\"formats\"],\"lesson\":\"Check whether available choices depend on build or configuration, and preserve that qualification when listing them.\"}",
+    "finished": true,
+    "usage": {
+      "input": 505,
+      "output": 37,
+      "total": 542,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5520000,
+    "ms": 2106,
+    "attempts": [
+      {
+        "id": "68e44647054448ebbfe197a6db283800",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 505,
+          "output": 37,
+          "total": 542,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -70632000,
+        "nanousd": 5520000,
+        "ms": 2098
+      }
+    ],
+    "request": "aaee1840ff48a56a24ea0342d0509da8092c6cfe40c189869d1208aad1f29c26"
+  },
+  "decision": {
+    "action": "SKIP",
+    "reason": "unsafe_or_invalid"
+  },
+  "done": true
+}

@@ -1,0 +1,37 @@
+{
+  "request": "d551f9bad6d623ca76bc58c9817ee0c4bfc81e31e30ca9ef1bd144ac582df683",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both arrow directions and the reason the dashed line continues, all supported by D264.\"}",
+    "finished": true,
+    "usage": {
+      "input": 507,
+      "output": 37,
+      "total": 544,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 692000,
+    "ms": 1536,
+    "attempts": [
+      {
+        "id": "a415def10b2647c1aa3a4673bda79964",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 507,
+          "output": 37,
+          "total": 544,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9029000,
+        "nanousd": 692000,
+        "ms": 1512
+      }
+    ],
+    "request": "d551f9bad6d623ca76bc58c9817ee0c4bfc81e31e30ca9ef1bd144ac582df683"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "5535b7248fead73ddfc0557de94a530784ad32d2148f25db9ac86392bd6248a4",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Values exports a name/value pair for each field containing its decoded value [D389]. Raw Bytes exports a name/value pair for each field containing the raw hexadecimal bytes of its packet data [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1569,
+      "output": 44,
+      "total": 1613,
+      "cached": 1254,
+      "reasoning": 0
+    },
+    "nanousd": 4781600,
+    "ms": 2279,
+    "attempts": [
+      {
+        "id": "558af7d9984948598db5e2b9848ed899",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1569,
+          "output": 44,
+          "total": 1613,
+          "cached": 1254,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111330400,
+        "nanousd": 4781600,
+        "ms": 2271
+      }
+    ],
+    "request": "5535b7248fead73ddfc0557de94a530784ad32d2148f25db9ac86392bd6248a4"
+  }
+}

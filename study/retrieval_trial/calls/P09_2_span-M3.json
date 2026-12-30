@@ -1,0 +1,37 @@
+{
+  "request": "f5cc59d87448b0988e820a79116ff92f7da4112f02186c76d0ebcf05948af3e3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Marked packet information is lost when the capture file is closed because it is not stored in the capture file or anywhere else [D438].",
+    "finished": true,
+    "usage": {
+      "input": 1510,
+      "output": 31,
+      "total": 1541,
+      "cached": 1199,
+      "reasoning": 0
+    },
+    "nanousd": 4207600,
+    "ms": 2172,
+    "attempts": [
+      {
+        "id": "b3e73b36e748409cb14fddfca7484c52",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1510,
+          "output": 31,
+          "total": 1541,
+          "cached": 1199,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109920400,
+        "nanousd": 4207600,
+        "ms": 2161
+      }
+    ],
+    "request": "f5cc59d87448b0988e820a79116ff92f7da4112f02186c76d0ebcf05948af3e3"
+  }
+}

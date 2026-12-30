@@ -1,0 +1,37 @@
+{
+  "request": "14bcf691a9799d1b4bc5c8e02bcd2959f643081e84bb8a06baa9a1d8db9d2c44",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the macOS disk image, current default format, and earlier default, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1364,
+      "output": 38,
+      "total": 1402,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1554000,
+    "ms": 2184,
+    "attempts": [
+      {
+        "id": "9a8fc5c92fd5472cb3166b1dd520ba7a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1364,
+          "output": 38,
+          "total": 1402,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11485000,
+        "nanousd": 1554000,
+        "ms": 2070
+      }
+    ],
+    "request": "14bcf691a9799d1b4bc5c8e02bcd2959f643081e84bb8a06baa9a1d8db9d2c44"
+  }
+}

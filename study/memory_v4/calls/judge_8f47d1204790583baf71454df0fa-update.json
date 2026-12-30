@@ -1,0 +1,37 @@
+{
+  "request": "a94cfe9d7920ab044e14a6007382a525ac3d48f35aea917476b5ccd2d18df33c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes the plotted field values from user-specified graphs and gives the documented packet-count example.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1137,
+      "output": 37,
+      "total": 1174,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1322000,
+    "ms": 1627,
+    "attempts": [
+      {
+        "id": "68416b1a7e1641d6b38e450770a03a7f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1137,
+          "output": 37,
+          "total": 1174,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10911000,
+        "nanousd": 1322000,
+        "ms": 1611
+      }
+    ],
+    "request": "a94cfe9d7920ab044e14a6007382a525ac3d48f35aea917476b5ccd2d18df33c"
+  }
+}

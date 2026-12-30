@@ -1,0 +1,37 @@
+{
+  "request": "8b63548063b7f1887fdebbae1f2cd0dda8f5661e56087e5cae6cdacfc15b6cac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens the Capture Options dialog box [D310], where you can get more detailed information about available interfaces [D300].",
+    "finished": true,
+    "usage": {
+      "input": 1437,
+      "output": 29,
+      "total": 1466,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1582000,
+    "ms": 1498,
+    "attempts": [
+      {
+        "id": "4328b30517bb475991f41b94cfa4278f",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1437,
+          "output": 29,
+          "total": 1466,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12235000,
+        "nanousd": 1582000,
+        "ms": 1485
+      }
+    ],
+    "request": "8b63548063b7f1887fdebbae1f2cd0dda8f5661e56087e5cae6cdacfc15b6cac"
+  }
+}

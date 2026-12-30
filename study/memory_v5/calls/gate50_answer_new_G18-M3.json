@@ -1,0 +1,37 @@
+{
+  "request": "823c23151b38c310c7c6bc6d2aa57fbb72036caa94ff341916df9c3ad5aa67a1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The corresponding Help menu items are hidden if opening a browser is unsupported. [D248] If the browser opens a blank page, check the web browser setting in the preferences dialog. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1381,
+      "output": 44,
+      "total": 1425,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1601000,
+    "ms": 1531,
+    "attempts": [
+      {
+        "id": "5f481025b7a84983951e3b5a520aaa36",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1381,
+          "output": 44,
+          "total": 1425,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11792000,
+        "nanousd": 1601000,
+        "ms": 1510
+      }
+    ],
+    "request": "823c23151b38c310c7c6bc6d2aa57fbb72036caa94ff341916df9c3ad5aa67a1"
+  }
+}

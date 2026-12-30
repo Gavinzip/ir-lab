@@ -1,0 +1,37 @@
+{
+  "request": "3078b4c0716e0c433febd46d43255c88f21beac3b488d0afbbffef3da37756da",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt confirms the green background and Enter or Return shortcut.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1383,
+      "output": 29,
+      "total": 1412,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1528000,
+    "ms": 1547,
+    "attempts": [
+      {
+        "id": "74d81f3368c8493ea9f1b1800387aa67",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1383,
+          "output": 29,
+          "total": 1412,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12018000,
+        "nanousd": 1528000,
+        "ms": 1534
+      }
+    ],
+    "request": "3078b4c0716e0c433febd46d43255c88f21beac3b488d0afbbffef3da37756da"
+  }
+}

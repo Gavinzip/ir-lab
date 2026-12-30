@@ -1,0 +1,37 @@
+{
+  "request": "96b72f02413901286e2f0f0571ca0dac53428ce36e1408bf8731065351b9504c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Next Packet in History uses Alt + → to move forward to the next visited packet [D203]. Previous Packet in History uses Alt + ← to move back to a recently visited packet [D203].",
+    "finished": true,
+    "usage": {
+      "input": 1381,
+      "output": 44,
+      "total": 1425,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1601000,
+    "ms": 1822,
+    "attempts": [
+      {
+        "id": "37d2c682340342b68818ddb5d975bd9a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1381,
+          "output": 44,
+          "total": 1425,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11797000,
+        "nanousd": 1601000,
+        "ms": 1810
+      }
+    ],
+    "request": "96b72f02413901286e2f0f0571ca0dac53428ce36e1408bf8731065351b9504c"
+  }
+}

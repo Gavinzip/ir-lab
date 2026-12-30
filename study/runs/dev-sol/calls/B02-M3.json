@@ -1,0 +1,37 @@
+{
+  "request": "83ebf6734d1333737529bc2cc3bcb8d220fc30a3c059b6360ce644b612a066ed",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Packet Range selects which packets to print: those matching the current display filter (the default) or all captured packets, with options to narrow the selection by packet numbers or marks and exclude ignored packets [D384]. Packet Format controls what prints for each chosen packet: whether to include a summary line [D379], how the details tree is expanded, and whether to include packet bytes [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 83,
+      "total": 1642,
+      "cached": 1244,
+      "reasoning": 0
+    },
+    "nanousd": 1584400,
+    "ms": 1778,
+    "attempts": [
+      {
+        "id": "05fadc900c814e4ab1e2d1ef47334247",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 83,
+          "total": 1642,
+          "cached": 1244,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27017600,
+        "nanousd": 1584400,
+        "ms": 1776
+      }
+    ],
+    "request": "83ebf6734d1333737529bc2cc3bcb8d220fc30a3c059b6360ce644b612a066ed"
+  }
+}

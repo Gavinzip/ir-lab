@@ -1,0 +1,37 @@
+{
+  "request": "00858bb1dd449517988c4cf657e376954c8ded69b559dd50738770e740b3776e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It clears all temporary coloring rules. [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1532,
+      "output": 15,
+      "total": 1547,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1607000,
+    "ms": 1276,
+    "attempts": [
+      {
+        "id": "5e28217e97c246278b83dd78954405f7",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1532,
+          "output": 15,
+          "total": 1547,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12281000,
+        "nanousd": 1607000,
+        "ms": 1260
+      }
+    ],
+    "request": "00858bb1dd449517988c4cf657e376954c8ded69b559dd50738770e740b3776e"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "B06",
+  "phase": "dev",
+  "question": "What is the intended audience of the Wireshark book and how complete is its coverage of advanced features?",
+  "docs": [
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.34357319024817234
+    },
+    {
+      "id": "D045",
+      "title": "Intended Audience and Organization | Nmap Network Scanning",
+      "url": "https://nmap.org/book/organization.html",
+      "excerpt": "Intended Audience and Organization This book documents the free Nmap Security Scanner, from port scanning basics for novices to the types of packet crafting used by advanced hackers. It should benefit Nmap users (or potential users) of all experience levels. Starting with the basics, this book gives an overview of Nmap by example in Chapter 1. Then Chapter 2 covers obtaining, compiling and installing Nmap. Chapters 3 through 5 cover features in the order you might use them when conducting a penetration test. First comes host discovery ( “ ping scanning ” ), which determines the available hosts on a network. Next, port scanning is covered in depth. In Chapter 5, all the Nmap scanning techniques are detailed, with advice and examples. Scanning a large network can take a long time, so Chapter 6 is full of performance optimization advice. Chapter 7 details service and application version detection, in which",
+      "score": 0.21554669006428162
+    },
+    {
+      "id": "D022",
+      "title": "Preface | Nmap Network Scanning",
+      "url": "https://nmap.org/book/preface.html",
+      "excerpt": "Preface Introduction Intended Audience and Organization Conventions Other Resources Request for Comments Acknowledgements Technology Used to Create This Book TCP/IP Reference Introduction On September 1, 1997, I released a security scanner named Nmap in the fifty-first issue of Phrack magazine. My goal was to consolidate the fragmented field of special-purpose port scanners into one powerful and flexible free tool, providing a consistent interface and efficient implementation of all practical port scanning techniques. Nmap then consisted of three files (barely 2,000 lines of code) and supported only the Linux operating system. It was written for my own purposes, and released in the hope that others would find it useful. From these humble beginnings, and through the power of open source development, Nmap grew into the world's most popular network security scanner, with millions of users worldwide. Over the years, Nmap has continued to add advanced functionality such as remote OS detection,",
+      "score": 0.12392195172495109
+    },
+    {
+      "id": "D456",
+      "title": "NSE Scripts | Nmap Network Scanning",
+      "url": "https://nmap.org/book/nse-scripts.html",
+      "excerpt": "NSE Scripts This section (a long list of NSE scripts with brief summaries) is only provided in the printed edition of this book because we already provide a better online interface to the information at the NSE Documentation Portal .",
+      "score": 0.08910408874127028
+    },
+    {
+      "id": "D671",
+      "title": "Nmap Book | Nmap Network Scanning",
+      "url": "https://nmap.org/book/man-book.html",
+      "excerpt": "Nmap Book While this reference guide details all material Nmap options, it can't fully demonstrate how to apply those features to quickly solve real-world tasks. For that, we released Nmap Network Scanning: The Official Nmap Project Guide to Network Discovery and Security Scanning . Topics include subverting firewalls and intrusion detection systems, optimizing Nmap performance, and automating common networking tasks with the Nmap Scripting Engine. Hints and instructions are provided for common Nmap tasks such as taking network inventory, penetration testing, detecting rogue wireless access points, and quashing network worm outbreaks. Examples and diagrams show actual communication on the wire. More than half of the book is available free online. See https://nmap.org/book for more information.",
+      "score": 0.07802709411647338
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "The book is intended for anyone using Wireshark [D017]. It covers all basic features and some advanced features, but its coverage is not exhaustive because of Wireshark’s complexity [D017].",
+      "finished": true,
+      "usage": {
+        "input": 1264,
+        "output": 45,
+        "total": 1309,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 11912000,
+      "ms": 1912,
+      "attempts": [
+        {
+          "id": "04c1aa7bf6d049e393c3a9876a3f10e8",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1264,
+            "output": 45,
+            "total": 1309,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -96584000,
+          "nanousd": 11912000,
+          "ms": 1908
+        }
+      ],
+      "request": "647a498ba0b05e91032e86e18d760b986ebc1ab76d6a25fbc6b1275f902a184d",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D017"
+      ],
+      "documents": [
+        "D017",
+        "D045",
+        "D022",
+        "D456",
+        "D671"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D017 supports the audience and limited coverage of advanced features.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

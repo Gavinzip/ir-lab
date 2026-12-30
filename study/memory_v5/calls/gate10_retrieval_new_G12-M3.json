@@ -1,0 +1,37 @@
+{
+  "request": "41acf464b88113f5e16242a68fc7388f3677a35b15cdf5196c09c7378423cf16",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File Save As uses Ctrl + Shift + S [D182]; Edit Configuration Profiles uses Ctrl + Shift + A [D189]. Both use Ctrl and Shift, but differ in the final letter.",
+    "finished": true,
+    "usage": {
+      "input": 1303,
+      "output": 43,
+      "total": 1346,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1518000,
+    "ms": 4694,
+    "attempts": [
+      {
+        "id": "d1d315d9a5664804960395359eaa59ef",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1303,
+          "output": 43,
+          "total": 1346,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11727000,
+        "nanousd": 1518000,
+        "ms": 4684
+      }
+    ],
+    "request": "41acf464b88113f5e16242a68fc7388f3677a35b15cdf5196c09c7378423cf16"
+  }
+}

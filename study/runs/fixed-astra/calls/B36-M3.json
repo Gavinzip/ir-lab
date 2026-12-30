@@ -1,0 +1,37 @@
+{
+  "request": "9b8f4a26363b996404431143fe36568c1b062fa358291cc198d3051106a97724",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Checked: Wireshark exports or prints all tabs in the Packet Bytes pane, each preceded by its tab label [D389].\n\nUnchecked: Wireshark exports or prints only the first tab, containing frame data directly from the capture file, excluding secondary data such as decrypted, reassembled, or aligned data [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1571,
+      "output": 69,
+      "total": 1640,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15328000,
+    "ms": 2425,
+    "attempts": [
+      {
+        "id": "4232265ad1ba476b807d5156b05da8fd",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1571,
+          "output": 69,
+          "total": 1640,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100936000,
+        "nanousd": 15328000,
+        "ms": 2420
+      }
+    ],
+    "request": "9b8f4a26363b996404431143fe36568c1b062fa358291cc198d3051106a97724"
+  }
+}

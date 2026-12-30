@@ -1,0 +1,37 @@
+{
+  "request": "42c38b30d26fda04b85dda7ace804672ab04f63a1a1814844c47c69456b84f02",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Right-click in the Packet Diagram pane. [D280]",
+    "finished": true,
+    "usage": {
+      "input": 1530,
+      "output": 16,
+      "total": 1546,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1610000,
+    "ms": 1445,
+    "attempts": [
+      {
+        "id": "e693dc53e4c84b6eb12fa7c77e725d40",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1530,
+          "output": 16,
+          "total": 1546,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12708000,
+        "nanousd": 1610000,
+        "ms": 1413
+      }
+    ],
+    "request": "42c38b30d26fda04b85dda7ace804672ab04f63a1a1814844c47c69456b84f02"
+  }
+}

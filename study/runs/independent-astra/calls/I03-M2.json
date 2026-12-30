@@ -1,0 +1,37 @@
+{
+  "request": "8abd07e1e3ddf89e9450364d1d9cb597c640e138e67ed28cb6f6dc749b29e3bb",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The statusbar edit icon uses the Capture File Properties dialog to add a comment to the capture file [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1718,
+      "output": 27,
+      "total": 1745,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14824000,
+    "ms": 2398,
+    "attempts": [
+      {
+        "id": "0d28de6376604d5abb4b48244c548690",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1718,
+          "output": 27,
+          "total": 1745,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101880000,
+        "nanousd": 14824000,
+        "ms": 2393
+      }
+    ],
+    "request": "8abd07e1e3ddf89e9450364d1d9cb597c640e138e67ed28cb6f6dc749b29e3bb"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "id": "I04",
+  "phase": "independent",
+  "question": "Which resolution does Wireshark recommend for a Windows display?",
+  "docs": [
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.1473981281824705
+    },
+    {
+      "id": "D120",
+      "title": "2.4. Building from source under Windows",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallWinBuild.html",
+      "excerpt": "2.4. Building from source under Windows Chapter 2. Building and Installing Wireshark Next 2.4. Building from source under Windows We strongly recommend using the binary installer for Windows unless you want to start developing Wireshark on the Windows platform. For further information how to obtain sources and build Wireshark for Windows from the sources see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows You may also want to have a look at the Development Wiki ( https://wiki.wireshark.org/Development ) for the latest available development documentation. Prev Up Next 2.3. Installing Wireshark under Windows Home 2.5. Installing Wireshark under macOS",
+      "score": 0.1419457318998945
+    },
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.12984635142331843
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.12640416451184758
+    },
+    {
+      "id": "D458",
+      "title": "Chapter 7. Advanced Topics",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterAdvanced.html",
+      "excerpt": "Chapter 7. Advanced Topics Prev Next Chapter 7. Advanced Topics 7.1. Introduction 7.2. Following Protocol Streams 7.3. Show Packet Bytes 7.4. Expert Information 7.4.1. Expert Information Entries 7.4.2. The “Expert Information” Dialog 7.4.3. “Colorized” Protocol Details Tree 7.4.4. “Expert” Packet List Column (Optional) 7.5. TCP Analysis 7.6. Time Stamps 7.6.1. Wireshark Internals 7.6.2. Capture File Formats 7.6.3. Accuracy 7.7. Time Zones 7.7.1. Wireshark and Time Zones 7.8. Packet Reassembly 7.8.1. What Is It? 7.8.2. How Wireshark Handles It 7.8.3. TCP Reassembly 7.9. Name Resolution 7.9.1. Name Resolution Drawbacks 7.9.2. Ethernet Name Resolution (MAC Layer) 7.9.3. IP Name Resolution (Network Layer) 7.9.4. TCP/UDP Port Name Resolution (Transport Layer) 7.9.5. VLAN ID Resolution 7.9.6. SS7 Point Code Resolution 7.10. Checksums 7.10.1. Wireshark Checksum Validation 7.10.2. Checksum Offloading 7.10.3. Partial Checksums 7.1. Introduction This chapter will describe some of Wireshark’s advanced features. Prev Next 6.13. Time Shifting Packets Home 7.2. Following Protocol Streams",
+      "score": 0.12334531728595396
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Wireshark recommends a Windows display resolution of 1280 × 1024 pixels or higher.",
+      "finished": true,
+      "usage": {
+        "input": 53,
+        "output": 69,
+        "total": 122,
+        "cached": 0,
+        "reasoning": 43
+      },
+      "nanousd": 3184000,
+      "ms": 2628,
+      "attempts": [
+        {
+          "id": "4a8c345611d74a8b9135ca30b4c10576",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 53,
+            "output": 69,
+            "total": 122,
+            "cached": 0,
+            "reasoning": 43
+          },
+          "held": 0,
+          "delta": -57152000,
+          "nanousd": 3184000,
+          "ms": 2622
+        }
+      ],
+      "request": "bd8462adce5fcc5c0f4ac78f1c19d752c18629196e2b1a8e247a79981d24c9f9",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1504,
+        "output": 8,
+        "total": 1512,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12352000,
+      "ms": 1883,
+      "attempts": [
+        {
+          "id": "9c67688a9512493e8e6e95746eba733a",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1504,
+            "output": 8,
+            "total": 1512,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -96088000,
+          "nanousd": 12352000,
+          "ms": 1875
+        }
+      ],
+      "request": "bf78fe72d0fd16494f7407a04e4c08f448cbe0fa607434916f3101bbe9212280",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D107",
+        "D120",
+        "D161",
+        "D141",
+        "D458"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1504,
+        "output": 8,
+        "total": 1512,
+        "cached": 1193,
+        "reasoning": 0
+      },
+      "nanousd": 3285200,
+      "ms": 1530,
+      "attempts": [
+        {
+          "id": "62a45fa7fadc416e879fbd049daf108c",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1504,
+            "output": 8,
+            "total": 1512,
+            "cached": 1193,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -105154800,
+          "nanousd": 3285200,
+          "ms": 1521
+        }
+      ],
+      "request": "bf78fe72d0fd16494f7407a04e4c08f448cbe0fa607434916f3101bbe9212280",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D107",
+        "D120",
+        "D161",
+        "D141",
+        "D458"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "The direct answer has both dimensions and the minimum qualifier. Both retrieval answers decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

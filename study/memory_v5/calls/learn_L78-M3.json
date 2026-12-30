@@ -1,0 +1,37 @@
+{
+  "request": "17441cab7f2e954e8bdd73894827d52c788003afd9912e3425d8264586a6b818",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go → Go to Packet opens a toolbar where you can enter a packet number and jump to that packet [D433]. Help → FAQs opens a web browser showing various FAQs [D248].",
+    "finished": true,
+    "usage": {
+      "input": 1567,
+      "output": 42,
+      "total": 1609,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1777000,
+    "ms": 1644,
+    "attempts": [
+      {
+        "id": "3fa77ad15f0c41eeb290914f4144a607",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1567,
+          "output": 42,
+          "total": 1609,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12142000,
+        "nanousd": 1777000,
+        "ms": 1632
+      }
+    ],
+    "request": "17441cab7f2e954e8bdd73894827d52c788003afd9912e3425d8264586a6b818"
+  }
+}

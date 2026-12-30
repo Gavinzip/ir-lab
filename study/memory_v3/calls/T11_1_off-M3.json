@@ -1,0 +1,37 @@
+{
+  "request": "0adeab21f79d9d9b11c1f2d2ad920e4545126210f093ba19c24f9992bcaabe1e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Clicking Cancel applies your changes and closes the Capture Options dialog [D310].",
+    "finished": true,
+    "usage": {
+      "input": 1555,
+      "output": 20,
+      "total": 1575,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13240000,
+    "ms": 1707,
+    "attempts": [
+      {
+        "id": "c5b3be8d0fef4496a8a455229e61dd89",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1555,
+          "output": 20,
+          "total": 1575,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101384000,
+        "nanousd": 13240000,
+        "ms": 1699
+      }
+    ],
+    "request": "0adeab21f79d9d9b11c1f2d2ad920e4545126210f093ba19c24f9992bcaabe1e"
+  }
+}

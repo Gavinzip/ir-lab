@@ -1,0 +1,37 @@
+{
+  "request": "3d6cc6371d2b1fae86b36755739b66c2cd85b66fb088feffc4687415da0e10e8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go Back moves backward in packet history; Go Forward moves forward. Both work like browser page-history controls [D433].\n\nHolding Alt (Option on macOS) changes either command to navigate selection history instead [D254].",
+    "finished": true,
+    "usage": {
+      "input": 1413,
+      "output": 48,
+      "total": 1461,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1653000,
+    "ms": 1692,
+    "attempts": [
+      {
+        "id": "123198cc0c524079bca193e1c6ee6216",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1413,
+          "output": 48,
+          "total": 1461,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11951000,
+        "nanousd": 1653000,
+        "ms": 1687
+      }
+    ],
+    "request": "3d6cc6371d2b1fae86b36755739b66c2cd85b66fb088feffc4687415da0e10e8"
+  }
+}

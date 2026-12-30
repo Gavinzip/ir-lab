@@ -1,0 +1,37 @@
+{
+  "request": "f3236f9b5c982fda9c87b23815f567057fa98ec77066b5404a834cdf86a183a9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the action, dialog, and side, all supported by D285.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1494,
+      "output": 34,
+      "total": 1528,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1664000,
+    "ms": 2000,
+    "attempts": [
+      {
+        "id": "8d4dbf714a084ea0bf87c58a9adc09d3",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1494,
+          "output": 34,
+          "total": 1528,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11968000,
+        "nanousd": 1664000,
+        "ms": 1933
+      }
+    ],
+    "request": "f3236f9b5c982fda9c87b23815f567057fa98ec77066b5404a834cdf86a183a9"
+  }
+}

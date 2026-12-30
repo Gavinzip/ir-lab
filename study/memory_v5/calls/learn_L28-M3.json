@@ -1,0 +1,37 @@
+{
+  "request": "b3a2ab1ea794bcce087d2131fd60bc68d79ed029c85f2ec6c66a94ddb3d566be",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go → Go to Packet lets you enter a packet number and jump directly to that packet. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1534,
+      "output": 26,
+      "total": 1560,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1664000,
+    "ms": 1377,
+    "attempts": [
+      {
+        "id": "dcd96e98fdd4478785000fa9d83116d3",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1534,
+          "output": 26,
+          "total": 1560,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12027000,
+        "nanousd": 1664000,
+        "ms": 1364
+      }
+    ],
+    "request": "b3a2ab1ea794bcce087d2131fd60bc68d79ed029c85f2ec6c66a94ddb3d566be"
+  }
+}

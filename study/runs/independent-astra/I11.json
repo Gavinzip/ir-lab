@@ -1,0 +1,236 @@
+{
+  "id": "I11",
+  "phase": "independent",
+  "question": "What amount of RAM and available disk space are listed under Microsoft Windows in Wireshark system requirements?",
+  "docs": [
+    {
+      "id": "D066",
+      "title": "1.3. System Requirements",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "excerpt": "1.3. System Requirements Chapter 1. Introduction Next 1.3. System Requirements The amount of resources Wireshark needs depends on your environment and on the size of the capture file you are analyzing. The values below should be fine for small to medium-sized capture files no more than a few hundred MB. Larger capture files will require more memory and disk space. Busy networks mean large captures A busy network can produce huge capture files. Capturing on even a 100 megabit network can produce hundreds of megabytes of capture data in a short time. A computer with a fast processor, and lots of memory and disk space is always a good idea. If Wireshark runs out of memory it will crash. See https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark",
+      "score": 0.18451277026272628
+    },
+    {
+      "id": "D127",
+      "title": "2.5. Installing Wireshark under macOS",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "excerpt": "official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for more details. Prev Up Next 2.4. Building from source under Windows Home 2.6. Installing the binaries under UNIX",
+      "score": 0.12533701002308228
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.12124369155158486
+    },
+    {
+      "id": "D120",
+      "title": "2.4. Building from source under Windows",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallWinBuild.html",
+      "excerpt": "2.4. Building from source under Windows Chapter 2. Building and Installing Wireshark Next 2.4. Building from source under Windows We strongly recommend using the binary installer for Windows unless you want to start developing Wireshark on the Windows platform. For further information how to obtain sources and build Wireshark for Windows from the sources see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows You may also want to have a look at the Development Wiki ( https://wiki.wireshark.org/Development ) for the latest available development documentation. Prev Up Next 2.3. Installing Wireshark under Windows Home 2.5. Installing Wireshark under macOS",
+      "score": 0.0924521038118573
+    },
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found at https://www.wireshark.org/download/src/all-versions/ . Both are GPG-signed and include verification instructions for Windows, Linux, and macOS. As noted above, you can also verify downloads on Windows and macOS using the code signature validation features on those systems. Prev Up Next Chapter 1. Introduction Home 1.3. System Requirements",
+      "score": 0.09068634251870848
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "500 MB of available RAM and 500 MB of available disk space.",
+      "finished": true,
+      "usage": {
+        "input": 61,
+        "output": 113,
+        "total": 174,
+        "cached": 0,
+        "reasoning": 93
+      },
+      "nanousd": 5008000,
+      "ms": 3414,
+      "attempts": [
+        {
+          "id": "8b6158d76f494c24817436732c2332bf",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 61,
+            "output": 113,
+            "total": 174,
+            "cached": 0,
+            "reasoning": 93
+          },
+          "held": 0,
+          "delta": -55712000,
+          "nanousd": 5008000,
+          "ms": 3406
+        }
+      ],
+      "request": "9e33628151a77a0d687d9e419a35bb0cc9dddf05aa5a577af244c4fb7490efdd",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1502,
+        "output": 8,
+        "total": 1510,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12336000,
+      "ms": 1748,
+      "attempts": [
+        {
+          "id": "a1de8d41736b40a49f0296b6cc2e255b",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1502,
+            "output": 8,
+            "total": 1510,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100416000,
+          "nanousd": 12336000,
+          "ms": 1739
+        }
+      ],
+      "request": "883db5f81b45fdec04d7d69625a177c239d794b23d3106f1c20835374c711146",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D066",
+        "D127",
+        "D107",
+        "D120",
+        "D059"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1502,
+        "output": 8,
+        "total": 1510,
+        "cached": 1191,
+        "reasoning": 0
+      },
+      "nanousd": 3284400,
+      "ms": 1514,
+      "attempts": [
+        {
+          "id": "bb9762a444534b6aa5a3777592169ce7",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1502,
+            "output": 8,
+            "total": 1510,
+            "cached": 1191,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -109467600,
+          "nanousd": 3284400,
+          "ms": 1507
+        }
+      ],
+      "request": "883db5f81b45fdec04d7d69625a177c239d794b23d3106f1c20835374c711146",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D066",
+        "D127",
+        "D107",
+        "D120",
+        "D059"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "Both requested amounts and units match in M1. Additional capture storage is context beyond the two amounts. M2 and M3 decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

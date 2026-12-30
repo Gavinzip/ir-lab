@@ -1,0 +1,37 @@
+{
+  "request": "cbda8eb3c5db20d96658eaf61f5361b67747712d7273f88f214e98ae260c7382",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Marked packets: A black background overrides coloring rules [D438]. “Marked packets” prints only marked packets within the selected scope [D384]. Closing the capture clears the marks; they aren’t saved [D438].\n\nIgnored packets: A white background and grey foreground override coloring rules [D443]. “Remove ignored packets” excludes ignored packets from printing [D384]. Closing the capture clears the ignored state; it isn’t saved [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1542,
+      "output": 94,
+      "total": 1636,
+      "cached": 1227,
+      "reasoning": 0
+    },
+    "nanousd": 1692700,
+    "ms": 2082,
+    "attempts": [
+      {
+        "id": "8be28a2c0dfc47cc808b93344247da7a",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1542,
+          "output": 94,
+          "total": 1636,
+          "cached": 1227,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27215300,
+        "nanousd": 1692700,
+        "ms": 2076
+      }
+    ],
+    "request": "cbda8eb3c5db20d96658eaf61f5361b67747712d7273f88f214e98ae260c7382"
+  }
+}

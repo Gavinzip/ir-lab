@@ -1,0 +1,37 @@
+{
+  "request": "3d512c7f54d30077f0da1e6ebbabb421d71a0cd9fc2bd8d44c892eb112e09660",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Bookmarks: Manages or selects saved filters in the Filter toolbar. [D259]\n\nGo to Packet toolbar: Appears between the main toolbar and the packet list. Open it via Go → Go to packet. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1551,
+      "output": 50,
+      "total": 1601,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1801000,
+    "ms": 1826,
+    "attempts": [
+      {
+        "id": "86f729b21e1a46849bdd516a2b613372",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1551,
+          "output": 50,
+          "total": 1601,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12471000,
+        "nanousd": 1801000,
+        "ms": 1749
+      }
+    ],
+    "request": "3d512c7f54d30077f0da1e6ebbabb421d71a0cd9fc2bd8d44c892eb112e09660"
+  }
+}

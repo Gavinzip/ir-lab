@@ -1,0 +1,37 @@
+{
+  "request": "496664220cbd8c3b7137a4d8ec330cbcc7af42b9fed652b9e619e0e286b0d303",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Gerald Combs initially developed Wireshark. Richard Sharpe originally developed the Wireshark User’s Guide, with contributions from Ed Warnicke.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 87,
+      "total": 143,
+      "cached": 0,
+      "reasoning": 51
+    },
+    "nanousd": 3928000,
+    "ms": 3041,
+    "attempts": [
+      {
+        "id": "b00bdfb35c6244b4b38ea2496e4ba0a8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 87,
+          "total": 143,
+          "cached": 0,
+          "reasoning": 51
+        },
+        "held": 0,
+        "delta": -56544000,
+        "nanousd": 3928000,
+        "ms": 3039
+      }
+    ],
+    "request": "496664220cbd8c3b7137a4d8ec330cbcc7af42b9fed652b9e619e0e286b0d303"
+  }
+}

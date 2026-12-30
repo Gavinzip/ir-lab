@@ -1,0 +1,37 @@
+{
+  "request": "a6e336df37552a7df297e6d7d5036e53635af5be85366b52eedf7bc163010b05",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Find in selected Packet is available for a single selected packet. If the selection becomes multiple, the checkbox is disabled and in-packet highlights are removed [D428].\n\nIn Packet Bytes, holding Ctrl while moving the mouse temporarily keeps the highlighted field from changing. For a permanent change, toggle hover highlighting in the context menu; the setting is stored in the selected profile’s recent file [D274].",
+    "finished": true,
+    "usage": {
+      "input": 1343,
+      "output": 83,
+      "total": 1426,
+      "cached": 1340,
+      "reasoning": 0
+    },
+    "nanousd": 485000,
+    "ms": 2231,
+    "attempts": [
+      {
+        "id": "413b7779f8794081beef578722dbd4d0",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1343,
+          "output": 83,
+          "total": 1426,
+          "cached": 1340,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13222000,
+        "nanousd": 485000,
+        "ms": 2220
+      }
+    ],
+    "request": "a6e336df37552a7df297e6d7d5036e53635af5be85366b52eedf7bc163010b05"
+  }
+}

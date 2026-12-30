@@ -1,0 +1,77 @@
+{
+  "id": "B38",
+  "phase": "dev",
+  "question": "Zxqvnrul?",
+  "docs": [],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 27700,
+      "ms": 572,
+      "attempts": [
+        {
+          "id": "4a21b0647bf0400baab6cc3a8b0ffa30",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -812800,
+          "nanousd": 27700,
+          "ms": 567
+        }
+      ],
+      "request": "a9166bae8ec10d5dd91cdae3bfdd84c3752fb1b7b400687bc754bb3a288bb86a",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No matching document and no invented answer.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

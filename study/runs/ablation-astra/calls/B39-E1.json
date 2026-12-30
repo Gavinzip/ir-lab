@@ -1,0 +1,37 @@
+{
+  "request": "98c244cfc0e0dcfd1e74a9db646b7cd857798cf7e671adff8a246a34b9208ef6",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "If Wireshark runs out of memory, it will crash. [D066]",
+    "finished": true,
+    "usage": {
+      "input": 1206,
+      "output": 21,
+      "total": 1227,
+      "cached": 1134,
+      "reasoning": 0
+    },
+    "nanousd": 1869600,
+    "ms": 1686,
+    "attempts": [
+      {
+        "id": "3e0319d3390a4c87a14653e9d8f87bd3",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1206,
+          "output": 21,
+          "total": 1227,
+          "cached": 1134,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100218400,
+        "nanousd": 1869600,
+        "ms": 1679
+      }
+    ],
+    "request": "98c244cfc0e0dcfd1e74a9db646b7cd857798cf7e671adff8a246a34b9208ef6"
+  }
+}

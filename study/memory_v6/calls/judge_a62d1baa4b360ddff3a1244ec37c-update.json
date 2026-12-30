@@ -1,0 +1,37 @@
+{
+  "request": "6457dacffbf0eea198cf92f64ee18db2ccfd9ee07144648b451a9599723f5936",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer gives both preview examples and accurately describes removal from exports and printing, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1444,
+      "output": 35,
+      "total": 1479,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1619000,
+    "ms": 2110,
+    "attempts": [
+      {
+        "id": "b7375cd4e0604c07ae649689375ba52f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1444,
+          "output": 35,
+          "total": 1479,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12342000,
+        "nanousd": 1619000,
+        "ms": 2081
+      }
+    ],
+    "request": "6457dacffbf0eea198cf92f64ee18db2ccfd9ee07144648b451a9599723f5936"
+  }
+}

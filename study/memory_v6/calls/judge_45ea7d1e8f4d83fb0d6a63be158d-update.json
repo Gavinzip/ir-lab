@@ -1,0 +1,37 @@
+{
+  "request": "bec0ca9292a098929d92263fc89803641c079e6681b63ae042054808fe13a708",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the marking benefit and both typical additional tab data sources, with supported extra details.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1406,
+      "output": 36,
+      "total": 1442,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1586000,
+    "ms": 1767,
+    "attempts": [
+      {
+        "id": "99b77e5713ca4d958aa70f2e76a3e396",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1406,
+          "output": 36,
+          "total": 1442,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12354000,
+        "nanousd": 1586000,
+        "ms": 1744
+      }
+    ],
+    "request": "bec0ca9292a098929d92263fc89803641c079e6681b63ae042054808fe13a708"
+  }
+}

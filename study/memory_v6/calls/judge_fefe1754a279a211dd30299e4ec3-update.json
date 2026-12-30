@@ -1,0 +1,37 @@
+{
+  "request": "99d15a7e5036ada2e88367ba31c900884ae9f609a3f2b12b145d96ba4e216e30",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes all three clipboard representations, and the cited excerpt supports each claim.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1346,
+      "output": 33,
+      "total": 1379,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1511000,
+    "ms": 1830,
+    "attempts": [
+      {
+        "id": "bd6c08b082824065b84e68336b66491a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1346,
+          "output": 33,
+          "total": 1379,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12075000,
+        "nanousd": 1511000,
+        "ms": 1760
+      }
+    ],
+    "request": "99d15a7e5036ada2e88367ba31c900884ae9f609a3f2b12b145d96ba4e216e30"
+  }
+}

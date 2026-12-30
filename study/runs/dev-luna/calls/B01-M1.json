@@ -1,0 +1,37 @@
+{
+  "request": "a0271ca6721687106b2894668e5b39ec3e85a9fec145198aa011d3c231c4084b",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Peter Wu",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 420,
+      "total": 477,
+      "cached": 0,
+      "reasoning": 412
+    },
+    "nanousd": 215700,
+    "ms": 4470,
+    "attempts": [
+      {
+        "id": "59994c1f1b374d218fa6e47e9e431d30",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 420,
+          "total": 477,
+          "cached": 0,
+          "reasoning": 412
+        },
+        "held": 0,
+        "delta": -538100,
+        "nanousd": 215700,
+        "ms": 4469
+      }
+    ],
+    "request": "a0271ca6721687106b2894668e5b39ec3e85a9fec145198aa011d3c231c4084b"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "47fa4a1bd68e1a322624f1526e64633136d0525eebbccaa8c22f97a673f981e2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File → Print opens the Print dialog to print packets, with settings for what gets printed [D379].\n\nGo → Go to Packet opens a toolbar where you can enter a packet number and jump to that packet [D433].",
+    "finished": true,
+    "usage": {
+      "input": 1476,
+      "output": 49,
+      "total": 1525,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1721000,
+    "ms": 1794,
+    "attempts": [
+      {
+        "id": "64513538807a4141a9b9c6ed9c2fe9df",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1476,
+          "output": 49,
+          "total": 1525,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11994000,
+        "nanousd": 1721000,
+        "ms": 1731
+      }
+    ],
+    "request": "47fa4a1bd68e1a322624f1526e64633136d0525eebbccaa8c22f97a673f981e2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "92a3034637c89251ab45e7a386f0efb600d61d5e18cd8eea302ab4286caa50d7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Marking a packet makes it easier to find later in a large capture file. Marked packets appear with a black background, but the mark is lost when the file is closed. [D438]\n\nAdditional Packet Bytes tabs show secondary data sources, typically data reassembled from multiple packets or decrypted data. Click a tab to view its data source. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1508,
+      "output": 77,
+      "total": 1585,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1893000,
+    "ms": 2044,
+    "attempts": [
+      {
+        "id": "9288f92972a7478cae9ed3f650468400",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1508,
+          "output": 77,
+          "total": 1585,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12508000,
+        "nanousd": 1893000,
+        "ms": 2026
+      }
+    ],
+    "request": "92a3034637c89251ab45e7a386f0efb600d61d5e18cd8eea302ab4286caa50d7"
+  }
+}

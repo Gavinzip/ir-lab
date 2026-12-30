@@ -1,0 +1,692 @@
+{
+  "summary": {
+    "v1": {
+      "source_hits": 32,
+      "sources": 39,
+      "all_anchors": 22,
+      "answerable": 33,
+      "words": 26111,
+      "gains": [],
+      "losses": []
+    },
+    "weighted": {
+      "source_hits": 32,
+      "sources": 39,
+      "all_anchors": 22,
+      "answerable": 33,
+      "words": 26111,
+      "gains": [
+        "B24"
+      ],
+      "losses": [
+        "B20"
+      ]
+    },
+    "phrase": {
+      "source_hits": 32,
+      "sources": 39,
+      "all_anchors": 22,
+      "answerable": 33,
+      "words": 26111,
+      "gains": [
+        "B24"
+      ],
+      "losses": [
+        "B20"
+      ]
+    },
+    "compact": {
+      "source_hits": 32,
+      "sources": 39,
+      "all_anchors": 18,
+      "answerable": 33,
+      "words": 18531,
+      "gains": [
+        "B24"
+      ],
+      "losses": [
+        "B05",
+        "B18",
+        "B20",
+        "B33",
+        "B39"
+      ]
+    }
+  },
+  "items": {
+    "B01": {
+      "ids": [
+        "D029",
+        "D017",
+        "D010",
+        "D296",
+        "D071"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B02": {
+      "ids": [
+        "D379",
+        "D384",
+        "D389",
+        "D438",
+        "D203"
+      ],
+      "v1": [
+        "which packets will be exported or printed",
+        "which parts of dissection"
+      ],
+      "weighted": [
+        "which packets will be exported or printed",
+        "which parts of dissection"
+      ],
+      "phrase": [
+        "which packets will be exported or printed",
+        "which parts of dissection"
+      ],
+      "compact": [
+        "which packets will be exported or printed",
+        "which parts of dissection"
+      ]
+    },
+    "B03": {
+      "ids": [
+        "D010",
+        "D035",
+        "D296",
+        "D141",
+        "D041"
+      ],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    },
+    "B04": {
+      "ids": [
+        "D147",
+        "D087",
+        "D127",
+        "D141",
+        "D107"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B05": {
+      "ids": [
+        "D073",
+        "D315",
+        "D066",
+        "D147",
+        "D161"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": [
+        "minimum of 18 months"
+      ]
+    },
+    "B06": {
+      "ids": [
+        "D017",
+        "D045",
+        "D022",
+        "D456",
+        "D671"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B07": {
+      "ids": [
+        "D433",
+        "D154",
+        "D300",
+        "D259",
+        "D403"
+      ],
+      "v1": [
+        "quick access to frequently used items",
+        "edit and apply display filters"
+      ],
+      "weighted": [
+        "quick access to frequently used items",
+        "edit and apply display filters"
+      ],
+      "phrase": [
+        "quick access to frequently used items",
+        "edit and apply display filters"
+      ],
+      "compact": [
+        "quick access to frequently used items",
+        "edit and apply display filters"
+      ]
+    },
+    "B08": {
+      "ids": [
+        "D029",
+        "D017",
+        "D087",
+        "D456",
+        "D141"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B09": {
+      "ids": [
+        "D433",
+        "D203",
+        "D977",
+        "D254",
+        "D161"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B10": {
+      "ids": [
+        "D296",
+        "D127",
+        "D161",
+        "D107",
+        "D197"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B11": {
+      "ids": [
+        "D060",
+        "D074",
+        "D280",
+        "D018",
+        "D081"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B12": {
+      "ids": [
+        "D248",
+        "D127",
+        "D175",
+        "D107",
+        "D154"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B13": {
+      "ids": [
+        "D060",
+        "D088",
+        "D018",
+        "D074",
+        "D081"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B14": {
+      "ids": [
+        "D248",
+        "D017",
+        "D242",
+        "D379",
+        "D296"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B15": {
+      "ids": [
+        "D127",
+        "D059",
+        "D120",
+        "D101",
+        "D147"
+      ],
+      "v1": [
+        "x64.exe",
+        "signed by Wireshark Foundation"
+      ],
+      "weighted": [
+        "x64.exe",
+        "signed by Wireshark Foundation"
+      ],
+      "phrase": [
+        "x64.exe",
+        "signed by Wireshark Foundation"
+      ],
+      "compact": [
+        "x64.exe",
+        "signed by Wireshark Foundation"
+      ]
+    },
+    "B16": {
+      "ids": [
+        "D433",
+        "D300",
+        "D428",
+        "D154",
+        "D403"
+      ],
+      "v1": [
+        "between the main toolbar and the packet list"
+      ],
+      "weighted": [
+        "between the main toolbar and the packet list"
+      ],
+      "phrase": [
+        "between the main toolbar and the packet list"
+      ],
+      "compact": [
+        "between the main toolbar and the packet list"
+      ]
+    },
+    "B17": {
+      "ids": [
+        "D285",
+        "D154",
+        "D280",
+        "D168",
+        "D291"
+      ],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    },
+    "B18": {
+      "ids": [
+        "D182",
+        "D248",
+        "D017",
+        "D197",
+        "D154"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": [
+        "corresponding capture file directly"
+      ]
+    },
+    "B19": {
+      "ids": [
+        "D285",
+        "D280",
+        "D154",
+        "D291",
+        "D168"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B20": {
+      "ids": [
+        "D384",
+        "D379",
+        "D107",
+        "D154",
+        "D300"
+      ],
+      "v1": [],
+      "weighted": [
+        "twenty to the end"
+      ],
+      "phrase": [
+        "twenty to the end"
+      ],
+      "compact": [
+        "packet number five",
+        "ten to fifteen",
+        "twenty to the end"
+      ]
+    },
+    "B21": {
+      "ids": [
+        "D280",
+        "D154",
+        "D274",
+        "D168",
+        "D269"
+      ],
+      "v1": [
+        "Each line in the packet list"
+      ],
+      "weighted": [
+        "Each line in the packet list"
+      ],
+      "phrase": [
+        "Each line in the packet list"
+      ],
+      "compact": [
+        "Each line in the packet list"
+      ]
+    },
+    "B22": {
+      "ids": [
+        "D379",
+        "D359",
+        "D369",
+        "D182",
+        "D300"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B23": {
+      "ids": [
+        "D161",
+        "D300",
+        "D305",
+        "D107",
+        "D504"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B24": {
+      "ids": [
+        "D453",
+        "D189",
+        "D196",
+        "D393",
+        "D168"
+      ],
+      "v1": [
+        "one packet is used",
+        "two packets are used",
+        "computed linearly"
+      ],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B25": {
+      "ids": [
+        "D280",
+        "D744",
+        "D078",
+        "D154",
+        "D017"
+      ],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    },
+    "B26": {
+      "ids": [
+        "D182",
+        "D359",
+        "D369",
+        "D344",
+        "D379"
+      ],
+      "v1": [
+        "temporary libpcap"
+      ],
+      "weighted": [
+        "temporary libpcap"
+      ],
+      "phrase": [
+        "temporary libpcap"
+      ],
+      "compact": [
+        "temporary libpcap"
+      ]
+    },
+    "B27": {
+      "ids": [
+        "D379",
+        "D602",
+        "D300",
+        "D359",
+        "D418"
+      ],
+      "v1": [
+        "same fields as the packet list",
+        "hex dump of each packet"
+      ],
+      "weighted": [
+        "same fields as the packet list",
+        "hex dump of each packet"
+      ],
+      "phrase": [
+        "same fields as the packet list",
+        "hex dump of each packet"
+      ],
+      "compact": [
+        "same fields as the packet list",
+        "hex dump of each packet"
+      ]
+    },
+    "B28": {
+      "ids": [
+        "D182",
+        "D175",
+        "D203",
+        "D418",
+        "D242"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B29": {
+      "ids": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B30": {
+      "ids": [
+        "D018",
+        "D197",
+        "D081",
+        "D067",
+        "D060"
+      ],
+      "v1": [
+        "one packet in the capture file"
+      ],
+      "weighted": [
+        "one packet in the capture file"
+      ],
+      "phrase": [
+        "one packet in the capture file"
+      ],
+      "compact": [
+        "one packet in the capture file"
+      ]
+    },
+    "B31": {
+      "ids": [
+        "D359",
+        "D296",
+        "D182",
+        "D300",
+        "D248"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B32": {
+      "ids": [
+        "D433",
+        "D300",
+        "D154",
+        "D196",
+        "D428"
+      ],
+      "v1": [
+        "cannot be customized",
+        "hidden using the View menu"
+      ],
+      "weighted": [
+        "cannot be customized",
+        "hidden using the View menu"
+      ],
+      "phrase": [
+        "cannot be customized",
+        "hidden using the View menu"
+      ],
+      "compact": [
+        "cannot be customized",
+        "hidden using the View menu"
+      ]
+    },
+    "B33": {
+      "ids": [
+        "D060",
+        "D074",
+        "D264",
+        "D081",
+        "D067"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": [
+        "← and → to switch"
+      ]
+    },
+    "B34": {
+      "ids": [
+        "D197",
+        "D791",
+        "D088",
+        "D018",
+        "D081"
+      ],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    },
+    "B35": {
+      "ids": [
+        "D300",
+        "D384",
+        "D438",
+        "D359",
+        "D296"
+      ],
+      "v1": [
+        "number of dropped packets"
+      ],
+      "weighted": [
+        "number of dropped packets"
+      ],
+      "phrase": [
+        "number of dropped packets"
+      ],
+      "compact": [
+        "number of dropped packets"
+      ]
+    },
+    "B36": {
+      "ids": [
+        "D389",
+        "D428",
+        "D379",
+        "D384",
+        "D453"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": []
+    },
+    "B37": {
+      "ids": [
+        "D456",
+        "D017",
+        "D296",
+        "D015",
+        "D141"
+      ],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    },
+    "B38": {
+      "ids": [],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    },
+    "B39": {
+      "ids": [
+        "D161",
+        "D066",
+        "D107",
+        "D059",
+        "D087"
+      ],
+      "v1": [],
+      "weighted": [],
+      "phrase": [],
+      "compact": [
+        "it will crash"
+      ]
+    },
+    "B40": {
+      "ids": [
+        "D554",
+        "D594",
+        "D328",
+        "D217",
+        "D107"
+      ],
+      "v1": null,
+      "weighted": null,
+      "phrase": null,
+      "compact": null
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "3efffefb182e75cf1debfa9790946d99bea0b79a60d399fa4be80a81dd7d84ce",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The Wireshark guide identifies three ways to merge capture files [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1529,
+      "output": 20,
+      "total": 1549,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3258000,
+    "ms": 1275,
+    "attempts": [
+      {
+        "id": "f657b9eaf7aa40e983ab328a0cc585a2",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1529,
+          "output": 20,
+          "total": 1549,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24992000,
+        "nanousd": 3258000,
+        "ms": 1270
+      }
+    ],
+    "request": "3efffefb182e75cf1debfa9790946d99bea0b79a60d399fa4be80a81dd7d84ce"
+  }
+}

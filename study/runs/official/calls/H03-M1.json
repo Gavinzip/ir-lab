@@ -1,0 +1,37 @@
+{
+  "request": "0fa1cbcd3b50e64d80eb94732ef245a9e8c3c312e133e597f5239f19988b0cf7",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Conversations shows who is communicating with whom, listing pairs of endpoints and their traffic statistics, such as packets, bytes, and duration.\n\nProtocol Hierarchy shows which protocols are present in the capture, organized by protocol layers, along with packet counts, byte counts, and percentages.\n\nIn short, Conversations focuses on communication between endpoints, while Protocol Hierarchy focuses on the distribution of protocols in the captured traffic.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 84,
+      "total": 143,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3832000,
+    "ms": 2753,
+    "attempts": [
+      {
+        "id": "56ab912cb022409da128cb746a14ee5c",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 84,
+          "total": 143,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -56800000,
+        "nanousd": 3832000,
+        "ms": 2746
+      }
+    ],
+    "request": "0fa1cbcd3b50e64d80eb94732ef245a9e8c3c312e133e597f5239f19988b0cf7"
+  }
+}

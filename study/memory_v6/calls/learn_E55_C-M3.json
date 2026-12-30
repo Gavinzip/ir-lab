@@ -1,0 +1,37 @@
+{
+  "request": "1997c1125e2329d09f25f59ee26ebf9b6456287465ee0e1833a9215e670c85aa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "First column: Shows how each packet relates to the selected packet. For example, a selected DNS request has a rightward arrow, and its response has a leftward arrow [D264].\n\nRead filter: Specifies a filter used when opening the new file. It uses display-filter syntax; the field turns green for a valid filter and red for an invalid one [D349].",
+    "finished": true,
+    "usage": {
+      "input": 1547,
+      "output": 79,
+      "total": 1626,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1942000,
+    "ms": 3324,
+    "attempts": [
+      {
+        "id": "8bec2a9e474b44cc8f6b9b682e148baf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1547,
+          "output": 79,
+          "total": 1626,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12375000,
+        "nanousd": 1942000,
+        "ms": 3302
+      }
+    ],
+    "request": "1997c1125e2329d09f25f59ee26ebf9b6456287465ee0e1833a9215e670c85aa"
+  }
+}

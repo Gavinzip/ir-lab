@@ -1,0 +1,37 @@
+{
+  "request": "eb5516a5dfc54ad7188ec239d886bc2c690426192f141575dc53ae4af3450035",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"compare\",\"which\",\"format\"],\"lesson\":\"Distinguish which packets are selected from what packet details and bytes are printed.\"}",
+    "finished": true,
+    "usage": {
+      "input": 451,
+      "output": 128,
+      "total": 579,
+      "cached": 0,
+      "reasoning": 89
+    },
+    "nanousd": 109100,
+    "ms": 1121,
+    "attempts": [
+      {
+        "id": "d5b43d4c65cc47a5b00e7386f7b86040",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 451,
+          "output": 128,
+          "total": 579,
+          "cached": 0,
+          "reasoning": 89
+        },
+        "held": 0,
+        "delta": -825500,
+        "nanousd": 109100,
+        "ms": 1119
+      }
+    ],
+    "request": "eb5516a5dfc54ad7188ec239d886bc2c690426192f141575dc53ae4af3450035"
+  }
+}

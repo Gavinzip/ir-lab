@@ -1,0 +1,37 @@
+{
+  "request": "60171e79b7071d785886da853e09424674ee70d17200b6f50d53c4836e9e01ca",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both the display-filter exception and the Time column marker, supported by D448.\"}",
+    "finished": true,
+    "usage": {
+      "input": 958,
+      "output": 36,
+      "total": 994,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1138000,
+    "ms": 2575,
+    "attempts": [
+      {
+        "id": "1dfc175a14e2486da19692a485e5314d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 958,
+          "output": 36,
+          "total": 994,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10886000,
+        "nanousd": 1138000,
+        "ms": 2561
+      }
+    ],
+    "request": "60171e79b7071d785886da853e09424674ee70d17200b6f50d53c4836e9e01ca"
+  }
+}

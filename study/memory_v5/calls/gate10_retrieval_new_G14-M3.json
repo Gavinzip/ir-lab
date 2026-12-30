@@ -1,0 +1,37 @@
+{
+  "request": "80ccaf5537a499e3a6f1d5940f1064751f08c14815b8f555451bf40755a4face",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Created is the file’s creation time [D369]; Last Modified is the last time the file was modified [D369]. The final line describes the currently used directory where all files in the file set can be found [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1259,
+      "output": 51,
+      "total": 1310,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1514000,
+    "ms": 2120,
+    "attempts": [
+      {
+        "id": "1aa81edbdfdf40f080b88d59e333d7ce",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1259,
+          "output": 51,
+          "total": 1310,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11532000,
+        "nanousd": 1514000,
+        "ms": 2109
+      }
+    ],
+    "request": "80ccaf5537a499e3a6f1d5940f1064751f08c14815b8f555451bf40755a4face"
+  }
+}

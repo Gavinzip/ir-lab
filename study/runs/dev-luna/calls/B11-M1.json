@@ -1,0 +1,37 @@
+{
+  "request": "e01fdecaf90149d60fdcf26b67117d7910dc6fb7a25725cf1bbc1654d988a357",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "It has three panes: Request, Response, and Details.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 242,
+      "total": 301,
+      "cached": 0,
+      "reasoning": 224
+    },
+    "nanousd": 126900,
+    "ms": 1738,
+    "attempts": [
+      {
+        "id": "79178ece9c454a55918b6236006dc173",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 242,
+          "total": 301,
+          "cached": 0,
+          "reasoning": 224
+        },
+        "held": 0,
+        "delta": -628800,
+        "nanousd": 126900,
+        "ms": 1736
+      }
+    ],
+    "request": "e01fdecaf90149d60fdcf26b67117d7910dc6fb7a25725cf1bbc1654d988a357"
+  }
+}

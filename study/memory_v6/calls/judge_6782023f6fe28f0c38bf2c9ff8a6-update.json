@@ -1,0 +1,37 @@
+{
+  "request": "2c2cb69a5a0f60bd50b535d05668b1f34ab0c2b627869a74d098322720283420",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt states that the entry field background turns red if the syntax check fails.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1261,
+      "output": 33,
+      "total": 1294,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1426000,
+    "ms": 1572,
+    "attempts": [
+      {
+        "id": "9c1eb21feda547019534438e6391f69a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1261,
+          "output": 33,
+          "total": 1294,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11727000,
+        "nanousd": 1426000,
+        "ms": 1536
+      }
+    ],
+    "request": "2c2cb69a5a0f60bd50b535d05668b1f34ab0c2b627869a74d098322720283420"
+  }
+}

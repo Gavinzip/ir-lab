@@ -1,0 +1,37 @@
+{
+  "request": "26c315d7a4cfa36026c6022b16a9821ac50acc2ba268a3dab176c167d53600bd",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"many\",\"location\",\"year\"],\"lesson\":\"verify that the reported count applies to both the requested location and year before answering.\"}",
+    "finished": true,
+    "usage": {
+      "input": 439,
+      "output": 39,
+      "total": 478,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5072000,
+    "ms": 1810,
+    "attempts": [
+      {
+        "id": "b83a28ff40954585abf122e5f5dab755",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 439,
+          "output": 39,
+          "total": 478,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -68744000,
+        "nanousd": 5072000,
+        "ms": 1808
+      }
+    ],
+    "request": "26c315d7a4cfa36026c6022b16a9821ac50acc2ba268a3dab176c167d53600bd"
+  }
+}

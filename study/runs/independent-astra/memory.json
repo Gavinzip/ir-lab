@@ -1,0 +1,23 @@
+[
+  {
+    "id": "L1",
+    "keywords": [
+      "differ",
+      "compare",
+      "difference"
+    ],
+    "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+    "source": "B02"
+  },
+  {
+    "id": "L2",
+    "keywords": [
+      "frequency",
+      "often",
+      "range",
+      "units"
+    ],
+    "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+    "source": "B04"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "request": "46a883ffaaee47298f87cfae9ac54f19f8c7a9713037f7e459e44202ccfffc81",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark’s packet list represents individual captured packets [D197], while mitmproxy’s default flow list represents HTTP exchanges, adding a row when a new request arrives [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1555,
+      "output": 42,
+      "total": 1597,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3530000,
+    "ms": 1460,
+    "attempts": [
+      {
+        "id": "acf0c6f96420462abacde10af9137b1c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1555,
+          "output": 42,
+          "total": 1597,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25480000,
+        "nanousd": 3530000,
+        "ms": 1455
+      }
+    ],
+    "request": "46a883ffaaee47298f87cfae9ac54f19f8c7a9713037f7e459e44202ccfffc81"
+  }
+}

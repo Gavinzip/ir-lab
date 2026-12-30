@@ -1,0 +1,37 @@
+{
+  "request": "f24d4e7f40d97e6c2888c4eb567b2f750c10b086cd6b2e81e461bef4eaa2db87",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"sources\":[\"A01\",\"B18\",\"B36\"],\"skill\":\"both\",\"lesson\":\"Check each alternative for its immediate action, resulting state and secondary effects, cite each separately and abstain from unsupported distinctions.\",\"apply_when\":\"contrasting the effects of alternative operations or opposing control states\",\"avoid_when\":\"asking only about available choices or prerequisites for an operation\",\"keywords\":[\"changes\",\"effects\",\"resets\",\"clears\",\"applies\",\"checking\",\"unchecking\",\"opens\"],\"avoid\":[\"prerequisites\",\"requirements\",\"availability\",\"limitations\"]}",
+    "finished": true,
+    "usage": {
+      "input": 882,
+      "output": 112,
+      "total": 994,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 11536000,
+    "ms": 5534,
+    "attempts": [
+      {
+        "id": "91ca4d7b2cf24e949057dd37d0588366",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 882,
+          "output": 112,
+          "total": 994,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -80256000,
+        "nanousd": 11536000,
+        "ms": 5528
+      }
+    ],
+    "request": "f24d4e7f40d97e6c2888c4eb567b2f750c10b086cd6b2e81e461bef4eaa2db87"
+  }
+}

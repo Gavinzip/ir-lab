@@ -1,0 +1,37 @@
+{
+  "request": "bcfca7eabb37f4534f042b75e6cb90d4bbc9710dddf3991a41a27250a3a1c23a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Some capture formats may be unavailable depending on the types of packets captured. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1388,
+      "output": 22,
+      "total": 1410,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1498000,
+    "ms": 1263,
+    "attempts": [
+      {
+        "id": "6011eaec03684062b0bebe0686d2ec6b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1388,
+          "output": 22,
+          "total": 1410,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12150000,
+        "nanousd": 1498000,
+        "ms": 1244
+      }
+    ],
+    "request": "bcfca7eabb37f4534f042b75e6cb90d4bbc9710dddf3991a41a27250a3a1c23a"
+  }
+}

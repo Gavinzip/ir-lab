@@ -1,0 +1,13 @@
+id	target	name	question	answer
+P01	state	準備與套用	Compare Prepare as Filter and Apply as Filter in Wireshark's Analyze menu. What happens to the filter string and when does filtering take effect?	兩者都能更改字串。Prepare 未立即生效，Apply 立即生效。
+P02	scope	標記與摘要	Compare Marked packets in Packet Range and Packet summary line in Packet Format when exporting Wireshark packet dissections. What does each option include?	只選已標記封包，摘要列輸出每包在清單的摘要。
+P03	none	標記與忽略的用途	Compare why a Wireshark user might mark a packet versus ignore a packet during analysis.	標記方便日後尋找，忽略時視為封包不存在。
+P04	state	輸入與生效	Does editing a valid display filter in Wireshark Filter Input immediately apply it, and which key can activate it?	編輯不會立即生效，要按 Enter 或 Return。
+P05	scope	範圍與內容	How do I restrict a Wireshark export to the selected packet and include the contents of its Packet Details tree?	用 Selected packet 限定單包，啟用 Packet details 輸出詳情樹。
+P06	none	最近與書籤	Compare Recent and Bookmarks on the Wireshark Filter toolbar. Which lists recently applied filters and which manages saved filters?	Recent 列出最近套用的篩選器，Bookmarks 管理已儲存的篩選器。
+P07	state	按鈕與編輯	How does pressing a Wireshark filter button differ from typing a valid display filter in the edit area in terms of immediate application?	按篩選按鈕即生效，編輯後仍需套用。
+P08	scope	畫面與清單	Compare the role of display filters with the Packet Bytes pane in Wireshark. Which controls the visible packets and which displays data for one selected packet?	篩選器選可見封包，Bytes 顯示所選封包資料。
+P09	none	標記能否保留	What happens to marked packet information when a Wireshark capture file is closed?	標記資訊不儲存，關閉就遺失。
+P10	none	無答案的比較	Compare the student ratings for Wireshark Packet Format frame and Packet Range frame in the campus Print dialog usability survey.	拒答
+P11	state	準備篩選器	What happens to the current display filter string when Wireshark Prepare as Filter is chosen, and is it applied immediately?	能替換或附加字串，但不立即套用。
+P12	none	無答案的統計	What was the median student rating for the Wireshark Packet Diagram pane context menu in the 2025 class survey?	拒答

@@ -1,0 +1,247 @@
+{
+  "id": "I15",
+  "phase": "independent",
+  "question": "Compare the printing cost in TWD of the Packet Details tree and Packet Bytes output on the library printer.",
+  "docs": [
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "5.8. Printing Packets Chapter 5. File Input, Output, And Printing Next 5.8. Printing Packets To print packets, select the File → Print…​ menu item. Wireshark will display the “Print” dialog box as shown below. It’s easy to waste paper doing this Printed output can contain lots of text, particularly if you print packet details and bytes. 5.8.1. The “Print” Dialog Box Figure 5.16. The “Print” dialog box The “Print” dialog box shows a preview area which shows the result of changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the",
+      "score": 0.13184684104976854
+    },
+    {
+      "id": "D389",
+      "title": "5.10. The Packet Format Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketFormatSection.html",
+      "excerpt": "5.10. The Packet Format Frame Chapter 5. File Input, Output, And Printing Next 5.10. The Packet Format Frame The packet format frame is also a part of the “ Export Packet Dissections ” and “ Print ” dialog boxes. You can use it to specify which parts of dissection are exported or printed. Figure 5.18. The “Packet Format” frame Each of the settings below corresponds to the packet list, packet detail, and packet bytes in the main window. Packet summary line Export or print each summary line as shown in the “Packet List” pane. Include column headings Include the column headers before each packet summary line. Packet details Export or print the contents of the “Packet Details” tree. All collapsed Export or print as if the “Packet Details” tree is in the “all collapsed” state. As displayed Export or print each packet as if its “Packet Details” tree were expanded",
+      "score": 0.10852761497657963
+    },
+    {
+      "id": "D393",
+      "title": "Chapter 6. Working With Captured Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html",
+      "excerpt": "6.8.3. Finding Text in the Single-Packet Window 6.9. Go To A Specific Packet 6.9.1. The “Go Back” Command 6.9.2. The “Go Forward” Command 6.9.3. The “Go to Packet” Toolbar 6.9.4. The “Go to Corresponding Packet” Command 6.9.5. The “Go to First Packet” Command 6.9.6. The “Go to Last Packet” Command 6.10. Marking Packets 6.11. Ignoring Packets 6.12. Time Display Formats And Time References 6.12.1. Packet Time Referencing 6.13. Time Shifting Packets 6.1. Viewing Packets You Have Captured Once you have captured some packets or you have opened a previously saved capture file, you can view the packets that are displayed in the packet list pane by simply clicking on a packet in the packet list pane, which will bring up the selected packet in the tree view and byte view panes. You can then expand any part of the tree to view detailed information about each protocol in each packet.",
+      "score": 0.09142259324056737
+    },
+    {
+      "id": "D269",
+      "title": "3.19. The “Packet Details” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDetailsPaneSection.html",
+      "excerpt": "selected in the “Packet List” pane. The protocol summary lines (subtree labels) and fields of the packet are shown in a tree which can be expanded and collapsed. There is a context menu (right mouse click) available. See details in Figure 6.5, “Pop-up menu of the “Packet Details” pane” . Some protocol fields have special meanings. Generated fields. Wireshark itself will generate additional protocol information which isn’t present in the captured data. This information is enclosed in square brackets (“[” and “]”). Generated information includes response times, TCP analysis, IP geolocation information, and checksum validation. Links. If Wireshark detects a relationship to another packet in the capture file it will generate a link to that packet. Links are underlined and displayed in blue. If you double-click on a link, Wireshark will jump to the corresponding packet. Prev Up Next 3.18. The “Packet List” Pane Home 3.20. The “Packet Bytes” Pane",
+      "score": 0.08570243839239493
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "The main toolbar (see Section 3.16, “The “Main” Toolbar” ) provides quick access to frequently used items from the menu. The filter toolbar (see Section 3.17, “The “Filter” Toolbar” ) allows users to set display filters to filter which packets are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By clicking on packets in this pane you control what is displayed in the other two panes. The packet details pane (see Section 3.19, “The “Packet Details” Pane” ) displays the packet selected in the packet list pane in more detail. The packet bytes pane (see Section 3.20, “The “Packet Bytes” Pane” ) displays the data from the packet selected in the packet list pane, and highlights the field selected in the packet details pane. The packet diagram pane (see Section",
+      "score": 0.08024923432336001
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 62,
+        "output": 8,
+        "total": 70,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 816000,
+      "ms": 1550,
+      "attempts": [
+        {
+          "id": "d959fd351efc4df19a4155504795cddd",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 62,
+            "output": 8,
+            "total": 70,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59864000,
+          "nanousd": 816000,
+          "ms": 1541
+        }
+      ],
+      "request": "f783b99b10faa082438d4ba40339a1158b2b4612850d7f63739476e2c530dd6d",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1626,
+        "output": 8,
+        "total": 1634,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13328000,
+      "ms": 2346,
+      "attempts": [
+        {
+          "id": "88ff5c406b7f4c69b8b77e06adcecbae",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1626,
+            "output": 8,
+            "total": 1634,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102608000,
+          "nanousd": 13328000,
+          "ms": 2336
+        }
+      ],
+      "request": "76c01fb6606d1f8a15472406764f85432473a31be10c7fe4f32edccfd28b1e61",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D379",
+        "D389",
+        "D393",
+        "D269",
+        "D168"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "differ",
+          "compare",
+          "difference"
+        ],
+        "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1647,
+        "output": 8,
+        "total": 1655,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 13496000,
+      "ms": 1237,
+      "attempts": [
+        {
+          "id": "d454018021e94c1bb9d6a91e20678112",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1647,
+            "output": 8,
+            "total": 1655,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -103520000,
+          "nanousd": 13496000,
+          "ms": 1227
+        }
+      ],
+      "request": "708b4841ea2e035f9ca9225881f13757dbf7fd58aea03d34c26ab9d7e5a24cc9",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D379",
+        "D389",
+        "D393",
+        "D269",
+        "D168"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": 0,
+        "grounded": null
+      }
+    },
+    "feedback": "No printing fees or page counts. A lesson on inferring contrasting functions cannot establish prices.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

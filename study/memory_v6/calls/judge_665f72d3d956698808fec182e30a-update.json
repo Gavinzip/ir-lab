@@ -1,0 +1,37 @@
+{
+  "request": "33a8a93f8e3ee8ae06bd56064d9aee6eb2c7eb6b359b29c60fa2e23bad9c0531",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both filter colors and the shared display-filter syntax.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1300,
+      "output": 30,
+      "total": 1330,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1450000,
+    "ms": 1756,
+    "attempts": [
+      {
+        "id": "ea312cb3e3f54d809f426d290c5b450c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1300,
+          "output": 30,
+          "total": 1330,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11907000,
+        "nanousd": 1450000,
+        "ms": 1729
+      }
+    ],
+    "request": "33a8a93f8e3ee8ae06bd56064d9aee6eb2c7eb6b359b29c60fa2e23bad9c0531"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "04972e77ffffe7ee10bac461b8f4b9aa1fbd6c359cfdb1575a646c1baf2f444e",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The default view is a live list of HTTP flows. Each new request appears as a row showing summary details such as the method, host, path, and response status.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 163,
+      "total": 221,
+      "cached": 0,
+      "reasoning": 123
+    },
+    "nanousd": 87300,
+    "ms": 1304,
+    "attempts": [
+      {
+        "id": "a52673b7ffd74aee85895da9d9457e2b",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 163,
+          "total": 221,
+          "cached": 0,
+          "reasoning": 123
+        },
+        "held": 0,
+        "delta": -668100,
+        "nanousd": 87300,
+        "ms": 1302
+      }
+    ],
+    "request": "04972e77ffffe7ee10bac461b8f4b9aa1fbd6c359cfdb1575a646c1baf2f444e"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "96d012d28c4fc445a9ad00f976a3f67f74a86c033103e5c49048d82fee0c94e8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Press Option + Left Arrow to move backward and Option + Right Arrow to move forward in selection history [D168].\n\nIn the toolbar, hold Option while using Go Back or Go Forward to navigate selection history [D254].",
+    "finished": true,
+    "usage": {
+      "input": 1509,
+      "output": 48,
+      "total": 1557,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1749000,
+    "ms": 1869,
+    "attempts": [
+      {
+        "id": "79c6c41689334d08aba21eb8e821e10c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1509,
+          "output": 48,
+          "total": 1557,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12237000,
+        "nanousd": 1749000,
+        "ms": 1847
+      }
+    ],
+    "request": "96d012d28c4fc445a9ad00f976a3f67f74a86c033103e5c49048d82fee0c94e8"
+  }
+}

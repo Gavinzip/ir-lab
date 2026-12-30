@@ -1,0 +1,37 @@
+{
+  "request": "0c8a0c90764961477fa73a2d49c52f29e4f7ce968ac539afc691e0e5d2e6550f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both the package container and the current and earlier default save formats are accurately supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1363,
+      "output": 36,
+      "total": 1399,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1543000,
+    "ms": 1592,
+    "attempts": [
+      {
+        "id": "795be48ccb3b4b859a82b72439429869",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1363,
+          "output": 36,
+          "total": 1399,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11495000,
+        "nanousd": 1543000,
+        "ms": 1559
+      }
+    ],
+    "request": "0c8a0c90764961477fa73a2d49c52f29e4f7ce968ac539afc691e0e5d2e6550f"
+  }
+}

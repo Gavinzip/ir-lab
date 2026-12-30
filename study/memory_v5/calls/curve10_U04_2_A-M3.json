@@ -1,0 +1,37 @@
+{
+  "request": "f6a352e8ea424c217522f861f59601f6b596992b3939ab4c39beec093b8f3b84",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Use “//” as the label separator. The Rabbits and Capybaras examples appear under “Not Squirrels”. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1572,
+      "output": 34,
+      "total": 1606,
+      "cached": 1569,
+      "reasoning": 0
+    },
+    "nanousd": 251450,
+    "ms": 1595,
+    "attempts": [
+      {
+        "id": "ce1cd577c7424e9da0d5cca05e681834",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1572,
+          "output": 34,
+          "total": 1606,
+          "cached": 1569,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14092550,
+        "nanousd": 251450,
+        "ms": 1579
+      }
+    ],
+    "request": "f6a352e8ea424c217522f861f59601f6b596992b3939ab4c39beec093b8f3b84"
+  }
+}

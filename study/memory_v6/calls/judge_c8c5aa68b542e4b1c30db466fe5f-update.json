@@ -1,0 +1,37 @@
+{
+  "request": "3a1836bb9a8d1988f32ac3c5c75dac7e2c391a027ded08e7925df13eefd35c96",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the capture filename and both packet counts, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1324,
+      "output": 35,
+      "total": 1359,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1499000,
+    "ms": 1610,
+    "attempts": [
+      {
+        "id": "0f8a6fc0a5c948eba13b60c237311dcc",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1324,
+          "output": 35,
+          "total": 1359,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11810000,
+        "nanousd": 1499000,
+        "ms": 1583
+      }
+    ],
+    "request": "3a1836bb9a8d1988f32ac3c5c75dac7e2c391a027ded08e7925df13eefd35c96"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "184914c62807362f7c36c29c1fba6f5d77e487ac487159acad835becf2e417ab",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Generated information is added by Wireshark, is not present in the captured data, and appears in square brackets [D269]. Links are generated when Wireshark detects a relationship to another packet in the capture file; they appear blue and underlined [D269]. Double-clicking a link jumps to the corresponding packet [D269]. The Go menu greys out “Go to Linked Packet” when the currently selected protocol field does not correspond to a packet [D203].",
+    "finished": true,
+    "usage": {
+      "input": 1682,
+      "output": 100,
+      "total": 1782,
+      "cached": 1367,
+      "reasoning": 0
+    },
+    "nanousd": 1766700,
+    "ms": 2164,
+    "attempts": [
+      {
+        "id": "fffd3ec395ad49f1b573afa9be99848e",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1682,
+          "output": 100,
+          "total": 1782,
+          "cached": 1367,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27587300,
+        "nanousd": 1766700,
+        "ms": 2154
+      }
+    ],
+    "request": "184914c62807362f7c36c29c1fba6f5d77e487ac487159acad835becf2e417ab"
+  }
+}

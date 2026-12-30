@@ -1,0 +1,37 @@
+{
+  "request": "a36fe24daecd9452add54ccea6260a5a4a296cea2955b5c577aa93e24264f35b",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Use Up and Down to change the focused flow, and Left and Right to switch between panes.",
+    "finished": true,
+    "usage": {
+      "input": 64,
+      "output": 23,
+      "total": 87,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 358000,
+    "ms": 1177,
+    "attempts": [
+      {
+        "id": "f261fba8e40b447b9a07f91197c404f8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 64,
+          "output": 23,
+          "total": 87,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14806000,
+        "nanousd": 358000,
+        "ms": 1174
+      }
+    ],
+    "request": "a36fe24daecd9452add54ccea6260a5a4a296cea2955b5c577aa93e24264f35b"
+  }
+}

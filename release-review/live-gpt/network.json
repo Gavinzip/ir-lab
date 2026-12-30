@@ -1,0 +1,104 @@
+[
+  {
+    "path": "/",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:06:53.449Z"
+  },
+  {
+    "path": "/ask",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:06:53.555Z"
+  },
+  {
+    "path": "/ask",
+    "method": "POST",
+    "status": 200,
+    "time": "2026-12-27T12:06:56.843Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:07:10.583Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "POST",
+    "status": 303,
+    "time": "2026-12-27T12:07:14.123Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:07:14.126Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "POST",
+    "status": 303,
+    "time": "2026-12-27T12:07:28.022Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:07:28.025Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "POST",
+    "status": 303,
+    "time": "2026-12-27T12:07:34.515Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:07:34.518Z"
+  },
+  {
+    "path": "/",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:08:00.405Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:08:00.454Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "POST",
+    "status": 200,
+    "time": "2026-12-27T12:08:01.080Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "POST",
+    "status": 303,
+    "time": "2026-12-27T12:08:08.888Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:08:08.891Z"
+  },
+  {
+    "path": "/",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:08:21.208Z"
+  },
+  {
+    "path": "/ask/learn",
+    "method": "GET",
+    "status": 200,
+    "time": "2026-12-27T12:08:21.271Z"
+  }
+]

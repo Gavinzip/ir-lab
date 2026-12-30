@@ -1,0 +1,37 @@
+{
+  "request": "afb5705ee34420fb57736f3b299fdeb6f6480e519fd0ade4f87f73526334d456",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Bookmarks control lets you manage or select saved filters. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1275,
+      "output": 20,
+      "total": 1295,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1375000,
+    "ms": 3407,
+    "attempts": [
+      {
+        "id": "9e90c3c5e087464180e912b17afc8c36",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1275,
+          "output": 20,
+          "total": 1295,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11837000,
+        "nanousd": 1375000,
+        "ms": 3369
+      }
+    ],
+    "request": "afb5705ee34420fb57736f3b299fdeb6f6480e519fd0ade4f87f73526334d456"
+  }
+}

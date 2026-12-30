@@ -1,0 +1,37 @@
+{
+  "request": "fe040307d88c7ecd800ddfd283e10db483b32af797af6176eb090d3004fee481",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers OK and Cancel for saved filters and OK for macro modifications, with appropriate citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1403,
+      "output": 36,
+      "total": 1439,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1583000,
+    "ms": 2120,
+    "attempts": [
+      {
+        "id": "90c66be93a0848b3abd5b97b2cfca66d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1403,
+          "output": 36,
+          "total": 1439,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12157000,
+        "nanousd": 1583000,
+        "ms": 2098
+      }
+    ],
+    "request": "fe040307d88c7ecd800ddfd283e10db483b32af797af6176eb090d3004fee481"
+  }
+}

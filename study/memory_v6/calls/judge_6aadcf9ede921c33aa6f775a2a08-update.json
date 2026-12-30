@@ -1,0 +1,37 @@
+{
+  "request": "406ab4183e6f6d19dddb31a88b583426fdda92bbb511bb0cdcd0acd914c1727f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately compares both commands, describes closing the current file, and correctly states when Next File is unavailable.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1329,
+      "output": 38,
+      "total": 1367,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1519000,
+    "ms": 1684,
+    "attempts": [
+      {
+        "id": "a13274203476495a96a31fce5bd27fc9",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1329,
+          "output": 38,
+          "total": 1367,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11558000,
+        "nanousd": 1519000,
+        "ms": 1662
+      }
+    ],
+    "request": "406ab4183e6f6d19dddb31a88b583426fdda92bbb511bb0cdcd0acd914c1727f"
+  }
+}

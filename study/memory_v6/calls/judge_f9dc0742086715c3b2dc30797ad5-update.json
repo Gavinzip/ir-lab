@@ -1,0 +1,37 @@
+{
+  "request": "91903d46ffe9fa01902a9dcfe7bbecd60693cdb75ba27b696b0a0d6c7cd79625",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the macOS package container and both default save formats, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1368,
+      "output": 35,
+      "total": 1403,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1543000,
+    "ms": 1561,
+    "attempts": [
+      {
+        "id": "3d7970156ce84699af6cdf1f7c7cf25b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1368,
+          "output": 35,
+          "total": 1403,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11523000,
+        "nanousd": 1543000,
+        "ms": 1541
+      }
+    ],
+    "request": "91903d46ffe9fa01902a9dcfe7bbecd60693cdb75ba27b696b0a0d6c7cd79625"
+  }
+}

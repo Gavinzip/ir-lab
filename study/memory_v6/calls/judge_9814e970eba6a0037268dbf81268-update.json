@@ -1,0 +1,37 @@
+{
+  "request": "aa52ae007fe040fcb22bb14e7ec98707839a11deed8a5a794e4e32baee5a877d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both directions and the focus exception are accurately stated and supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1474,
+      "output": 32,
+      "total": 1506,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1634000,
+    "ms": 1717,
+    "attempts": [
+      {
+        "id": "03bf75bece39489e9edfa06a70b43872",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1474,
+          "output": 32,
+          "total": 1506,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11938000,
+        "nanousd": 1634000,
+        "ms": 1680
+      }
+    ],
+    "request": "aa52ae007fe040fcb22bb14e7ec98707839a11deed8a5a794e4e32baee5a877d"
+  }
+}

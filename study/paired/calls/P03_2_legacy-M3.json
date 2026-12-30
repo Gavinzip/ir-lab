@@ -1,0 +1,37 @@
+{
+  "request": "ed784cfdd5de30e57b9bb0788940d9d31b8e43d8692537e9164fbd075e23ca8b",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Mark a packet to highlight it for later reference or select it for saving, exporting, or printing. Marked packets appear with a black background [D438]. Ignore a packet to exclude it from analysis, making Wireshark behave as though it does not exist. Ignored packets appear with grey text on a white background [D443]. Both states are temporary and are lost when the capture file is closed [D438] [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1568,
+      "output": 93,
+      "total": 1661,
+      "cached": 1253,
+      "reasoning": 0
+    },
+    "nanousd": 6741200,
+    "ms": 2580,
+    "attempts": [
+      {
+        "id": "3b4598485a9d43ed98bbdeb0f89d68ce",
+        "stage": "settle",
+        "label": "paired",
+        "status": "ok",
+        "usage": {
+          "input": 1568,
+          "output": 93,
+          "total": 1661,
+          "cached": 1253,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109562800,
+        "nanousd": 6741200,
+        "ms": 2571
+      }
+    ],
+    "request": "ed784cfdd5de30e57b9bb0788940d9d31b8e43d8692537e9164fbd075e23ca8b"
+  }
+}

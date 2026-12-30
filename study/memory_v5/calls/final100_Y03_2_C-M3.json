@@ -1,0 +1,37 @@
+{
+  "request": "6ac34f23cbc9d20dd8ff450bff7ff5420294b1f7d87e4823c852ee89890c0ccf",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Each packet’s Packet Details tree is exported or printed with the same expansion as the most recently selected packet’s tree [D389]. Include column headings adds column headers before each packet summary line [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1273,
+      "output": 45,
+      "total": 1318,
+      "cached": 1270,
+      "reasoning": 0
+    },
+    "nanousd": 291500,
+    "ms": 1776,
+    "attempts": [
+      {
+        "id": "77b275f0ce4f4cae88668ad8f2d4f2a0",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1273,
+          "output": 45,
+          "total": 1318,
+          "cached": 1270,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12995500,
+        "nanousd": 291500,
+        "ms": 1758
+      }
+    ],
+    "request": "6ac34f23cbc9d20dd8ff450bff7ff5420294b1f7d87e4823c852ee89890c0ccf"
+  }
+}

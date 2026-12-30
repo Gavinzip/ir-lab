@@ -1,0 +1,37 @@
+{
+  "request": "4c20ebae76c89d4ee9a360a5b4d687792b9dd7a7d910f9de2dd350dda232ea6b",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Marked packets: Black background regardless of coloring rules [D438]. The option prints only marked packets [D384]. Closing the capture loses all marks [D438].\n\nRemove ignored packets: Ignored packets have a white background and grey foreground regardless of coloring rules [D443]. The option excludes ignored packets from printed output [D384]. Closing the capture loses all ignored states [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1542,
+      "output": 82,
+      "total": 1624,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15616000,
+    "ms": 2221,
+    "attempts": [
+      {
+        "id": "c2d4d6e9a82e4d0fa29020c817d9733f",
+        "stage": "settle",
+        "label": "memory_hard",
+        "status": "ok",
+        "usage": {
+          "input": 1542,
+          "output": 82,
+          "total": 1624,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100032000,
+        "nanousd": 15616000,
+        "ms": 2214
+      }
+    ],
+    "request": "4c20ebae76c89d4ee9a360a5b4d687792b9dd7a7d910f9de2dd350dda232ea6b"
+  }
+}

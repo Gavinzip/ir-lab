@@ -1,0 +1,37 @@
+{
+  "request": "c89a2779c719432decb1e372f66da335eeee931dc7bc4bdd319bff5ace8c7dfe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpts support both the dialog’s functions and the purpose of macros.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1430,
+      "output": 31,
+      "total": 1461,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1585000,
+    "ms": 2093,
+    "attempts": [
+      {
+        "id": "668d94fbb825429a8e33af15641e5545",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1430,
+          "output": 31,
+          "total": 1461,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12276000,
+        "nanousd": 1585000,
+        "ms": 2032
+      }
+    ],
+    "request": "c89a2779c719432decb1e372f66da335eeee931dc7bc4bdd319bff5ace8c7dfe"
+  }
+}

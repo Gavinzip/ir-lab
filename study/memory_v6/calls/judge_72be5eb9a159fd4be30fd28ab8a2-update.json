@@ -1,0 +1,37 @@
+{
+  "request": "775584400c2a456b0cee8796f8eee286e85f6c7ff383e04f576765a416f0d072",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the packet-per-line mapping and both capacity factors, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1349,
+      "output": 36,
+      "total": 1385,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1529000,
+    "ms": 1611,
+    "attempts": [
+      {
+        "id": "1df47204dfbc40939f8e3e7a554b0289",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1349,
+          "output": 36,
+          "total": 1385,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11783000,
+        "nanousd": 1529000,
+        "ms": 1552
+      }
+    ],
+    "request": "775584400c2a456b0cee8796f8eee286e85f6c7ff383e04f576765a416f0d072"
+  }
+}

@@ -1,0 +1,24 @@
+本機檢索　·　不使用 API
+
+01　檢索
+5 篇文件
+02　技能
+一般回答
+03　記憶
+未命中
+04　生成
+未呼叫
+05　引用
+未檢查
+
+Who converted the Wireshark guide from DocBook/XML to AsciiDoc?
+
+M3　／　檢索 5 篇 · 1.8 ms
+
+檢索結果
+
+以下是本機檢索的摘錄。展開文件編號可核對原文。
+
+技能　evidence-based-answering · 一般規則
+
+記憶　本次未使用策略

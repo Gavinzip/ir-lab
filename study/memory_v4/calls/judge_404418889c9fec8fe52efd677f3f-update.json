@@ -1,0 +1,37 @@
+{
+  "request": "185047a5816bc9b2b976c6aa4b29fbc347bcdb1edd917ed30bb57ba7cef68fe2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the origin, appearance, link behavior, and greying-out condition, with citations supporting each claim.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1360,
+      "output": 40,
+      "total": 1400,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1560000,
+    "ms": 1772,
+    "attempts": [
+      {
+        "id": "941b9db9086e4db6bd331645e494b9a4",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1360,
+          "output": 40,
+          "total": 1400,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11773000,
+        "nanousd": 1560000,
+        "ms": 1748
+      }
+    ],
+    "request": "185047a5816bc9b2b976c6aa4b29fbc347bcdb1edd917ed30bb57ba7cef68fe2"
+  }
+}

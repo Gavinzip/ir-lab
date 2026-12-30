@@ -1,0 +1,37 @@
+{
+  "request": "5a418e150ddb6e7351cd8b5ef642db30b14a45f513815bd06a1036f9a5ea13a0",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Below the ring-buffer limit, a “Next file every” switch creates a new file without replacing any; at the limit, it replaces the oldest capture file [D325].\n\nWireshark finds File Set members by matching the loaded file’s prefix and suffix in its directory. This can merge separate captures with the same naming pattern into one set, or omit members renamed so they no longer match or stored in other directories [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1115,
+      "output": 91,
+      "total": 1206,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3140000,
+    "ms": 2062,
+    "attempts": [
+      {
+        "id": "9e8cd53edebc42d5a0236612ab9ba634",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1115,
+          "output": 91,
+          "total": 1206,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -22088000,
+        "nanousd": 3140000,
+        "ms": 2051
+      }
+    ],
+    "request": "5a418e150ddb6e7351cd8b5ef642db30b14a45f513815bd06a1036f9a5ea13a0"
+  }
+}

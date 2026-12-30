@@ -1,0 +1,37 @@
+{
+  "request": "e1c833a717d9fada9af8cb83b4355bd95fba15cfadce5f7a3029dda15d64dfd3",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The guide identifies two ways to merge capture files.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 271,
+      "total": 327,
+      "cached": 0,
+      "reasoning": 255
+    },
+    "nanousd": 141100,
+    "ms": 2357,
+    "attempts": [
+      {
+        "id": "ac78d3e6ceeb4f5bb18feedd5251faa6",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 271,
+          "total": 327,
+          "cached": 0,
+          "reasoning": 255
+        },
+        "held": 0,
+        "delta": -613500,
+        "nanousd": 141100,
+        "ms": 2353
+      }
+    ],
+    "request": "e1c833a717d9fada9af8cb83b4355bd95fba15cfadce5f7a3029dda15d64dfd3"
+  }
+}

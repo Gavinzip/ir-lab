@@ -1,0 +1,91 @@
+{
+  "id": "A1",
+  "phase": "adapt",
+  "answers": [
+    {
+      "text": "The original name of Wireshark was Ethereal. Version 0.2.0 was released in 1998.",
+      "usage": {
+        "prompt_tokens": 69,
+        "completion_tokens": 29,
+        "total_tokens": 98
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "A1",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 0,
+      "grounded": null
+    },
+    {
+      "text": "The original name of the Wireshark project was Ethereal [D080]. Version 0.2.0 was released in July 1998 [D080].",
+      "usage": {
+        "prompt_tokens": 1524,
+        "completion_tokens": 42,
+        "total_tokens": 1566
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "A1",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D080",
+        "D087",
+        "D147",
+        "D107",
+        "D161"
+      ],
+      "validation": "valid",
+      "cited": [
+        "D080"
+      ],
+      "evidence_sha256": "992d98a94f2f7ea62c47a50a8419d7d2d1aa5f4422acb7b49b390bbdf196c413",
+      "correct": 1,
+      "grounded": 1
+    },
+    {
+      "text": "The original name of Wireshark was Ethereal [D080]. Version 0.2.0 was released in July 1998 [D080].",
+      "usage": {
+        "prompt_tokens": 1524,
+        "completion_tokens": 40,
+        "total_tokens": 1564
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "A1",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D080",
+        "D087",
+        "D147",
+        "D107",
+        "D161"
+      ],
+      "validation": "valid",
+      "cited": [
+        "D080"
+      ],
+      "evidence_sha256": "992d98a94f2f7ea62c47a50a8419d7d2d1aa5f4422acb7b49b390bbdf196c413",
+      "correct": 1,
+      "grounded": 1
+    }
+  ],
+  "review": "D080 supports both the name and the exact month. Retain full date precision for release questions.",
+  "update": {
+    "text": "{\"action\":\"add\",\"keywords\":[\"original\",\"version\",\"released\"],\"lesson\":\"Extract specific identifiers and precise temporal data from provided source text to ensure accuracy.\"}",
+    "usage": {
+      "prompt_tokens": 267,
+      "completion_tokens": 32,
+      "total_tokens": 299
+    },
+    "finish": "stop",
+    "action": "ADD",
+    "reason": "added"
+  }
+}

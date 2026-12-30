@@ -1,0 +1,37 @@
+{
+  "request": "27f8cfecd9048ff74125f4cd6067dea88f7f0f41877bf78cdb4305c4f9446c10",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Wireshark’s packet list shows individual captured packets or frames, typically one row per packet. mitmproxy’s default flow list shows application-level flows—usually an HTTP request paired with its response—not the underlying network packets. A single flow may span many packets.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 156,
+      "total": 216,
+      "cached": 0,
+      "reasoning": 97
+    },
+    "nanousd": 84000,
+    "ms": 1273,
+    "attempts": [
+      {
+        "id": "432e8639bb1d4d93a6339b8c489d7020",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 156,
+          "total": 216,
+          "cached": 0,
+          "reasoning": 97
+        },
+        "held": 0,
+        "delta": -672500,
+        "nanousd": 84000,
+        "ms": 1270
+      }
+    ],
+    "request": "27f8cfecd9048ff74125f4cd6067dea88f7f0f41877bf78cdb4305c4f9446c10"
+  }
+}

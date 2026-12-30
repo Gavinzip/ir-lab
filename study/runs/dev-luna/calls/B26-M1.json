@@ -1,0 +1,37 @@
+{
+  "request": "b7a3c8d305a74043a692c23a404890f0f2236e479fb5027ca4ab87f2ab403fc7",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Wireshark temporarily creates a pcapng capture file.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 117,
+      "total": 173,
+      "cached": 0,
+      "reasoning": 99
+    },
+    "nanousd": 64100,
+    "ms": 1137,
+    "attempts": [
+      {
+        "id": "da3a2aa6ec4a4056b0280a947d5f20c8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 117,
+          "total": 173,
+          "cached": 0,
+          "reasoning": 99
+        },
+        "held": 0,
+        "delta": -691100,
+        "nanousd": 64100,
+        "ms": 1134
+      }
+    ],
+    "request": "b7a3c8d305a74043a692c23a404890f0f2236e479fb5027ca4ab87f2ab403fc7"
+  }
+}

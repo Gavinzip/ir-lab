@@ -1,0 +1,37 @@
+{
+  "request": "c153b253a9804f85951ee5e2c2131ce70e8156ad3417a69bce2e0cc7e29aef6d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The “Page Setup…” control in the Print dialog lets you select the page size and orientation [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1466,
+      "output": 26,
+      "total": 1492,
+      "cached": 1246,
+      "reasoning": 0
+    },
+    "nanousd": 3298400,
+    "ms": 2000,
+    "attempts": [
+      {
+        "id": "37a646802c2a4b4cb8b78c219b7d4d55",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1466,
+          "output": 26,
+          "total": 1492,
+          "cached": 1246,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -105429600,
+        "nanousd": 3298400,
+        "ms": 1993
+      }
+    ],
+    "request": "c153b253a9804f85951ee5e2c2131ce70e8156ad3417a69bce2e0cc7e29aef6d"
+  }
+}

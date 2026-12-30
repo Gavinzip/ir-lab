@@ -1,0 +1,37 @@
+{
+  "request": "b6eb918ac92c17fc6bef2a27299afc5f69663ed9519d40a3e504ba5129fc6b17",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Printed summary line: Contains the same fields as the packet list, with one line per packet. [D379]\n\nShift all packets: The fixed relative offset is entered in hours, minutes, and seconds. [D453]",
+    "finished": true,
+    "usage": {
+      "input": 1420,
+      "output": 49,
+      "total": 1469,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1665000,
+    "ms": 1759,
+    "attempts": [
+      {
+        "id": "04525d4463ee43e4b5948793853e437c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1420,
+          "output": 49,
+          "total": 1469,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12096000,
+        "nanousd": 1665000,
+        "ms": 1738
+      }
+    ],
+    "request": "b6eb918ac92c17fc6bef2a27299afc5f69663ed9519d40a3e504ba5129fc6b17"
+  }
+}

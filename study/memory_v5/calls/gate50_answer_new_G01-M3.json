@@ -1,0 +1,37 @@
+{
+  "request": "3518565c3b01630faf35b2af3ba5ef89ce4d608afd3600e3875aca1348de2bdb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "About Wireshark provides information about how Wireshark is built, which plugins are loaded, and which folders it uses. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1696,
+      "output": 33,
+      "total": 1729,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1861000,
+    "ms": 1434,
+    "attempts": [
+      {
+        "id": "f67d63fb02e646ff9802a3b92124e527",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1696,
+          "output": 33,
+          "total": 1729,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12765000,
+        "nanousd": 1861000,
+        "ms": 1408
+      }
+    ],
+    "request": "3518565c3b01630faf35b2af3ba5ef89ce4d608afd3600e3875aca1348de2bdb"
+  }
+}

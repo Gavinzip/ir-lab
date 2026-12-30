@@ -1,0 +1,37 @@
+{
+  "request": "99021407def91b9170566aa4eacb67abda64d9d643a81447a2afba71e549eb32",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"range\",\"units\",\"release\"],\"lesson\":\"Check both range endpoints, the time unit, and any qualification when reporting a release frequency.\"}",
+    "finished": true,
+    "usage": {
+      "input": 397,
+      "output": 104,
+      "total": 501,
+      "cached": 0,
+      "reasoning": 61
+    },
+    "nanousd": 917000,
+    "ms": 2260,
+    "attempts": [
+      {
+        "id": "b4d558e42a39425f86c8b515d0b7dd8d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 397,
+          "output": 104,
+          "total": 501,
+          "cached": 0,
+          "reasoning": 61
+        },
+        "held": 0,
+        "delta": -8148000,
+        "nanousd": 917000,
+        "ms": 2259
+      }
+    ],
+    "request": "99021407def91b9170566aa4eacb67abda64d9d643a81447a2afba71e549eb32"
+  }
+}

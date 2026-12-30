@@ -1,0 +1,37 @@
+{
+  "request": "10e694c37cc792f9ea9273948cf14921d992dc477b3081119ad0cdd3b1d06e79",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Depending on the libraries included in your Wireshark build, you can choose gzip, LZ4, or Zstandard (zstd) [D354]. Zstandard uses the .zst suffix, for example, capture.pcapng.zst [D354].",
+    "finished": true,
+    "usage": {
+      "input": 1616,
+      "output": 58,
+      "total": 1674,
+      "cached": 1305,
+      "reasoning": 0
+    },
+    "nanousd": 5330000,
+    "ms": 2242,
+    "attempts": [
+      {
+        "id": "2237aea15d214c1e86528879bdf143bb",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 1616,
+          "output": 58,
+          "total": 1674,
+          "cached": 1305,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -108326000,
+        "nanousd": 5330000,
+        "ms": 2232
+      }
+    ],
+    "request": "10e694c37cc792f9ea9273948cf14921d992dc477b3081119ad0cdd3b1d06e79"
+  }
+}

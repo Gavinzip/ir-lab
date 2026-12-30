@@ -1,0 +1,50 @@
+182|File|Open Recent|Clicking on one of the submenu items will open the corresponding capture file directly.
+182|File|Merge|lets you merge a capture file into the currently loaded one.
+182|File|Import from Hex Dump|import a text file containing a hex dump into a new temporary capture.
+182|File|Save As|allows you to save the current capture file to whatever file you would like.
+182|File|List Files|show a list of files in a file set.
+182|File|Export Specified Packets|export all (or some) of the packets in the capture file to file.
+182|File|Print|print all (or some) of the packets in the capture file.
+189|Edit|Copy|copy the packet list, packet detail, or properties of the currently selected packet to the clipboard.
+189|Edit|Find Packet|brings up a toolbar that allows you to find a packet by many criteria.
+189|Edit|Find Next|tries to find the next packet matching the settings
+189|Edit|Find Previous|tries to find the previous packet matching the settings
+189|Edit|Ignore/Unignore Selected|marks the currently selected packet as ignored.
+189|Edit|Set/Unset Time Reference|sets a time reference on the currently selected packet.
+189|Edit|Unset All Time References|removes all time references on the packets.
+189|Edit|Delete All Packet Comments|delete all comments from all packets.
+189|Edit|Configuration Profiles|brings up a dialog box for handling configuration profiles.
+196|View|Main Toolbar|hides or shows the main toolbar
+196|View|Filter Toolbar|hides or shows the filter toolbar
+196|View|Packet List|hides or shows the packet list pane
+196|View|Packet Diagram|hides or shows the packet diagram pane.
+196|View|Edit Resolved Name|manually enter names to resolve IP addresses in the current packet
+196|View|Reset coloring|clears all temporary coloring rules.
+196|View|New Coloring Rule|a new permanent coloring rule can be created based on the currently selected conversation.
+196|View|Coloring Rules|color packets in the packet list pane according to filter expressions you choose.
+196|View|Reload|reload the current capture file.
+196|View|Dissector Tables|Shows tables of subdissector relationships.
+196|View|Supported Protocols|Displays supported protocols and protocol fields.
+203|Go|Go to Packet|specify a packet number, and then goes to that packet.
+203|Go|Next Packet|Move to the next packet in the list.
+203|Go|Previous Packet|Move to the previous packet in the list.
+203|Go|First Packet In Conversation|Move to the first packet in the current conversation.
+203|Go|Last Packet In Conversation|Move to the last packet in the current conversation.
+210|Capture|Options|allows you to configure interfaces and capture options.
+210|Capture|Stop|Stops the currently running capture.
+210|Capture|Capture Filters|allows you to create and edit capture filters.
+217|Analyze|Display Filters|allows you to create and edit display filters.
+217|Analyze|Display Filter Macros|allows you to create and edit display filter macros.
+217|Analyze|Apply as Column|Adds the selected protocol item in the packet details pane as a column to the packet list.
+217|Analyze|Enabled Protocols|Enable or disable various protocol dissectors.
+217|Analyze|Expert Info|Open a window showing expert information found in the capture.
+224|Statistics|Capture File Properties|Show information about the capture file
+224|Statistics|Protocol Hierarchy|Display a hierarchical tree of protocol statistics
+224|Statistics|Service Response Time|Display the time between a request and the corresponding response
+224|Statistics|Distribution|Display a Named Field distribution and entropy
+248|Help|FAQs|starts a Web browser showing various FAQs.
+248|Help|Manual Pages|starts a Web browser showing one of the locally installed html manual pages.
+248|Help|User’s Guide|brings up the Wireshark User’s Guide you’re reading right now.
+398|Packet List column header|Column Preferences|Open the “Preferences” dialog for this column.
+398|Packet List column header|Edit Column|Open the column editor toolbar for this column.
+398|Packet List column header|Resize To Contents|Resize the column to fit its values.

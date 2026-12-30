@@ -1,0 +1,37 @@
+{
+  "request": "c46f9fa01c7c850b298dd6a5a7d133dc39de7c26a265ecaa04c92b2c94740651",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark’s packet list shows one row per captured frame, such as a TCP segment, ACK, or retransmission. Mitmproxy’s default flow list shows one row per proxied application-level exchange, typically an HTTP request with its associated response once received. A single mitmproxy flow can span many packets, and packets that don’t belong to a proxied exchange don’t appear in that list.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 86,
+      "total": 146,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 980000,
+    "ms": 1711,
+    "attempts": [
+      {
+        "id": "e812b6592aa849359553ee8ebccd5ade",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 86,
+          "total": 146,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14152000,
+        "nanousd": 980000,
+        "ms": 1708
+      }
+    ],
+    "request": "c46f9fa01c7c850b298dd6a5a7d133dc39de7c26a265ecaa04c92b2c94740651"
+  }
+}

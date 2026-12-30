@@ -1,0 +1,37 @@
+{
+  "request": "55a3e5d95311f775680da4857bd978dbef39eb1af1f3cd0405bf2aba16c1271b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both methods and the storage location, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1308,
+      "output": 34,
+      "total": 1342,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1478000,
+    "ms": 2209,
+    "attempts": [
+      {
+        "id": "93460ff8d66146f3bf5226a53fc18a31",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1308,
+          "output": 34,
+          "total": 1342,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11831000,
+        "nanousd": 1478000,
+        "ms": 2174
+      }
+    ],
+    "request": "55a3e5d95311f775680da4857bd978dbef39eb1af1f3cd0405bf2aba16c1271b"
+  }
+}

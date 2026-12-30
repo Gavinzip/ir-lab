@@ -1,0 +1,37 @@
+{
+  "request": "cf0aaf8a699fb25e1dae0dedc7d819fa642b4ae549f62e747e833510c1ace732",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The default view shows a list of flows, adding rows as new requests come in. [D060]",
+    "finished": true,
+    "usage": {
+      "input": 1455,
+      "output": 25,
+      "total": 1480,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1580000,
+    "ms": 1464,
+    "attempts": [
+      {
+        "id": "55a482deb0154899b4dd345118510d96",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1455,
+          "output": 25,
+          "total": 1480,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12456000,
+        "nanousd": 1580000,
+        "ms": 1462
+      }
+    ],
+    "request": "cf0aaf8a699fb25e1dae0dedc7d819fa642b4ae549f62e747e833510c1ace732"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "e2d0ced5f13fb965297988136e2bb6fddb70a0ae755f46e677863e1c93f7a994",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Packet 5, packets 10 through 15, and packet 20 through the last packet.",
+    "finished": true,
+    "usage": {
+      "input": 63,
+      "output": 64,
+      "total": 127,
+      "cached": 0,
+      "reasoning": 38
+    },
+    "nanousd": 383000,
+    "ms": 1851,
+    "attempts": [
+      {
+        "id": "f2135e648316435aa5bad4e44b155318",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 63,
+          "output": 64,
+          "total": 127,
+          "cached": 0,
+          "reasoning": 38
+        },
+        "held": 0,
+        "delta": -7163000,
+        "nanousd": 383000,
+        "ms": 1848
+      }
+    ],
+    "request": "e2d0ced5f13fb965297988136e2bb6fddb70a0ae755f46e677863e1c93f7a994"
+  }
+}

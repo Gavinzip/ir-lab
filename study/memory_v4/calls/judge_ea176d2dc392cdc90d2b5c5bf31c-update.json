@@ -1,0 +1,37 @@
+{
+  "request": "569c054e93f22a59c63a677a389c4aa2fd31fc09d2a8b5ef81f61b8b86ab9ff7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the number of dropped packets, as stated in the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1198,
+      "output": 33,
+      "total": 1231,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1363000,
+    "ms": 1899,
+    "attempts": [
+      {
+        "id": "9d970fb06eba421092379bc32a0df138",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1198,
+          "output": 33,
+          "total": 1231,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11436000,
+        "nanousd": 1363000,
+        "ms": 1876
+      }
+    ],
+    "request": "569c054e93f22a59c63a677a389c4aa2fd31fc09d2a8b5ef81f61b8b86ab9ff7"
+  }
+}

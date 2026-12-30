@@ -1,0 +1,37 @@
+{
+  "request": "a0d9c9299acb4df707cc8d7b5891d58b06882334fb08c3ee9e29535367328df2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Depending on the menu item chosen, the current display filter string is replaced or appended to using the selected protocol field. It is not applied immediately. [D217]",
+    "finished": true,
+    "usage": {
+      "input": 1500,
+      "output": 37,
+      "total": 1537,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1685000,
+    "ms": 1608,
+    "attempts": [
+      {
+        "id": "0dd57113ba444818bd4a573d230a61fe",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1500,
+          "output": 37,
+          "total": 1537,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12742000,
+        "nanousd": 1685000,
+        "ms": 1599
+      }
+    ],
+    "request": "a0d9c9299acb4df707cc8d7b5891d58b06882334fb08c3ee9e29535367328df2"
+  }
+}

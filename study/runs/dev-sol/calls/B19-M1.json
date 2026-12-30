@@ -1,0 +1,37 @@
+{
+  "request": "4ed0d1b3c630c64b44f8a2f1a365e0288c272994eef6c546663750d4e7c34604",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The left side shows general status information, such as the capture file name or a message about the current operation. The right side shows packet counts, such as how many were captured, displayed, or marked, and typically the active configuration profile.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 52,
+      "total": 110,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 636000,
+    "ms": 1431,
+    "attempts": [
+      {
+        "id": "c18d3b8b479f483ca1f43b74ac7761b2",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 52,
+          "total": 110,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14466000,
+        "nanousd": 636000,
+        "ms": 1428
+      }
+    ],
+    "request": "4ed0d1b3c630c64b44f8a2f1a365e0288c272994eef6c546663750d4e7c34604"
+  }
+}

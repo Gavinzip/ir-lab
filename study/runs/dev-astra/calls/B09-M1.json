@@ -1,0 +1,37 @@
+{
+  "request": "e139ff5257ab4ad1a70fd0f07688f5b7690c57183192a93f8207f6cfe7849275",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Go Back returns to the previously selected packet in your navigation history.\n\nGo Forward returns to the next packet in your navigation history after you have used Go Back.\n\nBoth commands follow the order in which you visited packets, not their numerical or chronological order in the capture.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 56,
+      "total": 114,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2704000,
+    "ms": 2585,
+    "attempts": [
+      {
+        "id": "bcc95275dddc4bf0815aa3de192f77cd",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 56,
+          "total": 114,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57776000,
+        "nanousd": 2704000,
+        "ms": 2582
+      }
+    ],
+    "request": "e139ff5257ab4ad1a70fd0f07688f5b7690c57183192a93f8207f6cfe7849275"
+  }
+}

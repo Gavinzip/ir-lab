@@ -1,0 +1,37 @@
+{
+  "request": "b2f33eaca5aa05d67036d9b558486e0645a50ad2f98668f980e0bfd4a33b883d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both the customization limitation and the menu option for hiding the toolbar are supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1328,
+      "output": 35,
+      "total": 1363,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1503000,
+    "ms": 1785,
+    "attempts": [
+      {
+        "id": "21b4d0ce9ee444da8bcc371278f7d98f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1328,
+          "output": 35,
+          "total": 1363,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11325000,
+        "nanousd": 1503000,
+        "ms": 1750
+      }
+    ],
+    "request": "b2f33eaca5aa05d67036d9b558486e0645a50ad2f98668f980e0bfd4a33b883d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "c1a030ba4b3d16230c9609ab24e54e7e4b4175ea6188f969faf082136d28a3ae",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the temporary control, persistent context-menu setting, and storage location.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1184,
+      "output": 33,
+      "total": 1217,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1349000,
+    "ms": 2907,
+    "attempts": [
+      {
+        "id": "fffba11f39be4596a38e886cef9014f3",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1184,
+          "output": 33,
+          "total": 1217,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11706000,
+        "nanousd": 1349000,
+        "ms": 2829
+      }
+    ],
+    "request": "c1a030ba4b3d16230c9609ab24e54e7e4b4175ea6188f969faf082136d28a3ae"
+  }
+}

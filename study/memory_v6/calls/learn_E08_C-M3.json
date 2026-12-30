@@ -1,0 +1,37 @@
+{
+  "request": "970087888bce27a85918097bc22fa3bb24eddbb0ccae39ad9a8e6a27f4facf90",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Destination field shows the address where the packet is going [D264].",
+    "finished": true,
+    "usage": {
+      "input": 1381,
+      "output": 19,
+      "total": 1400,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1476000,
+    "ms": 2055,
+    "attempts": [
+      {
+        "id": "53909bd8619e416287b45f5b072c02f8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1381,
+          "output": 19,
+          "total": 1400,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12206000,
+        "nanousd": 1476000,
+        "ms": 2036
+      }
+    ],
+    "request": "970087888bce27a85918097bc22fa3bb24eddbb0ccae39ad9a8e6a27f4facf90"
+  }
+}

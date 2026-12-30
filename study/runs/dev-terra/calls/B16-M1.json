@@ -1,0 +1,37 @@
+{
+  "request": "57a8966ead20742cf33a4d52c55ae98b4abd11a7bfe8e0908e35145755bdb5cf",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Find Packet toolbar appears directly above the packet list pane, below the display filter toolbar.",
+    "finished": true,
+    "usage": {
+      "input": 55,
+      "output": 133,
+      "total": 188,
+      "cached": 0,
+      "reasoning": 109
+    },
+    "nanousd": 720000,
+    "ms": 2788,
+    "attempts": [
+      {
+        "id": "1f2fba96adeb4f3f9c0128730ecaf5b6",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 55,
+          "output": 133,
+          "total": 188,
+          "cached": 0,
+          "reasoning": 109
+        },
+        "held": 0,
+        "delta": -6824000,
+        "nanousd": 720000,
+        "ms": 2786
+      }
+    ],
+    "request": "57a8966ead20742cf33a4d52c55ae98b4abd11a7bfe8e0908e35145755bdb5cf"
+  }
+}

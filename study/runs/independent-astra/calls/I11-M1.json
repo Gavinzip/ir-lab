@@ -1,0 +1,37 @@
+{
+  "request": "9e33628151a77a0d687d9e419a35bb0cc9dddf05aa5a577af244c4fb7490efdd",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "500 MB of available RAM and 500 MB of available disk space.",
+    "finished": true,
+    "usage": {
+      "input": 61,
+      "output": 113,
+      "total": 174,
+      "cached": 0,
+      "reasoning": 93
+    },
+    "nanousd": 5008000,
+    "ms": 3414,
+    "attempts": [
+      {
+        "id": "8b6158d76f494c24817436732c2332bf",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 61,
+          "output": 113,
+          "total": 174,
+          "cached": 0,
+          "reasoning": 93
+        },
+        "held": 0,
+        "delta": -55712000,
+        "nanousd": 5008000,
+        "ms": 3406
+      }
+    ],
+    "request": "9e33628151a77a0d687d9e419a35bb0cc9dddf05aa5a577af244c4fb7490efdd"
+  }
+}

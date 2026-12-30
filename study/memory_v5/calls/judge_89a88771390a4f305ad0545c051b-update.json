@@ -1,0 +1,37 @@
+{
+  "request": "f0c4d0a388f5ebe7e9f5ff5025aaf665b98abaff303a51fc8253747af05fc7c6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the displayed data and selection location, both supported by D280.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1369,
+      "output": 33,
+      "total": 1402,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1534000,
+    "ms": 1542,
+    "attempts": [
+      {
+        "id": "85c5e4314e1841339995671b5b94f9f1",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1369,
+          "output": 33,
+          "total": 1402,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11858000,
+        "nanousd": 1534000,
+        "ms": 1506
+      }
+    ],
+    "request": "f0c4d0a388f5ebe7e9f5ff5025aaf665b98abaff303a51fc8253747af05fc7c6"
+  }
+}

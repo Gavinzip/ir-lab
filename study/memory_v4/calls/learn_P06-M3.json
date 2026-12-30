@@ -1,0 +1,37 @@
+{
+  "request": "8eb17570c6377715c136817f5f4e6f6304c086f1ceea4b3eb796fd874f2d7f33",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Recent lets you select from recently applied filters [D259]. Bookmarks lets you manage or select saved filters [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1565,
+      "output": 29,
+      "total": 1594,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1710000,
+    "ms": 2058,
+    "attempts": [
+      {
+        "id": "d1f5288fa8c942adb26567b8d2a88192",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1565,
+          "output": 29,
+          "total": 1594,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12941000,
+        "nanousd": 1710000,
+        "ms": 2049
+      }
+    ],
+    "request": "8eb17570c6377715c136817f5f4e6f6304c086f1ceea4b3eb796fd874f2d7f33"
+  }
+}

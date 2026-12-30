@@ -1,0 +1,37 @@
+{
+  "request": "dfab9c5875d246bde11af36da3b2d80ad395fc85186d28c877b30d6e483ec3ee",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens the column editor toolbar for that column. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1286,
+      "output": 18,
+      "total": 1304,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1376000,
+    "ms": 1182,
+    "attempts": [
+      {
+        "id": "75e4aa8d3f054f11b647c54f5f40c48c",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1286,
+          "output": 18,
+          "total": 1304,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12046000,
+        "nanousd": 1376000,
+        "ms": 1166
+      }
+    ],
+    "request": "dfab9c5875d246bde11af36da3b2d80ad395fc85186d28c877b30d6e483ec3ee"
+  }
+}

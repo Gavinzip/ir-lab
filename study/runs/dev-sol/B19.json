@@ -1,0 +1,229 @@
+{
+  "id": "B19",
+  "phase": "held",
+  "question": "What do the right and left sides of the Wireshark statusbar generally show?",
+  "docs": [
+    {
+      "id": "D285",
+      "title": "3.22. The Statusbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStatusbarSection.html",
+      "excerpt": "3.22. The Statusbar Chapter 3. User Interface Next 3.22. The Statusbar The statusbar displays informational messages. In general, the left side will show context related information, the middle part will show information about the current capture file, and the right side will show the selected configuration profile. Drag the handles between the text areas to change the size. Figure 3.21. The initial Statusbar This statusbar is shown while no capture file is loaded, e.g., when Wireshark is started. Figure 3.22. The Statusbar with a loaded capture file The colorized bullet…​ on the left shows the highest expert information level found in the currently loaded capture file. Hovering the mouse over this icon will show a description of the expert info level, and clicking the icon will bring up the Expert Information dialog box. For a detailed description of this dialog and each expert level, see Section 7.4, “Expert Information” .",
+      "score": 0.30607668958376716
+    },
+    {
+      "id": "D280",
+      "title": "3.21. The “Packet Diagram” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDiagramPaneSection.html",
+      "excerpt": "3.21. The “Packet Diagram” Pane Chapter 3. User Interface Next 3.21. The “Packet Diagram” Pane The packet diagram pane shows the current packet (selected in the “Packet List” pane) as a diagram, similar to ones used in textbooks and IETF RFCs. Figure 3.20. The “Packet Diagram” pane This pane shows the protocols and top-level protocol fields of the packet selected in the “Packet List” pane as a series of diagrams. There is a context menu (right mouse click) available. For details see Figure 6.7, “Pop-up menu of the “Packet Diagram” pane” . Prev Up Next 3.20. The “Packet Bytes” Pane Home 3.22. The Statusbar",
+      "score": 0.15424477521477598
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.14184182795654954
+    },
+    {
+      "id": "D291",
+      "title": "Chapter 4. Capturing Live Network Data",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterCapture.html",
+      "excerpt": "the running capture 4.11.2. Restart a running capture 4.1. Introduction Capturing live network data is one of the major features of Wireshark. The Wireshark capture engine provides the following features: Capture from different kinds of network hardware such as Ethernet or 802.11. Simultaneously capture from multiple network interfaces. Stop the capture on different triggers such as the amount of captured data, elapsed time, or the number of packets. Simultaneously show decoded packets while Wireshark is capturing. Filter packets, reducing the amount of data to be captured. See Section 4.10, “Filtering while capturing” . Save packets in multiple files while doing a long-term capture, optionally rotating through a fixed number of files (a “ringbuffer”). See Section 4.8, “Capture files and file modes” . The capture engine still lacks the following feature(s): Stop capturing (or perform some other action) depending on the captured data. Prev Next 3.22. The Statusbar Home 4.2. Prerequisites",
+      "score": 0.12863797137591704
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By clicking on packets in this pane you control what is displayed in the other two panes. The packet details pane (see Section 3.19, “The “Packet Details” Pane” ) displays the packet selected in the packet list pane in more detail. The packet bytes pane (see Section 3.20, “The “Packet Bytes” Pane” ) displays the data from the packet selected in the packet list pane, and highlights the field selected in the packet details pane. The packet diagram pane (see Section 3.21, “The “Packet Diagram” Pane” ) displays the packet selected in the packet list as a textbook-style diagram. The statusbar (see Section 3.22, “The Statusbar” ) shows some detailed information about the current program state and the captured data. Tip",
+      "score": 0.12841129434297116
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "The left side shows general status information, such as the capture file name or a message about the current operation. The right side shows packet counts, such as how many were captured, displayed, or marked, and typically the active configuration profile.",
+      "finished": true,
+      "usage": {
+        "input": 58,
+        "output": 52,
+        "total": 110,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 636000,
+      "ms": 1431,
+      "attempts": [
+        {
+          "id": "c18d3b8b479f483ca1f43b74ac7761b2",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 58,
+            "output": 52,
+            "total": 110,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -14466000,
+          "nanousd": 636000,
+          "ms": 1428
+        }
+      ],
+      "request": "4ed0d1b3c630c64b44f8a2f1a365e0288c272994eef6c546663750d4e7c34604",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "The right side generally shows the selected configuration profile [D285]. The left side generally shows context-related information [D285].",
+      "finished": true,
+      "usage": {
+        "input": 1639,
+        "output": 29,
+        "total": 1668,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 3568000,
+      "ms": 1161,
+      "attempts": [
+        {
+          "id": "0aa1cdc1a7c04c599fd62cfaf6006e5a",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1639,
+            "output": 29,
+            "total": 1668,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -25038000,
+          "nanousd": 3568000,
+          "ms": 1158
+        }
+      ],
+      "request": "b9a20a50fcc886ed5142721eddebbdb1ee5fcff52c1566ce90760c657cccd576",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D285"
+      ],
+      "documents": [
+        "D285",
+        "D280",
+        "D154",
+        "D291",
+        "D168"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "The right side generally shows the selected configuration profile [D285], and the left side generally shows context-related information [D285].",
+      "finished": true,
+      "usage": {
+        "input": 1639,
+        "output": 30,
+        "total": 1669,
+        "cached": 1328,
+        "reasoning": 0
+      },
+      "nanousd": 1054800,
+      "ms": 1158,
+      "attempts": [
+        {
+          "id": "8bfef6b32cec407990656c3a3d3549b8",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1639,
+            "output": 30,
+            "total": 1669,
+            "cached": 1328,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -27551200,
+          "nanousd": 1054800,
+          "ms": 1154
+        }
+      ],
+      "request": "b9a20a50fcc886ed5142721eddebbdb1ee5fcff52c1566ce90760c657cccd576",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D285"
+      ],
+      "documents": [
+        "D285",
+        "D280",
+        "D154",
+        "D291",
+        "D168"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D285 explicitly puts packet counts in the middle, not on the right. All direct answers make that additional false claim. RAG correctly locates both requested areas.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

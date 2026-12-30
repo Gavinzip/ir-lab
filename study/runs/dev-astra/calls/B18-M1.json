@@ -1,0 +1,37 @@
+{
+  "request": "7a3782cd5c7cb9c97a2ad803950feac80079901392b36c81c0ae8b512ec74433",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "File > Open displays a dialog to browse for and open a capture file. File > Open Recent lists recently opened capture files so you can reopen one without browsing for it.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 38,
+      "total": 94,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1968000,
+    "ms": 2370,
+    "attempts": [
+      {
+        "id": "488ebc45887f469cb5f1c248b64b6e24",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 38,
+          "total": 94,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58424000,
+        "nanousd": 1968000,
+        "ms": 2368
+      }
+    ],
+    "request": "7a3782cd5c7cb9c97a2ad803950feac80079901392b36c81c0ae8b512ec74433"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "fd0b4cb3ad5957e67f3ebf07747213095a629fff258905d0a869135edabca3ac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It resizes the column to fit its values. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1268,
+      "output": 18,
+      "total": 1286,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1358000,
+    "ms": 2040,
+    "attempts": [
+      {
+        "id": "60563a669c6d41e3acfd2f9240790df9",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1268,
+          "output": 18,
+          "total": 1286,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12063000,
+        "nanousd": 1358000,
+        "ms": 2012
+      }
+    ],
+    "request": "fd0b4cb3ad5957e67f3ebf07747213095a629fff258905d0a869135edabca3ac"
+  }
+}

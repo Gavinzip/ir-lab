@@ -1,0 +1,37 @@
+{
+  "request": "391bb4c3e86d01ed27fdaa7de3150166aa910d43d6af795f878a230571cbf1cf",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies pcapng as Wireshark’s native file format.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1126,
+      "output": 33,
+      "total": 1159,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1291000,
+    "ms": 1619,
+    "attempts": [
+      {
+        "id": "60f57882edbd41e9bf2ba4146a747889",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1126,
+          "output": 33,
+          "total": 1159,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11233000,
+        "nanousd": 1291000,
+        "ms": 1611
+      }
+    ],
+    "request": "391bb4c3e86d01ed27fdaa7de3150166aa910d43d6af795f878a230571cbf1cf"
+  }
+}

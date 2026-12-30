@@ -1,0 +1,37 @@
+{
+  "request": "1b28fc858237f5f5c741632abdd1e39d387c8a41afed6c50dafe52c9b53c8162",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The “Page Setup…” control in the Print dialog sets the page size and orientation. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 25,
+      "total": 1582,
+      "cached": 1554,
+      "reasoning": 0
+    },
+    "nanousd": 28340,
+    "ms": 858,
+    "attempts": [
+      {
+        "id": "5cb0b58caf8a460aa9a1344700864554",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 25,
+          "total": 1582,
+          "cached": 1554,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1378960,
+        "nanousd": 28340,
+        "ms": 854
+      }
+    ],
+    "request": "1b28fc858237f5f5c741632abdd1e39d387c8a41afed6c50dafe52c9b53c8162"
+  }
+}

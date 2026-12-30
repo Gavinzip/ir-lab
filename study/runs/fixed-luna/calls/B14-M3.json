@@ -1,0 +1,37 @@
+{
+  "request": "f7629d867e07d6ec7b4204364a5e8f96c8095d87e8d6bd382e3ff940626dc1fe",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "F1 opens the Wireshark User’s Guide from the Help menu. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1535,
+      "output": 23,
+      "total": 1558,
+      "cached": 1532,
+      "reasoning": 0
+    },
+    "nanousd": 27120,
+    "ms": 902,
+    "attempts": [
+      {
+        "id": "3fde6d5d0bdb48788284d69223d2efcb",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1535,
+          "output": 23,
+          "total": 1558,
+          "cached": 1532,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1390080,
+        "nanousd": 27120,
+        "ms": 898
+      }
+    ],
+    "request": "f7629d867e07d6ec7b4204364a5e8f96c8095d87e8d6bd382e3ff940626dc1fe"
+  }
+}

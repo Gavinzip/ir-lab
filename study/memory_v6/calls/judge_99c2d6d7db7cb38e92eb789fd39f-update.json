@@ -1,0 +1,37 @@
+{
+  "request": "7f51eca35928da6677ac2c61330631b48315d88d900adff3f1b519237acd819e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the hex dump and the corresponding Packet Bytes pane, with support for each claim.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1375,
+      "output": 68,
+      "total": 1443,
+      "cached": 0,
+      "reasoning": 30
+    },
+    "nanousd": 1715000,
+    "ms": 2460,
+    "attempts": [
+      {
+        "id": "4eee09a29a1f441db22dc12e8f52bd36",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1375,
+          "output": 68,
+          "total": 1443,
+          "cached": 0,
+          "reasoning": 30
+        },
+        "held": 0,
+        "delta": -11941000,
+        "nanousd": 1715000,
+        "ms": 2436
+      }
+    ],
+    "request": "7f51eca35928da6677ac2c61330631b48315d88d900adff3f1b519237acd819e"
+  }
+}

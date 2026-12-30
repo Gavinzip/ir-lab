@@ -1,0 +1,37 @@
+{
+  "request": "b887be27d791626b18eda6f3e27f29027d89accde68b6cb47c317b2cf48816b4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It stops the currently running capture. [D210]",
+    "finished": true,
+    "usage": {
+      "input": 1445,
+      "output": 15,
+      "total": 1460,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1520000,
+    "ms": 1242,
+    "attempts": [
+      {
+        "id": "b58115fabf2a4fd984c3bc39135f21fc",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1445,
+          "output": 15,
+          "total": 1460,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12336000,
+        "nanousd": 1520000,
+        "ms": 1229
+      }
+    ],
+    "request": "b887be27d791626b18eda6f3e27f29027d89accde68b6cb47c317b2cf48816b4"
+  }
+}

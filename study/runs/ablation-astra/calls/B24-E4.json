@@ -1,0 +1,37 @@
+{
+  "request": "20194158eb97bed101400b3ed04373af5cba1bb26e3a80f06f83a025e4bcb786",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "One-packet referencing uses the specified absolute date and time of one packet to adjust timestamps for all packets [D453].\n\nTwo-packet referencing uses the specified times of two packets to calculate adjustments for all packets, enabled by checking the additional packet box [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1614,
+      "output": 68,
+      "total": 1682,
+      "cached": 0,
+      "reasoning": 9
+    },
+    "nanousd": 15632000,
+    "ms": 2773,
+    "attempts": [
+      {
+        "id": "1ac29618d1fd4e3d87bc4c8a4241195a",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1614,
+          "output": 68,
+          "total": 1682,
+          "cached": 0,
+          "reasoning": 9
+        },
+        "held": 0,
+        "delta": -101064000,
+        "nanousd": 15632000,
+        "ms": 2766
+      }
+    ],
+    "request": "20194158eb97bed101400b3ed04373af5cba1bb26e3a80f06f83a025e4bcb786"
+  }
+}

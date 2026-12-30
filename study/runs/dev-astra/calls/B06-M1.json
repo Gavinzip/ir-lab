@@ -1,0 +1,37 @@
+{
+  "request": "3abef554eea88225c003e5101aa601ccbd292986226dbc5b37a2fe6e248654e9",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Wireshark book is intended for anyone who needs to use Wireshark, from beginners to experienced network analysts. It provides a practical introduction to using the software but is not intended as a comprehensive reference covering every advanced feature.",
+    "finished": true,
+    "usage": {
+      "input": 62,
+      "output": 136,
+      "total": 198,
+      "cached": 0,
+      "reasoning": 84
+    },
+    "nanousd": 5936000,
+    "ms": 4378,
+    "attempts": [
+      {
+        "id": "cfef3d53adae430983f93f814bf9d2b2",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 62,
+          "output": 136,
+          "total": 198,
+          "cached": 0,
+          "reasoning": 84
+        },
+        "held": 0,
+        "delta": -54736000,
+        "nanousd": 5936000,
+        "ms": 4376
+      }
+    ],
+    "request": "3abef554eea88225c003e5101aa601ccbd292986226dbc5b37a2fe6e248654e9"
+  }
+}

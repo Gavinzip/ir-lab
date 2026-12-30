@@ -1,0 +1,37 @@
+{
+  "request": "58265fc2b568ebc4926ad0d963374fe0c0bb89b73c181c868d8efc47b8a0d14f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "No. Time reference packets remain visible even when a display filter is applied [D448].\n\nTo print all captured packets, select Captured and All packets in the Packet Range frame [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1586,
+      "output": 43,
+      "total": 1629,
+      "cached": 1583,
+      "reasoning": 0
+    },
+    "nanousd": 297150,
+    "ms": 1467,
+    "attempts": [
+      {
+        "id": "9a6ca20b0abc4dc18e2e517f08a1952d",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1586,
+          "output": 43,
+          "total": 1629,
+          "cached": 1583,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14241850,
+        "nanousd": 297150,
+        "ms": 1454
+      }
+    ],
+    "request": "58265fc2b568ebc4926ad0d963374fe0c0bb89b73c181c868d8efc47b8a0d14f"
+  }
+}

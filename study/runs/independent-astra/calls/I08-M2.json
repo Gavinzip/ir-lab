@@ -1,0 +1,37 @@
+{
+  "request": "c0edeae080b0c5c0a5d9e3449883991afa29116e24508f0d5661d75ed0f04570",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Press ? in any mitmproxy view to display all available keyboard shortcuts [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 22,
+      "total": 1579,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13336000,
+    "ms": 2442,
+    "attempts": [
+      {
+        "id": "d9e68955f262498b95612874bfa32284",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 22,
+          "total": 1579,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -99992000,
+        "nanousd": 13336000,
+        "ms": 2437
+      }
+    ],
+    "request": "c0edeae080b0c5c0a5d9e3449883991afa29116e24508f0d5661d75ed0f04570"
+  }
+}

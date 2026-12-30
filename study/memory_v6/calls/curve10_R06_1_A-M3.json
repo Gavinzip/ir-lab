@@ -1,0 +1,37 @@
+{
+  "request": "e1145385eb77da3063904521dcecff5922ab4e5079baad8753a414a853de9996",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Higher levels use more CPU and memory and produce smaller files. Level zero selects the library default, which is 3. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1057,
+      "output": 32,
+      "total": 1089,
+      "cached": 1054,
+      "reasoning": 0
+    },
+    "nanousd": 215700,
+    "ms": 1588,
+    "attempts": [
+      {
+        "id": "1905474128fc4ecea3b3fcdb146b4346",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1057,
+          "output": 32,
+          "total": 1089,
+          "cached": 1054,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11795300,
+        "nanousd": 215700,
+        "ms": 1567
+      }
+    ],
+    "request": "e1145385eb77da3063904521dcecff5922ab4e5079baad8753a414a853de9996"
+  }
+}

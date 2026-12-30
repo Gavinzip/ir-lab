@@ -1,0 +1,37 @@
+{
+  "request": "b4d150e52cc44150ad377516222ad3bacc1b1d083f3994413fab2663191def89",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "File > Open… (Ctrl+O) brings up a dialog to choose a capture file [D182]. File > Open Recent lists recently opened capture files in a submenu and opens the selected file directly [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1664,
+      "output": 48,
+      "total": 1712,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3808000,
+    "ms": 1321,
+    "attempts": [
+      {
+        "id": "50afbf7fa0d64d788e8723f245901808",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1664,
+          "output": 48,
+          "total": 1712,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25158000,
+        "nanousd": 3808000,
+        "ms": 1318
+      }
+    ],
+    "request": "b4d150e52cc44150ad377516222ad3bacc1b1d083f3994413fab2663191def89"
+  }
+}

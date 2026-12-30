@@ -1,0 +1,37 @@
+{
+  "request": "8c0033a5aceb22d151fe5225d8b2992b258e5776e56ae1c8e37b86dd0ff748d5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Wireshark team, a loose group of individuals, handles ongoing development and maintenance. Its members fix bugs and provide new functionality. [D087]",
+    "finished": true,
+    "usage": {
+      "input": 1276,
+      "output": 35,
+      "total": 1311,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1451000,
+    "ms": 1681,
+    "attempts": [
+      {
+        "id": "5b798326abe94aceb47ee020c2751a2d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1276,
+          "output": 35,
+          "total": 1311,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11577000,
+        "nanousd": 1451000,
+        "ms": 1650
+      }
+    ],
+    "request": "8c0033a5aceb22d151fe5225d8b2992b258e5776e56ae1c8e37b86dd0ff748d5"
+  }
+}

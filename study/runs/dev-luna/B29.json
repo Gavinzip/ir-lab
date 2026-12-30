@@ -1,0 +1,218 @@
+{
+  "id": "B29",
+  "phase": "held",
+  "question": "Which two people brainstormed the idea at the start of Frida's history?",
+  "docs": [
+    {
+      "id": "D255",
+      "title": "History | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/history/",
+      "excerpt": "History Frida was born after @oleavr and @hsorbo had been casually brainstorming about how they wish they could turn tedious manual reverse-engineering into something much more fun, productive, and interactive. Having built oSpy and other custom tools to scratch reverse-engineering itches, @oleavr started piecing together frida-gum , a generic cross-platform code-instrumentation library for C. At the time it was limited to hooking functions and providing some tools to help developers write unit-tests for memory leaks and profiling on an extremely granular level. Later it was further improved and used to create Frida. The component frida-core would take care of all the nitty gritty details of injecting shared libraries into arbitrary processes, and maintaining a live two-way channel with the injected code running inside those processes. Inside that payload, frida-gum would take care of hooking functions and providing a scripting runtime using the excellent QuickJS engine. Later, in their not-so-ample spare",
+      "score": 0.18864583316124944
+    },
+    {
+      "id": "D198",
+      "title": "Swift API | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/swift-api/",
+      "excerpt": "Swift API Getting Started Download the Swift release from https://github.com/frida/frida/releases. See the C or JS API pages for similar documentation for now. Please click “ ” above and add an example. Thanks! Back Next",
+      "score": 0.11727591758537095
+    },
+    {
+      "id": "D977",
+      "title": "Introduction | Kali Linux Documentation",
+      "url": "https://www.kali.org/docs/introduction/",
+      "excerpt": "What is Kali Linux & Kali's features Introduction Kali Linux Image Overview What is Kali Linux? Should I Use Kali Linux? Which Image Should I Download? Downloading Kali Linux Download Kali Linux Images Securely Kali's Default Credentials Kali Undercover Kali Press Release Kali Linux History Kali ARM History Kali NetHunter History",
+      "score": 0.10869788998088409
+    },
+    {
+      "id": "D129",
+      "title": "frida-ps | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/frida-ps/",
+      "excerpt": "frida-ps This is a command-line tool for listing processes, which is very useful when interacting with a remote system. You can acquire device id from frida-ls-devices tool. # Connect Frida to an iPad over USB and list running processes $ frida-ps -U # List running applications $ frida-ps -Ua # List installed applications $ frida-ps -Uai # Connect Frida to the specific device $ frida-ps -D 0216027d1d6d3a03 Back Next",
+      "score": 0.10614860202076826
+    },
+    {
+      "id": "D096",
+      "title": "Linux | Frida • A world-class dynamic instrumentation toolkit",
+      "url": "https://frida.re/docs/examples/linux/",
+      "excerpt": "Linux Linux on Docker In order to run Frida using Linux in Docker, you will need to start the container without seccomp, e.g: docker run --security-opt seccomp:unconfined -it <image name> /bin/bash The above will create a container based off of the image you specified, disable seccomp, and run an interactive shell. You can then use frida-trace to test out Frida. Back Next",
+      "score": 0.09458804907829346
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 57,
+        "output": 526,
+        "total": 583,
+        "cached": 0,
+        "reasoning": 516
+      },
+      "nanousd": 268700,
+      "ms": 3422,
+      "attempts": [
+        {
+          "id": "0643c963dc4149dbb4bb7a30b2807992",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 57,
+            "output": 526,
+            "total": 583,
+            "cached": 0,
+            "reasoning": 516
+          },
+          "held": 0,
+          "delta": -485900,
+          "nanousd": 268700,
+          "ms": 3419
+        }
+      ],
+      "request": "59d0112b310892300b9d627caa956f6647034287b82bbff900aac8d19703bf69",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "The idea was brainstormed by @oleavr and @hsorbo. [D255]",
+      "finished": true,
+      "usage": {
+        "input": 1013,
+        "output": 23,
+        "total": 1036,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 112800,
+      "ms": 1329,
+      "attempts": [
+        {
+          "id": "5081f41710b64b77afdee0fb2f26be98",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1013,
+            "output": 23,
+            "total": 1036,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1097500,
+          "nanousd": 112800,
+          "ms": 1324
+        }
+      ],
+      "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "The two people were @oleavr and @hsorbo. [D255]",
+      "finished": true,
+      "usage": {
+        "input": 1013,
+        "output": 21,
+        "total": 1034,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 111800,
+      "ms": 831,
+      "attempts": [
+        {
+          "id": "467d37c496934d9685bd340f0388fb8d",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1013,
+            "output": 21,
+            "total": 1034,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1098500,
+          "nanousd": 111800,
+          "ms": 826
+        }
+      ],
+      "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D255"
+      ],
+      "documents": [
+        "D255",
+        "D198",
+        "D977",
+        "D129",
+        "D096"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D255 expressly credits both handles. The uncited direct name pair does not match both people.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

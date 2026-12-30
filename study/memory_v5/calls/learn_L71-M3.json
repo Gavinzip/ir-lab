@@ -1,0 +1,37 @@
+{
+  "request": "34129b86f0e18917f2b73f091bd2f59251353dad43111c31a697515564da3044",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "View → Edit Resolved Name lets you enter a name to resolve for the selected address [D398]. Analyze → Apply as Column adds the selected protocol item from the packet details pane as a column in the packet list [D217].",
+    "finished": true,
+    "usage": {
+      "input": 1415,
+      "output": 51,
+      "total": 1466,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1670000,
+    "ms": 1650,
+    "attempts": [
+      {
+        "id": "d4757561d66943108ca5ceae01ae2069",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1415,
+          "output": 51,
+          "total": 1466,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11766000,
+        "nanousd": 1670000,
+        "ms": 1610
+      }
+    ],
+    "request": "34129b86f0e18917f2b73f091bd2f59251353dad43111c31a697515564da3044"
+  }
+}

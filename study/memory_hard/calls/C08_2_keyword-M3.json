@@ -1,0 +1,37 @@
+{
+  "request": "bcc9366819fe9c2cc9fd7d86ceba84fee4b6fef460f1a6f7100a2520465b24e4",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Find in selected Packet: If a single selection becomes multiple, the checkbox is disabled and all in-packet highlighting is removed [D428].\n\nPacket Bytes: Holding Ctrl while moving the mouse temporarily freezes the highlighted field [D274]. To permanently enable or disable hover highlighting, use the right-click context menu [D274]. The setting is stored in the selected profile’s recent file [D274].",
+    "finished": true,
+    "usage": {
+      "input": 1344,
+      "output": 83,
+      "total": 1427,
+      "cached": 1029,
+      "reasoning": 0
+    },
+    "nanousd": 6251600,
+    "ms": 2583,
+    "attempts": [
+      {
+        "id": "49432e01481c4d60bc24157fda34a811",
+        "stage": "settle",
+        "label": "memory_hard",
+        "status": "ok",
+        "usage": {
+          "input": 1344,
+          "output": 83,
+          "total": 1427,
+          "cached": 1029,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -103532400,
+        "nanousd": 6251600,
+        "ms": 2572
+      }
+    ],
+    "request": "bcc9366819fe9c2cc9fd7d86ceba84fee4b6fef460f1a6f7100a2520465b24e4"
+  }
+}

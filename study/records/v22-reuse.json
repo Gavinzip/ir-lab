@@ -1,0 +1,97 @@
+{
+  "id": "Q6470abd034",
+  "question": "Compare the Wireshark Main Toolbar and Filter Toolbar.",
+  "docs": [
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.2300394172080638
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.2043449680537112
+    },
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.1990689251763303
+    },
+    {
+      "id": "D259",
+      "title": "3.17. The “Filter” Toolbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFilterToolbarSection.html",
+      "excerpt": "display filter. Applying a display filter on large capture files might take quite a long time. Recent Select from a list of recently applied filters. Add Button Add a new filter button. Squirrels Filter Button Filter buttons are handy shortcuts that apply a display filter as soon as you press them. You can create filter buttons by pressing the + button, right-clicking in the filter button area, or opening the Filter Button section of the Preferences Dialog . The example shows a filter button with the label “Squirrels”. If you have lots of buttons you can arrange them into groups by using “//” as a label separator. For example, if you create buttons named “Not Squirrels // Rabbits” and “Not Squirrels // Capybaras” they will show up in the toolbar under a single button named “Not Squirrels”. Prev Up Next 3.16. The “Main” Toolbar Home 3.18. The “Packet List” Pane",
+      "score": 0.18764016133869063
+    },
+    {
+      "id": "D428",
+      "title": "6.8. Finding Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "excerpt": "6.8. Finding Packets Chapter 6. Working With Captured Packets Next 6.8. Finding Packets You can easily find packets once you have captured some packets or have read in a previously saved capture file. Simply select Edit → Find Packet…​ in the main menu. Wireshark will open a toolbar between the main toolbar and the packet list shown in Figure 6.12, “The “Find Packet” toolbar” . The same toolbar can also search within the currently selected packet: see Section 6.8.2, “Finding Text in the Selected Packet” . 6.8.1. The “Find Packet” Toolbar Figure 6.12. The “Find Packet” toolbar You can search using the following criteria: Display filter Enter a display filter string into the text entry field and click the Find button. + For example, to find the three-way handshake for a connection from host 192.168.0.1, use the following filter string: ip.src==192.168.0.1 and tcp.flags.syn==1 The value to be found will be",
+      "score": 0.1813275823240216
+    }
+  ],
+  "elapsed": 6.7,
+  "result": {
+    "skill": "evidence-based-comparison",
+    "rule": "explicit",
+    "matched": "Compare",
+    "lesson": {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "changes"
+      ],
+      "lesson": "State what each option changes, then pair its examples with evidence supporting that side of the comparison.",
+      "source": "Q9e9c26d183"
+    },
+    "memory_cues": [
+      "compare"
+    ],
+    "model": "gpt-6.3-astra",
+    "text": "The Main Toolbar provides shortcuts for operations such as starting packet capture on a selected interface [D300]. The Filter Toolbar controls which captured packets are displayed by applying display filters, reusing recent filters, and creating custom filter shortcut buttons [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1712,
+      "output": 53,
+      "total": 1765,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15816000,
+    "ms": 2180,
+    "method": "M3",
+    "validation": "valid",
+    "cited": [
+      "D300",
+      "D259"
+    ],
+    "documents": [
+      "D433",
+      "D300",
+      "D154",
+      "D259",
+      "D428"
+    ]
+  },
+  "stored_memory": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "changes"
+      ],
+      "lesson": "State what each option changes, then pair its examples with evidence supporting that side of the comparison.",
+      "source": "Q9e9c26d183"
+    }
+  ]
+}

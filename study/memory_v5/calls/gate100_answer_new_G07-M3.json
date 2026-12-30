@@ -1,0 +1,37 @@
+{
+  "request": "5022df51534c1d7a0e3524c6ade63e75abc657b5faef05b8493f79fbb3c3ad1c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The edit icon is on the left side of the statusbar. It lets you add a comment to the capture file using the Capture File Properties dialog. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1670,
+      "output": 38,
+      "total": 1708,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1860000,
+    "ms": 1922,
+    "attempts": [
+      {
+        "id": "fab2f17917be4d25b8652fff10c62730",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1670,
+          "output": 38,
+          "total": 1708,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12592000,
+        "nanousd": 1860000,
+        "ms": 1910
+      }
+    ],
+    "request": "5022df51534c1d7a0e3524c6ade63e75abc657b5faef05b8493f79fbb3c3ad1c"
+  }
+}

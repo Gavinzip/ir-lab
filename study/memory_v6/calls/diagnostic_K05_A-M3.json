@@ -1,0 +1,37 @@
+{
+  "request": "f513bb61ac29bb8ab0085a0c08e4c322c431ab77fd852d3eda392a473f59230f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Copy as Printable Text copies packet bytes as ASCII text, omitting non-printable characters [D398]. Copy as Hex Dump copies packet bytes in hexdump format, omitting the ASCII portion [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1204,
+      "output": 47,
+      "total": 1251,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1439000,
+    "ms": 1769,
+    "attempts": [
+      {
+        "id": "a9226d0bef30439d86bd82756651a09f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1204,
+          "output": 47,
+          "total": 1251,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11355000,
+        "nanousd": 1439000,
+        "ms": 1747
+      }
+    ],
+    "request": "f513bb61ac29bb8ab0085a0c08e4c322c431ab77fd852d3eda392a473f59230f"
+  }
+}

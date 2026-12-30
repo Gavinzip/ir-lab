@@ -1,0 +1,37 @@
+{
+  "request": "a5937592150251c4b053886b4690eec3289ba0068ccb81ac2947af0c25ad24c1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Links are blue and underlined. Double-clicking one makes Wireshark jump to the corresponding packet [D269].",
+    "finished": true,
+    "usage": {
+      "input": 1628,
+      "output": 28,
+      "total": 1656,
+      "cached": 1625,
+      "reasoning": 0
+    },
+    "nanousd": 224250,
+    "ms": 1679,
+    "attempts": [
+      {
+        "id": "04fc9df91f5f49f0bf927a83ff839a98",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1628,
+          "output": 28,
+          "total": 1656,
+          "cached": 1625,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14068750,
+        "nanousd": 224250,
+        "ms": 1666
+      }
+    ],
+    "request": "a5937592150251c4b053886b4690eec3289ba0068ccb81ac2947af0c25ad24c1"
+  }
+}

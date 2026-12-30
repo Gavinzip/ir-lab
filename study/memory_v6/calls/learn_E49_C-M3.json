@@ -1,0 +1,37 @@
+{
+  "request": "1a4c23fbae6cb150b91a397a94fa4475f7fde674d947f345d6372fbc1cbc9fb0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Backspace: In the packet detail, jumps to the parent node. [D168]\n\nWiki Protocol Page: Opens the wiki page for the selected protocol in your web browser. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1451,
+      "output": 43,
+      "total": 1494,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1666000,
+    "ms": 1631,
+    "attempts": [
+      {
+        "id": "c4928a9bebbc477b80503f5581d8c56b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1451,
+          "output": 43,
+          "total": 1494,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12260000,
+        "nanousd": 1666000,
+        "ms": 1605
+      }
+    ],
+    "request": "1a4c23fbae6cb150b91a397a94fa4475f7fde674d947f345d6372fbc1cbc9fb0"
+  }
+}

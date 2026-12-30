@@ -1,0 +1,37 @@
+{
+  "request": "0969da8c3dc4c24a6c900ca44ece38b9e07216153ace7d539600d6dd23ed0d08",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Each packet’s details tree is expanded the same way as the most recently selected packet’s tree. [D389] Include column headings adds the column headers before each packet summary line. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1057,
+      "output": 44,
+      "total": 1101,
+      "cached": 1054,
+      "reasoning": 0
+    },
+    "nanousd": 275700,
+    "ms": 1716,
+    "attempts": [
+      {
+        "id": "39834e5a82ca4bc49a8f503fc3ba4a7b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1057,
+          "output": 44,
+          "total": 1101,
+          "cached": 1054,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11985300,
+        "nanousd": 275700,
+        "ms": 1696
+      }
+    ],
+    "request": "0969da8c3dc4c24a6c900ca44ece38b9e07216153ace7d539600d6dd23ed0d08"
+  }
+}

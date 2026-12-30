@@ -1,0 +1,37 @@
+{
+  "request": "de49875e3bd6d63458945e8a4064134b4f5f71cd14d8f9a5a4e7cdec397c6195",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Readers should consult the Wireshark Frequently Asked Questions (FAQ) before sending mail to the mailing lists, as it may already answer their questions, saving both themselves and other subscribers time.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 107,
+      "total": 166,
+      "cached": 0,
+      "reasoning": 64
+    },
+    "nanousd": 4752000,
+    "ms": 3703,
+    "attempts": [
+      {
+        "id": "6465b44ac42d4c9aa04d048e48a6e09f",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 107,
+          "total": 166,
+          "cached": 0,
+          "reasoning": 64
+        },
+        "held": 0,
+        "delta": -55776000,
+        "nanousd": 4752000,
+        "ms": 3695
+      }
+    ],
+    "request": "de49875e3bd6d63458945e8a4064134b4f5f71cd14d8f9a5a4e7cdec397c6195"
+  }
+}

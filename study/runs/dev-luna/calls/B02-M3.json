@@ -1,0 +1,37 @@
+{
+  "request": "d57d2b2e6e4a7a7d7a50ea4f1c8ace423c0d74dd34c8c5d9aad6b8705d739102",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Packet Range controls which packets are printed: for example, displayed or captured packets, selected or marked packets, or a manually specified range. [D384] Packet Format controls what is printed for those packets, such as packet details and packet bytes, and how packet details are expanded. [D379] [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 68,
+      "total": 1627,
+      "cached": 1556,
+      "reasoning": 0
+    },
+    "nanousd": 49860,
+    "ms": 940,
+    "attempts": [
+      {
+        "id": "ba15b2c3cef24e1db376fdda38ca7c57",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 68,
+          "total": 1627,
+          "cached": 1556,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1380140,
+        "nanousd": 49860,
+        "ms": 938
+      }
+    ],
+    "request": "d57d2b2e6e4a7a7d7a50ea4f1c8ace423c0d74dd34c8c5d9aad6b8705d739102"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "3b772603822d3719f3681e5e8376b628feae0d41449b559110b04790176fba83",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The guide identifies three ways to merge capture files. [D359]",
+    "finished": true,
+    "usage": {
+      "input": 1529,
+      "output": 18,
+      "total": 1547,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1619000,
+    "ms": 1101,
+    "attempts": [
+      {
+        "id": "ffe4ceddbcf64cf28507fc5883463c29",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1529,
+          "output": 18,
+          "total": 1547,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12508000,
+        "nanousd": 1619000,
+        "ms": 1097
+      }
+    ],
+    "request": "3b772603822d3719f3681e5e8376b628feae0d41449b559110b04790176fba83"
+  }
+}

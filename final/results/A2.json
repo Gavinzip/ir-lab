@@ -1,0 +1,87 @@
+{
+  "id": "A2",
+  "phase": "adapt",
+  "answers": [
+    {
+      "text": "The **Packet Details** pane provides a hierarchical, human-readable view of the protocol stack. It allows users to expand and collapse layers (like Ethernet, IP, or TCP) to inspect specific fields and values.\n\nThe **Packet Bytes** pane displays the raw data in a hexadecimal and ASCII format. It shows the exact bit-for-bit content of the packet, allowing for deep inspection of non-standard protocols or malformed data that the dissectors might not fully decode.",
+      "usage": {
+        "prompt_tokens": 63,
+        "completion_tokens": 98,
+        "total_tokens": 161
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "A2",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 1,
+      "grounded": null
+    },
+    {
+      "text": "Both panes display information for the packet selected in the \"Packet List\" pane [D269, D274]. The Packet Details pane shows protocol summary lines and fields in an expandable and collapsible tree [D269]. In contrast, the Packet Bytes pane shows the packet data in a hexdump style, displaying a canonical hex dump that includes the data offset, sixteen hexadecimal bytes, and sixteen ASCII bytes per line [D274].",
+      "usage": {
+        "prompt_tokens": 1772,
+        "completion_tokens": 94,
+        "total_tokens": 1866
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "A2",
+      "skill": "evidence-based-comparison",
+      "memory": null,
+      "documents": [
+        "D269",
+        "D280",
+        "D274",
+        "D154",
+        "D168"
+      ],
+      "validation": "invalid",
+      "cited": [],
+      "evidence_sha256": "b94d55cfc48f8442c98d7aff695779bab637c6ca42f15573866fb25e18605c47",
+      "correct": 1,
+      "grounded": 0
+    },
+    {
+      "text": "Both panes display information for the packet selected in the \"Packet List\" pane [D269, D274]. The Packet Details pane shows protocol summary lines and fields in an expandable and collapsible tree [D269]. In contrast, the Packet Bytes pane shows the packet data in a hexdump style, displaying a canonical hex dump that includes the data offset, sixteen hexadecimal bytes, and sixteen ASCII bytes per line [D274].",
+      "usage": {
+        "prompt_tokens": 1772,
+        "completion_tokens": 94,
+        "total_tokens": 1866
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "A2",
+      "skill": "evidence-based-comparison",
+      "memory": null,
+      "documents": [
+        "D269",
+        "D280",
+        "D274",
+        "D154",
+        "D168"
+      ],
+      "validation": "invalid",
+      "cited": [],
+      "evidence_sha256": "b94d55cfc48f8442c98d7aff695779bab637c6ca42f15573866fb25e18605c47",
+      "correct": 1,
+      "grounded": 0
+    }
+  ],
+  "review": "Both descriptions are accurate per D269 and D274. Comparison citations failed because two IDs shared one bracket. For comparisons cite each side separately using one ID per bracket.",
+  "update": {
+    "text": "{\"action\":\"add\",\"keywords\":[\"compare\",\"versus\",\"difference\"],\"lesson\":\"Cite each component of a comparison separately using individual brackets for each source reference.\"}",
+    "usage": {
+      "prompt_tokens": 374,
+      "completion_tokens": 32,
+      "total_tokens": 406
+    },
+    "finish": "stop",
+    "action": "ADD",
+    "reason": "added"
+  }
+}

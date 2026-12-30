@@ -1,0 +1,37 @@
+{
+  "request": "b4fbc4207b40caf19f335f9e7b98e5a12300d61a61c779621c154fe0b9f47dfe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes the file dialog from directly opening a recent capture through the submenu.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1114,
+      "output": 33,
+      "total": 1147,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1279000,
+    "ms": 3012,
+    "attempts": [
+      {
+        "id": "d7dced8df1704db39b93aeb5d1754326",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1114,
+          "output": 33,
+          "total": 1147,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10857000,
+        "nanousd": 1279000,
+        "ms": 2999
+      }
+    ],
+    "request": "b4fbc4207b40caf19f335f9e7b98e5a12300d61a61c779621c154fe0b9f47dfe"
+  }
+}

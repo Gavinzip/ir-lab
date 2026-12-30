@@ -1,0 +1,37 @@
+{
+  "request": "98a2470eff9801f87619f6d2e8c496f28f3a30c680bcd9f003db07f14092a4ee",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "New versions are usually released every four to six weeks.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 15,
+      "total": 71,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 262000,
+    "ms": 981,
+    "attempts": [
+      {
+        "id": "52ea4f72d61c4b14a3894e84e368cbfb",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 15,
+          "total": 71,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14844000,
+        "nanousd": 262000,
+        "ms": 979
+      }
+    ],
+    "request": "98a2470eff9801f87619f6d2e8c496f28f3a30c680bcd9f003db07f14092a4ee"
+  }
+}

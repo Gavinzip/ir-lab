@@ -1,0 +1,37 @@
+{
+  "request": "a23b2e055f988e6d314b7ce6f1d83a42eccf537c0d52242d0fa87e6168323dae",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Higher-level protocol dissectors can overwrite column information from lower-level dissectors, so the Packet List typically shows information from the highest possible level [D264].\n\nSquare brackets in Packet Details indicate generated information: Wireshark created it, rather than reading it directly from the captured data [D269].",
+    "finished": true,
+    "usage": {
+      "input": 875,
+      "output": 63,
+      "total": 938,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1190000,
+    "ms": 2528,
+    "attempts": [
+      {
+        "id": "415165f6adb54c09802e3c30d1070533",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 875,
+          "output": 63,
+          "total": 938,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10275000,
+        "nanousd": 1190000,
+        "ms": 2512
+      }
+    ],
+    "request": "a23b2e055f988e6d314b7ce6f1d83a42eccf537c0d52242d0fa87e6168323dae"
+  }
+}

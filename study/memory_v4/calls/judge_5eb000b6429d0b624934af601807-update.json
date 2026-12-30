@@ -1,0 +1,37 @@
+{
+  "request": "c11b6c2ceed8c266044efe744be04fe0399f5ad36676ef7d7434d67ee7d7e433",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both controls’ disabled state and their actions when a filter is selected.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1117,
+      "output": 34,
+      "total": 1151,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1287000,
+    "ms": 1580,
+    "attempts": [
+      {
+        "id": "1892ef66e436413b83cd8df2f5102d90",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1117,
+          "output": 34,
+          "total": 1151,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11451000,
+        "nanousd": 1287000,
+        "ms": 1555
+      }
+    ],
+    "request": "c11b6c2ceed8c266044efe744be04fe0399f5ad36676ef7d7434d67ee7d7e433"
+  }
+}

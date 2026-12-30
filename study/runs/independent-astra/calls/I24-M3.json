@@ -1,0 +1,37 @@
+{
+  "request": "92537bfad8c966214dd18e07862666b0e997633e8a5893ca526358bba76aff10",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Wireshark team, a loose group of individuals, handles ongoing development and maintenance [D087]. Their two responsibilities are fixing bugs and providing new functionality [D087].",
+    "finished": true,
+    "usage": {
+      "input": 1502,
+      "output": 39,
+      "total": 1541,
+      "cached": 1191,
+      "reasoning": 0
+    },
+    "nanousd": 4524400,
+    "ms": 2106,
+    "attempts": [
+      {
+        "id": "036930b903084cd0ae55c8d6af7ff585",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1502,
+          "output": 39,
+          "total": 1541,
+          "cached": 1191,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -107515600,
+        "nanousd": 4524400,
+        "ms": 2098
+      }
+    ],
+    "request": "92537bfad8c966214dd18e07862666b0e997633e8a5893ca526358bba76aff10"
+  }
+}

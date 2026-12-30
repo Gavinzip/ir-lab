@@ -1,0 +1,37 @@
+{
+  "request": "62dba7f05b71820b3bff32523667475220fc2156b1d84fcbd0c67a5e01c9b63e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "It selects packet 5, packets 10 through 15 (inclusive), and every packet from 20 through the end of the capture [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1584,
+      "output": 35,
+      "total": 1619,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14072000,
+    "ms": 1755,
+    "attempts": [
+      {
+        "id": "493658dab2964077b3f6c0e0f62bfbb4",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1584,
+          "output": 35,
+          "total": 1619,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -98080000,
+        "nanousd": 14072000,
+        "ms": 1750
+      }
+    ],
+    "request": "62dba7f05b71820b3bff32523667475220fc2156b1d84fcbd0c67a5e01c9b63e"
+  }
+}

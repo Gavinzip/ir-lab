@@ -1,0 +1,37 @@
+{
+  "request": "cce131af76706d10130eec465ab93c85cb368b469cf35e778fa896cccfa046ef",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Now, the filename order is Prefix_DateTime_NumberSuffix; before Wireshark 4.4.0, it was Prefix_Number_DateTimeSuffix. [D369] In both formats, files share the same prefix and suffix. [D369] A second compression suffix may differ between files, if it is a type Wireshark can open. [D369] Wireshark looks for matching members in the directory containing the currently loaded file. [D369]",
+    "finished": true,
+    "usage": {
+      "input": 1314,
+      "output": 99,
+      "total": 1413,
+      "cached": 1311,
+      "reasoning": 0
+    },
+    "nanousd": 62910,
+    "ms": 2738,
+    "attempts": [
+      {
+        "id": "a41dd9939fed4027a8c80395ba5dc9ae",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1314,
+          "output": 99,
+          "total": 1413,
+          "cached": 1311,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1275090,
+        "nanousd": 62910,
+        "ms": 2729
+      }
+    ],
+    "request": "cce131af76706d10130eec465ab93c85cb368b469cf35e778fa896cccfa046ef"
+  }
+}

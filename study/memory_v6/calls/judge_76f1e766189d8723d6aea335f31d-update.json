@@ -1,0 +1,37 @@
+{
+  "request": "d76aef8668bc9d1038102897a0e46cc0503605b03d4ae45b37be7d0d66845d52",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately lists both search types and all three unused options, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1231,
+      "output": 35,
+      "total": 1266,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1406000,
+    "ms": 2053,
+    "attempts": [
+      {
+        "id": "91a1d7f0bf704c078b845ef764e93350",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1231,
+          "output": 35,
+          "total": 1266,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11336000,
+        "nanousd": 1406000,
+        "ms": 1952
+      }
+    ],
+    "request": "d76aef8668bc9d1038102897a0e46cc0503605b03d4ae45b37be7d0d66845d52"
+  }
+}

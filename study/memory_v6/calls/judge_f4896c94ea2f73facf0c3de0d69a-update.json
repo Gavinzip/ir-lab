@@ -1,0 +1,37 @@
+{
+  "request": "fefd56c3b06d6c43b17e1e26fa5708e2bd6852291055d9a62bd5b7fb1b9efdac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies application/octet-stream as the Raw Binary clipboard MIME type.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1503,
+      "output": 32,
+      "total": 1535,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1663000,
+    "ms": 1767,
+    "attempts": [
+      {
+        "id": "f0f892998e06456ead78b5a2abef0712",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1503,
+          "output": 32,
+          "total": 1535,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11935000,
+        "nanousd": 1663000,
+        "ms": 1688
+      }
+    ],
+    "request": "fefd56c3b06d6c43b17e1e26fa5708e2bd6852291055d9a62bd5b7fb1b9efdac"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "3e7c0d6b2d0b8547421577fb89b3ad3dc0805878562a8b2df12ff5bc75a82542",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Find in selected Packet is available only when one packet is selected. If the selection is cleared or includes multiple packets, its checkbox is disabled and in-packet highlighting is removed. [D428]\n\nIn Packet Bytes, holding Ctrl while moving the mouse temporarily prevents the highlighted field from changing. For a permanent change, use the right-click context menu to activate or deactivate hover highlighting; the setting is stored in the selected profile’s recent file. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1343,
+      "output": 95,
+      "total": 1438,
+      "cached": 1340,
+      "reasoning": 0
+    },
+    "nanousd": 61200,
+    "ms": 1051,
+    "attempts": [
+      {
+        "id": "19a9a1690cc247e587812e6f762876f7",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1343,
+          "output": 95,
+          "total": 1438,
+          "cached": 1340,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1309200,
+        "nanousd": 61200,
+        "ms": 1045
+      }
+    ],
+    "request": "3e7c0d6b2d0b8547421577fb89b3ad3dc0805878562a8b2df12ff5bc75a82542"
+  }
+}

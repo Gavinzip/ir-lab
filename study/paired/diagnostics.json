@@ -1,0 +1,115 @@
+{
+  "total_attempts": 72,
+  "methods": {
+    "off": {
+      "tokens": {
+        "input": 37588,
+        "output": 796,
+        "total": 38384,
+        "cached": 20073,
+        "reasoning": 21
+      },
+      "median_ms": 1911.0,
+      "invalid": 0,
+      "correct_rejections": 4,
+      "unchanged": 7
+    },
+    "legacy": {
+      "tokens": {
+        "input": 37932,
+        "output": 782,
+        "total": 38714,
+        "cached": 20196,
+        "reasoning": 22
+      },
+      "median_ms": 1957.5,
+      "invalid": 0,
+      "correct_rejections": 4,
+      "unchanged": 7
+    },
+    "context": {
+      "tokens": {
+        "input": 37980,
+        "output": 786,
+        "total": 38766,
+        "cached": 20363,
+        "reasoning": 20
+      },
+      "median_ms": 1738.0,
+      "invalid": 0,
+      "correct_rejections": 4,
+      "unchanged": 6
+    }
+  },
+  "pairs": {
+    "off_legacy": {
+      "different_input": 14,
+      "different_input_changed_text": 7,
+      "different_input_changed_correct": 0,
+      "different_input_changed_grounded": 0,
+      "same_input": 10,
+      "same_input_changed_text": 4,
+      "same_input_changed_correct": 0,
+      "same_input_changed_grounded": 0
+    },
+    "off_context": {
+      "different_input": 16,
+      "different_input_changed_text": 7,
+      "different_input_changed_correct": 0,
+      "different_input_changed_grounded": 0,
+      "same_input": 8,
+      "same_input_changed_text": 4,
+      "same_input_changed_correct": 0,
+      "same_input_changed_grounded": 0
+    },
+    "legacy_context": {
+      "same_input": 10,
+      "same_input_changed_text": 6,
+      "same_input_changed_correct": 0,
+      "same_input_changed_grounded": 0,
+      "different_input": 14,
+      "different_input_changed_text": 6,
+      "different_input_changed_correct": 0,
+      "different_input_changed_grounded": 0
+    }
+  },
+  "failures": {
+    "P05": {
+      "doc": "D384",
+      "rank": 20,
+      "excerpt": null,
+      "phrase": "Selected packet Only the selected packet.",
+      "phrase_start": 116
+    },
+    "P06": {
+      "doc": "D259",
+      "rank": 1,
+      "excerpt": [
+        1,
+        150
+      ],
+      "phrase": "Recent Select from a list of recently applied filters.",
+      "phrase_start": 193
+    },
+    "P07": {
+      "doc": "D259",
+      "rank": 1,
+      "excerpt": [
+        1,
+        150
+      ],
+      "phrase": "Filter buttons are handy shortcuts that apply a display filter as soon as you press them.",
+      "phrase_start": 212
+    },
+    "P11": {
+      "doc": "D217",
+      "rank": 1,
+      "excerpt": [
+        81,
+        230
+      ],
+      "phrase": "Prepare as Filter Change the current display filter but won’t apply it.",
+      "phrase_start": 228
+    }
+  }
+}

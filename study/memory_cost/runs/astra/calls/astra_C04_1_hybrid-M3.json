@@ -1,0 +1,37 @@
+{
+  "request": "04709916e35ec251213f3701a77c9b2a44aedb63d712c816e6ee1d3005ef1819",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Time shifts adjust timestamps for all packets in the capture, including ignored packets and those hidden by the current display filter [D453]. An asterisk (*) beside the filename in the title bar indicates unsaved changes [D453]. Starting with Wireshark 4.2.0, saving writes the corrected timestamps to the capture file [D453]. Closing without saving prompts you to save unless that warning has been disabled in preferences [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1587,
+      "output": 93,
+      "total": 1680,
+      "cached": 1276,
+      "reasoning": 0
+    },
+    "nanousd": 6718400,
+    "ms": 2090,
+    "attempts": [
+      {
+        "id": "49f6efd01b4e4c16b02ca3acb138119e",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1587,
+          "output": 93,
+          "total": 1680,
+          "cached": 1276,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110409600,
+        "nanousd": 6718400,
+        "ms": 2082
+      }
+    ],
+    "request": "04709916e35ec251213f3701a77c9b2a44aedb63d712c816e6ee1d3005ef1819"
+  }
+}

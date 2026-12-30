@@ -1,0 +1,37 @@
+{
+  "request": "6bd8ff5d5cfcf06bc13f7366defbfd35f4c4d6fd440fb68c14bb9d5cd26f7663",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Marking a packet makes it easier to find later while analyzing a large capture file. [D438]",
+    "finished": true,
+    "usage": {
+      "input": 1258,
+      "output": 25,
+      "total": 1283,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1383000,
+    "ms": 1418,
+    "attempts": [
+      {
+        "id": "a379c0ac43a34fd992dd8fe19b2dce9c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1258,
+          "output": 25,
+          "total": 1283,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11721000,
+        "nanousd": 1383000,
+        "ms": 1399
+      }
+    ],
+    "request": "6bd8ff5d5cfcf06bc13f7366defbfd35f4c4d6fd440fb68c14bb9d5cd26f7663"
+  }
+}

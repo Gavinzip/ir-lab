@@ -1,0 +1,37 @@
+{
+  "request": "2d12e0e676bb5b2fe402d3a7eb699cd636112f46fb41fef70240d6173d98006a",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Normal Size restores the zoom level to 100% [D254]. Reset Layout restores the layout to its default size [D254].",
+    "finished": true,
+    "usage": {
+      "input": 1719,
+      "output": 31,
+      "total": 1750,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14992000,
+    "ms": 1737,
+    "attempts": [
+      {
+        "id": "803c933d634445dd852259da1cea1284",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1719,
+          "output": 31,
+          "total": 1750,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101704000,
+        "nanousd": 14992000,
+        "ms": 1727
+      }
+    ],
+    "request": "2d12e0e676bb5b2fe402d3a7eb699cd636112f46fb41fef70240d6173d98006a"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "073164b58a371718dcf3a0c7c5b7393ed012e0ee3b05746926211c717e0351e9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File → Open Recent lets you choose a recently opened capture file and open it directly. [D182]\n\nView → Colorize Conversation → Reset coloring clears all temporary coloring rules. [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1213,
+      "output": 43,
+      "total": 1256,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1428000,
+    "ms": 1525,
+    "attempts": [
+      {
+        "id": "333dd76744e74f35af74c539853fa499",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1213,
+          "output": 43,
+          "total": 1256,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11517000,
+        "nanousd": 1428000,
+        "ms": 1504
+      }
+    ],
+    "request": "073164b58a371718dcf3a0c7c5b7393ed012e0ee3b05746926211c717e0351e9"
+  }
+}

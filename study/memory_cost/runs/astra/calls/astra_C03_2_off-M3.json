@@ -1,0 +1,37 @@
+{
+  "request": "65519a97d5312f88f33aee3ddb7fb04ce544e4f493e14039a39b8fdd09633694",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Marked packets prints only marked packets [D384]. First to last marked prints the inclusive range from the first marked packet to the last, including intervening unmarked packets, subject to the Captured or Displayed selection [D384].\n\nAs displayed expands each packet’s Packet Details tree in the same way as the most recently selected packet’s tree [D389]. Include column headings places the column headers before each packet summary line [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1580,
+      "output": 92,
+      "total": 1672,
+      "cached": 1265,
+      "reasoning": 0
+    },
+    "nanousd": 6706000,
+    "ms": 2605,
+    "attempts": [
+      {
+        "id": "5413dd4cc4f240778dfe9fe0c72ef737",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1580,
+          "output": 92,
+          "total": 1672,
+          "cached": 1265,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110518000,
+        "nanousd": 6706000,
+        "ms": 2594
+      }
+    ],
+    "request": "65519a97d5312f88f33aee3ddb7fb04ce544e4f493e14039a39b8fdd09633694"
+  }
+}

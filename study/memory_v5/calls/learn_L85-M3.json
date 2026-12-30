@@ -1,0 +1,37 @@
+{
+  "request": "ee849cd1fa110b210dc68a4492e07fb716c0028b8234deb4e94a773004611b6f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Capture → Capture Filters opens a dialog to create, edit, name, and save capture filters for future use [D210].\n\nFile → Merge combines a capture file with the currently loaded one [D182]. It is disabled unless a capture file is loaded [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1578,
+      "output": 58,
+      "total": 1636,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1868000,
+    "ms": 2323,
+    "attempts": [
+      {
+        "id": "79e2bb73062040408d85495dfeeca3a0",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1578,
+          "output": 58,
+          "total": 1636,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12462000,
+        "nanousd": 1868000,
+        "ms": 2307
+      }
+    ],
+    "request": "ee849cd1fa110b210dc68a4492e07fb716c0028b8234deb4e94a773004611b6f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "9bcf887bfa8482a6e879aae49ffc157b9365673b7b6b5b24c882fde0a74f93aa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The book is intended for anyone using Wireshark [D017]. It explains all basic features and some advanced features, but may not explain every feature because Wireshark is complex [D017].",
+    "finished": true,
+    "usage": {
+      "input": 1264,
+      "output": 44,
+      "total": 1308,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1484000,
+    "ms": 1562,
+    "attempts": [
+      {
+        "id": "d4ca9519d408462cac7f84660dd5ec54",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1264,
+          "output": 44,
+          "total": 1308,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12078000,
+        "nanousd": 1484000,
+        "ms": 1559
+      }
+    ],
+    "request": "9bcf887bfa8482a6e879aae49ffc157b9365673b7b6b5b24c882fde0a74f93aa"
+  }
+}

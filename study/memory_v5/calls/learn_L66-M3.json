@@ -1,0 +1,37 @@
+{
+  "request": "9201d1d211cb4bf20c387eeffdd7da5b60b238884d600e7e7586b252ac5a3c3e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Edit → Configuration Profiles opens a dialog for managing configuration profiles [D189]. Capture → Options opens a dialog for configuring capture settings, including interfaces that require or allow configuration before capture [D310].",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 43,
+      "total": 1600,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1772000,
+    "ms": 2027,
+    "attempts": [
+      {
+        "id": "ce9d579f0e0845f3a398bfd0d8befe67",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 43,
+          "total": 1600,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12721000,
+        "nanousd": 1772000,
+        "ms": 1987
+      }
+    ],
+    "request": "9201d1d211cb4bf20c387eeffdd7da5b60b238884d600e7e7586b252ac5a3c3e"
+  }
+}

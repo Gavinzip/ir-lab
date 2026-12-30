@@ -1,0 +1,37 @@
+{
+  "request": "f9dfeb06cbdff998b0cbb5e8d4b0ada720b0e9a8062aede514a76a6a7977a4c8",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Marked packet information is lost when the capture file is closed because Wireshark does not store it in the capture file or anywhere else [D438].",
+    "finished": true,
+    "usage": {
+      "input": 1548,
+      "output": 34,
+      "total": 1582,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13744000,
+    "ms": 2170,
+    "attempts": [
+      {
+        "id": "5506326b5cbb4533aa6887b2d431f654",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1548,
+          "output": 34,
+          "total": 1582,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100464000,
+        "nanousd": 13744000,
+        "ms": 2161
+      }
+    ],
+    "request": "f9dfeb06cbdff998b0cbb5e8d4b0ada720b0e9a8062aede514a76a6a7977a4c8"
+  }
+}

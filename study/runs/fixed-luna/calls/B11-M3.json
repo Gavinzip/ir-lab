@@ -1,0 +1,37 @@
+{
+  "request": "5e924b17ada815f6778a902f16268a8cebfc89e063193996b0d894ebb415adb3",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The flow details view has 3 panes: request, response, and detail. [D060]",
+    "finished": true,
+    "usage": {
+      "input": 1491,
+      "output": 24,
+      "total": 1515,
+      "cached": 1488,
+      "reasoning": 0
+    },
+    "nanousd": 27180,
+    "ms": 675,
+    "attempts": [
+      {
+        "id": "5b2e32d35b9d40bebb83af81a050cd97",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1491,
+          "output": 24,
+          "total": 1515,
+          "cached": 1488,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1368520,
+        "nanousd": 27180,
+        "ms": 670
+      }
+    ],
+    "request": "5e924b17ada815f6778a902f16268a8cebfc89e063193996b0d894ebb415adb3"
+  }
+}

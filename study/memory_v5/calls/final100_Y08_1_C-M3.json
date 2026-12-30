@@ -1,0 +1,37 @@
+{
+  "request": "a55c87c98debc44ba4a292ae1f659fa8dc00efaf2e497901145f4e9df1d80e00",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Collapse Subtrees in View uses Shift + Left Arrow and collapses only the currently selected subtree in the packet details tree [D196]. Unset All Time References in Edit uses Ctrl + Alt + T and removes all time references on packets [D189].",
+    "finished": true,
+    "usage": {
+      "input": 1510,
+      "output": 55,
+      "total": 1565,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1785000,
+    "ms": 2111,
+    "attempts": [
+      {
+        "id": "a0703b8ad2d5452f8e5e8048aa864bc6",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1510,
+          "output": 55,
+          "total": 1565,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12469000,
+        "nanousd": 1785000,
+        "ms": 2094
+      }
+    ],
+    "request": "a55c87c98debc44ba4a292ae1f659fa8dc00efaf2e497901145f4e9df1d80e00"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "2c145b8b256336a46e62f502e7fb255e45fcd4b39fe6f9a2a2814579da5115d8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes backward and forward packet-history navigation and cites the supporting excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 962,
+      "output": 32,
+      "total": 994,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1122000,
+    "ms": 1515,
+    "attempts": [
+      {
+        "id": "bc70c8a0415e4e0d83fd43ff291529e1",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 962,
+          "output": 32,
+          "total": 994,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10540000,
+        "nanousd": 1122000,
+        "ms": 1506
+      }
+    ],
+    "request": "2c145b8b256336a46e62f502e7fb255e45fcd4b39fe6f9a2a2814579da5115d8"
+  }
+}

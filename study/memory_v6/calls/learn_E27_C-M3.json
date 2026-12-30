@@ -1,0 +1,37 @@
+{
+  "request": "33c052270c432aa5b09a402236fd97edfb7802dd0e61df8eb809f5f286935644",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Clicking Cancel returns you to Wireshark without saving any packets. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1304,
+      "output": 22,
+      "total": 1326,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1414000,
+    "ms": 1656,
+    "attempts": [
+      {
+        "id": "6d7f9f3c25e14b12a26fc9c32d810350",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1304,
+          "output": 22,
+          "total": 1326,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11413000,
+        "nanousd": 1414000,
+        "ms": 1633
+      }
+    ],
+    "request": "33c052270c432aa5b09a402236fd97edfb7802dd0e61df8eb809f5f286935644"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "22705e8c9b620dbece7aa68209ff188395452033d327f6e08ee215b02736e0f2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet List pane shows a summary of each captured packet, typically including its number, time, source, destination, protocol, length, and brief information.\n\nThe Packet Diagram pane shows the selected packet’s protocol fields in a graphical layout, illustrating how they are arranged within the packet.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 115,
+      "total": 172,
+      "cached": 0,
+      "reasoning": 53
+    },
+    "nanousd": 632000,
+    "ms": 3454,
+    "attempts": [
+      {
+        "id": "21c0d68fef294faeb333bea6b793c773",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 115,
+          "total": 172,
+          "cached": 0,
+          "reasoning": 53
+        },
+        "held": 0,
+        "delta": -6918000,
+        "nanousd": 632000,
+        "ms": 3451
+      }
+    ],
+    "request": "22705e8c9b620dbece7aa68209ff188395452033d327f6e08ee215b02736e0f2"
+  }
+}

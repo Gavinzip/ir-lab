@@ -1,0 +1,37 @@
+{
+  "request": "cd9d42ac16769a8777d9a2d042cb56430328b3f8b63f03ba4ab9de69154c928e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes both directions and the Option-modified behavior, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1582,
+      "output": 36,
+      "total": 1618,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1762000,
+    "ms": 1713,
+    "attempts": [
+      {
+        "id": "ffca631db60f4a5eba41c2243fe488e4",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1582,
+          "output": 36,
+          "total": 1618,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11963000,
+        "nanousd": 1762000,
+        "ms": 1695
+      }
+    ],
+    "request": "cd9d42ac16769a8777d9a2d042cb56430328b3f8b63f03ba4ab9de69154c928e"
+  }
+}

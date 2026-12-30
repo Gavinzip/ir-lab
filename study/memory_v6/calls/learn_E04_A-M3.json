@@ -1,0 +1,37 @@
+{
+  "request": "26429396f1ab0d10fcb9cf8ff4c3f03a3d48d464787f09288d8aba8f1b25811d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "In the packet detail, Backspace jumps to the parent node. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1511,
+      "output": 21,
+      "total": 1532,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1616000,
+    "ms": 1203,
+    "attempts": [
+      {
+        "id": "23225b92c243431d99ac8411a7146c0d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1511,
+          "output": 21,
+          "total": 1532,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12500000,
+        "nanousd": 1616000,
+        "ms": 1178
+      }
+    ],
+    "request": "26429396f1ab0d10fcb9cf8ff4c3f03a3d48d464787f09288d8aba8f1b25811d"
+  }
+}

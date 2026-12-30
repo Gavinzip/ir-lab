@@ -1,0 +1,37 @@
+{
+  "request": "e5e3f47e3e4c934da8c46472baa37b542224f285376711d3eec2c026b2c38128",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately compares the commands and states that Next File closes the current file before opening the next.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1305,
+      "output": 36,
+      "total": 1341,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1485000,
+    "ms": 1559,
+    "attempts": [
+      {
+        "id": "7e20c211e5bc4a4c8d062610e883af04",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1305,
+          "output": 36,
+          "total": 1341,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11498000,
+        "nanousd": 1485000,
+        "ms": 1431
+      }
+    ],
+    "request": "e5e3f47e3e4c934da8c46472baa37b542224f285376711d3eec2c026b2c38128"
+  }
+}

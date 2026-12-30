@@ -1,0 +1,37 @@
+{
+  "request": "f2ec05e2487663a5a61fab92580c04b72e7c7a671ee29dfff97ea84ab9bb8c1a",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "In Wireshark’s Time Shift dialog, the one-packet option uses one packet number and its target absolute date and time to shift all packet timestamps [D453]. The two-packet option uses two such references to adjust all packet timestamps, allowing correction for clock drift as well as clock offset [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1614,
+      "output": 67,
+      "total": 1681,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3898000,
+    "ms": 1611,
+    "attempts": [
+      {
+        "id": "374cb93e86714fbfbc71fb23bed50428",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1614,
+          "output": 67,
+          "total": 1681,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25282000,
+        "nanousd": 3898000,
+        "ms": 1608
+      }
+    ],
+    "request": "f2ec05e2487663a5a61fab92580c04b72e7c7a671ee29dfff97ea84ab9bb8c1a"
+  }
+}

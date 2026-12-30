@@ -1,0 +1,37 @@
+{
+  "request": "2dbefa361918309c575e64161d416f7ec12c3a10420ad6b50161665433c5728c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states all requested effects and the library default, supported by D354.\"}",
+    "finished": true,
+    "usage": {
+      "input": 912,
+      "output": 33,
+      "total": 945,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1077000,
+    "ms": 1756,
+    "attempts": [
+      {
+        "id": "10626ca349b4469091190a88c9aa6401",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 912,
+          "output": 33,
+          "total": 945,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10267000,
+        "nanousd": 1077000,
+        "ms": 1724
+      }
+    ],
+    "request": "2dbefa361918309c575e64161d416f7ec12c3a10420ad6b50161665433c5728c"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "ce7dbdfa00e52abf46adc9e9eccd5dd904ab9951ddf134c3e4edd7567344fbb7",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The number of dropped packets.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 35,
+      "total": 93,
+      "cached": 0,
+      "reasoning": 23
+    },
+    "nanousd": 1864000,
+    "ms": 2194,
+    "attempts": [
+      {
+        "id": "efe2b62cfbb447e8a35456dc1c6a99cd",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 35,
+          "total": 93,
+          "cached": 0,
+          "reasoning": 23
+        },
+        "held": 0,
+        "delta": -58608000,
+        "nanousd": 1864000,
+        "ms": 2189
+      }
+    ],
+    "request": "ce7dbdfa00e52abf46adc9e9eccd5dd904ab9951ddf134c3e4edd7567344fbb7"
+  }
+}

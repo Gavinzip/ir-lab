@@ -1,0 +1,37 @@
+{
+  "request": "6aef26c71b0611461d6c043b199e8e45bcbe881488d8089820b2d1ea0a02ac97",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark 4.4.0 and later use Prefix_DateTime_NumberSuffix [D369]; earlier versions used Prefix_Number_DateTimeSuffix [D369]. All members must share the same prefix (e.g., “test”) and capture-file suffix (e.g., “.pcap”) [D369]. An optional second suffix for compression may vary between members, provided Wireshark can open that compression type [D369]. Wireshark scans the directory containing the currently loaded file for members matching its filename pattern [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1314,
+      "output": 113,
+      "total": 1427,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3758000,
+    "ms": 2319,
+    "attempts": [
+      {
+        "id": "334a826a0abf424b84c86e7dd3357d1a",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1314,
+          "output": 113,
+          "total": 1427,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -23004000,
+        "nanousd": 3758000,
+        "ms": 2310
+      }
+    ],
+    "request": "6aef26c71b0611461d6c043b199e8e45bcbe881488d8089820b2d1ea0a02ac97"
+  }
+}

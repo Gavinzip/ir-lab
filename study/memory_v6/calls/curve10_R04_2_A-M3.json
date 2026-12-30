@@ -1,0 +1,37 @@
+{
+  "request": "1f700740726315982335d9e2518c45677f1bf9ea2c9c74db5c68a681ea42e1f4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "All three copy the summary fields as displayed to the clipboard: Text uses tab-separated text [D398]; CSV uses comma-separated text [D398]; and YAML uses YAML data [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1484,
+      "output": 43,
+      "total": 1527,
+      "cached": 1481,
+      "reasoning": 0
+    },
+    "nanousd": 292050,
+    "ms": 1713,
+    "attempts": [
+      {
+        "id": "a108f3b01e9d492581ce67733ea3cc05",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1484,
+          "output": 43,
+          "total": 1527,
+          "cached": 1481,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14000950,
+        "nanousd": 292050,
+        "ms": 1691
+      }
+    ],
+    "request": "1f700740726315982335d9e2518c45677f1bf9ea2c9c74db5c68a681ea42e1f4"
+  }
+}

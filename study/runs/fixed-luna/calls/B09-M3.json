@@ -1,0 +1,37 @@
+{
+  "request": "78e89d020b05fe0de5676756c1ca62be93ee72330a20d319d56df1a5bc574f05",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Go Back jumps backward in Wireshark’s packet history [D254]; Go Forward jumps forward in packet history [D254]. Both work much like page-history controls in web browsers [D433].",
+    "finished": true,
+    "usage": {
+      "input": 1413,
+      "output": 44,
+      "total": 1457,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 163300,
+    "ms": 730,
+    "attempts": [
+      {
+        "id": "0c1b7523303e453dbec63bd7a79c6060",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1413,
+          "output": 44,
+          "total": 1457,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1196800,
+        "nanousd": 163300,
+        "ms": 725
+      }
+    ],
+    "request": "78e89d020b05fe0de5676756c1ca62be93ee72330a20d319d56df1a5bc574f05"
+  }
+}

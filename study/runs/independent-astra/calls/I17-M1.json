@@ -1,0 +1,37 @@
+{
+  "request": "6add93ee97e192d8689e7528720a6da4096904c4be06d785c4e317e9cc180b14",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Seconds Since Previous Captured Packet measures the time since the immediately preceding packet in the capture, regardless of display filters.\n\nSeconds Since Previous Displayed Packet measures the time since the preceding packet visible after applying display filters.\n\nWithout a display filter, both values are normally identical. With a display filter, the displayed interval may be longer because hidden packets are skipped.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 74,
+      "total": 132,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3424000,
+    "ms": 2311,
+    "attempts": [
+      {
+        "id": "41ff976edd004903a66a48f703bc380d",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 74,
+          "total": 132,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57200000,
+        "nanousd": 3424000,
+        "ms": 2305
+      }
+    ],
+    "request": "6add93ee97e192d8689e7528720a6da4096904c4be06d785c4e317e9cc180b14"
+  }
+}

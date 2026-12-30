@@ -1,0 +1,37 @@
+{
+  "request": "20ab09716418f19f6d0a5aaac4b519ad863d1cfe475158f28348ed57147d576a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes choosing a packet by number from following a selected field’s packet reference.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1305,
+      "output": 34,
+      "total": 1339,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1475000,
+    "ms": 1631,
+    "attempts": [
+      {
+        "id": "73881c48d13b408b9e5e81109485246f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1305,
+          "output": 34,
+          "total": 1339,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11448000,
+        "nanousd": 1475000,
+        "ms": 1616
+      }
+    ],
+    "request": "20ab09716418f19f6d0a5aaac4b519ad863d1cfe475158f28348ed57147d576a"
+  }
+}

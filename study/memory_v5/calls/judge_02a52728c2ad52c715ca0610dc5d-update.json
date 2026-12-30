@@ -1,0 +1,37 @@
+{
+  "request": "1d002630459f237d4e4cf5e87df239808e66df058a0a361c6e9365f7293c5d12",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both answers follow from the documented directory scan and filename-pattern matching.\"}",
+    "finished": true,
+    "usage": {
+      "input": 979,
+      "output": 43,
+      "total": 1022,
+      "cached": 0,
+      "reasoning": 12
+    },
+    "nanousd": 1194000,
+    "ms": 1688,
+    "attempts": [
+      {
+        "id": "477d1cc429ac4ab498f7adfa2e65488a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 979,
+          "output": 43,
+          "total": 1022,
+          "cached": 0,
+          "reasoning": 12
+        },
+        "held": 0,
+        "delta": -10587000,
+        "nanousd": 1194000,
+        "ms": 1674
+      }
+    ],
+    "request": "1d002630459f237d4e4cf5e87df239808e66df058a0a361c6e9365f7293c5d12"
+  }
+}

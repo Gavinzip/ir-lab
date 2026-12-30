@@ -1,0 +1,37 @@
+{
+  "request": "dd5003cdec83dbc2b5204af519b7c6e3cb77d857576e0b99eb0f43b2045945a1",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "If Wireshark runs out of memory, it will crash. [D066]",
+    "finished": true,
+    "usage": {
+      "input": 1445,
+      "output": 21,
+      "total": 1466,
+      "cached": 1442,
+      "reasoning": 0
+    },
+    "nanousd": 25220,
+    "ms": 534,
+    "attempts": [
+      {
+        "id": "09514160d52d4cbe87dc71ee77a67433",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1445,
+          "output": 21,
+          "total": 1466,
+          "cached": 1442,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1372380,
+        "nanousd": 25220,
+        "ms": 528
+      }
+    ],
+    "request": "dd5003cdec83dbc2b5204af519b7c6e3cb77d857576e0b99eb0f43b2045945a1"
+  }
+}

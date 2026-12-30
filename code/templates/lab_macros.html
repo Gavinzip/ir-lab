@@ -1,0 +1,20 @@
+{% from 'reader.html' import annotated,trail %}
+{% macro history_card(r) %}
+<section class="case paper">
+  <p class="eyebrow">正式實驗回放　/　{{r.id}}　·　{{'學習' if r.phase=='adapt' else '保留'}}題</p>
+  <h2>{{r.question}}</h2>
+  <p class="hint">M2　檢索與技能　·　歷史回答</p>
+  <p lang="en">{{annotated(r.answers.M2.text,r.docs)}}</p>
+  {% for d in r.docs if d.id in r.answers.M2.cited %}
+  <details><summary>核對 {{d.id}} 原文</summary><p>{{d.excerpt}}</p></details>
+  {% endfor %}
+  <div class="actions"><a href="{{url_for('qa.ask',q=r.question)}}" class="cta">帶入問題重新檢索</a>
+  <a href="{{url_for('qa.results')}}#row-{{r.id}}">比較三種回答</a></div>
+</section>
+{% endmacro %}
+{% macro citations(tests) %}
+<details class="qa-source" id="citations"><summary>離線引用測試 · 只允許 D285</summary>
+<div class="panel-body"><p>本機合成案例，僅檢查編號是否在來源集合內。</p>
+{% for t in tests %}<p>{{t.sample}}　預期 {{t.expected}}　實際 {{t.actual}}　<strong>{{'通過' if t.expected==t.actual else '失敗'}}</strong></p>{% endfor %}</div>
+</details>
+{% endmacro %}

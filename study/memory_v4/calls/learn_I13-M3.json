@@ -1,0 +1,37 @@
+{
+  "request": "d0a2396d98b150eeab86a3576d75a77c3e18ee34c0b036a7e3cdbb13c56d95d5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Captured selects all captured packets for export or printing. Displayed, the default, selects only packets matching the current display filter. Either selection can be further limited, for example, to marked packets or the selected packet. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1533,
+      "output": 51,
+      "total": 1584,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1788000,
+    "ms": 1742,
+    "attempts": [
+      {
+        "id": "58266a6b41684025893bbb4090122799",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1533,
+          "output": 51,
+          "total": 1584,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12461000,
+        "nanousd": 1788000,
+        "ms": 1732
+      }
+    ],
+    "request": "d0a2396d98b150eeab86a3576d75a77c3e18ee34c0b036a7e3cdbb13c56d95d5"
+  }
+}

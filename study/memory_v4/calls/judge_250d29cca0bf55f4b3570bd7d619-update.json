@@ -1,0 +1,37 @@
+{
+  "request": "4e6645a940929a77b3c702f107a134f9fe3a26fc6eb9f22f9d1fe57851f5247a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes packet selection from per-packet print content and supports its examples with the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1237,
+      "output": 37,
+      "total": 1274,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1422000,
+    "ms": 1614,
+    "attempts": [
+      {
+        "id": "d3570535fa0a44779ad34ba3d42eae6a",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1237,
+          "output": 37,
+          "total": 1274,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11505000,
+        "nanousd": 1422000,
+        "ms": 1603
+      }
+    ],
+    "request": "4e6645a940929a77b3c702f107a134f9fe3a26fc6eb9f22f9d1fe57851f5247a"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "8c6ca27d2141130af8366c2318ea33e2ae8f1008b5568af02c191f975ce35c63",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The selected column and all columns to its left remain visible while scrolling horizontally. The menu item changes to “Unfreeze Columns,” which clears the frozen columns. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1330,
+      "output": 39,
+      "total": 1369,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1525000,
+    "ms": 3325,
+    "attempts": [
+      {
+        "id": "45e08f5bd6ee4addaeb1da223b499d71",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1330,
+          "output": 39,
+          "total": 1369,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11984000,
+        "nanousd": 1525000,
+        "ms": 3307
+      }
+    ],
+    "request": "8c6ca27d2141130af8366c2318ea33e2ae8f1008b5568af02c191f975ce35c63"
+  }
+}

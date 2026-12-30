@@ -1,0 +1,37 @@
+{
+  "request": "44aa6e7ed9da5ddca1653ac227d69b727a03347e2203f6bf2c0a493c4254033a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the team and both responsibilities, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 963,
+      "output": 33,
+      "total": 996,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1128000,
+    "ms": 1692,
+    "attempts": [
+      {
+        "id": "2c63165f39c64692a1ee53a8276f4739",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 963,
+          "output": 33,
+          "total": 996,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10582000,
+        "nanousd": 1128000,
+        "ms": 1653
+      }
+    ],
+    "request": "44aa6e7ed9da5ddca1653ac227d69b727a03347e2203f6bf2c0a493c4254033a"
+  }
+}

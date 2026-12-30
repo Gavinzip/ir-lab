@@ -1,0 +1,37 @@
+{
+  "request": "af991dbb934dd892ddcfebc0213179cd0f4b7191610eaf606ef2507f4211d36e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Copy as a Hex Stream places the packet bytes on the clipboard as an unpunctuated list of hexadecimal digits. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1123,
+      "output": 66,
+      "total": 1189,
+      "cached": 0,
+      "reasoning": 33
+    },
+    "nanousd": 1453000,
+    "ms": 2129,
+    "attempts": [
+      {
+        "id": "8c5f62f6ea7d49f5809f1765adab7fce",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1123,
+          "output": 66,
+          "total": 1189,
+          "cached": 0,
+          "reasoning": 33
+        },
+        "held": 0,
+        "delta": -10918000,
+        "nanousd": 1453000,
+        "ms": 2097
+      }
+    ],
+    "request": "af991dbb934dd892ddcfebc0213179cd0f4b7191610eaf606ef2507f4211d36e"
+  }
+}

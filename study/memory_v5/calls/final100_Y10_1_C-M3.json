@@ -1,0 +1,37 @@
+{
+  "request": "3951d3498f96027e8a6fc350394f35e998838ede746ca79604c06209ac205092",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Enter moves to the next match; Shift+Enter moves to the previous match. [D428]\n\nTo close the bar and clear the highlighting, either uncheck Find in Packet or click Cancel. [D428]",
+    "finished": true,
+    "usage": {
+      "input": 1279,
+      "output": 47,
+      "total": 1326,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1514000,
+    "ms": 1831,
+    "attempts": [
+      {
+        "id": "9c6aae531b884943ab4f6e89bb775841",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1279,
+          "output": 47,
+          "total": 1326,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11618000,
+        "nanousd": 1514000,
+        "ms": 1815
+      }
+    ],
+    "request": "3951d3498f96027e8a6fc350394f35e998838ede746ca79604c06209ac205092"
+  }
+}

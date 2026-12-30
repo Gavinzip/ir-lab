@@ -1,0 +1,37 @@
+{
+  "request": "b8f9789a865ec6157ef8366784077196f312d5c651bf67e4451b14cd7147fbec",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both search scopes and the Protocol field’s typical behavior are accurately stated and supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1396,
+      "output": 67,
+      "total": 1463,
+      "cached": 0,
+      "reasoning": 29
+    },
+    "nanousd": 1731000,
+    "ms": 1808,
+    "attempts": [
+      {
+        "id": "43551aedb3544c94a49257c69af0edb7",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1396,
+          "output": 67,
+          "total": 1463,
+          "cached": 0,
+          "reasoning": 29
+        },
+        "held": 0,
+        "delta": -12351000,
+        "nanousd": 1731000,
+        "ms": 1767
+      }
+    ],
+    "request": "b8f9789a865ec6157ef8366784077196f312d5c651bf67e4451b14cd7147fbec"
+  }
+}

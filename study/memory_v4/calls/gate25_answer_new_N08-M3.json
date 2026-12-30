@@ -1,0 +1,37 @@
+{
+  "request": "99284cdb8a5183e6c386df3bf185d9df130dca4cf8c2edf91798510b04c5a7dd",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The available search types are String and Regular Expression. Wireshark searches only the packet details of the currently selected packet, rather than the whole capture file. [D428]",
+    "finished": true,
+    "usage": {
+      "input": 1496,
+      "output": 39,
+      "total": 1535,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1691000,
+    "ms": 1428,
+    "attempts": [
+      {
+        "id": "b68db42dfb6e456abc27c937322d899c",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1496,
+          "output": 39,
+          "total": 1535,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12692000,
+        "nanousd": 1691000,
+        "ms": 1410
+      }
+    ],
+    "request": "99284cdb8a5183e6c386df3bf185d9df130dca4cf8c2edf91798510b04c5a7dd"
+  }
+}

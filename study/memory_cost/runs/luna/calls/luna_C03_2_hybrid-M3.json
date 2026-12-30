@@ -1,0 +1,37 @@
+{
+  "request": "66172086421f5e5b48e683b4e711cb4292df8c3b3e53e6ae3e2e63c89eb238bd",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "“Marked packets” prints only marked packets [D384]. “First to last marked” prints an inclusive range, so it can span unmarked packets between the first and last marked packets [D384]. In Packet Format, “As displayed” prints each packet’s Packet Details tree expanded as it was for the most recently selected packet [D389]. “Include column headings” puts the column headers before each packet summary line [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1606,
+      "output": 92,
+      "total": 1698,
+      "cached": 1603,
+      "reasoning": 0
+    },
+    "nanousd": 62330,
+    "ms": 1189,
+    "attempts": [
+      {
+        "id": "97f9d6f076e34d7d818f891c10c02a08",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1606,
+          "output": 92,
+          "total": 1698,
+          "cached": 1603,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1417770,
+        "nanousd": 62330,
+        "ms": 1179
+      }
+    ],
+    "request": "66172086421f5e5b48e683b4e711cb4292df8c3b3e53e6ae3e2e63c89eb238bd"
+  }
+}

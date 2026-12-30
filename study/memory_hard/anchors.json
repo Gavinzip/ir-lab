@@ -1,0 +1,111 @@
+{
+  "C01": {
+    "D359": [
+      "disabled unless you have loaded",
+      "try to merge the packets in chronological order",
+      "newly created temporary file",
+      "simply replace the existing capture"
+    ]
+  },
+  "C02": {
+    "D354": [
+      "With Zstandard 1.4.0 or newer, negative levels",
+      "applies when TShark rewrites",
+      "Editcap, Mergecap and Dumpcap use the library default level and do not read this preference",
+      "does not change TShark’s live capture"
+    ]
+  },
+  "C03": {
+    "D384": [
+      "Only marked packets",
+      "First to last marked Lets you mark an inclusive range"
+    ],
+    "D389": [
+      "column headers before each packet summary line",
+      "expanded in the same way as the most recently selected packet"
+    ]
+  },
+  "C04": {
+    "D453": [
+      "Time shifts are applied to all packets in the capture, including ignored packets and packets that are not displayed",
+      "an * beside its name in the title bar",
+      "Beginning with Wireshark 4.2.0, saving the file will write the corrected timestamps",
+      "dialog will prompt you to save",
+      "unless that warning has been disabled in the preferences"
+    ]
+  },
+  "C05": {
+    "D073": [
+      "At least two (and preferably exactly two) branches",
+      "minimum of 18 months",
+      "might be extended to 24 or 30 months",
+      "version X.Y+4 is released, whichever comes later"
+    ]
+  },
+  "C06": {
+    "D384": [
+      "Only marked packets",
+      "Don’t export or print ignored packets"
+    ],
+    "D438": [
+      "black background, regardless of the coloring rules",
+      "lost when the capture file is closed"
+    ],
+    "D443": [
+      "white background and grey foreground, regardless of the coloring rules",
+      "lost when the capture file is closed"
+    ]
+  },
+  "C07": {
+    "D369": [
+      "Prefix_DateTime_NumberSuffix",
+      "prior to Wireshark 4.4.0, Prefix_Number_DateTimeSuffix",
+      "share the same prefix",
+      "second compression suffix of types that Wireshark can open",
+      "compression suffix does not have to match",
+      "directory where the currently loaded file resides"
+    ]
+  },
+  "C08": {
+    "D274": [
+      "holding down the Ctrl button while moving the mouse, the highlighted field will not change",
+      "context menu (right mouse click)",
+      "stored in the selected profile recent file"
+    ],
+    "D428": [
+      "includes more than one packet, the checkbox is disabled and any in-packet highlighting is removed"
+    ]
+  },
+  "C09": {
+    "D203": [
+      "selected field doesn’t correspond to a packet, this item is greyed out"
+    ],
+    "D269": [
+      "generate additional protocol information which isn’t present in the captured data",
+      "enclosed in square brackets",
+      "detects a relationship to another packet",
+      "underlined and displayed in blue",
+      "double-click on a link, Wireshark will jump"
+    ]
+  },
+  "C10": {
+    "D073": [
+      "might be extended to 24 or 30 months"
+    ]
+  },
+  "C11": {
+    "D325": [
+      "newly created file if value",
+      "otherwise it will replace the oldest"
+    ],
+    "D369": [
+      "same prefix and suffix, Wireshark will detect them as a single file set",
+      "renamed or spread over several directories the mechanism will fail to find all files"
+    ]
+  },
+  "C12": {
+    "D428": [
+      "can show a match counter such as [3 of 57]"
+    ]
+  }
+}

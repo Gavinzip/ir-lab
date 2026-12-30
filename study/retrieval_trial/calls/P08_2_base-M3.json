@@ -1,0 +1,37 @@
+{
+  "request": "701facd1ca83ca5be562ddcac48a75126b332622ac09abb9425156fb07a0819d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Display filters control which packets are visible in Wireshark’s Packet List pane [D168]. The Packet Bytes pane displays the raw data of one selected packet in hexadecimal and ASCII format [D274].",
+    "finished": true,
+    "usage": {
+      "input": 1583,
+      "output": 44,
+      "total": 1627,
+      "cached": 1268,
+      "reasoning": 0
+    },
+    "nanousd": 4787200,
+    "ms": 1963,
+    "attempts": [
+      {
+        "id": "715e2387833747cb8536b23f4c95b734",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1583,
+          "output": 44,
+          "total": 1627,
+          "cached": 1268,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111444800,
+        "nanousd": 4787200,
+        "ms": 1956
+      }
+    ],
+    "request": "701facd1ca83ca5be562ddcac48a75126b332622ac09abb9425156fb07a0819d"
+  }
+}

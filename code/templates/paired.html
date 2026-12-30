@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block title %}同題比較 · {{key}}{% endblock %}
+{% block content %}
+{% from 'reader.html' import annotated,trail %}
+
+<link rel="stylesheet" href="{{url_for('static',filename='paired.css')}}">
+<section id="paired" class="lab-width">
+  <div class="pair-head"><a href="{{url_for('qa.results')}}">‹ 實驗中心</a><a href="#trace">追蹤記憶來源 ↓</a></div>
+  <h1>同題三答與記憶歷程</h1>
+  <p class="hint">歷史紀錄 · AI 初判待核讀。切換題目不會呼叫模型。</p>
+  <div class="pair-picker">
+  {% for title,items in [('正式八題',official),('選法測試',available)] %}
+    <div><b>{{title}}</b><div class="pick">
+    {% for id,r in items.items() %}<a href="{{url_for('compare',q=id)}}#answers" {% if key==id %}aria-current="page"{% endif %} title="{{r.name or r.question}}">{{id}}</a>{% endfor %}
+    </div></div>
+  {% endfor %}
+  </div>
+  {% set trial=key in available %}
+  <section id="answers">
+    <div class="pair-head">
+      <b>{{key}}　{{ available[key].name if trial else ('學習題' if key.startswith('A') else '保留題') }}</b>
+      {% if trial and report.answers %}<div class="pick">{% for i in ['1','2'] %}<a href="{{url_for('compare',q=key,round=i)}}#answers" {% if i==turn %}aria-current="page"{% endif %}>第 {{i}} 輪</a>{% endfor %}</div>{% else %}<a href="#paired">換題 ↑</a>{% endif %}
+    </div>
+    <h2 lang="en">{{question}}</h2>
+    {% if trial %}<p class="hint">共用五篇摘錄與同一技能，僅改變選取策略。{% if not report.answers %}此輪尚未生成新回答，下方只比較策略選取。{% endif %}</p>{% endif %}
+    <div class="answer-grid">
+    {% for c in cols %}
+      {% set a=c.answer %}
+      <article>
+        <h3>{{c.label}}</h3>
+        {% if c.score %}<p class="verdict {{'miss' if not c.score.correct}}">{{'答對' if c.score.correct else '未答對'}}{% if c.score.grounded is not none %} · {{'有據' if c.score.grounded else '未達有據標準'}}{% endif %}</p>{% endif %}
+        {% if a %}<p lang="en" class="response">{{annotated(a.text,docs)}}</p>
+        <p class="bill">{{a.usage.total|int}} tokens · US$ {{'%.6f'|format(a.nanousd/1e9)}}</p>{% endif %}
+        {% if c.source %}<a href="{{url_for('compare',q=key,round=turn,source=c.kind)}}#trace">{{types[c.kind]}} · {{c.source}}</a>
+        <small>觸發詞　{{c.signals|join('、')}}</small>
+        {% if trial %}<small>{{'符合預先標記' if c.kind==available[key].target else '與預先標記不符'}}</small>{% elif c.score.relevant==0 %}<small>命中，但對本題不適用</small>{% endif %}
+        {% else %}<span class="hint">{{'未取用策略' if loop.last or trial else '未啟用記憶'}}</span>{% endif %}
+        {% if c.score and c.score.note %}<p class="grade">{{c.score.note}}</p>{% endif %}
+      </article>
+    {% endfor %}
+    </div>
+    <p class="pair-note">{{reason}}</p>
+    <details id="documents"><summary>核對檢索原文（{{docs|length}} 篇）</summary>
+    <div class="panel-body">{% for d in docs %}<section id="cite-{{d.id}}" tabindex="-1"><b>{{d.id}}　{{d.title}}</b><p lang="en">{{d.excerpt}}</p><a href="#answers">返回三組比較 ↑</a>　<a href="{{d.url}}" target="_blank" rel="noopener noreferrer">原始網頁（另開）</a></section>{% endfor %}</div></details>
+  </section>
+  <section id="trace">
+    <div class="pair-head"><h2>追蹤策略的來源與去向</h2><a href="#answers">返回 {{key}} ↑</a></div>
+    <div class="pick">{% for id,label in [('state','正式 A01'),('scope','第二輪練習')] %}<a href="{{url_for('compare',q=key,round=turn,source=id)}}#trace" {% if id==selected %}aria-current="page"{% endif %}>{{label}}</a>{% endfor %}</div>
+    <ol class="pathway">
+      <li><b>原題與回答</b><div><strong>{{trace.question}}</strong><p lang="en">{{trace.answer}}</p></div></li>
+      <li><b>評分與回饋</b><div>AI 初判 {{trace.score}} / 1<p lang="en">{{trace.feedback}}</p></div></li>
+      <li><b>反思與寫入</b><div><strong>{{types[selected]}}　·　收錄 {{trace.lesson.id}}</strong><p lang="en">{{trace.lesson.lesson}}</p><small>{{trace['update'].usage.total}} tokens　·　來源 {{trace.id}}</small></div></li>
+      <li><b>跨題重用</b><div><strong>{{trace.next}}</strong>　{{trace.note}}{% if trace.reuse %}<p lang="en">{{trace.reuse}}</p>{% else %}<p><a href="{{url_for('compare',q='H03')}}#answers">核對 H03 三份回答</a></p>{% endif %}</div></li>
+    </ol>
+  </section>
+  <section class="pair-stats"><h2>該用策略的七題，選對了幾題？</h2>
+  <p>12 題中有 7 題預先標記為需要策略。另 5 題應不取用。此處只計策略，與正確率分開。</p>
+  {% for id,label in [('legacy','原本選法'),('context','情境篩選')] %}{% set s=report.selection[id].counts %}
+    <div><b>{{label}}</b><meter min="0" max="7" value="{{s.applicable}}"></meter><span>選對 {{s.applicable}} / 7　共選 {{s.selected}} 次，誤選 {{s.wrong}} 次</span></div>
+  {% endfor %}
+  <p><a href="{{url_for('compare',q='P10')}}#answers">查看 P10 為何仍誤選</a>　<a href="#paired">回到題目 ↑</a></p></section>
+</section>
+{% endblock %}

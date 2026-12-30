@@ -1,0 +1,37 @@
+{
+  "request": "fdc7c9f3db0808895ad6f8624ddc1af78c978b09da6abbe36a88556d1285b8eb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both the platform download and nearest mirror, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1131,
+      "output": 34,
+      "total": 1165,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1301000,
+    "ms": 1806,
+    "attempts": [
+      {
+        "id": "e5d48a5c64c74326950843cb63423365",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1131,
+          "output": 34,
+          "total": 1165,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11369000,
+        "nanousd": 1301000,
+        "ms": 1773
+      }
+    ],
+    "request": "fdc7c9f3db0808895ad6f8624ddc1af78c978b09da6abbe36a88556d1285b8eb"
+  }
+}

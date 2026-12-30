@@ -1,0 +1,37 @@
+{
+  "request": "1a94c3a68ffdb7f475863736cd3cbe8181882759193636b6cdda03ff42e151c6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes both enabled and disabled behavior, supported by the cited Go menu excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1381,
+      "output": 115,
+      "total": 1496,
+      "cached": 0,
+      "reasoning": 79
+    },
+    "nanousd": 1956000,
+    "ms": 3433,
+    "attempts": [
+      {
+        "id": "de50e8dc1e084525ba090d21ba44b383",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1381,
+          "output": 115,
+          "total": 1496,
+          "cached": 0,
+          "reasoning": 79
+        },
+        "held": 0,
+        "delta": -11477000,
+        "nanousd": 1956000,
+        "ms": 3341
+      }
+    ],
+    "request": "1a94c3a68ffdb7f475863736cd3cbe8181882759193636b6cdda03ff42e151c6"
+  }
+}

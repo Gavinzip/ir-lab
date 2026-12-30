@@ -1,0 +1,37 @@
+{
+  "request": "932ff6f89b7dc3bdd409b149d59dfc86a6c9ec6f14bf94d282c91a5f3472540d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "A red background indicates that the display filter is incomplete or invalid [D259]. A green background indicates that the display filter is syntactically valid [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1592,
+      "output": 37,
+      "total": 1629,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14216000,
+    "ms": 2276,
+    "attempts": [
+      {
+        "id": "ea39735e98e04420bdd12194fcbd6866",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1592,
+          "output": 37,
+          "total": 1629,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101136000,
+        "nanousd": 14216000,
+        "ms": 2266
+      }
+    ],
+    "request": "932ff6f89b7dc3bdd409b149d59dfc86a6c9ec6f14bf94d282c91a5f3472540d"
+  }
+}

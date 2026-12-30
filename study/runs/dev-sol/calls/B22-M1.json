@@ -1,0 +1,37 @@
+{
+  "request": "c0e666a69742fbc9948fe06ebe06c0343f0599c1e6e351afe0ee4daebbffe3ef",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The “Page Setup…” button sets the page size and orientation.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 17,
+      "total": 74,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 284000,
+    "ms": 1500,
+    "attempts": [
+      {
+        "id": "39526619b9f1436ea73342433e30bf00",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 17,
+          "total": 74,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14842000,
+        "nanousd": 284000,
+        "ms": 1497
+      }
+    ],
+    "request": "c0e666a69742fbc9948fe06ebe06c0343f0599c1e6e351afe0ee4daebbffe3ef"
+  }
+}

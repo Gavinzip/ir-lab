@@ -1,0 +1,37 @@
+{
+  "request": "5d6a55ead385a0a2da021f4b310411df88b62c73b766644db92e14a2c023df89",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Go Back moves backward through packet history, while Go Forward moves forward through packet history; both work like browser page history. [D433] Alt (Option on macOS) instead navigates backward or forward through selection history. [D254]",
+    "finished": true,
+    "usage": {
+      "input": 1388,
+      "output": 53,
+      "total": 1441,
+      "cached": 1385,
+      "reasoning": 0
+    },
+    "nanousd": 40650,
+    "ms": 1509,
+    "attempts": [
+      {
+        "id": "b96eee12a5c0441eaa66867d76eaffda",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1388,
+          "output": 53,
+          "total": 1441,
+          "cached": 1385,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1305650,
+        "nanousd": 40650,
+        "ms": 1506
+      }
+    ],
+    "request": "5d6a55ead385a0a2da021f4b310411df88b62c73b766644db92e14a2c023df89"
+  }
+}

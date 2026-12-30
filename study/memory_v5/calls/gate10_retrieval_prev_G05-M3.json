@@ -1,0 +1,37 @@
+{
+  "request": "1ee2a5c6f4a5bf7f55c1fc4e89a57a80569167b7376dd65f6e1e93e28e772b01",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Go menu calls it “Aggregation in Live Capture.” It activates a summarized display grouping frames by selected field values, showing only the latest frame for each unique combination. [D203]",
+    "finished": true,
+    "usage": {
+      "input": 1528,
+      "output": 41,
+      "total": 1569,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1733000,
+    "ms": 1678,
+    "attempts": [
+      {
+        "id": "b8fcd17bf2b84f81b04a0fdc32d42e7a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1528,
+          "output": 41,
+          "total": 1569,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12359000,
+        "nanousd": 1733000,
+        "ms": 1624
+      }
+    ],
+    "request": "1ee2a5c6f4a5bf7f55c1fc4e89a57a80569167b7376dd65f6e1e93e28e772b01"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "ea8d041c9d41ff0d33d0c6a08e780c71be372f74e82e9718df4a55706894c9e0",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "At least two branches must be supported at any given time; exactly two are preferred [D073]. Each release must be supported for at least 18 months [D073]. Support may be extended to 24 or 30 months [D073].\n\nIf X.Y+4 arrives before X.Y’s minimum lifetime expires, support ends when that lifetime expires [D073]. If X.Y+4 arrives later, support ends when X.Y+4 is released [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1191,
+      "output": 99,
+      "total": 1290,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13488000,
+    "ms": 3733,
+    "attempts": [
+      {
+        "id": "8912a4a92d2a4b92ac958a9c603bfd94",
+        "stage": "settle",
+        "label": "memory_hard",
+        "status": "ok",
+        "usage": {
+          "input": 1191,
+          "output": 99,
+          "total": 1290,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -90048000,
+        "nanousd": 13488000,
+        "ms": 3723
+      }
+    ],
+    "request": "ea8d041c9d41ff0d33d0c6a08e780c71be372f74e82e9718df4a55706894c9e0"
+  }
+}

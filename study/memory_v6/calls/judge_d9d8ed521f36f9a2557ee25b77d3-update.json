@@ -1,0 +1,37 @@
+{
+  "request": "9ba2dc463a3d06b11c09cabcd7f1c5d4753fa18875b1af69218ce62d3f1a1eda",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the disk image container and both default capture formats, with support from the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1303,
+      "output": 37,
+      "total": 1340,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1488000,
+    "ms": 1550,
+    "attempts": [
+      {
+        "id": "c956f692cad24029b6b77b1bbdf9a509",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1303,
+          "output": 37,
+          "total": 1340,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11269000,
+        "nanousd": 1488000,
+        "ms": 1528
+      }
+    ],
+    "request": "9ba2dc463a3d06b11c09cabcd7f1c5d4753fa18875b1af69218ce62d3f1a1eda"
+  }
+}

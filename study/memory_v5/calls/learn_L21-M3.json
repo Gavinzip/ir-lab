@@ -1,0 +1,37 @@
+{
+  "request": "6198918eba92c21bd705735a037de7d01fa9185c30d0de256c617f3e0bee5128",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It lets you manually enter names to resolve IP addresses in the current packet. [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1547,
+      "output": 23,
+      "total": 1570,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1662000,
+    "ms": 1703,
+    "attempts": [
+      {
+        "id": "d33942ecc2a1400d850362bc19b2ce28",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1547,
+          "output": 23,
+          "total": 1570,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12187000,
+        "nanousd": 1662000,
+        "ms": 1656
+      }
+    ],
+    "request": "6198918eba92c21bd705735a037de7d01fa9185c30d0de256c617f3e0bee5128"
+  }
+}

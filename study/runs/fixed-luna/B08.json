@@ -1,0 +1,122 @@
+{
+  "id": "B08",
+  "phase": "dev",
+  "question": "Who initially developed Wireshark and who originally developed the book about it?",
+  "docs": [
+    {
+      "id": "D029",
+      "title": "4. About this document",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAbout.html",
+      "excerpt": "4. About this document Prev Preface Next 4. About this document This book was originally developed by Richard Sharpe with funds provided by the Wireshark Fund. It was updated by Ed Warnicke and more recently redesigned and updated by Ulf Lamping . It was originally written in DocBook/XML and converted to AsciiDoc by Gerald Combs. Prev Up Next 3. Acknowledgements Home 5. Where to get the latest copy of this document?",
+      "score": 0.2050296885371412
+    },
+    {
+      "id": "D017",
+      "title": "2. Who should read this document?",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/PreAudience.html",
+      "excerpt": "2. Who should read this document? Prev Preface Next 2. Who should read this document? The intended audience of this book is anyone using Wireshark. This book explains all of the basic and some advanced features of Wireshark. As Wireshark has become a very complex program, not every feature may be explained in this book. This book is not intended to explain network sniffing in general and it will not provide details about specific network protocols. A lot of useful information regarding these topics can be found at the Wireshark Wiki at https://wiki.wireshark.org/ . By reading this book, you will learn how to install Wireshark, how to use the basic elements of the graphical user interface (such as the menu) and what’s behind some of the advanced features that are not always obvious at first sight. It will hopefully guide you around some common problems that frequently appear for new",
+      "score": 0.19834786579641442
+    },
+    {
+      "id": "D087",
+      "title": "1.6. Development And Maintenance Of Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroMaintenance.html",
+      "excerpt": "1.6. Development And Maintenance Of Wireshark Chapter 1. Introduction Next 1.6. Development And Maintenance Of Wireshark Wireshark was initially developed by Gerald Combs. Ongoing development and maintenance of Wireshark is handled by the Wireshark team, a loose group of individuals who fix bugs and provide new functionality. There have also been a large number of people who have contributed protocol dissectors to Wireshark, and it is expected that this will continue. You can find a list of the people who have contributed code to Wireshark by checking the about dialog box of Wireshark, or at the authors page on the Wireshark web site. Wireshark is an open source software project, and is released under the GNU General Public License (GPL) version 2. All source code is freely available under the GPL. You are welcome to modify Wireshark to suit your own needs, and it would be appreciated if you contribute",
+      "score": 0.1811940254933506
+    },
+    {
+      "id": "D456",
+      "title": "NSE Scripts | Nmap Network Scanning",
+      "url": "https://nmap.org/book/nse-scripts.html",
+      "excerpt": "NSE Scripts This section (a long list of NSE scripts with brief summaries) is only provided in the printed edition of this book because we already provide a better online interface to the information at the NSE Documentation Portal .",
+      "score": 0.10119515570660446
+    },
+    {
+      "id": "D141",
+      "title": "2.7. Building from source under UNIX or Linux",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUnixBuild.html",
+      "excerpt": "2.7. Building from source under UNIX or Linux Chapter 2. Building and Installing Wireshark Next 2.7. Building from source under UNIX or Linux We recommend using the binary installer for your platform unless you want to start developing Wireshark. Building Wireshark requires the proper build environment including a compiler and many supporting libraries. For more information, see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChapterSetup#ChSetupUNIX Prev Up Next 2.6. Installing the binaries under UNIX Home 2.8. Updating Wireshark",
+      "score": 0.09985714883112518
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Gerald Combs initially developed Wireshark [D087]. Richard Sharpe originally developed the book [D029].",
+      "finished": true,
+      "usage": {
+        "input": 1209,
+        "output": 28,
+        "total": 1237,
+        "cached": 1206,
+        "reasoning": 0
+      },
+      "nanousd": 26360,
+      "ms": 773,
+      "attempts": [
+        {
+          "id": "92934a677e7f43148290066ad82ab46d",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1209,
+            "output": 28,
+            "total": 1237,
+            "cached": 1206,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1259940,
+          "nanousd": 26360,
+          "ms": 767
+        }
+      ],
+      "request": "5b3ce07b8e3bf0e33a887160295aa95facc4feb7b270f750f52ee38910e6faa0",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D087",
+        "D029"
+      ],
+      "documents": [
+        "D029",
+        "D017",
+        "D087",
+        "D456",
+        "D141"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D087 and D029 support the two respective development credits.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

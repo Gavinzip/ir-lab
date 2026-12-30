@@ -1,0 +1,37 @@
+{
+  "request": "ebd769da73595ea31bb39457e1f5735e60827506ef8b8149eec7e08579e06d33",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go to Packet toolbar: It appears between the main toolbar and the packet list. Open it via Go → Go to packet… in the main menu. [D433]\n\nPacket Bytes hover highlight: By default, the bytes for the field under the mouse pointer are highlighted, and the highlight follows the pointer as it moves. [D274]",
+    "finished": true,
+    "usage": {
+      "input": 1287,
+      "output": 72,
+      "total": 1359,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1647000,
+    "ms": 1812,
+    "attempts": [
+      {
+        "id": "f8af15a0d2c44f7b8e347b07a4bac2a5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1287,
+          "output": 72,
+          "total": 1359,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11562000,
+        "nanousd": 1647000,
+        "ms": 1791
+      }
+    ],
+    "request": "ebd769da73595ea31bb39457e1f5735e60827506ef8b8149eec7e08579e06d33"
+  }
+}

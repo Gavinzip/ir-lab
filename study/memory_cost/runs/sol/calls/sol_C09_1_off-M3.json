@@ -1,0 +1,37 @@
+{
+  "request": "1925f4dc4484acf47b31125216aac663f72980c6e329913ba5534354509b269b",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark generates additional protocol information not present in the captured data and displays it in square brackets [D269]. It generates a link when it detects a relationship to another packet in the capture file; the link is blue and underlined, and double-clicking it jumps to the corresponding packet [D269]. Go → Go to Linked Packet is greyed out when the currently selected protocol field does not correspond to a packet [D203].",
+    "finished": true,
+    "usage": {
+      "input": 1656,
+      "output": 92,
+      "total": 1748,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 4232000,
+    "ms": 1972,
+    "attempts": [
+      {
+        "id": "2090f34d6ee5455183fd8466f026392d",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1656,
+          "output": 92,
+          "total": 1748,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24820000,
+        "nanousd": 4232000,
+        "ms": 1965
+      }
+    ],
+    "request": "1925f4dc4484acf47b31125216aac663f72980c6e329913ba5534354509b269b"
+  }
+}

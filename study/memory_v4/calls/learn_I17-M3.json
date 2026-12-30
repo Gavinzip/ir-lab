@@ -1,0 +1,37 @@
+{
+  "request": "2d49a396351d7c3e58ab6139efaeefdec496f618e54f4c746686ec0ed607a5e1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Seconds Since Previous Captured Packet measures time relative to the previous captured packet [D448]. Seconds Since Previous Displayed Packet measures time relative to the previous displayed packet [D448].",
+    "finished": true,
+    "usage": {
+      "input": 1655,
+      "output": 40,
+      "total": 1695,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1855000,
+    "ms": 1539,
+    "attempts": [
+      {
+        "id": "db65462195cd4471ba1176b85a39a2b5",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1655,
+          "output": 40,
+          "total": 1695,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12713000,
+        "nanousd": 1855000,
+        "ms": 1527
+      }
+    ],
+    "request": "2d49a396351d7c3e58ab6139efaeefdec496f618e54f4c746686ec0ed607a5e1"
+  }
+}

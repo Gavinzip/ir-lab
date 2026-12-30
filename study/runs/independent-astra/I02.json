@@ -1,0 +1,252 @@
+{
+  "id": "I02",
+  "phase": "independent",
+  "question": "In the Wireshark Filter toolbar, what is the difference between red and green backgrounds?",
+  "docs": [
+    {
+      "id": "D259",
+      "title": "3.17. The “Filter” Toolbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFilterToolbarSection.html",
+      "excerpt": "3.17. The “Filter” Toolbar Chapter 3. User Interface Next 3.17. The “Filter” Toolbar The filter toolbar lets you quickly edit and apply display filters. More information on display filters is available in Section 6.3, “Filtering Packets While Viewing” . Figure 3.15. The “Filter” toolbar Table 3.15. Filter toolbar items Toolbar Icon Name Description Bookmarks Manage or select saved filters . Filter Input The area to enter or edit a display filter string, see Section 6.4, “Building Display Filter Expressions” . A syntax check of your filter string is done while you are typing. The background will turn red if you enter an incomplete or invalid string, and will become green when you enter a valid string. After you’ve changed something in this field, don’t forget to press the Apply button (or the Enter/Return key), to apply this filter string to the display. This field is also where the current applied",
+      "score": 0.23163007163324612
+    },
+    {
+      "id": "D428",
+      "title": "6.8. Finding Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "excerpt": "the main menu. Wireshark will open a toolbar between the main toolbar and the packet list shown in Figure 6.12, “The “Find Packet” toolbar” . The same toolbar can also search within the currently selected packet: see Section 6.8.2, “Finding Text in the Selected Packet” . 6.8.1. The “Find Packet” Toolbar Figure 6.12. The “Find Packet” toolbar You can search using the following criteria: Display filter Enter a display filter string into the text entry field and click the Find button. + For example, to find the three-way handshake for a connection from host 192.168.0.1, use the following filter string: ip.src==192.168.0.1 and tcp.flags.syn==1 The value to be found will be syntax checked while you type it in. If the syntax check of your value succeeds, the background of the entry field will turn green, if it fails, it will turn red. For more details see Section 6.3, “Filtering Packets While",
+      "score": 0.21008055858404204
+    },
+    {
+      "id": "D418",
+      "title": "6.6. Defining And Saving Filters",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html",
+      "excerpt": "edited by selecting Manage Display Filters from the display filter bookmark menu or Analyze → Display Filters…​ from the main menu. Wireshark will open the corresponding dialog as shown in Figure 6.10, “The “Capture Filters” and “Display Filters” dialog boxes” . The two dialogs look and work similar to one another. Both are described here, and the differences are noted as needed. Figure 6.10. The “Capture Filters” and “Display Filters” dialog boxes + Adds a new filter to the list. You can edit the filter name or expression by double-clicking on it. The filter name is used in this dialog to identify the filter for your convenience and is not used elsewhere. You can create multiple filters with the same name, but this is not very useful. When typing in a filter string, the background color will change depending on the validity of the filter similar to the main capture",
+      "score": 0.15824882908817037
+    },
+    {
+      "id": "D562",
+      "title": "Description of zenmap.conf | Nmap Network Scanning",
+      "url": "https://nmap.org/book/zenmap-conf.html",
+      "excerpt": "[ip_highlight] , [port_list_highlight] , [open_port_highlight] , [closed_port_highlight] , [filtered_port_highlight] , [details_highlight] These sections all define the nature of Nmap output highlighting, which is discussed in the section called “The “ Nmap Output ” tab” . These are best edited from within Zenmap. Within each of these sections, the following names are defined. regex The regular expression that matches the relevant part of the output. bold A Boolean controlling whether to make this highlight bold. italic A Boolean controlling whether to make this highlight italic. underline A Boolean controlling whether to underline this highlight. text The color of the text in this highlight. The syntax is a list of three integers in the range 0–65535 representing red, green, and blue in the format [ <red> , <green> , <blue> ] . For example, [65535, 0, 0] for a red highlight. highlight The color of the background in this highlight. The syntax",
+      "score": 0.15208750915888228
+    },
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.14249608210738077
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "A red background indicates that the filter expression is invalid or contains a syntax error. A green background indicates that the filter expression is syntactically valid and can be applied.",
+      "finished": true,
+      "usage": {
+        "input": 59,
+        "output": 38,
+        "total": 97,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 1992000,
+      "ms": 2386,
+      "attempts": [
+        {
+          "id": "656ac6b8218445f997daa3e97c738c83",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 59,
+            "output": 38,
+            "total": 97,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -58552000,
+          "nanousd": 1992000,
+          "ms": 2380
+        }
+      ],
+      "request": "7de75a047f6c340fa4ef78403ae09fcfbbd2b56a68d9738174985801a6ec564c",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "A red background indicates that the display filter is incomplete or invalid [D259]. A green background indicates that the display filter is syntactically valid [D259].",
+      "finished": true,
+      "usage": {
+        "input": 1592,
+        "output": 37,
+        "total": 1629,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14216000,
+      "ms": 2276,
+      "attempts": [
+        {
+          "id": "ea39735e98e04420bdd12194fcbd6866",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1592,
+            "output": 37,
+            "total": 1629,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101136000,
+          "nanousd": 14216000,
+          "ms": 2266
+        }
+      ],
+      "request": "932ff6f89b7dc3bdd409b149d59dfc86a6c9ec6f14bf94d282c91a5f3472540d",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D259"
+      ],
+      "documents": [
+        "D259",
+        "D428",
+        "D418",
+        "D562",
+        "D433"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "differ",
+          "compare",
+          "difference"
+        ],
+        "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare",
+        "difference"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "A red background indicates that the display filter is incomplete or invalid [D259]. A green background indicates that the display filter is syntactically valid [D259].",
+      "finished": true,
+      "usage": {
+        "input": 1613,
+        "output": 37,
+        "total": 1650,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14384000,
+      "ms": 1934,
+      "attempts": [
+        {
+          "id": "a18d2f76a26542929d2eb98a95af368e",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1613,
+            "output": 37,
+            "total": 1650,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -102048000,
+          "nanousd": 14384000,
+          "ms": 1924
+        }
+      ],
+      "request": "f3ed5c2b443f3731798b8b18ddee14871960b7d88d4207f04760d04eb57ea1ad",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D259"
+      ],
+      "documents": [
+        "D259",
+        "D428",
+        "D418",
+        "D562",
+        "D433"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "Red invalid, green valid. D259 states these meanings explicitly with no need to infer functions.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

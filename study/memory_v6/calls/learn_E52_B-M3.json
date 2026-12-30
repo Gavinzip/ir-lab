@@ -1,0 +1,37 @@
+{
+  "request": "14623cfad250560f06c98546c63a5310f08b9e7bf0fd5160ef7107ddfe26b2e5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Protocol field: Wireshark fills packet-list columns with information from protocol dissectors. Higher-level protocols can overwrite lower-level information, so the highest available level is typically shown [D264].\n\nPin Row to Top: A pinned packet stays visible in a separate strip above the packet list regardless of scrolling or changes to the display filter. A fixed maximum number of rows can be pinned at once [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1346,
+      "output": 132,
+      "total": 1478,
+      "cached": 0,
+      "reasoning": 45
+    },
+    "nanousd": 2006000,
+    "ms": 2975,
+    "attempts": [
+      {
+        "id": "2738d17f582f4ac1a996aa2e17354e85",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1346,
+          "output": 132,
+          "total": 1478,
+          "cached": 0,
+          "reasoning": 45
+        },
+        "held": 0,
+        "delta": -11669000,
+        "nanousd": 2006000,
+        "ms": 2949
+      }
+    ],
+    "request": "14623cfad250560f06c98546c63a5310f08b9e7bf0fd5160ef7107ddfe26b2e5"
+  }
+}

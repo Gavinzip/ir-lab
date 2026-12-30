@@ -1,0 +1,76 @@
+{
+  "id": "H3",
+  "phase": "held",
+  "answers": [
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 65,
+        "completion_tokens": 4,
+        "total_tokens": 69
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "H3",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 0,
+      "grounded": null
+    },
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 1522,
+        "completion_tokens": 4,
+        "total_tokens": 1526
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "H3",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D296",
+        "D161",
+        "D141",
+        "D017",
+        "D114"
+      ],
+      "validation": "abstain",
+      "cited": [],
+      "evidence_sha256": "cdadbb455c20ff59263e089820033f3145c001382539edab4b6a64523938d205",
+      "correct": 0,
+      "grounded": 0
+    },
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 1522,
+        "completion_tokens": 4,
+        "total_tokens": 1526
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "H3",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D296",
+        "D161",
+        "D141",
+        "D017",
+        "D114"
+      ],
+      "validation": "abstain",
+      "cited": [],
+      "evidence_sha256": "cdadbb455c20ff59263e089820033f3145c001382539edab4b6a64523938d205",
+      "correct": 0,
+      "grounded": 0
+    }
+  ],
+  "review": "D047 contains the facts but is outside the retrieved set. Both grounded systems appropriately declined the excerpts yet missed an answerable item."
+}

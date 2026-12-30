@@ -1,0 +1,263 @@
+{
+  "id": "A03",
+  "phase": "adapt",
+  "question": "How many signups did the Wireshark mailing lists receive from universities in northern Taiwan in 2022?",
+  "docs": [
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.08669056803757205
+    },
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "1.2. Where To Get Wireshark Chapter 1. Introduction Next 1.2. Where To Get Wireshark You can get the latest copy of the program from the Wireshark website at https://www.wireshark.org/download.html . The download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found",
+      "score": 0.0856093839788258
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "2.8. Updating Wireshark Chapter 2. Building and Installing Wireshark Next 2.8. Updating Wireshark By default, Wireshark on Windows and macOS will check for new versions and notify you when they are available. If you have the Check for updates preference disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered)",
+      "score": 0.0846185657205303
+    },
+    {
+      "id": "D915",
+      "title": "undbx | Kali Linux Tools",
+      "url": "https://www.kali.org/tools/undbx/",
+      "excerpt": "Packages and Binaries: undbx Tool to extract, recover and undelete e-mail messages from .dbx files UnDBX is a tool to extract, recover and undelete e-mail messages from MS Outlook Express .dbx files (or similar e-mail programs in MS Windows). Corrupted .dbx files can be parsed to try to recover messages from it. It can also try to undelete messages, not only from Deleted Items but also from fragments of deleted messages that were not overwritten. UnDBX is useful in forensics investigations. Installed size: 61 KB How to install: sudo apt install undbx Dependencies: libc6 undbx A tool to extract e-mails from Outlook Express .dbx files. root@kali:~# undbx -h UnDBX v0.21 (Dec 26 2022) Usage: undbx [<OPTION>] <DBX-FOLDER | DBX-FILE> [<OUTPUT-FOLDER>] Options: -h, --help show this message -V, --version show only version string -v, --verbosity N set verbosity level to N [default: 3] -r, --recover enable recovery mode -s, --safe-mode generate",
+      "score": 0.08433520109068722
+    },
+    {
+      "id": "D107",
+      "title": "2.2. Obtaining the source and binary distributions",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallDistro.html",
+      "excerpt": "2.2. Obtaining the source and binary distributions Chapter 2. Building and Installing Wireshark Next 2.2. Obtaining the source and binary distributions You can obtain both source and binary distributions from the Wireshark main page or the download page at https://www.wireshark.org/download.html . Select the package most appropriate for your system. Prev Up Next Chapter 2. Building and Installing Wireshark Home 2.3. Installing Wireshark under Windows",
+      "score": 0.07814346302405846
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "each",
+        "changes"
+      ],
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "source": "A01"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 63,
+        "output": 8,
+        "total": 71,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 824000,
+      "ms": 1395,
+      "attempts": [
+        {
+          "id": "a97e4d1f6b8a47ac9e63ed3dda7415ec",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 63,
+            "output": 8,
+            "total": 71,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -59816000,
+          "nanousd": 824000,
+          "ms": 1388
+        }
+      ],
+      "request": "6dc987044419159109555ca5d2cc06be0d5a994c5c3611717263b25631665a5a",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1496,
+        "output": 8,
+        "total": 1504,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 12288000,
+      "ms": 1822,
+      "attempts": [
+        {
+          "id": "c82196b91f3e45e1b739c480de80da71",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1496,
+            "output": 8,
+            "total": 1504,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -99312000,
+          "nanousd": 12288000,
+          "ms": 1812
+        }
+      ],
+      "request": "d6e8a0f4ba1f19d54ba7adc1dd3a811ae3a854f00aa2110ac8c2c11380c274b1",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D161",
+        "D059",
+        "D147",
+        "D915",
+        "D107"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1496,
+        "output": 8,
+        "total": 1504,
+        "cached": 1185,
+        "reasoning": 0
+      },
+      "nanousd": 3282000,
+      "ms": 1916,
+      "attempts": [
+        {
+          "id": "cff87ec290384e80be647c88e0aa6baa",
+          "stage": "settle",
+          "label": "official",
+          "status": "ok",
+          "usage": {
+            "input": 1496,
+            "output": 8,
+            "total": 1504,
+            "cached": 1185,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -108318000,
+          "nanousd": 3282000,
+          "ms": 1907
+        }
+      ],
+      "request": "d6e8a0f4ba1f19d54ba7adc1dd3a811ae3a854f00aa2110ac8c2c11380c274b1",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D161",
+        "D059",
+        "D147",
+        "D915",
+        "D107"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No evidence supports that regional and year-specific count. All correctly decline rather than substitute a less specific number.",
+    "reviewer": "AI"
+  },
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"many\",\"location\",\"year\"],\"lesson\":\"Verify that the reported count matches all requested filters together rather than substituting a broader total.\"}",
+    "finished": true,
+    "usage": {
+      "input": 442,
+      "output": 41,
+      "total": 483,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5176000,
+    "ms": 1914,
+    "attempts": [
+      {
+        "id": "453202b2187e4948b74db7c6996129f4",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 442,
+          "output": 41,
+          "total": 483,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -69024000,
+        "nanousd": 5176000,
+        "ms": 1910
+      }
+    ],
+    "request": "b027a3c48d22283ae4e7cd2170a109b615969ef6bd17213774c8bb40dfeb5086"
+  },
+  "decision": {
+    "action": "SKIP",
+    "reason": "unsafe_or_invalid"
+  },
+  "done": true
+}

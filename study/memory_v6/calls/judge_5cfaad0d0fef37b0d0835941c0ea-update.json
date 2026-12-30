@@ -1,0 +1,37 @@
+{
+  "request": "b151ac4d8668ff51ce6881433f19d986b1dcb6ec39016ce075d719a48725ecb5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that pinned rows remain visible regardless of display filter changes and correctly notes the fixed maximum.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1244,
+      "output": 37,
+      "total": 1281,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1429000,
+    "ms": 1861,
+    "attempts": [
+      {
+        "id": "67672fb2dc0843f6990a518d60edf458",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1244,
+          "output": 37,
+          "total": 1281,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11783000,
+        "nanousd": 1429000,
+        "ms": 1840
+      }
+    ],
+    "request": "b151ac4d8668ff51ce6881433f19d986b1dcb6ec39016ce075d719a48725ecb5"
+  }
+}

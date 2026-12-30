@@ -1,0 +1,37 @@
+{
+  "request": "a9ce8a7e2b9433fc4744f273af06269e131d80053cd46801fd48ad5f4822c474",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Insufficient evidence.",
+    "finished": true,
+    "usage": {
+      "input": 1666,
+      "output": 8,
+      "total": 1674,
+      "cached": 1351,
+      "reasoning": 0
+    },
+    "nanousd": 3380400,
+    "ms": 2407,
+    "attempts": [
+      {
+        "id": "22c69f0a73bb4d0495fd44d727b68fca",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1666,
+          "output": 8,
+          "total": 1674,
+          "cached": 1351,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -113627600,
+        "nanousd": 3380400,
+        "ms": 2400
+      }
+    ],
+    "request": "a9ce8a7e2b9433fc4744f273af06269e131d80053cd46801fd48ad5f4822c474"
+  }
+}

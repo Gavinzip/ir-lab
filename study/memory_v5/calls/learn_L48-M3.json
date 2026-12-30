@@ -1,0 +1,37 @@
+{
+  "request": "55cea776826bb51c46a439902d2d5e5bb0c5ee8d40c549dae4d76ad69507650f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens the Preferences dialog for that column. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1054,
+      "output": 17,
+      "total": 1071,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1139000,
+    "ms": 1250,
+    "attempts": [
+      {
+        "id": "27b42befc41a40239b7bcd4b83969c02",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1054,
+          "output": 17,
+          "total": 1071,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11266000,
+        "nanousd": 1139000,
+        "ms": 1237
+      }
+    ],
+    "request": "55cea776826bb51c46a439902d2d5e5bb0c5ee8d40c549dae4d76ad69507650f"
+  }
+}

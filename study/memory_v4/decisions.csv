@@ -1,0 +1,29 @@
+after,type,family,status,proposal,source,before,tested,test_ids,improved,regressed,lost_correct,gained_correct,active
+10,answer,conditions,trial,"Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",X04 X07 P09,,5,N02 N04 N08 N09 N12,,,,,conditions_10
+10,answer,effects,trial,"Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",T11 I14,,5,N01 N03 N05 N10 N11,,,,,effects_10
+10,answer,output,trial,"Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",P08 I02 B35,,2,N06 N07,,,,,output_10
+10,retrieval,conditions,keep,original,,original,0,,,,,,original
+10,retrieval,effects,keep,original,,original,0,,,,,,original
+10,retrieval,output,keep,original,,original,0,,,,,,original
+10,retrieval,other,keep,original,,original,0,,,,,,original
+25,answer,conditions,keep,"Verify each compared option across all requested dimensions and conditions, cite support for every distinction and exception, and abstain from unsupported details.",P01 X04 T08 C01 B05,,5,N02 N04 N08 N09 N12,,,,,conditions_10
+25,answer,effects,keep,"Verify each requested action and its distinct effects on changes and interface state, cite direct evidence for each, and abstain from unsupported details.",T01 T11 I14,,5,N01 N03 N05 N10 N11,,,,,effects_10
+25,answer,output,keep,"Check that each role, state, location, count, and exception matches its cited source, and abstain from unsupported details.",B19 P08 I02 B35,,2,N06 N07,,,,,output_10
+25,retrieval,conditions,keep,original,,original,0,,,,,,original
+25,retrieval,effects,keep,original,,original,0,,,,,,original
+25,retrieval,output,keep,original,,original,0,,,,,,original
+25,retrieval,other,keep,original,,original,0,,,,,,original
+50,answer,conditions,keep,"Verify shared and distinct conditions, outcomes, timing, and relationships for each option, cite support for every claim, and abstain from unsupported details.",P01 X04 T03 B39 X02,,5,N02 N04 N08 N09 N12,,,,,conditions_10
+50,answer,effects,keep,"Verify each compared state separately, including triggers, immediate effects, persistence and exceptions, cite evidence for each dimension, and abstain from unsupported details.",B14 T09 C06 B36 P07,,5,N01 N03 N05 N10 N11,,,,,effects_10
+50,answer,output,keep,"Check that each compared role, direction, reference point, or exception matches its cited source, and abstain from unsupported distinctions.",B21 I17 I19 B09 B07,,2,N06 N07,,,,,output_10
+50,retrieval,conditions,keep,original,,original,0,,,,,,original
+50,retrieval,effects,keep,original,,original,0,,,,,,original
+50,retrieval,output,trial,window,,original,2,N06 N07,,,,,window
+50,retrieval,other,keep,original,,original,0,,,,,,original
+100,answer,conditions,keep,"Compare each requested condition across alternatives, including shared behavior and exceptions, cite support for every distinction, and abstain from unsupported details.",P01 X04 C04 X06 C02,,5,N02 N04 N08 N09 N12,,,,,conditions_10
+100,answer,effects,keep,"Distinguish each requested effect by purpose, resulting state and relevant conditions or exceptions, cite evidence for each claim, and abstain from unsupported details.",I16 B28 T05 P06 P03,,5,N01 N03 N05 N10 N11,,,,,effects_10
+100,answer,output,keep,"Check each contrasted behavior, location, default, and applicable limitation against the cited source, citing every claim and abstaining when support is absent.",B16 T07 B18 B12 I13,,2,N06 N07,,,,,output_10
+100,retrieval,conditions,keep,original,,original,0,,,,,,original
+100,retrieval,effects,keep,original,,original,0,,,,,,original
+100,retrieval,output,trial,dual,,window,2,N06 N07,,,,,dual
+100,retrieval,other,keep,original,,original,0,,,,,,original

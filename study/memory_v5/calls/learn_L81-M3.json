@@ -1,0 +1,37 @@
+{
+  "request": "3209bac3e947614add378917c34015c655b539b1b1054aa31307751da5165a46",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go → First Packet In Conversation navigates to the first packet in the current conversation, even if the packet list doesn’t have keyboard focus [D203]. Packet List column header → Column Preferences opens the Preferences dialog for that column [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1278,
+      "output": 53,
+      "total": 1331,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1543000,
+    "ms": 1671,
+    "attempts": [
+      {
+        "id": "5807d886e06c4969ae175cb4d2fc5b2e",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1278,
+          "output": 53,
+          "total": 1331,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11767000,
+        "nanousd": 1543000,
+        "ms": 1611
+      }
+    ],
+    "request": "3209bac3e947614add378917c34015c655b539b1b1054aa31307751da5165a46"
+  }
+}

@@ -1,0 +1,100 @@
+/* The same server-rendered ranking appears during retrieval and beside the answer. */
+#answer,.consulting .workbench{padding:22px 24px 10px;margin-top:18px;background:#fffefa;border-radius:20px;border:1px solid #e6e0d4;box-shadow:0 6px 20px #2e232008;text-align:left}
+#answer[hidden]{display:none}
+#answer .answer-text{font-size:19px;line-height:1.65;margin:10px 0 19px}
+#answer h2{margin:0;font-size:21px;flex-wrap:wrap}
+#answer h2 small{font-size:13px;font-weight:600}
+/* The rank, inline reference and reader all use one of the five archive inks. */
+[data-paper]{--wash:color-mix(in srgb,var(--tone) 23%,#fffefa);--deep:color-mix(in srgb,var(--tone) 36%,#181526)}
+#answer .cite-link,.rank-line a b,.originals [data-paper]{color:#211a29;background:var(--tone)}
+#answer .cite-link{animation:none;font-weight:700}
+.originals [data-paper]{padding:3px 7px;border-radius:6px}
+#reader[data-paper] header,.content-page[data-paper] .eyebrow{background:var(--tone);color:#211a29}
+.content-page[data-paper] .eyebrow{width:fit-content;padding:5px 10px;border-radius:6px}
+[data-paper] .turner a{background:var(--wash);color:var(--deep)}
+[data-paper] .turner a[aria-current=true]{background:var(--tone);color:#211a29}
+[data-paper] .folio mark,[data-paper] .folio:has(mark.picked) mark:target:not(.picked){background:var(--wash);color:#332c38}
+[data-paper] .folio mark.picked,[data-paper] .folio:not(:has(.picked)) mark:target{background:var(--tone);color:#211a29}
+
+.answer-copy{border-bottom:1px solid #e5e1d9}
+.answer-tools{margin-top:14px}
+.answer-tools details{padding:8px 0}
+.originals{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px}
+.ranking{font-variant-numeric:tabular-nums;--columns:42px minmax(0,1fr) 100px 82px}
+.ranking header{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 10px}
+.ranking h3{font-size:17px;margin:0}
+.ranking header span{font-size:14px;color:#5542ad;font-weight:600}
+.rank-head,.rank-line{display:grid;grid-template-columns:var(--columns);gap:10px;align-items:center;padding:0 11px}
+.rank-head{color:#716c66;font-size:12px;line-height:2.1}
+.rank-head span:last-child,.usage{text-align:center}
+.rank-head span:nth-child(3),.similarity{text-align:right}
+.ranking ol{list-style:none;margin:0;padding:0}
+.rank-line{position:relative;min-height:49px;border-radius:10px;background:#fffefa;font-size:15px;line-height:1.4;border-bottom:1px solid #edeae3}
+.rank-no{font:500 14px var(--mono);color:#746d67}
+.rank-line a{min-height:46px;display:flex;align-items:center;gap:9px;color:#342f36;overflow-wrap:anywhere;padding:7px 0}
+.rank-line a b{font:600 12px var(--mono);padding:5px 6px;border-radius:6px}
+.rank-line a:hover,.rank-line a:focus-visible{color:var(--iris);background:none}
+.matches .rank-line{background:linear-gradient(96deg,var(--wash),#fffefa 87%)}
+.rank-line.cited{background:var(--wash);border-color:transparent}
+.rank-line:has(a:is(:hover,:focus-visible)){background:var(--wash)}
+.rank-line a:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:3px}
+.cited a{color:var(--deep);font-weight:620}
+
+.usage{color:#746f6a;font-size:13px}
+.cited .usage{font-weight:700;color:var(--deep)}
+.similarity{font:14px var(--mono);color:#433e41}
+.similarity meter{appearance:none;display:block;width:100%;height:4px;margin-top:5px;border:none;background:#e5e1db;border-radius:8px;overflow:hidden}
+.similarity meter::-webkit-meter-bar{background:#e5e1db;border:0;height:4px}
+.similarity meter::-webkit-meter-optimum-value{background:color-mix(in srgb,var(--tone) 84%,#271938);border-radius:6px}
+.similarity meter::-moz-meter-bar{background:color-mix(in srgb,var(--tone) 84%,#271938)}
+.ranking p{font-size:12px;color:#736e67;margin:12px 0 8px}
+.consulting #pending{display:block;visibility:hidden}
+.consulting .workbench{position:relative;overflow:hidden}
+.consulting .activity{font-size:17px;margin:2px 0 0;padding-bottom:17px;border-bottom:1px solid var(--line)}
+.consulting .matches{display:block}
+.consulting .ranking{pointer-events:none}
+.consulting .usage{opacity:.6}
+#answer:focus{outline:none}
+@media(prefers-reduced-motion:no-preference){
+  .matches .rank-line{animation:paper-arrival .42s var(--ease) backwards}
+  .matches .rank-line:nth-child(2){animation-delay:.055s}
+  .matches .rank-line:nth-child(3){animation-delay:.11s}
+  .matches .rank-line:nth-child(4){animation-delay:.165s}
+  .matches .rank-line:nth-child(5){animation-delay:.22s}
+  .matches .rank-line::after{content:"";position:absolute;bottom:0;left:0;height:1px;width:100%;background:linear-gradient(90deg,transparent,var(--tone),transparent);animation:sweep 2.5s ease-in-out infinite}
+  .matches li.rank-line{overflow:hidden}
+  .matches li.rank-line:nth-child(even)::after{animation-delay:.18s}
+  .response .cited{animation:mark-row .6s .28s both}
+}
+@keyframes paper-arrival{from{opacity:0;transform:translateY(9px)}}
+@keyframes sweep{0%{transform:translateX(-100%)}80%,100%{transform:translateX(100%)}}
+@keyframes mark-row{from{background:#fffefa}60%{background:color-mix(in srgb,var(--tone) 41%,#fffefa)}to{background:var(--wash)}}
+@media(max-width:700px){
+ #answer,.consulting .workbench{padding:16px 14px 9px}
+ .ranking{--columns:28px minmax(0,1fr) 66px 64px}
+ .rank-line,.rank-head{gap:6px;padding-inline:5px}
+ .rank-line a{flex-wrap:wrap;gap:4px;font-size:14px}
+ .rank-no,.similarity,.usage{font-size:12px}
+ #answer .answer-text{font-size:17px}
+}
+@media(max-width:510px){
+ .ranking{--columns:25px minmax(0,1fr) 55px 62px}
+ .rank-line,.rank-head{gap:4px;padding-inline:4px}
+ .rank-line a{display:block;font-size:13px;padding-block:9px}
+ .rank-line a b{display:block;width:max-content;font-size:11px;padding:2px 4px;margin-bottom:4px}
+ .rank-line .similarity{font-size:12px}
+ .rank-line .usage{font-size:11px}
+ .ranking p{line-height:1.6}
+ .ranking h3{font-size:16px}
+ .ranking header span{font-size:13px}
+}
+/* Preserve the input position and dimensions across the server's answer. */
+.consulting .finder textarea{font-size:17px}
+.consulting .finder .composer{padding:16px 18px}
+.consulting .finder nav a{font-size:15px}
+@media(max-width:620px){
+ .consulting .finder{padding-top:15px}
+ .consulting .finder textarea{font-size:16px}
+ .consulting .finder .composer,.compact .composer{padding:14px}
+ .consulting .finder nav a{font-size:14px}
+}

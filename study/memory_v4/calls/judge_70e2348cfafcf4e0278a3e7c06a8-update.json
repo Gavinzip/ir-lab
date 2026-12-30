@@ -1,0 +1,37 @@
+{
+  "request": "48aafadaaa8d189572ab75d693eff5bf861d1346c1067daa03cd3bd1ab198c42",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt identifies F1 as the User’s Guide accelerator.\"}",
+    "finished": true,
+    "usage": {
+      "input": 995,
+      "output": 29,
+      "total": 1024,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1140000,
+    "ms": 1450,
+    "attempts": [
+      {
+        "id": "c0c46cc5105d4910966f82fb4abea66f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 995,
+          "output": 29,
+          "total": 1024,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10675000,
+        "nanousd": 1140000,
+        "ms": 1442
+      }
+    ],
+    "request": "48aafadaaa8d189572ab75d693eff5bf861d1346c1067daa03cd3bd1ab198c42"
+  }
+}

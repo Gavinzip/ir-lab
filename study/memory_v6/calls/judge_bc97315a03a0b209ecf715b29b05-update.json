@@ -1,0 +1,37 @@
+{
+  "request": "a21ecdd40e1f3efdd463f7672ae2212a6ac3dee91ce3f9f01e53a8af738e6110",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the default behavior, both controls, and where the setting is stored.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1201,
+      "output": 34,
+      "total": 1235,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1371000,
+    "ms": 1576,
+    "attempts": [
+      {
+        "id": "1b7dcbd05db442dc97bdc712935b74d0",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1201,
+          "output": 34,
+          "total": 1235,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11698000,
+        "nanousd": 1371000,
+        "ms": 1537
+      }
+    ],
+    "request": "a21ecdd40e1f3efdd463f7672ae2212a6ac3dee91ce3f9f01e53a8af738e6110"
+  }
+}

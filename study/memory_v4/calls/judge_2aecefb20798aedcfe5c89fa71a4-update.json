@@ -1,0 +1,37 @@
+{
+  "request": "330b199dea6931f2d8378a1e73181de76f7050e11a4bbd44fb181b6c49a27e32",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both color meanings and the real-time syntax check, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1013,
+      "output": 36,
+      "total": 1049,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1193000,
+    "ms": 1653,
+    "attempts": [
+      {
+        "id": "db94520f68824551893b3d0de472fe70",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1013,
+          "output": 36,
+          "total": 1049,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10811000,
+        "nanousd": 1193000,
+        "ms": 1636
+      }
+    ],
+    "request": "330b199dea6931f2d8378a1e73181de76f7050e11a4bbd44fb181b6c49a27e32"
+  }
+}

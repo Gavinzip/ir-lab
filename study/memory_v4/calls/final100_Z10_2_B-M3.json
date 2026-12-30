@@ -1,0 +1,37 @@
+{
+  "request": "2a80733416f0b55fe50f04cf35848f017e87579af16471b0aa52a988aa9c19a9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "All collapsed prints the Packet Details tree as if it were fully collapsed. All expanded prints it as if it were fully expanded. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1478,
+      "output": 33,
+      "total": 1511,
+      "cached": 1475,
+      "reasoning": 0
+    },
+    "nanousd": 241750,
+    "ms": 1362,
+    "attempts": [
+      {
+        "id": "46ddb8a38f8842489d89b28c43915213",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1478,
+          "output": 33,
+          "total": 1511,
+          "cached": 1475,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13769250,
+        "nanousd": 241750,
+        "ms": 1350
+      }
+    ],
+    "request": "2a80733416f0b55fe50f04cf35848f017e87579af16471b0aa52a988aa9c19a9"
+  }
+}

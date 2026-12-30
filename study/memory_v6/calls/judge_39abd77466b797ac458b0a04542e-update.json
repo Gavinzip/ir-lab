@@ -1,0 +1,37 @@
+{
+  "request": "a678674ab2cc0eebcaabe008dff83c9dd23d2f047b647145f810e1fd3f744f94",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both the range entry and default primary selection are accurately supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1155,
+      "output": 32,
+      "total": 1187,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1315000,
+    "ms": 1484,
+    "attempts": [
+      {
+        "id": "730a8fb3f55b47e7b8d96a0a96111359",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1155,
+          "output": 32,
+          "total": 1187,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11446000,
+        "nanousd": 1315000,
+        "ms": 1461
+      }
+    ],
+    "request": "a678674ab2cc0eebcaabe008dff83c9dd23d2f047b647145f810e1fd3f744f94"
+  }
+}

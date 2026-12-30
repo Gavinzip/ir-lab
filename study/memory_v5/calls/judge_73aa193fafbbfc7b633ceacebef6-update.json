@@ -1,0 +1,37 @@
+{
+  "request": "6751c355c8e47169700f172053b5625eb33e2731b4c687801e2f7e15d18dd81c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states where to right-click and what the command does, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 958,
+      "output": 36,
+      "total": 994,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1138000,
+    "ms": 1451,
+    "attempts": [
+      {
+        "id": "00d92a83f9c048cfa64aa48092b1ad6f",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 958,
+          "output": 36,
+          "total": 994,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10553000,
+        "nanousd": 1138000,
+        "ms": 1438
+      }
+    ],
+    "request": "6751c355c8e47169700f172053b5625eb33e2731b4c687801e2f7e15d18dd81c"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "76340eda89744d12b789bfc8e51d93f5352ee17efd89a860c432da1e4ee2e306",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the bullet’s summary and both hover and click actions, all supported by D285.\"}",
+    "finished": true,
+    "usage": {
+      "input": 958,
+      "output": 37,
+      "total": 995,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1143000,
+    "ms": 1763,
+    "attempts": [
+      {
+        "id": "f197c6a7e9f8482abc55a1ff359c366d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 958,
+          "output": 37,
+          "total": 995,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10757000,
+        "nanousd": 1143000,
+        "ms": 1742
+      }
+    ],
+    "request": "76340eda89744d12b789bfc8e51d93f5352ee17efd89a860c432da1e4ee2e306"
+  }
+}

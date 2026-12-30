@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.tmp
+
+# Local sessions, verification workspaces and credentials
+/.scratch/
+/work/
+.env
+.env.*
+*.log
+*.lock
+.runlock
+*.webm
+*.zip
+node_modules/

@@ -1,0 +1,37 @@
+{
+  "request": "1e267c79346f3baf96fa899561b18752c310bd86457a734a6a178266a5b92919",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Mitmproxy’s default terminal view shows a live list of HTTP flows. Each new request appears as a row with its method and URL. When the response arrives, the row updates to show details such as the status code and response size.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 52,
+      "total": 110,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 636000,
+    "ms": 1304,
+    "attempts": [
+      {
+        "id": "63241b87865a446893af20b7cfc2f400",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 52,
+          "total": 110,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14474000,
+        "nanousd": 636000,
+        "ms": 1302
+      }
+    ],
+    "request": "1e267c79346f3baf96fa899561b18752c310bd86457a734a6a178266a5b92919"
+  }
+}

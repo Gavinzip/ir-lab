@@ -1,0 +1,37 @@
+{
+  "request": "2b4ca3f858e2bbeb7ef94acaa2c7c44feeed27113b93911bf82c8bd16c30f3ac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Packet Range selects which packets to print: by default, those matching the display filter, or optionally all captured packets. It also offers selections such as marked packets or a specified range [D384].\n\nPacket Format selects what to print for each packet, such as summary lines, packet details and bytes, including detail-tree expansion and secondary data sources [D379] [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 79,
+      "total": 1638,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1954000,
+    "ms": 2034,
+    "attempts": [
+      {
+        "id": "9c7703483c1e44e69bcf429aa82b29ef",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 79,
+          "total": 1638,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12349000,
+        "nanousd": 1954000,
+        "ms": 2033
+      }
+    ],
+    "request": "2b4ca3f858e2bbeb7ef94acaa2c7c44feeed27113b93911bf82c8bd16c30f3ac"
+  }
+}

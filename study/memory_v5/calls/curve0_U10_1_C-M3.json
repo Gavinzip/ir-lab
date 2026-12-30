@@ -1,0 +1,37 @@
+{
+  "request": "25c38b1d1651ce821d054311231f698634979ed9011e8f88efcc12fb7501f9b1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet Details pane encloses generated information, such as response times and TCP analysis, in square brackets [D269]. On the statusbar, parentheses contain the display filter field for the selected protocol item, such as “ipv6.src” [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1502,
+      "output": 56,
+      "total": 1558,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1782000,
+    "ms": 1977,
+    "attempts": [
+      {
+        "id": "37631f1c897a48a49ed2ee589d8fd745",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1502,
+          "output": 56,
+          "total": 1558,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12658000,
+        "nanousd": 1782000,
+        "ms": 1963
+      }
+    ],
+    "request": "25c38b1d1651ce821d054311231f698634979ed9011e8f88efcc12fb7501f9b1"
+  }
+}

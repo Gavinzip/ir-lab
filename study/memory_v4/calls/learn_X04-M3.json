@@ -1,0 +1,37 @@
+{
+  "request": "0168ff3e61664cd8b631279c62a0a43afdc23b9de3cf3a19b4223f118c1f2544",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Help → Release Notes [D248].",
+    "finished": true,
+    "usage": {
+      "input": 1343,
+      "output": 12,
+      "total": 1355,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1403000,
+    "ms": 1870,
+    "attempts": [
+      {
+        "id": "18c0dd37f75e4dea9bfd516b339cc080",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1343,
+          "output": 12,
+          "total": 1355,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11814000,
+        "nanousd": 1403000,
+        "ms": 1845
+      }
+    ],
+    "request": "0168ff3e61664cd8b631279c62a0a43afdc23b9de3cf3a19b4223f118c1f2544"
+  }
+}

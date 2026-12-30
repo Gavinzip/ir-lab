@@ -1,0 +1,37 @@
+{
+  "request": "b6ed787dc733d1904538e8b61d03591ee0e8d48b3cc0fdc48e9f54b739a66582",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "A time-referenced packet remains visible in the packet list even if a display filter would otherwise hide it [D448]. It is marked with the string *REF* in the Time column [D448].",
+    "finished": true,
+    "usage": {
+      "input": 1298,
+      "output": 45,
+      "total": 1343,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 12184000,
+    "ms": 1615,
+    "attempts": [
+      {
+        "id": "5ba8f5150b614622afee8eb86c1ed2e2",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1298,
+          "output": 45,
+          "total": 1343,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -95720000,
+        "nanousd": 12184000,
+        "ms": 1605
+      }
+    ],
+    "request": "b6ed787dc733d1904538e8b61d03591ee0e8d48b3cc0fdc48e9f54b739a66582"
+  }
+}

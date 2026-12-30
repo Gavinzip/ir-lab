@@ -1,0 +1,37 @@
+{
+  "request": "2f6f4d62b7a60126e096d8f62370e87aa89d3b08262f27d9e8cac844cac5ac89",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet Bytes option exports or prints the contents of the Packet Bytes pane [D389]. With “Include secondary data sources” checked, it includes all tabs, each preceded by its label. Otherwise, it includes only the first tab, containing frame data directly from the capture file; secondary tabs can contain decrypted, reassembled, or aligned data [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1428,
+      "output": 76,
+      "total": 1504,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1808000,
+    "ms": 2010,
+    "attempts": [
+      {
+        "id": "4e2725f3e5b34ac3bc4bdce5b82e2a7a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1428,
+          "output": 76,
+          "total": 1504,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12088000,
+        "nanousd": 1808000,
+        "ms": 1992
+      }
+    ],
+    "request": "2f6f4d62b7a60126e096d8f62370e87aa89d3b08262f27d9e8cac844cac5ac89"
+  }
+}

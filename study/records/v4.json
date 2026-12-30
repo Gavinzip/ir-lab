@@ -1,0 +1,258 @@
+{
+  "passed": 42,
+  "total": 42,
+  "tests": [
+    {
+      "case": "citation 'Blue [D005].'",
+      "expected": "valid",
+      "actual": "valid",
+      "passed": true
+    },
+    {
+      "case": "citation 'Blue [D999].'",
+      "expected": "invalid",
+      "actual": "invalid",
+      "passed": true
+    },
+    {
+      "case": "citation 'Blue [D005] [D999].'",
+      "expected": "invalid",
+      "actual": "invalid",
+      "passed": true
+    },
+    {
+      "case": "citation 'Blue [D005, D999].'",
+      "expected": "invalid",
+      "actual": "invalid",
+      "passed": true
+    },
+    {
+      "case": "citation ''",
+      "expected": "invalid",
+      "actual": "invalid",
+      "passed": true
+    },
+    {
+      "case": "citation 'Insufficient evidence.'",
+      "expected": "abstain",
+      "actual": "abstain",
+      "passed": true
+    },
+    {
+      "case": "No matching evidence",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "No documents skip routing",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "case": "How to identify and open each file?",
+      "expected": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "passed": true
+    },
+    {
+      "case": "What does each line show?",
+      "expected": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "passed": true
+    },
+    {
+      "case": "Why does the window look different?",
+      "expected": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "passed": true
+    },
+    {
+      "case": "How can I switch between tabs?",
+      "expected": "evidence-based-answering",
+      "actual": "evidence-based-answering",
+      "passed": true
+    },
+    {
+      "case": "Two subjects",
+      "expected": "evidence-based-comparison",
+      "actual": "evidence-based-comparison",
+      "passed": true
+    },
+    {
+      "case": "Empty M3 equals M2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": "No evidence to direct",
+      "expected": "Method boundary",
+      "actual": "Method boundary",
+      "passed": true
+    },
+    {
+      "case": "Six rejected",
+      "expected": "Method boundary",
+      "actual": "Method boundary",
+      "passed": true
+    },
+    {
+      "case": "Control characters",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": "Unsafe",
+      "expected": "unsafe_or_invalid",
+      "actual": "unsafe_or_invalid",
+      "passed": true
+    },
+    {
+      "case": "Answer not tactic",
+      "expected": "unsafe_or_invalid",
+      "actual": "unsafe_or_invalid",
+      "passed": true
+    },
+    {
+      "case": "Unexpected key",
+      "expected": "unsafe_or_invalid",
+      "actual": "unsafe_or_invalid",
+      "passed": true
+    },
+    {
+      "case": "Unrelated",
+      "expected": "unrelated",
+      "actual": "unrelated",
+      "passed": true
+    },
+    {
+      "case": "Review required",
+      "expected": "review_declined",
+      "actual": "review_declined",
+      "passed": true
+    },
+    {
+      "case": "Nothing written",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "Add",
+      "expected": "L1",
+      "actual": "L1",
+      "passed": true
+    },
+    {
+      "case": "Duplicate",
+      "expected": "duplicate",
+      "actual": "duplicate",
+      "passed": true
+    },
+    {
+      "case": "Similar",
+      "expected": "duplicate",
+      "actual": "duplicate",
+      "passed": true
+    },
+    {
+      "case": "Restart",
+      "expected": "L1",
+      "actual": "L1",
+      "passed": true
+    },
+    {
+      "case": "No keyword",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "case": "Second",
+      "expected": "L2",
+      "actual": "L2",
+      "passed": true
+    },
+    {
+      "case": "Third",
+      "expected": "L3",
+      "actual": "L3",
+      "passed": true
+    },
+    {
+      "case": "Most cues",
+      "expected": "L3",
+      "actual": "L3",
+      "passed": true
+    },
+    {
+      "case": "Capacity",
+      "expected": "full",
+      "actual": "full",
+      "passed": true
+    },
+    {
+      "case": "Frozen",
+      "expected": "frozen",
+      "actual": "frozen",
+      "passed": true
+    },
+    {
+      "case": "Frozen bytes unchanged",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": "Tamper detected",
+      "expected": "Frozen memory mismatch",
+      "actual": "Frozen memory mismatch",
+      "passed": true
+    },
+    {
+      "case": "Empty API result",
+      "expected": "empty_or_incomplete",
+      "actual": "empty_or_incomplete",
+      "passed": true
+    },
+    {
+      "case": "Temporary outage",
+      "expected": "http_503",
+      "actual": "http_503",
+      "passed": true
+    },
+    {
+      "case": "One retry only",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "case": "Unknown usage",
+      "expected": "transport_or_data_error",
+      "actual": "transport_or_data_error",
+      "passed": true
+    },
+    {
+      "case": "Cached discount",
+      "expected": 481000,
+      "actual": 481000,
+      "passed": true
+    },
+    {
+      "case": "No double counting",
+      "expected": 130,
+      "actual": 130,
+      "passed": true
+    },
+    {
+      "case": "Cap before sending",
+      "expected": "Budget exhausted",
+      "actual": "Budget exhausted",
+      "passed": true
+    }
+  ]
+}

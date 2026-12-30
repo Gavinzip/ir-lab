@@ -1,0 +1,37 @@
+{
+  "request": "1f59ab359cf288cc050ca5f52f78816ae364599ca47200934c76a0f0ad4f1e7f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The wireshark-announce mailing list announces new Wireshark releases. [D073]",
+    "finished": true,
+    "usage": {
+      "input": 1574,
+      "output": 23,
+      "total": 1597,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1689000,
+    "ms": 1591,
+    "attempts": [
+      {
+        "id": "964a029ba0a140d493d07be9c02ce832",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1574,
+          "output": 23,
+          "total": 1597,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12931000,
+        "nanousd": 1689000,
+        "ms": 1557
+      }
+    ],
+    "request": "1f59ab359cf288cc050ca5f52f78816ae364599ca47200934c76a0f0ad4f1e7f"
+  }
+}

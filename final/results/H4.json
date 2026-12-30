@@ -1,0 +1,76 @@
+{
+  "id": "H4",
+  "phase": "held",
+  "answers": [
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 69,
+        "completion_tokens": 4,
+        "total_tokens": 73
+      },
+      "finish": "stop",
+      "method": "M1",
+      "qid": "H4",
+      "skill": null,
+      "memory": null,
+      "documents": [],
+      "validation": "direct",
+      "cited": [],
+      "evidence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "correct": 1,
+      "grounded": null
+    },
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 1487,
+        "completion_tokens": 4,
+        "total_tokens": 1491
+      },
+      "finish": "stop",
+      "method": "M2",
+      "qid": "H4",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D712",
+        "D716",
+        "D073",
+        "D161",
+        "D107"
+      ],
+      "validation": "abstain",
+      "cited": [],
+      "evidence_sha256": "0cc755fc09e6ff034999657f2068fe22f449d428738728a3cd9d25505bce2b9f",
+      "correct": 1,
+      "grounded": null
+    },
+    {
+      "text": "Insufficient evidence.",
+      "usage": {
+        "prompt_tokens": 1487,
+        "completion_tokens": 4,
+        "total_tokens": 1491
+      },
+      "finish": "stop",
+      "method": "M3",
+      "qid": "H4",
+      "skill": "evidence-based-answering",
+      "memory": null,
+      "documents": [
+        "D712",
+        "D716",
+        "D073",
+        "D161",
+        "D107"
+      ],
+      "validation": "abstain",
+      "cited": [],
+      "evidence_sha256": "0cc755fc09e6ff034999657f2068fe22f449d428738728a3cd9d25505bce2b9f",
+      "correct": 1,
+      "grounded": null
+    }
+  ],
+  "review": "All methods abstain. The frozen corpus does not report NUK attendance or usage."
+}

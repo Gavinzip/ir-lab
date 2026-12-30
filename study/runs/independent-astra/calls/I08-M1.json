@@ -1,0 +1,37 @@
+{
+  "request": "968578751282663b6111ba27ab5fdd005a5e17f9315d715977643429cc72285a",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Press ? (question mark) in any view to display all available keyboard shortcuts.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 33,
+      "total": 90,
+      "cached": 0,
+      "reasoning": 11
+    },
+    "nanousd": 1776000,
+    "ms": 2202,
+    "attempts": [
+      {
+        "id": "b5c4f45012b24d2b8a0f2f6843bc11f8",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 33,
+          "total": 90,
+          "cached": 0,
+          "reasoning": 11
+        },
+        "held": 0,
+        "delta": -58688000,
+        "nanousd": 1776000,
+        "ms": 2194
+      }
+    ],
+    "request": "968578751282663b6111ba27ab5fdd005a5e17f9315d715977643429cc72285a"
+  }
+}

@@ -1,0 +1,33 @@
+{% set fill_action = '帶入關鍵字' if keyword else '帶入問題' %}
+<aside class="catalog" data-endpoint="{{url_for('qa.recommend')}}" data-csrf="{{session.csrf}}" data-action="{{fill_action}}" aria-label="個人化探索">
+  <button class="folio-link" type="button" aria-controls="query" aria-label="{{fill_action}}" disabled>
+    {% include 'portfolio.html' %}
+  </button>
+  <div class="pick">
+    <button type="button" class="apply-prompt" aria-controls="query" disabled>
+      <span aria-live="polite" class="topic"></span>
+      <span class="pick-action">{{fill_action}} ↖</span>
+    </button>
+  </div>
+  <div class="paging" hidden>
+    <button type="button" aria-label="上一個問題" data-turn="-1">←</button>
+    <span class="position"></span>
+    <button type="button" aria-label="下一個問題" data-turn="1">→</button>
+  </div>
+  <div class="insight">
+    <div class="provenance" aria-live="polite">
+      <span class="reason"></span>
+      <a class="proof" data-read hidden></a>
+    </div>
+    <details class="interest-history">
+      <summary>探索記憶</summary>
+      <div class="interest-sheet">
+        <b>這台裝置上的探索記憶</b>
+        <p class="interest-count"></p>
+        <p class="privacy">本機保留最近 30 筆主題線索。新搜尋後，Terra 會根據去識別化興趣摘要和公開文件摘錄產題。清除不影響回答策略。</p>
+        <p class="generation-detail"></p>
+        <button type="button" class="forget">清除探索記憶</button>
+      </div>
+    </details>
+  </div>
+</aside>

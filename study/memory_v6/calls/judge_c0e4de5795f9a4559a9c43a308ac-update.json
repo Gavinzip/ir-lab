@@ -1,0 +1,37 @@
+{
+  "request": "7ca67aa86f49458ade4a28bb3ca8745228da18cf29593eb43a82f56b24113428",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both explanations accurately reflect their cited excerpts, including filter independence and the pinning limit.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1399,
+      "output": 33,
+      "total": 1432,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1564000,
+    "ms": 1638,
+    "attempts": [
+      {
+        "id": "13850a5e4b664ea58b7a3087463bba8b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1399,
+          "output": 33,
+          "total": 1432,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12429000,
+        "nanousd": 1564000,
+        "ms": 1583
+      }
+    ],
+    "request": "7ca67aa86f49458ade4a28bb3ca8745228da18cf29593eb43a82f56b24113428"
+  }
+}

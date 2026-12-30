@@ -1,0 +1,255 @@
+{
+  "id": "I17",
+  "phase": "independent",
+  "question": "How does Seconds Since Previous Captured Packet differ from Seconds Since Previous Displayed Packet?",
+  "docs": [
+    {
+      "id": "D448",
+      "title": "6.12. Time Display Formats And Time References",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkTimeFormatsSection.html",
+      "excerpt": "will be available for later analysis. A detailed description of timestamps, timezones and alike can be found at: Section 7.6, “Time Stamps” . The timestamp presentation format and the precision in the packet list can be chosen using the View menu, see Figure 3.5, “The “View” Menu” . The available presentation formats are: Date and Time of Day: 1970-01-01 01:02:03.123456 The absolute date and time of the day when the packet was captured. Time of Day: 01:02:03.123456 The absolute time of the day when the packet was captured. Seconds Since First Captured Packet: 123.123456 The time relative to the start of the capture file or the first “Time Reference” before this packet (see Section 6.12.1, “Packet Time Referencing” ). Seconds Since Previous Captured Packet: 1.123456 The time relative to the previous captured packet. Seconds Since Previous Displayed Packet: 1.123456 The time relative to the previous displayed packet. Seconds Since Epoch",
+      "score": 0.15835177066037073
+    },
+    {
+      "id": "D196",
+      "title": "3.7. The “View” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseViewMenuSection.html",
+      "excerpt": "packet list pane, see Section 3.18, “The “Packet List” Pane” . Packet Details This menu item hides or shows the packet details pane, see Section 3.19, “The “Packet Details” Pane” . Packet Bytes This menu item hides or shows the packet bytes pane, see Section 3.20, “The “Packet Bytes” Pane” . Packet Diagram This menu item hides or shows the packet diagram pane. See Section 3.21, “The “Packet Diagram” Pane” . Time Display Format → Date and Time of Day: 1970-01-01 01:02:03.123456 Selecting this tells Wireshark to display the time stamps in date and time of day format, see Section 6.12, “Time Display Formats And Time References” . The fields “Time of Day”, “Date and Time of Day”, “Seconds Since First Captured Packet”, “Seconds Since Previous Captured Packet” and “Seconds Since Previous Displayed Packet” are mutually exclusive. Time Display Format → Time of Day: 01:02:03.123456 Selecting this tells Wireshark to",
+      "score": 0.12851713835984918
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "3.3. The Main window Chapter 3. User Interface Next 3.3. The Main window Let’s look at Wireshark’s user interface. Figure 3.1, “The Main window” shows Wireshark as you would usually see it after some packets are captured or loaded (how to do this will be described later). Figure 3.1. The Main window Wireshark’s main window consists of parts that are commonly known from many other GUI programs. The menu (see Section 3.4, “The Menu” ) is used to start actions. The main toolbar (see Section 3.16, “The “Main” Toolbar” ) provides quick access to frequently used items from the menu. The filter toolbar (see Section 3.17, “The “Filter” Toolbar” ) allows users to set display filters to filter which packets are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By",
+      "score": 0.11150765682264711
+    },
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.10779748185410973
+    },
+    {
+      "id": "D384",
+      "title": "5.9. The “Packet Range” Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "excerpt": "5.9. The “Packet Range” Frame Chapter 5. File Input, Output, And Printing Next 5.9. The “Packet Range” Frame The packet range frame is a part of the “ Export Specified Packets ,” “ Export Packet Dissections ,” and “ Print ” dialog boxes. You can use it to specify which packets will be exported or printed. Figure 5.17. The “Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a",
+      "score": 0.10453287769025299
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Seconds Since Previous Captured Packet measures the time since the immediately preceding packet in the capture, regardless of display filters.\n\nSeconds Since Previous Displayed Packet measures the time since the preceding packet visible after applying display filters.\n\nWithout a display filter, both values are normally identical. With a display filter, the displayed interval may be longer because hidden packets are skipped.",
+      "finished": true,
+      "usage": {
+        "input": 58,
+        "output": 74,
+        "total": 132,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 3424000,
+      "ms": 2311,
+      "attempts": [
+        {
+          "id": "41ff976edd004903a66a48f703bc380d",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 58,
+            "output": 74,
+            "total": 132,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -57200000,
+          "nanousd": 3424000,
+          "ms": 2305
+        }
+      ],
+      "request": "6add93ee97e192d8689e7528720a6da4096904c4be06d785c4e317e9cc180b14",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Seconds Since Previous Captured Packet measures the elapsed time since the immediately preceding captured packet, regardless of display filters [D448] [D384].\n\nSeconds Since Previous Displayed Packet measures the elapsed time since the preceding packet visible under the current display filter [D448] [D384].\n\nThe values can differ when a display filter hides intervening packets [D448] [D384].",
+      "finished": true,
+      "usage": {
+        "input": 1653,
+        "output": 81,
+        "total": 1734,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 16464000,
+      "ms": 2370,
+      "attempts": [
+        {
+          "id": "ea203b9987dc457c9a3a8d23c7d7e74b",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1653,
+            "output": 81,
+            "total": 1734,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -99712000,
+          "nanousd": 16464000,
+          "ms": 2362
+        }
+      ],
+      "request": "9616ea863254e3cf382828c7ef7326f98160253be3fa811febf98873025df4d2",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D448",
+        "D384"
+      ],
+      "documents": [
+        "D448",
+        "D196",
+        "D168",
+        "D300",
+        "D384"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "differ",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "differ",
+          "compare",
+          "difference"
+        ],
+        "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare",
+        "differ"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Seconds Since Previous Captured Packet measures the time since the immediately preceding captured packet, regardless of display filters [D448] [D384]. Seconds Since Previous Displayed Packet measures the time since the preceding packet visible under the current display filter, skipping filtered-out packets [D448] [D168].",
+      "finished": true,
+      "usage": {
+        "input": 1674,
+        "output": 64,
+        "total": 1738,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15952000,
+      "ms": 2903,
+      "attempts": [
+        {
+          "id": "b48d8ad1c2ed438587cb7aebf9163850",
+          "stage": "settle",
+          "label": "independent",
+          "status": "ok",
+          "usage": {
+            "input": 1674,
+            "output": 64,
+            "total": 1738,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101304000,
+          "nanousd": 15952000,
+          "ms": 2895
+        }
+      ],
+      "request": "20051e4adf1e1fb48ae32d759b91c0a0eb6be3476db65f2d67c1e4e4fa9977b8",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D448",
+        "D384",
+        "D168"
+      ],
+      "documents": [
+        "D448",
+        "D196",
+        "D168",
+        "D300",
+        "D384"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 1,
+        "grounded": 1
+      }
+    },
+    "feedback": "D448 gives the intervals and D384 or D168 explains visibility. L1 fits drawing a contrast using documented filter behavior.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

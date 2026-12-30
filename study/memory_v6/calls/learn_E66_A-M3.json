@@ -1,0 +1,37 @@
+{
+  "request": "78b8e737f33e77cf4efd1238aa6c6ae9c013a00a015034859ffda7e74e01b15a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Open Capture File: Cancel returns you to Wireshark without loading a capture file. [D349]\n\nPrint: The preview area shows the result of changes to the packet format settings. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1336,
+      "output": 45,
+      "total": 1381,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1561000,
+    "ms": 1709,
+    "attempts": [
+      {
+        "id": "e166534875024bad9d19078f1f85d059",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1336,
+          "output": 45,
+          "total": 1381,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11823000,
+        "nanousd": 1561000,
+        "ms": 1691
+      }
+    ],
+    "request": "78b8e737f33e77cf4efd1238aa6c6ae9c013a00a015034859ffda7e74e01b15a"
+  }
+}

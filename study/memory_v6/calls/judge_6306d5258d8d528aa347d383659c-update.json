@@ -1,0 +1,37 @@
+{
+  "request": "a0f1e576a0ba159ffea450d321dabe065abcac94b6b320cf623252a6228b4238",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt identifies the Seconds Since Epoch format and gives the epoch as 1970-01-01 00:00:00.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1214,
+      "output": 44,
+      "total": 1258,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1434000,
+    "ms": 1840,
+    "attempts": [
+      {
+        "id": "f3b2033cd0d245b4a3e6a512f448c0e8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1214,
+          "output": 44,
+          "total": 1258,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11169000,
+        "nanousd": 1434000,
+        "ms": 1815
+      }
+    ],
+    "request": "a0f1e576a0ba159ffea450d321dabe065abcac94b6b320cf623252a6228b4238"
+  }
+}

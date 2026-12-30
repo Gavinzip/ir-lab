@@ -1,0 +1,37 @@
+{
+  "request": "719a002068bb86856ddd8b6fe09dee986fae03a3dd0f576b8f539cca85ec1290",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Save Diagram As saves an image file in PNG, BMP, or JPEG format [D398]. Copy as Raster Image copies the diagram to the clipboard in ARGB32 raster format [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1598,
+      "output": 43,
+      "total": 1641,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1813000,
+    "ms": 1929,
+    "attempts": [
+      {
+        "id": "dfc713be06584f1aa94baf32ea155ba8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1598,
+          "output": 43,
+          "total": 1641,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12494000,
+        "nanousd": 1813000,
+        "ms": 1857
+      }
+    ],
+    "request": "719a002068bb86856ddd8b6fe09dee986fae03a3dd0f576b8f539cca85ec1290"
+  }
+}

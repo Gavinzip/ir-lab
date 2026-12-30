@@ -1,0 +1,37 @@
+{
+  "request": "48f1f138e6798925b0ed8010a0f2e84d2cd20d4ea985995d840227f874f501c8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Right-click a row in the packet list’s pinned-row strip, then select “Unpin All Rows” from the pop-up menu. It unpins every currently pinned row at once. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1322,
+      "output": 45,
+      "total": 1367,
+      "cached": 1319,
+      "reasoning": 0
+    },
+    "nanousd": 293950,
+    "ms": 1656,
+    "attempts": [
+      {
+        "id": "c74d7835310f417b9f4b2bc85d52e467",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1322,
+          "output": 45,
+          "total": 1367,
+          "cached": 1319,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12927050,
+        "nanousd": 293950,
+        "ms": 1638
+      }
+    ],
+    "request": "48f1f138e6798925b0ed8010a0f2e84d2cd20d4ea985995d840227f874f501c8"
+  }
+}

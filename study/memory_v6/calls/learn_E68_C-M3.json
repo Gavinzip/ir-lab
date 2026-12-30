@@ -1,0 +1,37 @@
+{
+  "request": "44949f285b2734f3641713efac2e5afc173471b129360fbd1548fe451e39d1db",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Read filter: Specifies a filter used when opening the new file. It uses display-filter syntax; the field turns green for a valid string and red for an invalid one. [D349]\n\nSelected packet: Limits exporting or printing to only the selected packet. This option appears in the Packet Range frame of the export and print dialogs. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1390,
+      "output": 74,
+      "total": 1464,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1760000,
+    "ms": 1835,
+    "attempts": [
+      {
+        "id": "8dafec4464004e8bba03f00094fe3a35",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1390,
+          "output": 74,
+          "total": 1464,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11933000,
+        "nanousd": 1760000,
+        "ms": 1814
+      }
+    ],
+    "request": "44949f285b2734f3641713efac2e5afc173471b129360fbd1548fe451e39d1db"
+  }
+}

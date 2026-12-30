@@ -1,0 +1,37 @@
+{
+  "request": "272f812cb40c70735142ba1dec235f3e2680113fab3d53e812919277bc6dbf88",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark will detect the two sets as a single file set [D369]. If a set is split across directories, it will not find all the files because it scans only the directory containing the currently loaded file [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1107,
+      "output": 51,
+      "total": 1158,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1362000,
+    "ms": 1783,
+    "attempts": [
+      {
+        "id": "f22127d5d03b48be89fb4ccfec090d88",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1107,
+          "output": 51,
+          "total": 1158,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11154000,
+        "nanousd": 1362000,
+        "ms": 1755
+      }
+    ],
+    "request": "272f812cb40c70735142ba1dec235f3e2680113fab3d53e812919277bc6dbf88"
+  }
+}

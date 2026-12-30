@@ -1,0 +1,118 @@
+{
+  "arms": {
+    "off": {
+      "used": 0,
+      "appropriate": 0,
+      "with_skips": 2,
+      "missed": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C11"
+      ],
+      "by_round": [
+        {
+          "correct": 12,
+          "grounded": 10
+        },
+        {
+          "correct": 12,
+          "grounded": 10
+        }
+      ]
+    },
+    "keyword": {
+      "used": 10,
+      "appropriate": 9,
+      "with_skips": 10,
+      "missed": [
+        "C09",
+        "C10"
+      ],
+      "by_round": [
+        {
+          "correct": 12,
+          "grounded": 10
+        },
+        {
+          "correct": 12,
+          "grounded": 10
+        }
+      ]
+    },
+    "hybrid": {
+      "used": 11,
+      "appropriate": 9,
+      "with_skips": 10,
+      "missed": [
+        "C08",
+        "C10"
+      ],
+      "by_round": [
+        {
+          "correct": 12,
+          "grounded": 10
+        },
+        {
+          "correct": 12,
+          "grounded": 10
+        }
+      ]
+    }
+  },
+  "contrasts": {
+    "keyword_vs_off": {
+      "counts": {
+        "different": 20,
+        "different_wording_changed": 16,
+        "different_correct_tie": 20,
+        "different_grounded_tie": 18,
+        "same": 4,
+        "same_wording_changed": 2,
+        "same_correct_tie": 4,
+        "same_grounded_tie": 2
+      },
+      "changed_scores": {}
+    },
+    "hybrid_vs_off": {
+      "counts": {
+        "different": 22,
+        "different_wording_changed": 17,
+        "different_correct_tie": 22,
+        "different_grounded_tie": 20,
+        "same": 2,
+        "same_correct_tie": 2
+      },
+      "changed_scores": {}
+    },
+    "hybrid_vs_keyword": {
+      "counts": {
+        "same": 20,
+        "same_wording_changed": 14,
+        "same_correct_tie": 20,
+        "same_grounded_tie": 16,
+        "different": 4,
+        "different_wording_changed": 4,
+        "different_correct_tie": 4,
+        "different_grounded_tie": 4
+      },
+      "changed_scores": {}
+    }
+  },
+  "attempts": 72,
+  "successful": 72,
+  "tokens": 105548,
+  "nanousd": 773759600,
+  "unique_requests": 24,
+  "documents": {
+    "5": 5,
+    "4": 3,
+    "3": 4
+  }
+}

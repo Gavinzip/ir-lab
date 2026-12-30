@@ -1,0 +1,37 @@
+{
+  "request": "4bef3ecb106716274ea7bb2e034a1e37470aad6bb702670a31602fc612271cd0",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Find Packet toolbar appears between the main toolbar and the packet list. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1401,
+      "output": 22,
+      "total": 1423,
+      "cached": 1329,
+      "reasoning": 0
+    },
+    "nanousd": 1987600,
+    "ms": 1647,
+    "attempts": [
+      {
+        "id": "39272ec405b347f087c282ca64cc1fa8",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1401,
+          "output": 22,
+          "total": 1423,
+          "cached": 1329,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -102260400,
+        "nanousd": 1987600,
+        "ms": 1642
+      }
+    ],
+    "request": "4bef3ecb106716274ea7bb2e034a1e37470aad6bb702670a31602fc612271cd0"
+  }
+}

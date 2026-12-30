@@ -1,0 +1,37 @@
+{
+  "request": "cb68df8371d0d3ca5f2d71c9be14fdccc92ea7059bd28de9233c45a8e447c560",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark’s Stable and Old Stable releases are supported for at least 18 months [D073]; support may be extended to 24 or 30 months total [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1494,
+      "output": 41,
+      "total": 1535,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3398000,
+    "ms": 1434,
+    "attempts": [
+      {
+        "id": "8c78b5a037ab419aa843c8d49e83033d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1494,
+          "output": 41,
+          "total": 1535,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25320000,
+        "nanousd": 3398000,
+        "ms": 1433
+      }
+    ],
+    "request": "cb68df8371d0d3ca5f2d71c9be14fdccc92ea7059bd28de9233c45a8e447c560"
+  }
+}

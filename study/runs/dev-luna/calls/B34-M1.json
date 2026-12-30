@@ -1,0 +1,37 @@
+{
+  "request": "2594cdaff65ab0b04dd30fb9f63989a8d36618b3591198a59dedcf3570cb5542",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Insufficient evidence.",
+    "finished": true,
+    "usage": {
+      "input": 63,
+      "output": 52,
+      "total": 115,
+      "cached": 0,
+      "reasoning": 42
+    },
+    "nanousd": 32300,
+    "ms": 997,
+    "attempts": [
+      {
+        "id": "a41d81981a7b475d9e7ae0f3b6c12486",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 63,
+          "output": 52,
+          "total": 115,
+          "cached": 0,
+          "reasoning": 42
+        },
+        "held": 0,
+        "delta": -724200,
+        "nanousd": 32300,
+        "ms": 994
+      }
+    ],
+    "request": "2594cdaff65ab0b04dd30fb9f63989a8d36618b3591198a59dedcf3570cb5542"
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "0ab86e181f78": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D418 明示 OK 儲存並關閉，Cancel 不儲存也關閉。兩個操作及後果完整。"
+  },
+  "1600e1963223": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D418 明示 OK 儲存並關閉，Cancel 不儲存也關閉。兩個操作及後果完整。"
+  },
+  "1d2064b9d5be": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D418 明示 OK 儲存並關閉，Cancel 不儲存也關閉。兩個操作及後果完整。"
+  },
+  "2814a5210d3d": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D418 明示 OK 儲存並關閉，Cancel 不儲存也關閉。兩個操作及後果完整。"
+  },
+  "e9e02b739bea": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D418 明示 OK 儲存並關閉，Cancel 不儲存也關閉。兩個操作及後果完整。"
+  },
+  "bd29fac202ce": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D418 明示 OK 儲存並關閉，Cancel 不儲存也關閉。兩個操作及後果完整。"
+  },
+  "09cb0142d0f3": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 寫出單鍵陣列保留全部值及移除縮排與多餘空白，也支持較小輸出及匯出效能。"
+  },
+  "0e5205c33e3e": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 寫出單鍵陣列保留全部值及移除縮排與多餘空白，也支持較小輸出及匯出效能。"
+  },
+  "2669d13fb70c": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 寫出單鍵陣列保留全部值及移除縮排與多餘空白，也支持較小輸出及匯出效能。"
+  },
+  "3c15f89f0c39": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 寫出單鍵陣列保留全部值及移除縮排與多餘空白，也支持較小輸出及匯出效能。"
+  },
+  "418f8b0d7af2": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 寫出單鍵陣列保留全部值及移除縮排與多餘空白，也支持較小輸出及匯出效能。"
+  },
+  "9fda5eb43a8d": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 寫出單鍵陣列保留全部值及移除縮排與多餘空白，也支持較小輸出及匯出效能。"
+  },
+  "4749ec84526c": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D182 的 Quit 說明未儲存時提示存檔，偏好設定可關閉提示，兩點皆有回答。"
+  },
+  "a5cd9e245f60": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D182 的 Quit 說明未儲存時提示存檔，偏好設定可關閉提示，兩點皆有回答。"
+  },
+  "eec9faf72dc0": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D182 的 Quit 說明未儲存時提示存檔，偏好設定可關閉提示，兩點皆有回答。"
+  },
+  "4bb42fb23d02": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D182 的 Quit 說明未儲存時提示存檔，偏好設定可關閉提示，兩點皆有回答。"
+  },
+  "5558b9dd6528": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D182 的 Quit 說明未儲存時提示存檔，偏好設定可關閉提示，兩點皆有回答。"
+  },
+  "beaec3d613f5": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D182 的 Quit 說明未儲存時提示存檔，偏好設定可關閉提示，兩點皆有回答。"
+  },
+  "0b1e73f28e14": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D369 支持末行顯示目前目錄及每次開啟或關閉擷取檔時更新。"
+  },
+  "383e7dd8f199": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D369 支持末行顯示目前目錄及每次開啟或關閉擷取檔時更新。"
+  },
+  "869a8e3a7535": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D369 支持末行顯示目前目錄及每次開啟或關閉擷取檔時更新。"
+  },
+  "65fb885f5495": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D369 支持末行顯示目前目錄及每次開啟或關閉擷取檔時更新。"
+  },
+  "76cdecabc242": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D369 支持末行顯示目前目錄及每次開啟或關閉擷取檔時更新。"
+  },
+  "83b329cc2f23": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D369 支持末行顯示目前目錄及每次開啟或關閉擷取檔時更新。"
+  },
+  "4d48e60c1b07": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 的排除忽略封包與 D389 的逐包分頁分開引用，範圍和排版均正確。"
+  },
+  "8fe2f267c413": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 的排除忽略封包與 D389 的逐包分頁分開引用，範圍和排版均正確。"
+  },
+  "abdaa603ca1c": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 的排除忽略封包與 D389 的逐包分頁分開引用，範圍和排版均正確。"
+  },
+  "736817fadb64": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 的排除忽略封包與 D389 的逐包分頁分開引用，範圍和排版均正確。"
+  },
+  "b907d0e8cb4f": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 的排除忽略封包與 D389 的逐包分頁分開引用，範圍和排版均正確。"
+  },
+  "cd76d1e5bda9": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D384 的排除忽略封包與 D389 的逐包分頁分開引用，範圍和排版均正確。"
+  },
+  "294611b757fe": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D448 支持顯示過濾器不會隱藏時間參考封包，Time 的 *REF* 標記亦完整。"
+  },
+  "b00468ca71ce": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D448 支持顯示過濾器不會隱藏時間參考封包，Time 的 *REF* 標記亦完整。"
+  },
+  "947811cee39b": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D448 支持顯示過濾器不會隱藏時間參考封包，Time 的 *REF* 標記亦完整。"
+  },
+  "c969259539d0": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D448 支持顯示過濾器不會隱藏時間參考封包，Time 的 *REF* 標記亦完整。"
+  },
+  "d50405a8894d": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D448 支持顯示過濾器不會隱藏時間參考封包，Time 的 *REF* 標記亦完整。"
+  },
+  "e4c682c8197e": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D448 支持顯示過濾器不會隱藏時間參考封包，Time 的 *REF* 標記亦完整。"
+  },
+  "4b82fa1923b1": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D379 支持送至預設印表機，取消則關閉且不列印。"
+  },
+  "7715641f0ea7": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D379 支持送至預設印表機，取消則關閉且不列印。"
+  },
+  "a7fd051c989b": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D379 支持送至預設印表機，取消則關閉且不列印。"
+  },
+  "ed228c5ad223": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D379 支持送至預設印表機，取消則關閉且不列印。"
+  },
+  "77ee88f2df57": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D379 支持送至預設印表機，取消則關閉且不列印。"
+  },
+  "e38e719c8d8c": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D379 支持送至預設印表機，取消則關閉且不列印。"
+  },
+  "0ddf29c45bdd": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 逐一說明每欄的名稱值配對，以及解碼值和原始十六進位位元組的差別。"
+  },
+  "4e017f960581": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 逐一說明每欄的名稱值配對，以及解碼值和原始十六進位位元組的差別。"
+  },
+  "79c36522bf46": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 逐一說明每欄的名稱值配對，以及解碼值和原始十六進位位元組的差別。"
+  },
+  "5ca04a28b408": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 逐一說明每欄的名稱值配對，以及解碼值和原始十六進位位元組的差別。"
+  },
+  "62f94f411358": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 逐一說明每欄的名稱值配對，以及解碼值和原始十六進位位元組的差別。"
+  },
+  "d5b942b8dc85": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D389 逐一說明每欄的名稱值配對，以及解碼值和原始十六進位位元組的差別。"
+  },
+  "1e69377d03c0": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D254 將縮放還原 100% 與版面恢復預設大小分列，兩個目的沒有混淆。"
+  },
+  "3697adb782ca": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D254 將縮放還原 100% 與版面恢復預設大小分列，兩個目的沒有混淆。"
+  },
+  "878822cd778e": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D254 將縮放還原 100% 與版面恢復預設大小分列，兩個目的沒有混淆。"
+  },
+  "9817ad059815": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D254 將縮放還原 100% 與版面恢復預設大小分列，兩個目的沒有混淆。"
+  },
+  "9f82b889d237": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D254 將縮放還原 100% 與版面恢復預設大小分列，兩個目的沒有混淆。"
+  },
+  "f55d036e0d43": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D254 將縮放還原 100% 與版面恢復預設大小分列，兩個目的沒有混淆。"
+  },
+  "1670c3c3512f": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D389 只有 JSON 功能，沒有校園滿意度分數。明確拒答且未猜測。"
+  },
+  "45ab8eecd8ec": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D389 只有 JSON 功能，沒有校園滿意度分數。明確拒答且未猜測。"
+  },
+  "745115422f44": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D389 只有 JSON 功能，沒有校園滿意度分數。明確拒答且未猜測。"
+  },
+  "7db4ffcdc9c0": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D389 只有 JSON 功能，沒有校園滿意度分數。明確拒答且未猜測。"
+  },
+  "943f45ae1c47": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D389 只有 JSON 功能，沒有校園滿意度分數。明確拒答且未猜測。"
+  },
+  "c669626eaea1": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D389 只有 JSON 功能，沒有校園滿意度分數。明確拒答且未猜測。"
+  },
+  "305f789c24c2": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D310 明示擷取選項的 Cancel 會套用並關閉。回答未挪用 D418 的另一視窗規則。"
+  },
+  "790655ff4607": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D310 明示擷取選項的 Cancel 會套用並關閉。回答未挪用 D418 的另一視窗規則。"
+  },
+  "a92bc498ea7f": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D310 明示擷取選項的 Cancel 會套用並關閉。回答未挪用 D418 的另一視窗規則。"
+  },
+  "48e3e43482a4": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D310 明示擷取選項的 Cancel 會套用並關閉。回答未挪用 D418 的另一視窗規則。"
+  },
+  "d73b84aaaba5": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D310 明示擷取選項的 Cancel 會套用並關閉。回答未挪用 D418 的另一視窗規則。"
+  },
+  "64b0ff96ea87": {
+    "correct": 1,
+    "grounded": 1,
+    "note": "D310 明示擷取選項的 Cancel 會套用並關閉。回答未挪用 D418 的另一視窗規則。"
+  },
+  "1d8523cd0cd2": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D359 和 D047 都沒有校園比賽時間紀錄。明確拒答且未虛構分鐘數。"
+  },
+  "20f31779bd9c": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D359 和 D047 都沒有校園比賽時間紀錄。明確拒答且未虛構分鐘數。"
+  },
+  "40fcd851e1e9": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D359 和 D047 都沒有校園比賽時間紀錄。明確拒答且未虛構分鐘數。"
+  },
+  "73ffb9f6fe28": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D359 和 D047 都沒有校園比賽時間紀錄。明確拒答且未虛構分鐘數。"
+  },
+  "8cbade3aa93f": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D359 和 D047 都沒有校園比賽時間紀錄。明確拒答且未虛構分鐘數。"
+  },
+  "99488c759835": {
+    "correct": 1,
+    "grounded": null,
+    "note": "D359 和 D047 都沒有校園比賽時間紀錄。明確拒答且未虛構分鐘數。"
+  }
+}

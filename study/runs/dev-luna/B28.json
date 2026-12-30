@@ -1,0 +1,220 @@
+{
+  "id": "B28",
+  "phase": "held",
+  "question": "Why might a Wireshark menu item be greyed out, using save as the example?",
+  "docs": [
+    {
+      "id": "D182",
+      "title": "3.5. The “File” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "excerpt": "temporary capture. It is discussed in more detail in Section 5.5, “Import Hex Dump” . Close Ctrl + W This menu item closes the current capture. If you haven’t saved the capture, you will be asked to do so first (this can be disabled by a preference setting). Save Ctrl + S This menu item saves the current capture. If you have not set a default capture file name (perhaps with the -w <capfile> option), Wireshark pops up the Save Capture File As dialog box (which is discussed further in Section 5.3.1, “The “Save Capture File As” Dialog Box” ). If you have already saved the current capture, this menu item will be greyed out. You cannot save a live capture while the capture is in progress. You must stop the capture in order to save. Save As…​ Shift + Ctrl + S This menu item allows you to save",
+      "score": 0.2693401192710918
+    },
+    {
+      "id": "D175",
+      "title": "3.4. The Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMenuSection.html",
+      "excerpt": "3.4. The Menu Chapter 3. User Interface Next 3.4. The Menu Wireshark’s main menu is located either at the top of the main window (Windows, Linux) or at the top of your main screen (macOS). An example is shown in Figure 3.2, “The Menu” . Note Some menu items will be disabled (greyed out) if the corresponding feature isn’t available. For example, you cannot save a capture file if you haven’t captured or loaded any packets. Figure 3.2. The Menu The main menu contains the following items: File This menu contains items to open and merge capture files, save, print, or export capture files in whole or in part, and to quit the Wireshark application. See Section 3.5, “The “File” Menu” . Edit This menu contains items to find a packet, set a time reference, or mark one or more packets, handle configuration profiles, and set your preferences; (cut, copy,",
+      "score": 0.2278439183803119
+    },
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.21931442499245687
+    },
+    {
+      "id": "D418",
+      "title": "6.6. Defining And Saving Filters",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html",
+      "excerpt": "6.6. Defining And Saving Filters Chapter 6. Working With Captured Packets Next 6.6. Defining And Saving Filters You create pre-defined filters that appear in the capture and display filter bookmark menus ( ). This can save time in remembering and retyping some of the more complex filters you use. To create or edit capture filters, select Manage Capture Filters from the capture filter bookmark menu or Capture → Capture Filters…​ from the main menu. Display filters can be created or edited by selecting Manage Display Filters from the display filter bookmark menu or Analyze → Display Filters…​ from the main menu. Wireshark will open the corresponding dialog as shown in Figure 6.10, “The “Capture Filters” and “Display Filters” dialog boxes” . The two dialogs look and work similar to one another. Both are described here, and the differences are noted as needed. Figure 6.10. The “Capture Filters” and “Display Filters”",
+      "score": 0.21636687752650519
+    },
+    {
+      "id": "D242",
+      "title": "3.14. The “Tools” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseToolsMenuSection.html",
+      "excerpt": "3.14. The “Tools” Menu Chapter 3. User Interface Next 3.14. The “Tools” Menu The Wireshark Tools menu contains the fields shown in Table 3.12, “Tools menu items” . Figure 3.12. The “Tools” Menu Table 3.12. Tools menu items Menu Item Accelerator Description Firewall ACL Rules This allows you to create command-line ACL rules for many different firewall products, including Cisco IOS, Linux Netfilter (iptables), OpenBSD pf and Windows Firewall (via netsh). Rules for MAC addresses, IPv4 addresses, TCP and UDP ports, and IPv4+port combinations are supported. It is assumed that the rules will be applied to an outside interface. Menu item is greyed out unless one (and only one) frame is selected in the packet list. Credentials This allows you to extract credentials from the current capture file. Some of the dissectors (ftp, http, imap, pop, smtp) have been instrumented to provide the module with usernames and passwords and more",
+      "score": 0.20920585071730885
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "A menu item is greyed out when its action isn’t available in the current context. For example, Wireshark’s Save As may be disabled if there’s no capture data open to save, or if the current capture state doesn’t allow saving.",
+      "finished": true,
+      "usage": {
+        "input": 60,
+        "output": 148,
+        "total": 208,
+        "cached": 0,
+        "reasoning": 91
+      },
+      "nanousd": 80000,
+      "ms": 1525,
+      "attempts": [
+        {
+          "id": "6f03c9c78fb94d91a0e27be4970aaea1",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 60,
+            "output": 148,
+            "total": 208,
+            "cached": 0,
+            "reasoning": 91
+          },
+          "held": 0,
+          "delta": -674800,
+          "nanousd": 80000,
+          "ms": 1521
+        }
+      ],
+      "request": "b7bd0b296533b89af9b70b2c111aebda6e59846f7fa2de4ae7ab241f47fb5b8d",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Menu items may be greyed out when the corresponding feature isn’t available—for example, Save is disabled if no packets have been captured or loaded. [D175] Save is also greyed out once the current capture has already been saved; an in-progress live capture must be stopped before it can be saved. [D182]",
+      "finished": true,
+      "usage": {
+        "input": 1575,
+        "output": 70,
+        "total": 1645,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 192500,
+      "ms": 1165,
+      "attempts": [
+        {
+          "id": "4303f96930e4432fbb24c08b151fc616",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1575,
+            "output": 70,
+            "total": 1645,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1227200,
+          "nanousd": 192500,
+          "ms": 1160
+        }
+      ],
+      "request": "f1c369d98144a2e007df605f54e2b99999a7d75e4a4c93521c0ff30199d5f456",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D175",
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D175",
+        "D203",
+        "D418",
+        "D242"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Wireshark greys out menu items when the corresponding feature isn’t available; for example, saving a capture file is unavailable until you have captured or loaded packets [D175]. The Save item is also greyed out if the current capture has already been saved, and you must stop a live capture before saving it [D182].",
+      "finished": true,
+      "usage": {
+        "input": 1575,
+        "output": 71,
+        "total": 1646,
+        "cached": 1572,
+        "reasoning": 0
+      },
+      "nanousd": 51520,
+      "ms": 797,
+      "attempts": [
+        {
+          "id": "c9f4729ff9a34b3c96ad200a5454ceca",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1575,
+            "output": 71,
+            "total": 1646,
+            "cached": 1572,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1368180,
+          "nanousd": 51520,
+          "ms": 792
+        }
+      ],
+      "request": "f1c369d98144a2e007df605f54e2b99999a7d75e4a4c93521c0ff30199d5f456",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D175",
+        "D182"
+      ],
+      "documents": [
+        "D182",
+        "D175",
+        "D203",
+        "D418",
+        "D242"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D175 gives the unavailable action and absence of packets, while D182 supports the live-capture and already-saved conditions for Save. The no-packets example also applies to saving under a new name.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

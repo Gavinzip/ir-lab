@@ -1,0 +1,37 @@
+{
+  "request": "238047b97c036d46171f283d31d4567fca59161f98facf243896e5544e35764b",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"names\"],\"lesson\":\"Match each name to the clause describing the requested task, excluding nearby names credited for other work.\"}",
+    "finished": true,
+    "usage": {
+      "input": 400,
+      "output": 36,
+      "total": 436,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 4640000,
+    "ms": 2152,
+    "attempts": [
+      {
+        "id": "1ef00a0ab1e9436d8b646583aab0f557",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 400,
+          "output": 36,
+          "total": 436,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -67648000,
+        "nanousd": 4640000,
+        "ms": 2150
+      }
+    ],
+    "request": "238047b97c036d46171f283d31d4567fca59161f98facf243896e5544e35764b"
+  }
+}

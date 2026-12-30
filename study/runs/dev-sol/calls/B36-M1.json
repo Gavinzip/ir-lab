@@ -1,0 +1,37 @@
+{
+  "request": "124b74d62e03f1711218149bddfdef1114320a0eeec975843cff4d4456b8a6ef",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Checking the box adds metadata for secondary data sources to the Packet Format tree. Unchecking it leaves only the primary data source, such as the video, visible.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 36,
+      "total": 94,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 476000,
+    "ms": 1257,
+    "attempts": [
+      {
+        "id": "c0290cbf9a3b47678cfdd7327872ef43",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 36,
+          "total": 94,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14682000,
+        "nanousd": 476000,
+        "ms": 1254
+      }
+    ],
+    "request": "124b74d62e03f1711218149bddfdef1114320a0eeec975843cff4d4456b8a6ef"
+  }
+}

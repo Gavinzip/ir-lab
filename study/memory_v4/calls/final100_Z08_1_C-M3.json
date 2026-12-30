@@ -1,0 +1,37 @@
+{
+  "request": "e50c61a62231413b0242327b8a01c6458c08eed77ec68629a67a9b3f54973a4f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Insufficient evidence.",
+    "finished": true,
+    "usage": {
+      "input": 1548,
+      "output": 22,
+      "total": 1570,
+      "cached": 1545,
+      "reasoning": 12
+    },
+    "nanousd": 190250,
+    "ms": 1494,
+    "attempts": [
+      {
+        "id": "aa71dfa8a2244fa48135993456e73b07",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1548,
+          "output": 22,
+          "total": 1570,
+          "cached": 1545,
+          "reasoning": 12
+        },
+        "held": 0,
+        "delta": -14231750,
+        "nanousd": 190250,
+        "ms": 1482
+      }
+    ],
+    "request": "e50c61a62231413b0242327b8a01c6458c08eed77ec68629a67a9b3f54973a4f"
+  }
+}

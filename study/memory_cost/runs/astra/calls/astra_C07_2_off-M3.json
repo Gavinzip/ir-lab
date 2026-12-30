@@ -1,0 +1,37 @@
+{
+  "request": "3d9daf68f5951b745359309fee1f4ebd36723ae7a6c84c216cda6fb87bd8469d",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark 4.4.0 and later require Prefix_DateTime_NumberSuffix [D369]; earlier versions required Prefix_Number_DateTimeSuffix [D369]. All members must share the same prefix (e.g., test) and capture-file suffix (e.g., .pcap) [D369]. An optional second compression suffix may vary among members if Wireshark can open that compression type [D369]. Wireshark scans the currently loaded file’s directory for files matching its prefix and suffix [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1284,
+      "output": 109,
+      "total": 1393,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 14632000,
+    "ms": 2431,
+    "attempts": [
+      {
+        "id": "418e18a759454049a7575d1ed21243f1",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1284,
+          "output": 109,
+          "total": 1393,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -91000000,
+        "nanousd": 14632000,
+        "ms": 2417
+      }
+    ],
+    "request": "3d9daf68f5951b745359309fee1f4ebd36723ae7a6c84c216cda6fb87bd8469d"
+  }
+}

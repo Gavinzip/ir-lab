@@ -1,0 +1,220 @@
+{
+  "id": "B09",
+  "phase": "held",
+  "question": "What is the difference between Go Back and Go Forward in Wireshark packet history?",
+  "docs": [
+    {
+      "id": "D433",
+      "title": "6.9. Go To A Specific Packet",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkGoToPacketSection.html",
+      "excerpt": "6.9. Go To A Specific Packet Chapter 6. Working With Captured Packets Next 6.9. Go To A Specific Packet You can easily jump to specific packets with one of the menu items in the Go menu. 6.9.1. The “Go Back” Command Go back in the packet history, works much like the page history in most web browsers. 6.9.2. The “Go Forward” Command Go forward in the packet history, works much like the page history in most web browsers. 6.9.3. The “Go to Packet” Toolbar Figure 6.13. The “Go To Packet” toolbar This toolbar can be opened by selecting Go → Go to packet…​ from the main menu. It appears between the main toolbar and the packet list, similar to the ”Find Packet” toolbar . When you enter a packet number and press Go to packet Wireshark will jump to that packet. 6.9.4. The “Go to Corresponding Packet” Command If a",
+      "score": 0.2750550059040305
+    },
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.1739882553895479
+    },
+    {
+      "id": "D977",
+      "title": "Introduction | Kali Linux Documentation",
+      "url": "https://www.kali.org/docs/introduction/",
+      "excerpt": "What is Kali Linux & Kali's features Introduction Kali Linux Image Overview What is Kali Linux? Should I Use Kali Linux? Which Image Should I Download? Downloading Kali Linux Download Kali Linux Images Securely Kali's Default Credentials Kali Undercover Kali Press Release Kali Linux History Kali ARM History Kali NetHunter History",
+      "score": 0.16491007789931444
+    },
+    {
+      "id": "D254",
+      "title": "3.16. The “Main” Toolbar",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainToolbarSection.html",
+      "excerpt": "capture file to whatever file you would like. See Section 5.3.1, “The “Save Capture File As” Dialog Box” for details. If you currently have a temporary capture file open, the “Save” icon will be shown instead. Close File → Close Closes the current capture. If you have not saved the capture, you will be asked to save it first. Reload View → Reload Reloads the current capture file. Find Packet…​ Edit → Find Packet…​ Find a packet based on different criteria. See Section 6.8, “Finding Packets” for details. Go Back Go → Go Back Jump back in the packet history. Hold down the Alt key ( Option on macOS) to go back in the selection history. Go Forward Go → Go Forward Jump forward in the packet history. Hold down the Alt key ( Option on macOS) to go forward in the selection history. Go to Packet…​ Go → Go",
+      "score": 0.1567690348202084
+    },
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.14002399208426586
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Go Back returns to the previously selected packet in your navigation history. Go Forward moves to the next packet in that history after you’ve gone back. They navigate selection history, not packet order.",
+      "finished": true,
+      "usage": {
+        "input": 58,
+        "output": 142,
+        "total": 200,
+        "cached": 0,
+        "reasoning": 98
+      },
+      "nanousd": 76800,
+      "ms": 1432,
+      "attempts": [
+        {
+          "id": "106ce1bf9386455286f7d53e3de0d798",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 58,
+            "output": 142,
+            "total": 200,
+            "cached": 0,
+            "reasoning": 98
+          },
+          "held": 0,
+          "delta": -678900,
+          "nanousd": 76800,
+          "ms": 1430
+        }
+      ],
+      "request": "12c6609f30ae2cc4f77658c68a36432d1a987f8045449937e7419f0ef4a3bcc8",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Go Back moves backward in packet history, while Go Forward moves forward in packet history, much like browser page history. [D433] Alt (Option on macOS) changes these commands to move backward or forward in selection history instead. [D254]",
+      "finished": true,
+      "usage": {
+        "input": 1388,
+        "output": 55,
+        "total": 1443,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 166300,
+      "ms": 955,
+      "attempts": [
+        {
+          "id": "3d7d017953414c81950ab21ea10dc3f3",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1388,
+            "output": 55,
+            "total": 1443,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1180000,
+          "nanousd": 166300,
+          "ms": 953
+        }
+      ],
+      "request": "5d6a55ead385a0a2da021f4b310411df88b62c73b766644db92e14a2c023df89",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D433",
+        "D254"
+      ],
+      "documents": [
+        "D433",
+        "D203",
+        "D977",
+        "D254",
+        "D161"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "difference",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Go Back moves backward through packet history, while Go Forward moves forward through packet history; both work like browser page history. [D433] Alt (Option on macOS) instead navigates backward or forward through selection history. [D254]",
+      "finished": true,
+      "usage": {
+        "input": 1388,
+        "output": 53,
+        "total": 1441,
+        "cached": 1385,
+        "reasoning": 0
+      },
+      "nanousd": 40650,
+      "ms": 1509,
+      "attempts": [
+        {
+          "id": "b96eee12a5c0441eaa66867d76eaffda",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1388,
+            "output": 53,
+            "total": 1441,
+            "cached": 1385,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1305650,
+          "nanousd": 40650,
+          "ms": 1506
+        }
+      ],
+      "request": "5d6a55ead385a0a2da021f4b310411df88b62c73b766644db92e14a2c023df89",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D433",
+        "D254"
+      ],
+      "documents": [
+        "D433",
+        "D203",
+        "D977",
+        "D254",
+        "D161"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D433 describes both directions. D254 reserves selection history for the modified commands. Explicitly equating default behavior with selection history was scored incorrect, pending human review.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

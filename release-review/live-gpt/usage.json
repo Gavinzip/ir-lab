@@ -1,0 +1,58 @@
+[
+  {
+    "qid": "Q4ab902f04c",
+    "model": "gpt-6.3-astra",
+    "method": "M2",
+    "usage": {
+      "cached": 0,
+      "input": 1320,
+      "output": 26,
+      "reasoning": 0,
+      "total": 1346
+    },
+    "status": "ok",
+    "nanousd": 11600000
+  },
+  {
+    "qid": "Q3273ee3136",
+    "model": "gpt-6.3-astra",
+    "method": "M3",
+    "usage": {
+      "cached": 0,
+      "input": 1563,
+      "output": 68,
+      "reasoning": 0,
+      "total": 1631
+    },
+    "status": "ok",
+    "nanousd": 15224000
+  },
+  {
+    "qid": "Q3273ee3136",
+    "model": "gpt-6.3-astra",
+    "method": "update",
+    "usage": {
+      "cached": 0,
+      "input": 467,
+      "output": 45,
+      "reasoning": 0,
+      "total": 512
+    },
+    "status": "ok",
+    "nanousd": 5536000
+  },
+  {
+    "qid": "Q66782a6c80",
+    "model": "gpt-6.3-astra",
+    "method": "M3",
+    "usage": {
+      "cached": 0,
+      "input": 1806,
+      "output": 62,
+      "reasoning": 0,
+      "total": 1868
+    },
+    "status": "ok",
+    "nanousd": 16928000
+  }
+]

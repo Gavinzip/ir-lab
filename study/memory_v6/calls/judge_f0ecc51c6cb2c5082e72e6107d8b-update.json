@@ -1,0 +1,37 @@
+{
+  "request": "9ec9e991190a787a300163daa00c83112d8698e891f984185960d8df2c3fb975",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the Info field and how Wireshark populates packet-list columns, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1235,
+      "output": 41,
+      "total": 1276,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1440000,
+    "ms": 1668,
+    "attempts": [
+      {
+        "id": "a6275bb6688847428b80e88348424cbb",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1235,
+          "output": 41,
+          "total": 1276,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11577000,
+        "nanousd": 1440000,
+        "ms": 1642
+      }
+    ],
+    "request": "9ec9e991190a787a300163daa00c83112d8698e891f984185960d8df2c3fb975"
+  }
+}

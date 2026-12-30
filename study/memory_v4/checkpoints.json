@@ -1,0 +1,179 @@
+{
+  "0": {
+    "bank": {},
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "original",
+      "other": "original"
+    }
+  },
+  "10": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "original",
+      "other": "original"
+    }
+  },
+  "25": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "original",
+      "other": "original"
+    }
+  },
+  "50": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "window",
+      "other": "original"
+    }
+  },
+  "100": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "dual",
+      "other": "original"
+    }
+  }
+}

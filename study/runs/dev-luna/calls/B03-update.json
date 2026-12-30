@@ -1,0 +1,37 @@
+{
+  "request": "886ffd60ea361404e8bf3023610d21e9912f76b2e29ffe8bb4ebfa2d78d4c321",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"location\",\"year\",\"number\"],\"lesson\":\"Verify the sources establish both the location and year before stating a number.\"}",
+    "finished": true,
+    "usage": {
+      "input": 391,
+      "output": 134,
+      "total": 525,
+      "cached": 0,
+      "reasoning": 97
+    },
+    "nanousd": 106100,
+    "ms": 1024,
+    "attempts": [
+      {
+        "id": "d9b2b02474134bb88faeab9b8adea3a9",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 391,
+          "output": 134,
+          "total": 525,
+          "cached": 0,
+          "reasoning": 97
+        },
+        "held": 0,
+        "delta": -793200,
+        "nanousd": 106100,
+        "ms": 1022
+      }
+    ],
+    "request": "886ffd60ea361404e8bf3023610d21e9912f76b2e29ffe8bb4ebfa2d78d4c321"
+  }
+}

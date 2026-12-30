@@ -1,0 +1,37 @@
+{
+  "request": "63612eadcaf2ade44fc74ca956297af9864bcf2a64d2480a42e4ed1cdb0a4c6e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The main window layout can be customized by changing preference settings. The guide refers readers to Section 11.6, “Preferences,” for details. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1389,
+      "output": 37,
+      "total": 1426,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1574000,
+    "ms": 1373,
+    "attempts": [
+      {
+        "id": "ca45b65b665a4f44919889bb5c35e4c7",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1389,
+          "output": 37,
+          "total": 1426,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12031000,
+        "nanousd": 1574000,
+        "ms": 1355
+      }
+    ],
+    "request": "63612eadcaf2ade44fc74ca956297af9864bcf2a64d2480a42e4ed1cdb0a4c6e"
+  }
+}

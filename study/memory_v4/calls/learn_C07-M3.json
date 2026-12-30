@@ -1,0 +1,37 @@
+{
+  "request": "d1abb35b8888defde1e3527e45592afe0c69f5719e72ff3f59e4b0410627d140",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Current filenames follow Prefix_DateTime_NumberSuffix; before Wireshark 4.4.0, they followed Prefix_Number_DateTimeSuffix [D369].\n\nAll files in a set must share the same prefix and capture-file suffix, such as “test” and “.pcap”. A second compression suffix may vary between files, provided it is a type Wireshark can open [D369].\n\nWireshark scans the currently loaded file’s directory for matching filenames [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1309,
+      "output": 101,
+      "total": 1410,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1814000,
+    "ms": 2457,
+    "attempts": [
+      {
+        "id": "b35ec05c6c174c1ab9aa243559443c6f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1309,
+          "output": 101,
+          "total": 1410,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11528000,
+        "nanousd": 1814000,
+        "ms": 2431
+      }
+    ],
+    "request": "d1abb35b8888defde1e3527e45592afe0c69f5719e72ff3f59e4b0410627d140"
+  }
+}

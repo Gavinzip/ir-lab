@@ -1,0 +1,37 @@
+{
+  "request": "26b3ae527a4771b5961895dfae627f6ffb68f5fe87c4b7daca2d01ca6093b2e3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Each Wireshark release is supported for a minimum of 18 months [D073]. Support may be extended to 24 or 30 months, adding 6 or 12 months, respectively [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1251,
+      "output": 47,
+      "total": 1298,
+      "cached": 1179,
+      "reasoning": 0
+    },
+    "nanousd": 2927600,
+    "ms": 2142,
+    "attempts": [
+      {
+        "id": "f0c73391daa740e981a28424efd8456d",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1251,
+          "output": 47,
+          "total": 1298,
+          "cached": 1179,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -101840400,
+        "nanousd": 2927600,
+        "ms": 2136
+      }
+    ],
+    "request": "26b3ae527a4771b5961895dfae627f6ffb68f5fe87c4b7daca2d01ca6093b2e3"
+  }
+}

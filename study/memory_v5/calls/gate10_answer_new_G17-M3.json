@@ -1,0 +1,37 @@
+{
+  "request": "429501e99d99640542deb679cb0908e61d5fe70917a0ca8a6ad8bb15de77f7d5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Its entry in the Follow submenu is disabled. [D217]",
+    "finished": true,
+    "usage": {
+      "input": 1352,
+      "output": 17,
+      "total": 1369,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1437000,
+    "ms": 1321,
+    "attempts": [
+      {
+        "id": "445a55625c7148a3b26d223bd2234ce8",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1352,
+          "output": 17,
+          "total": 1369,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12255000,
+        "nanousd": 1437000,
+        "ms": 1275
+      }
+    ],
+    "request": "429501e99d99640542deb679cb0908e61d5fe70917a0ca8a6ad8bb15de77f7d5"
+  }
+}

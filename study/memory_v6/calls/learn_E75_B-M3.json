@@ -1,0 +1,37 @@
+{
+  "request": "0d8ddaffce40fa839607c3272d11e114aa14ca486746f21409d1adc4e32c9fa2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Bookmarks control in the Filter toolbar lets you manage or select saved filters [D259].\n\nThe Go to Packet toolbar appears between the main toolbar and the packet list. Open it from Go → Go to packet… in the main menu [D433].",
+    "finished": true,
+    "usage": {
+      "input": 1407,
+      "output": 55,
+      "total": 1462,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1682000,
+    "ms": 2178,
+    "attempts": [
+      {
+        "id": "56944269183d4d289ed1505bc877b702",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1407,
+          "output": 55,
+          "total": 1462,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11936000,
+        "nanousd": 1682000,
+        "ms": 2126
+      }
+    ],
+    "request": "0d8ddaffce40fa839607c3272d11e114aa14ca486746f21409d1adc4e32c9fa2"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "B38",
+  "phase": "held",
+  "question": "Zxqvnrul?",
+  "docs": [],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 48,
+        "output": 8,
+        "total": 56,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 176000,
+      "ms": 1016,
+      "attempts": [
+        {
+          "id": "540bc82824ba4959a7cd50605b695483",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 48,
+            "output": 8,
+            "total": 56,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -14794000,
+          "nanousd": 176000,
+          "ms": 1011
+        }
+      ],
+      "request": "76280acd75d0548f56eb0d5950fa7f726d5227327b63cb1c7476b0f892b87d34",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 554000,
+      "ms": 937,
+      "attempts": [
+        {
+          "id": "dc3b0026ffa74490a78c921e5ffd9797",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -16258000,
+          "nanousd": 554000,
+          "ms": 931
+        }
+      ],
+      "request": "b84f0f8a6ff930c316a04d359a4f7cadbd9c81df0972f0e30893455e0bbd8482",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "M3": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 554000,
+      "ms": 1023,
+      "attempts": [
+        {
+          "id": "de92769158334b8389b1dddffd60e82e",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -16258000,
+          "nanousd": 554000,
+          "ms": 1017
+        }
+      ],
+      "request": "b84f0f8a6ff930c316a04d359a4f7cadbd9c81df0972f0e30893455e0bbd8482",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No matching documents, no skill, and no lesson. All three answers explicitly decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

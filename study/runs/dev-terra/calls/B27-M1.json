@@ -1,0 +1,37 @@
+{
+  "request": "30cb49f412cbbcdfa90c0275912600a90240d2a7a631e305c6ce0fb68b4daad9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Summary line: One line per packet, showing the configured packet-list columns, such as time, source, destination, protocol, length, and info.\n\nBytes: The packet’s raw data, printed as hexadecimal bytes with offsets and an ASCII representation.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 118,
+      "total": 177,
+      "cached": 0,
+      "reasoning": 63
+    },
+    "nanousd": 649000,
+    "ms": 2568,
+    "attempts": [
+      {
+        "id": "67d62c3717bc482691473bca785df005",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 118,
+          "total": 177,
+          "cached": 0,
+          "reasoning": 63
+        },
+        "held": 0,
+        "delta": -6907000,
+        "nanousd": 649000,
+        "ms": 2565
+      }
+    ],
+    "request": "30cb49f412cbbcdfa90c0275912600a90240d2a7a631e305c6ce0fb68b4daad9"
+  }
+}

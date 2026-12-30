@@ -1,0 +1,325 @@
+{
+  "id": "B24",
+  "phase": "held",
+  "question": "How are one-packet and two-packet reference times different in Wireshark time shifting?",
+  "docs": [
+    {
+      "id": "D453",
+      "title": "6.13. Time Shifting Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html",
+      "excerpt": "or because the capture was originally saved with timestamps in local time (perhaps even to a capture file format that only writes times in local time, or only writes the time of day but not the date). One common use is to synchronize timestamps between captures made on different machines with relative clock skew or clock drift before merging them. Selecting Edit → Time Shift…​ from the main menu opens the \"Time Shift\" dialog. Figure 6.15. The “Time Shift” dialog Shift all packets by…​ Apply a fixed offset, entered as a relative time in hours, minutes, and seconds, to the timestamps for all packets. This is useful for correcting small known errors or timezones. Set the time for packet…​ Apply offsets based on one or, if the box is checked, two given packets to the timestamps for all packets. Enter the packet number and absolute date and time for the",
+      "score": 0.25128181729476784
+    },
+    {
+      "id": "D189",
+      "title": "3.6. The “Edit” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseEditMenuSection.html",
+      "excerpt": "Displayed Packets Ctrl + Shift + M This menu item marks all displayed packets. Unmark All Displayed Packets Ctrl + Alt + M This menu item unmarks all displayed packets. Next Mark Ctrl + Shift + N Find the next marked packet. Previous Mark Ctrl + Shift + B Find the previous marked packet. Ignore/Unignore Selected Ctrl + D This menu item marks the currently selected packet as ignored. See Section 6.11, “Ignoring Packets” for details. Ignore All Displayed Ctrl + Shift + D This menu item marks all displayed packets as ignored. Unignore All Displayed Ctrl + Alt + D This menu item unmarks all ignored packets. Set/Unset Time Reference Ctrl + T This menu item sets a time reference on the currently selected packet. See Section 6.12.1, “Packet Time Referencing” for more information about the time referenced packets. Unset All Time References Ctrl + Alt + T This",
+      "score": 0.20056970229715004
+    },
+    {
+      "id": "D196",
+      "title": "3.7. The “View” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseViewMenuSection.html",
+      "excerpt": "Since Previous Captured Packet: 1.123456 Selecting this tells Wireshark to display time stamps in seconds since previous captured packet format, see Section 6.12, “Time Display Formats And Time References” . Time Display Format → Seconds Since Previous Displayed Packet: 1.123456 Selecting this tells Wireshark to display time stamps in seconds since previous displayed packet format, see Section 6.12, “Time Display Formats And Time References” . Time Display Format → Automatic (File Format Precision) Selecting this tells Wireshark to display time stamps with the precision given by the capture file format used, see Section 6.12, “Time Display Formats And Time References” . The fields “Automatic”, “Seconds” and “…​seconds” are mutually exclusive. Time Display Format → Seconds: 0 Selecting this tells Wireshark to display time stamps with a precision of one second, see Section 6.12, “Time Display Formats And Time References” . Time Display Format → …​seconds: 0…​. Selecting this tells Wireshark",
+      "score": 0.1511927296432817
+    },
+    {
+      "id": "D393",
+      "title": "Chapter 6. Working With Captured Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html",
+      "excerpt": "First Packet” Command 6.9.6. The “Go to Last Packet” Command 6.10. Marking Packets 6.11. Ignoring Packets 6.12. Time Display Formats And Time References 6.12.1. Packet Time Referencing 6.13. Time Shifting Packets 6.1. Viewing Packets You Have Captured Once you have captured some packets or you have opened a previously saved capture file, you can view the packets that are displayed in the packet list pane by simply clicking on a packet in the packet list pane, which will bring up the selected packet in the tree view and byte view panes. You can then expand any part of the tree to view detailed information about each protocol in each packet. Clicking on an item in the tree will highlight the corresponding bytes in the byte view. An example with a TCP packet selected is shown in Figure 6.1, “Wireshark with a TCP packet selected for viewing” . It also has",
+      "score": 0.14220264601115445
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "3.3. The Main window Chapter 3. User Interface Next 3.3. The Main window Let’s look at Wireshark’s user interface. Figure 3.1, “The Main window” shows Wireshark as you would usually see it after some packets are captured or loaded (how to do this will be described later). Figure 3.1. The Main window Wireshark’s main window consists of parts that are commonly known from many other GUI programs. The menu (see Section 3.4, “The Menu” ) is used to start actions. The main toolbar (see Section 3.16, “The “Main” Toolbar” ) provides quick access to frequently used items from the menu. The filter toolbar (see Section 3.17, “The “Filter” Toolbar” ) allows users to set display filters to filter which packets are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By",
+      "score": 0.141239380130733
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "One-packet time shifting uses one packet’s specified absolute date and time to calculate the offset applied to all packets. [D453] Two-packet time shifting uses two packet timestamps as reference points to calculate offsets, allowing correction of clock drift when synchronizing captures. [D453]",
+      "finished": true,
+      "usage": {
+        "input": 1346,
+        "output": 82,
+        "total": 1428,
+        "cached": 1274,
+        "reasoning": 19
+      },
+      "nanousd": 4365600,
+      "ms": 2580,
+      "attempts": [
+        {
+          "id": "21fdb96c51c74d0887aa114091d3f520",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1346,
+            "output": 82,
+            "total": 1428,
+            "cached": 1274,
+            "reasoning": 19
+          },
+          "held": 0,
+          "delta": -101146400,
+          "nanousd": 4365600,
+          "ms": 2573
+        }
+      ],
+      "request": "e20c2473947993cb87cf4271d50de8bc9d0633f19dc0f01b1bbe315b4eba147a",
+      "method": "E1",
+      "validation": "valid",
+      "cited": [
+        "D453"
+      ],
+      "documents": [
+        "D453",
+        "D189",
+        "D196",
+        "D393",
+        "D168"
+      ]
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "With one-packet time shifting, Wireshark adjusts all packet timestamps using one reference packet. With two-packet time shifting, you check the optional box and provide two reference packets, allowing Wireshark to calculate offsets based on both [D453].",
+      "finished": true,
+      "usage": {
+        "input": 1494,
+        "output": 76,
+        "total": 1570,
+        "cached": 1274,
+        "reasoning": 19
+      },
+      "nanousd": 5309600,
+      "ms": 2785,
+      "attempts": [
+        {
+          "id": "11da8f623b1240ad86a2e13d156a66f0",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1494,
+            "output": 76,
+            "total": 1570,
+            "cached": 1274,
+            "reasoning": 19
+          },
+          "held": 0,
+          "delta": -106066400,
+          "nanousd": 5309600,
+          "ms": 2778
+        }
+      ],
+      "request": "d3a0f26297df347c71178fbb83c5d363338cd1b16bd227641ba45e0d47ff4de3",
+      "method": "E2",
+      "validation": "valid",
+      "cited": [
+        "D453"
+      ],
+      "documents": [
+        "D453",
+        "D189",
+        "D196",
+        "D393",
+        "D168"
+      ]
+    },
+    "E3": {
+      "skill": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "How are one-packet and two-packet reference times different",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1589,
+        "output": 27,
+        "total": 1616,
+        "cached": 1274,
+        "reasoning": 17
+      },
+      "nanousd": 4109600,
+      "ms": 2632,
+      "attempts": [
+        {
+          "id": "aa9f0f984f664b4798fac721a5fc89a6",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1589,
+            "output": 27,
+            "total": 1616,
+            "cached": 1274,
+            "reasoning": 17
+          },
+          "held": 0,
+          "delta": -111522400,
+          "nanousd": 4109600,
+          "ms": 2625
+        }
+      ],
+      "request": "cdef000f564b22ea476fc7db4ae365926d022aeb39976d9d8444dcb858717b95",
+      "method": "E3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D453",
+        "D189",
+        "D196",
+        "D393",
+        "D168"
+      ]
+    },
+    "E4": {
+      "skill": "evidence-based-comparison",
+      "rule": "paired",
+      "matched": "How are one-packet and two-packet reference times different",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "differ",
+          "difference"
+        ],
+        "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "One-packet referencing uses the specified absolute date and time of one packet to adjust timestamps for all packets [D453].\n\nTwo-packet referencing uses the specified times of two packets to calculate adjustments for all packets, enabled by checking the additional packet box [D453].",
+      "finished": true,
+      "usage": {
+        "input": 1614,
+        "output": 68,
+        "total": 1682,
+        "cached": 0,
+        "reasoning": 9
+      },
+      "nanousd": 15632000,
+      "ms": 2773,
+      "attempts": [
+        {
+          "id": "1ac29618d1fd4e3d87bc4c8a4241195a",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 1614,
+            "output": 68,
+            "total": 1682,
+            "cached": 0,
+            "reasoning": 9
+          },
+          "held": 0,
+          "delta": -101064000,
+          "nanousd": 15632000,
+          "ms": 2766
+        }
+      ],
+      "request": "20194158eb97bed101400b3ed04373af5cba1bb26e3a80f06f83a025e4bcb786",
+      "method": "E4",
+      "validation": "valid",
+      "cited": [
+        "D453"
+      ],
+      "documents": [
+        "D453",
+        "D189",
+        "D196",
+        "D393",
+        "D168"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 0
+      },
+      "E2": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 0
+      },
+      "E3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "E4": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 1,
+        "grounded": 0
+      }
+    },
+    "feedback": "D453 covers synchronization and inputs, but all omit linear correction. E3 declines. L1 fits comparing modes.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

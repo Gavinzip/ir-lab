@@ -1,0 +1,37 @@
+{
+  "request": "710114a55cbbf5e8edbbeaf6a080c1664f02d6a0f8afde48ccdf7cb1adb5426f",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Pressing a Wireshark filter button immediately applies its display filter [D259]. Typing a valid display filter in the edit area turns the background green but does not apply the filter until you click Apply or press Enter/Return [D259] [D403].",
+    "finished": true,
+    "usage": {
+      "input": 1535,
+      "output": 58,
+      "total": 1593,
+      "cached": 1220,
+      "reasoning": 0
+    },
+    "nanousd": 5328000,
+    "ms": 2060,
+    "attempts": [
+      {
+        "id": "78b08fb4885b489b862bab81f0dd5549",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1535,
+          "output": 58,
+          "total": 1593,
+          "cached": 1220,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111072000,
+        "nanousd": 5328000,
+        "ms": 2049
+      }
+    ],
+    "request": "710114a55cbbf5e8edbbeaf6a080c1664f02d6a0f8afde48ccdf7cb1adb5426f"
+  }
+}

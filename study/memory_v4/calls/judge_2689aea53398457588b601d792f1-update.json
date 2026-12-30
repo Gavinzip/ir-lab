@@ -1,0 +1,37 @@
+{
+  "request": "05fe78f1c572d192a4915aeb7244b9e2168c8127b2eb0da3904fcc43ce8128ac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately contrasts immediate button application with typing followed by Apply or Enter/Return.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1179,
+      "output": 33,
+      "total": 1212,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1344000,
+    "ms": 2028,
+    "attempts": [
+      {
+        "id": "02cf983130794d559abaad8f3817dd0b",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1179,
+          "output": 33,
+          "total": 1212,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11608000,
+        "nanousd": 1344000,
+        "ms": 2009
+      }
+    ],
+    "request": "05fe78f1c572d192a4915aeb7244b9e2168c8127b2eb0da3904fcc43ce8128ac"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "2e8924d682703107a9606b288505b34aae9afd5febeebccc9152733eb2486160",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Return toggles the selected tree item open or closed [D168]. The right arrow opens it rather than toggling it [D168].",
+    "finished": true,
+    "usage": {
+      "input": 1053,
+      "output": 32,
+      "total": 1085,
+      "cached": 1050,
+      "reasoning": 0
+    },
+    "nanousd": 215500,
+    "ms": 1679,
+    "attempts": [
+      {
+        "id": "368cec7e54e545c2ac14c4aedd81d660",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1053,
+          "output": 32,
+          "total": 1085,
+          "cached": 1050,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12036500,
+        "nanousd": 215500,
+        "ms": 1655
+      }
+    ],
+    "request": "2e8924d682703107a9606b288505b34aae9afd5febeebccc9152733eb2486160"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "5e88e2ae9a875c9bf80fd75c8e71cbb65052169d721f58eec04ac9c6d1906395",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The command line and the desktop environment (such as the Windows Start menu).",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 19,
+      "total": 75,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 302000,
+    "ms": 1101,
+    "attempts": [
+      {
+        "id": "8b80c274b4cc461c8cc82499deb11979",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 19,
+          "total": 75,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14832000,
+        "nanousd": 302000,
+        "ms": 1099
+      }
+    ],
+    "request": "5e88e2ae9a875c9bf80fd75c8e71cbb65052169d721f58eec04ac9c6d1906395"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "b05ff3685910e7db3e18f3472538c8a9d992e5fc396b3a9c89cdbab1d0e5b571",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "A greyed-out menu item means the action isn’t available in Wireshark’s current state. For example, File > Save As may be disabled because no capture file is open or a live capture is still running. Open an existing capture or stop the live capture, then check the menu again.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 64,
+      "total": 124,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 760000,
+    "ms": 1486,
+    "attempts": [
+      {
+        "id": "433cc850728246ecb9304f7a7dbc2806",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 64,
+          "total": 124,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14338000,
+        "nanousd": 760000,
+        "ms": 1482
+      }
+    ],
+    "request": "b05ff3685910e7db3e18f3472538c8a9d992e5fc396b3a9c89cdbab1d0e5b571"
+  }
+}

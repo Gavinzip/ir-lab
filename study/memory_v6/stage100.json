@@ -1,0 +1,1977 @@
+{
+  "signature": "1436da2adbb102647a171d085bdbec230c8ff0356c8e2462a647d6007f340e2a",
+  "new": [
+    {
+      "id": "E79",
+      "features": {
+        "words": [
+          "area",
+          "changes",
+          "details",
+          "explain",
+          "keyboard",
+          "navigation",
+          "preview",
+          "print",
+          "reflect",
+          "separate",
+          "shift",
+          "tab"
+        ],
+        "multi": true,
+        "size": 0.9285714285714286,
+        "docs": [
+          "D017",
+          "D154",
+          "D168",
+          "D175",
+          "D269",
+          "D379",
+          "D398",
+          "D453"
+        ],
+        "recall": [
+          0.26389,
+          0.26389,
+          0.26389
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E40",
+      "features": {
+        "words": [
+          "about",
+          "affects",
+          "button",
+          "cancel",
+          "dialog",
+          "display",
+          "edits",
+          "filters",
+          "guide",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5714285714285714,
+        "docs": [
+          "D310",
+          "D349",
+          "D379",
+          "D403",
+          "D408",
+          "D413",
+          "D418"
+        ],
+        "recall": [
+          0.34211,
+          0.30263,
+          0.31579
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E35",
+      "features": {
+        "words": [
+          "about",
+          "behavior",
+          "guide",
+          "ignored",
+          "packet",
+          "packets",
+          "range",
+          "remove",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5714285714285714,
+        "docs": [
+          "D017",
+          "D296",
+          "D379",
+          "D384",
+          "D389",
+          "D438",
+          "D443"
+        ],
+        "recall": [
+          0.38983,
+          0.38983,
+          0.37288
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E77",
+      "features": {
+        "words": [
+          "all",
+          "contents",
+          "details",
+          "explain",
+          "line",
+          "offset",
+          "packets",
+          "printed",
+          "relative",
+          "separate",
+          "shift",
+          "summary",
+          "units"
+        ],
+        "multi": true,
+        "size": 0.9642857142857143,
+        "docs": [
+          "D017",
+          "D168",
+          "D189",
+          "D374",
+          "D379",
+          "D389",
+          "D453"
+        ],
+        "recall": [
+          0.45763,
+          0.45763,
+          0.47458
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E50",
+      "features": {
+        "words": [
+          "anywhere",
+          "details",
+          "explain",
+          "field",
+          "filter",
+          "main",
+          "pop",
+          "purpose",
+          "reference",
+          "separate",
+          "typing",
+          "up",
+          "window"
+        ],
+        "multi": true,
+        "size": 0.9285714285714286,
+        "docs": [
+          "D168",
+          "D269",
+          "D280",
+          "D393",
+          "D398",
+          "D408"
+        ],
+        "recall": [
+          0.63462,
+          0.63462,
+          0.63462
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E41",
+      "features": {
+        "words": [
+          "about",
+          "confirm",
+          "display",
+          "edits",
+          "filter",
+          "guide",
+          "macro",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5714285714285714,
+        "docs": [
+          "D217",
+          "D259",
+          "D408",
+          "D413",
+          "D418",
+          "D423"
+        ],
+        "recall": [
+          0.27027,
+          0.45946,
+          0.45946
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 1
+      }
+    },
+    {
+      "id": "E06",
+      "features": {
+        "words": [
+          "about",
+          "field",
+          "guide",
+          "info",
+          "list",
+          "packet",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.42857142857142855,
+        "docs": [
+          "D017",
+          "D264",
+          "D274",
+          "D296",
+          "D379",
+          "D389",
+          "D413"
+        ],
+        "recall": [
+          0.32,
+          0.32,
+          0.32
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E94",
+      "features": {
+        "words": [
+          "about",
+          "asked",
+          "clipboard",
+          "copy",
+          "format",
+          "hex",
+          "last",
+          "many",
+          "participants",
+          "stream",
+          "tuesday",
+          "university",
+          "workshop"
+        ],
+        "multi": false,
+        "size": 0.7142857142857143,
+        "docs": [
+          "D035",
+          "D041",
+          "D189",
+          "D217",
+          "D364",
+          "D398"
+        ],
+        "recall": [
+          0.11392,
+          0.12658,
+          0.1519
+        ],
+        "overlap": 0.2
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E84",
+      "features": {
+        "words": [
+          "details",
+          "display",
+          "explain",
+          "expression",
+          "field",
+          "filter",
+          "list",
+          "packet",
+          "protocol",
+          "scope",
+          "search",
+          "separate"
+        ],
+        "multi": true,
+        "size": 0.8214285714285714,
+        "docs": [
+          "D264",
+          "D403",
+          "D408",
+          "D413",
+          "D428"
+        ],
+        "recall": [
+          0.41026,
+          0.39744,
+          0.39744
+        ],
+        "overlap": 1.0
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E25",
+      "features": {
+        "words": [
+          "about",
+          "another",
+          "capture",
+          "converting",
+          "files",
+          "format",
+          "guide",
+          "one",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D248",
+          "D296",
+          "D300",
+          "D325",
+          "D349",
+          "D359"
+        ],
+        "recall": [
+          0.13043,
+          0.13043,
+          0.14493
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "id": "E48",
+      "features": {
+        "words": [
+          "arrow",
+          "details",
+          "diagram",
+          "down",
+          "explain",
+          "field",
+          "holding",
+          "item",
+          "list",
+          "packet",
+          "pressing",
+          "separate",
+          "show",
+          "values"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D168",
+          "D175",
+          "D264",
+          "D274",
+          "D280",
+          "D398"
+        ],
+        "recall": [
+          0.20779,
+          0.22078,
+          0.38961
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "B": 0,
+        "C": 0,
+        "A": 0
+      }
+    },
+    {
+      "id": "E100",
+      "features": {
+        "words": [
+          "about",
+          "asked",
+          "bytes",
+          "content",
+          "format",
+          "last",
+          "many",
+          "option",
+          "packet",
+          "participants",
+          "tuesday",
+          "university",
+          "workshop"
+        ],
+        "multi": false,
+        "size": 0.7142857142857143,
+        "docs": [
+          "D182",
+          "D264",
+          "D274",
+          "D389"
+        ],
+        "recall": [
+          0.07071,
+          0.08081,
+          0.13131
+        ],
+        "overlap": 0.0
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E19",
+      "features": {
+        "words": [
+          "about",
+          "align",
+          "center",
+          "chosen",
+          "column",
+          "guide",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D010",
+          "D017",
+          "D041",
+          "D374",
+          "D389",
+          "D398"
+        ],
+        "recall": [
+          0.24242,
+          0.24242,
+          0.24242
+        ],
+        "overlap": 0.2
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E02",
+      "features": {
+        "words": [
+          "about",
+          "guide",
+          "keyboard",
+          "navigation",
+          "say",
+          "shift",
+          "tab"
+        ],
+        "multi": true,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D041",
+          "D047",
+          "D154",
+          "D168",
+          "D374",
+          "D453"
+        ],
+        "recall": [
+          0.2,
+          0.22,
+          0.24
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E83",
+      "features": {
+        "words": [
+          "collections",
+          "describes",
+          "details",
+          "explain",
+          "field",
+          "info",
+          "integers",
+          "list",
+          "packet",
+          "range",
+          "separate"
+        ],
+        "multi": true,
+        "size": 0.8214285714285714,
+        "docs": [
+          "D017",
+          "D107",
+          "D264",
+          "D269",
+          "D379",
+          "D389",
+          "D413"
+        ],
+        "recall": [
+          0.13514,
+          0.13514,
+          0.16216
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E62",
+      "features": {
+        "words": [
+          "bookmarks",
+          "control",
+          "details",
+          "explain",
+          "filter",
+          "manages",
+          "page",
+          "protocol",
+          "purpose",
+          "separate",
+          "toolbar",
+          "wiki"
+        ],
+        "multi": true,
+        "size": 0.9642857142857143,
+        "docs": [
+          "D017",
+          "D248",
+          "D254",
+          "D259",
+          "D398",
+          "D408",
+          "D418",
+          "D433"
+        ],
+        "recall": [
+          0.21569,
+          0.21569,
+          0.4902
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    {
+      "id": "E18",
+      "features": {
+        "words": [
+          "about",
+          "field",
+          "filter",
+          "guide",
+          "pop",
+          "purpose",
+          "reference",
+          "say",
+          "up"
+        ],
+        "multi": false,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D269",
+          "D280",
+          "D393",
+          "D398",
+          "D403",
+          "D408",
+          "D423"
+        ],
+        "recall": [
+          0.42308,
+          0.42308,
+          0.42308
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 0
+      }
+    },
+    {
+      "id": "E93",
+      "features": {
+        "words": [
+          "about",
+          "asked",
+          "field",
+          "last",
+          "list",
+          "many",
+          "packet",
+          "participants",
+          "source",
+          "tuesday",
+          "university",
+          "workshop"
+        ],
+        "multi": false,
+        "size": 0.5714285714285714,
+        "docs": [
+          "D203",
+          "D264",
+          "D274",
+          "D433"
+        ],
+        "recall": [
+          0.07955,
+          0.07955,
+          0.19318
+        ],
+        "overlap": 0.2
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E51",
+      "features": {
+        "words": [
+          "align",
+          "center",
+          "chosen",
+          "column",
+          "details",
+          "explain",
+          "field",
+          "info",
+          "list",
+          "packet",
+          "separate"
+        ],
+        "multi": true,
+        "size": 0.8214285714285714,
+        "docs": [
+          "D017",
+          "D217",
+          "D264",
+          "D269",
+          "D274",
+          "D389",
+          "D398"
+        ],
+        "recall": [
+          0.32,
+          0.34,
+          0.3
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "A": 0,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E46",
+      "features": {
+        "words": [
+          "copy",
+          "customization",
+          "details",
+          "escaped",
+          "explain",
+          "layout",
+          "main",
+          "result",
+          "separate",
+          "string",
+          "window"
+        ],
+        "multi": true,
+        "size": 0.75,
+        "docs": [
+          "D017",
+          "D107",
+          "D161",
+          "D168",
+          "D254",
+          "D398"
+        ],
+        "recall": [
+          0.32353,
+          0.32353,
+          0.32353
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E37",
+      "features": {
+        "words": [
+          "about",
+          "bytes",
+          "content",
+          "format",
+          "guide",
+          "option",
+          "packet",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5714285714285714,
+        "docs": [
+          "D017",
+          "D264",
+          "D274",
+          "D296",
+          "D379",
+          "D389"
+        ],
+        "recall": [
+          0.18033,
+          0.18033,
+          0.19672
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E03",
+      "features": {
+        "words": [
+          "about",
+          "arrow",
+          "down",
+          "guide",
+          "holding",
+          "list",
+          "packet",
+          "pressing",
+          "say"
+        ],
+        "multi": true,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D264",
+          "D269",
+          "D274",
+          "D280",
+          "D296",
+          "D403"
+        ],
+        "recall": [
+          0.19231,
+          0.19231,
+          0.17308
+        ],
+        "overlap": 0.2
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E65",
+      "features": {
+        "words": [
+          "button",
+          "cancel",
+          "changes",
+          "details",
+          "dialog",
+          "display",
+          "explain",
+          "filter",
+          "pin",
+          "print",
+          "row",
+          "scope",
+          "separate",
+          "top"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D310",
+          "D398",
+          "D408",
+          "D413",
+          "D418",
+          "D428"
+        ],
+        "recall": [
+          0.45,
+          0.45,
+          0.45
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "B": 0,
+        "C": 0,
+        "A": 0
+      }
+    },
+    {
+      "id": "E36",
+      "features": {
+        "words": [
+          "about",
+          "guide",
+          "option",
+          "packet",
+          "range",
+          "say",
+          "scope",
+          "selected"
+        ],
+        "multi": false,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D017",
+          "D296",
+          "D374",
+          "D379",
+          "D384",
+          "D389",
+          "D413"
+        ],
+        "recall": [
+          0.21569,
+          0.21569,
+          0.23529
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E20",
+      "features": {
+        "words": [
+          "about",
+          "changes",
+          "display",
+          "filter",
+          "guide",
+          "pin",
+          "row",
+          "say",
+          "scope",
+          "top"
+        ],
+        "multi": false,
+        "size": 0.6785714285714286,
+        "docs": [
+          "D017",
+          "D398",
+          "D408",
+          "D413",
+          "D423",
+          "D428"
+        ],
+        "recall": [
+          0.33333,
+          0.36667,
+          0.35
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E80",
+      "features": {
+        "words": [
+          "arrow",
+          "behavior",
+          "details",
+          "down",
+          "explain",
+          "holding",
+          "ignored",
+          "list",
+          "packet",
+          "packets",
+          "pressing",
+          "range",
+          "remove",
+          "separate"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D017",
+          "D264",
+          "D384",
+          "D389"
+        ],
+        "recall": [
+          0.37037,
+          0.35802,
+          0.35802
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E98",
+      "features": {
+        "words": [
+          "about",
+          "asked",
+          "control",
+          "filter",
+          "last",
+          "lists",
+          "many",
+          "participants",
+          "recent",
+          "toolbar",
+          "tuesday",
+          "university",
+          "workshop"
+        ],
+        "multi": false,
+        "size": 0.7142857142857143,
+        "docs": [
+          "D254",
+          "D259",
+          "D408",
+          "D433"
+        ],
+        "recall": [
+          0.09333,
+          0.10667,
+          0.13333
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E53",
+      "features": {
+        "words": [
+          "affects",
+          "cancel",
+          "capture",
+          "destination",
+          "details",
+          "explain",
+          "field",
+          "file",
+          "list",
+          "loading",
+          "open",
+          "packet",
+          "separate"
+        ],
+        "multi": true,
+        "size": 0.8571428571428571,
+        "docs": [
+          "D264",
+          "D349",
+          "D359",
+          "D374",
+          "D379",
+          "D428"
+        ],
+        "recall": [
+          0.2809,
+          0.25843,
+          0.39326
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    {
+      "id": "E24",
+      "features": {
+        "words": [
+          "about",
+          "default",
+          "file",
+          "format",
+          "guide",
+          "libpcap",
+          "library",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D017",
+          "D120",
+          "D141",
+          "D296",
+          "D325",
+          "D349",
+          "D354"
+        ],
+        "recall": [
+          0.15909,
+          0.22727,
+          0.22727
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "B": 0,
+        "C": 0,
+        "A": 1
+      }
+    },
+    {
+      "id": "E74",
+      "features": {
+        "words": [
+          "check",
+          "color",
+          "control",
+          "details",
+          "display",
+          "explain",
+          "failed",
+          "filter",
+          "find",
+          "lists",
+          "packet",
+          "recent",
+          "separate",
+          "syntax",
+          "toolbar"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D259",
+          "D403",
+          "D408",
+          "D413",
+          "D428"
+        ],
+        "recall": [
+          0.28571,
+          0.28571,
+          0.28571
+        ],
+        "overlap": 1.0
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E22",
+      "features": {
+        "words": [
+          "about",
+          "capture",
+          "examples",
+          "file",
+          "guide",
+          "information",
+          "open",
+          "preview",
+          "say",
+          "two"
+        ],
+        "multi": false,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D182",
+          "D248",
+          "D296",
+          "D344",
+          "D349",
+          "D359",
+          "D379"
+        ],
+        "recall": [
+          0.40964,
+          0.40964,
+          0.39759
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E55",
+      "features": {
+        "words": [
+          "column",
+          "details",
+          "explain",
+          "field",
+          "file",
+          "filter",
+          "first",
+          "opening",
+          "packet",
+          "packets",
+          "read",
+          "relating",
+          "selected",
+          "separate",
+          "while"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D017",
+          "D264",
+          "D349",
+          "D393",
+          "D398",
+          "D403"
+        ],
+        "recall": [
+          0.2716,
+          0.2716,
+          0.40741
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "B": 0,
+        "C": 1,
+        "A": 0
+      }
+    },
+    {
+      "id": "E85",
+      "features": {
+        "words": [
+          "affects",
+          "button",
+          "cancel",
+          "destination",
+          "details",
+          "dialog",
+          "display",
+          "edits",
+          "explain",
+          "field",
+          "filters",
+          "list",
+          "packet",
+          "separate"
+        ],
+        "multi": true,
+        "size": 0.8571428571428571,
+        "docs": [
+          "D264",
+          "D310",
+          "D379",
+          "D408",
+          "D413",
+          "D418",
+          "D448"
+        ],
+        "recall": [
+          0.32,
+          0.29,
+          0.31
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "C": 1,
+        "A": 1,
+        "B": 1
+      }
+    },
+    {
+      "id": "E26",
+      "features": {
+        "words": [
+          "about",
+          "behavior",
+          "dialog",
+          "extension",
+          "file",
+          "filenames",
+          "guide",
+          "save",
+          "say",
+          "without"
+        ],
+        "multi": false,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D248",
+          "D325",
+          "D354",
+          "D359",
+          "D374",
+          "D379",
+          "D413",
+          "D418"
+        ],
+        "recall": [
+          0.07937,
+          0.09524,
+          0.20635
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    {
+      "id": "E67",
+      "features": {
+        "words": [
+          "behavior",
+          "capture",
+          "details",
+          "examples",
+          "explain",
+          "file",
+          "ignored",
+          "information",
+          "open",
+          "packet",
+          "packets",
+          "preview",
+          "range",
+          "remove",
+          "separate",
+          "two"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D344",
+          "D349",
+          "D359",
+          "D379",
+          "D384",
+          "D443"
+        ],
+        "recall": [
+          0.51887,
+          0.50943,
+          0.50943
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E39",
+      "features": {
+        "words": [
+          "about",
+          "display",
+          "expression",
+          "filter",
+          "guide",
+          "say",
+          "scope",
+          "search"
+        ],
+        "multi": false,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D017",
+          "D217",
+          "D393",
+          "D403",
+          "D408",
+          "D413",
+          "D428"
+        ],
+        "recall": [
+          0.37705,
+          0.37705,
+          0.31148
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E38",
+      "features": {
+        "words": [
+          "about",
+          "collections",
+          "describes",
+          "field",
+          "guide",
+          "integers",
+          "range",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D017",
+          "D041",
+          "D248",
+          "D296",
+          "D374",
+          "D379",
+          "D384",
+          "D413"
+        ],
+        "recall": [
+          0.09804,
+          0.09804,
+          0.11765
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E44",
+      "features": {
+        "words": [
+          "about",
+          "benefit",
+          "file",
+          "guide",
+          "large",
+          "marking",
+          "packet",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D017",
+          "D087",
+          "D264",
+          "D296",
+          "D325",
+          "D384",
+          "D438"
+        ],
+        "recall": [
+          0.28889,
+          0.31111,
+          0.28889
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    },
+    {
+      "id": "E47",
+      "features": {
+        "words": [
+          "bits",
+          "byte",
+          "bytes",
+          "data",
+          "details",
+          "explain",
+          "keyboard",
+          "navigation",
+          "option",
+          "renders",
+          "separate",
+          "shift",
+          "show",
+          "tab"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D017",
+          "D154",
+          "D168",
+          "D189",
+          "D274",
+          "D374",
+          "D398",
+          "D453"
+        ],
+        "recall": [
+          0.15957,
+          0.18085,
+          0.32979
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E12",
+      "features": {
+        "words": [
+          "about",
+          "additional",
+          "bytes",
+          "data",
+          "guide",
+          "packet",
+          "say",
+          "sources",
+          "tabs",
+          "their",
+          "two",
+          "usual"
+        ],
+        "multi": true,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D017",
+          "D264",
+          "D269",
+          "D274",
+          "D296",
+          "D374",
+          "D379",
+          "D389"
+        ],
+        "recall": [
+          0.14286,
+          0.14286,
+          0.14286
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      }
+    },
+    {
+      "id": "E58",
+      "features": {
+        "words": [
+          "behavior",
+          "clipboard",
+          "copy",
+          "details",
+          "dialog",
+          "explain",
+          "extension",
+          "file",
+          "filenames",
+          "format",
+          "hex",
+          "save",
+          "separate",
+          "stream",
+          "without"
+        ],
+        "multi": true,
+        "size": 1,
+        "docs": [
+          "D189",
+          "D217",
+          "D354",
+          "D359",
+          "D364",
+          "D374",
+          "D379",
+          "D398"
+        ],
+        "recall": [
+          0.21127,
+          0.21127,
+          0.30986
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "B": 0,
+        "C": 1,
+        "A": 0
+      }
+    },
+    {
+      "id": "E15",
+      "features": {
+        "words": [
+          "about",
+          "bits",
+          "byte",
+          "bytes",
+          "data",
+          "guide",
+          "option",
+          "renders",
+          "say",
+          "show"
+        ],
+        "multi": false,
+        "size": 0.6071428571428571,
+        "docs": [
+          "D017",
+          "D141",
+          "D248",
+          "D274",
+          "D296",
+          "D374",
+          "D379",
+          "D398"
+        ],
+        "recall": [
+          0.06061,
+          0.06061,
+          0.31818
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E27",
+      "features": {
+        "words": [
+          "about",
+          "button",
+          "cancel",
+          "capture",
+          "file",
+          "guide",
+          "save",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5357142857142857,
+        "docs": [
+          "D182",
+          "D300",
+          "D344",
+          "D349",
+          "D354",
+          "D359",
+          "D413"
+        ],
+        "recall": [
+          0.2549,
+          0.2549,
+          0.45098
+        ],
+        "overlap": 0.2
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    {
+      "id": "E70",
+      "features": {
+        "words": [
+          "another",
+          "capture",
+          "collections",
+          "converting",
+          "describes",
+          "details",
+          "explain",
+          "field",
+          "files",
+          "format",
+          "integers",
+          "one",
+          "range",
+          "separate"
+        ],
+        "multi": true,
+        "size": 0.9285714285714286,
+        "docs": [
+          "D017",
+          "D300",
+          "D325",
+          "D349",
+          "D359",
+          "D413"
+        ],
+        "recall": [
+          0.13187,
+          0.13187,
+          0.12088
+        ],
+        "overlap": 0.8
+      },
+      "outcome": {
+        "B": 0,
+        "C": 0,
+        "A": 0
+      }
+    },
+    {
+      "id": "E31",
+      "features": {
+        "words": [
+          "about",
+          "applying",
+          "capture",
+          "display",
+          "files",
+          "filter",
+          "guide",
+          "large",
+          "may",
+          "patience",
+          "require",
+          "say",
+          "why"
+        ],
+        "multi": false,
+        "size": 0.6785714285714286,
+        "docs": [
+          "D259",
+          "D296",
+          "D325",
+          "D349",
+          "D403",
+          "D413"
+        ],
+        "recall": [
+          0.21698,
+          0.23585,
+          0.36792
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "C": 1,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E59",
+      "features": {
+        "words": [
+          "button",
+          "cancel",
+          "capture",
+          "copy",
+          "details",
+          "escaped",
+          "explain",
+          "file",
+          "result",
+          "save",
+          "separate",
+          "string"
+        ],
+        "multi": true,
+        "size": 0.8928571428571429,
+        "docs": [
+          "D182",
+          "D300",
+          "D349",
+          "D354",
+          "D359",
+          "D398",
+          "D418",
+          "D428"
+        ],
+        "recall": [
+          0.25455,
+          0.25455,
+          0.65455
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    {
+      "id": "E49",
+      "features": {
+        "words": [
+          "backspace",
+          "detail",
+          "details",
+          "explain",
+          "key",
+          "packet",
+          "page",
+          "protocol",
+          "purpose",
+          "separate",
+          "wiki"
+        ],
+        "multi": true,
+        "size": 0.8928571428571429,
+        "docs": [
+          "D017",
+          "D168",
+          "D269",
+          "D379",
+          "D389",
+          "D398"
+        ],
+        "recall": [
+          0.33333,
+          0.36364,
+          0.78788
+        ],
+        "overlap": 0.6
+      },
+      "outcome": {
+        "B": 0,
+        "C": 1,
+        "A": 0
+      }
+    },
+    {
+      "id": "E07",
+      "features": {
+        "words": [
+          "about",
+          "field",
+          "guide",
+          "list",
+          "packet",
+          "protocol",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.42857142857142855,
+        "docs": [
+          "D017",
+          "D264",
+          "D269",
+          "D296",
+          "D379",
+          "D413",
+          "D433"
+        ],
+        "recall": [
+          0.24,
+          0.24,
+          0.38
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "C": 0,
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "id": "E21",
+      "features": {
+        "words": [
+          "about",
+          "affects",
+          "cancel",
+          "capture",
+          "file",
+          "guide",
+          "loading",
+          "open",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5714285714285714,
+        "docs": [
+          "D182",
+          "D296",
+          "D344",
+          "D349",
+          "D379",
+          "D413",
+          "D418"
+        ],
+        "recall": [
+          0.06944,
+          0.06944,
+          0.25
+        ],
+        "overlap": 0.2
+      },
+      "outcome": {
+        "A": 0,
+        "B": 0,
+        "C": 1
+      }
+    },
+    {
+      "id": "E04",
+      "features": {
+        "words": [
+          "about",
+          "backspace",
+          "detail",
+          "guide",
+          "key",
+          "packet",
+          "say"
+        ],
+        "multi": false,
+        "size": 0.5,
+        "docs": [
+          "D017",
+          "D041",
+          "D168",
+          "D264",
+          "D269",
+          "D296",
+          "D379",
+          "D389"
+        ],
+        "recall": [
+          0.27273,
+          0.27273,
+          0.27273
+        ],
+        "overlap": 0.4
+      },
+      "outcome": {
+        "B": 1,
+        "C": 1,
+        "A": 1
+      }
+    }
+  ]
+}

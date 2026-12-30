@@ -1,0 +1,37 @@
+{
+  "request": "cb6e6977e24af760427d8b0ea87034f30ba1c584e7d7c5a3f17ee43a29eea6f8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Plots displays display-filter field values over time [D224]. I/O Graphs displays user-specified graphs, such as the number of packets over time [D224].",
+    "finished": true,
+    "usage": {
+      "input": 1455,
+      "output": 38,
+      "total": 1493,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1645000,
+    "ms": 1901,
+    "attempts": [
+      {
+        "id": "fc6062146531478d801f5b38111b1e3a",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1455,
+          "output": 38,
+          "total": 1493,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11946000,
+        "nanousd": 1645000,
+        "ms": 1882
+      }
+    ],
+    "request": "cb6e6977e24af760427d8b0ea87034f30ba1c584e7d7c5a3f17ee43a29eea6f8"
+  }
+}

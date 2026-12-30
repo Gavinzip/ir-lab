@@ -1,0 +1,37 @@
+{
+  "request": "929018072626df7943c9e280235cec8d02a4bcd75a362d9b71ee57fa04500c7e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the Packet Bytes option and both secondary-data-source settings, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1323,
+      "output": 38,
+      "total": 1361,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1513000,
+    "ms": 1671,
+    "attempts": [
+      {
+        "id": "84e6967efe4543d2910cf3e4e52a1842",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1323,
+          "output": 38,
+          "total": 1361,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11936000,
+        "nanousd": 1513000,
+        "ms": 1648
+      }
+    ],
+    "request": "929018072626df7943c9e280235cec8d02a4bcd75a362d9b71ee57fa04500c7e"
+  }
+}

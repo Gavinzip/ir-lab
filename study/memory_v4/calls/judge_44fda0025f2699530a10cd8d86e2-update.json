@@ -1,0 +1,37 @@
+{
+  "request": "45b79b8442095a7397a9a91021f34ed3ee579b69b3e4953f993037474e63d72e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the format difference and describes the single-packet comment dialog, supported by D189.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1223,
+      "output": 37,
+      "total": 1260,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1408000,
+    "ms": 1770,
+    "attempts": [
+      {
+        "id": "ae08d9fceb694d1cbd2cc0194960047b",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1223,
+          "output": 37,
+          "total": 1260,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11594000,
+        "nanousd": 1408000,
+        "ms": 1759
+      }
+    ],
+    "request": "45b79b8442095a7397a9a91021f34ed3ee579b69b3e4953f993037474e63d72e"
+  }
+}

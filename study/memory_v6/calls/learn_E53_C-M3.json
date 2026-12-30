@@ -1,0 +1,37 @@
+{
+  "request": "f140ecbdf29ff81cb015bbec8283bd1206ef0de289bfab62db103d2cddd2555f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Packet List Destination: Shows the address where the packet is going. [D264]\n\nOpen Capture File Cancel: Returns to Wireshark without loading a capture file. [D349]",
+    "finished": true,
+    "usage": {
+      "input": 1288,
+      "output": 41,
+      "total": 1329,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1493000,
+    "ms": 1710,
+    "attempts": [
+      {
+        "id": "0f91c433bd40428f80d3f2e7056d4fa3",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1288,
+          "output": 41,
+          "total": 1329,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11748000,
+        "nanousd": 1493000,
+        "ms": 1690
+      }
+    ],
+    "request": "f140ecbdf29ff81cb015bbec8283bd1206ef0de289bfab62db103d2cddd2555f"
+  }
+}

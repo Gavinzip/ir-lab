@@ -1,0 +1,37 @@
+{
+  "request": "0054e055fbf99828ecbc7b997b7f23bda44b8f5d72b746348387528b2850e65a",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark greys out menu items when the corresponding feature is unavailable. [D175] For example, Save may be greyed out if no packets have been captured or loaded. [D175] It is also disabled if the current capture has already been saved or if a live capture is still in progress. You must stop the live capture before saving. [D182]",
+    "finished": true,
+    "usage": {
+      "input": 1336,
+      "output": 80,
+      "total": 1416,
+      "cached": 1264,
+      "reasoning": 0
+    },
+    "nanousd": 4281600,
+    "ms": 2590,
+    "attempts": [
+      {
+        "id": "db3b5e53e9ab47eba9e1ef2510a4b417",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1336,
+          "output": 80,
+          "total": 1416,
+          "cached": 1264,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -99574400,
+        "nanousd": 4281600,
+        "ms": 2584
+      }
+    ],
+    "request": "0054e055fbf99828ecbc7b997b7f23bda44b8f5d72b746348387528b2850e65a"
+  }
+}

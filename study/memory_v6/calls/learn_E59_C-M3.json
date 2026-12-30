@@ -1,0 +1,37 @@
+{
+  "request": "69ebba65e1857e7b28f8e75211e0d9fae37a494149d1ba1b949f2c6077c0f9eb",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Copy as Escaped String copies the packet bytes to the clipboard as C-style escape sequences. [D398]\n\nCancel in Save Capture File As returns to Wireshark without saving any packets. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1461,
+      "output": 46,
+      "total": 1507,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1691000,
+    "ms": 1625,
+    "attempts": [
+      {
+        "id": "2700603dfdb84821bdcf49fa8bd28363",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1461,
+          "output": 46,
+          "total": 1507,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12141000,
+        "nanousd": 1691000,
+        "ms": 1601
+      }
+    ],
+    "request": "69ebba65e1857e7b28f8e75211e0d9fae37a494149d1ba1b949f2c6077c0f9eb"
+  }
+}

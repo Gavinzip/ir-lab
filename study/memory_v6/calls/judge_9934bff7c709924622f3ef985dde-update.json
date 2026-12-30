@@ -1,0 +1,37 @@
+{
+  "request": "8092caad5fde37145729bda312eb974c6871d682169a57c2b26ca0bb7797c627",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":0,\"supported\":1,\"note\":\"The answer states supported format capabilities but does not explain how to convert a capture file between formats.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1262,
+      "output": 91,
+      "total": 1353,
+      "cached": 0,
+      "reasoning": 54
+    },
+    "nanousd": 1717000,
+    "ms": 3004,
+    "attempts": [
+      {
+        "id": "d772d50e7e4d47d7a1ab9653c2b2b39e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1262,
+          "output": 91,
+          "total": 1353,
+          "cached": 0,
+          "reasoning": 54
+        },
+        "held": 0,
+        "delta": -11355000,
+        "nanousd": 1717000,
+        "ms": 2975
+      }
+    ],
+    "request": "8092caad5fde37145729bda312eb974c6871d682169a57c2b26ca0bb7797c627"
+  }
+}

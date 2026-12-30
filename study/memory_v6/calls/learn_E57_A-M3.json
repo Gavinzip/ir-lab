@@ -1,0 +1,37 @@
+{
+  "request": "656005bf047a98a32bd52dc3334bbb26b0d5baf8e72e1aec2a391b47e41ff6d8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Packet Bytes tabs: Additional tabs typically show data reassembled from multiple packets or decrypted data. Click a tab at the bottom of the pane to view its data source [D274].\n\nCapture-file conversion: Open a capture file, then save it in another supported format. Wireshark reads and writes pcapng and numerous other capture formats [D175] [D349].",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 187,
+      "total": 1744,
+      "cached": 0,
+      "reasoning": 106
+    },
+    "nanousd": 2492000,
+    "ms": 3573,
+    "attempts": [
+      {
+        "id": "e65b10dfdf1447eda9edbaafaddc695e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 187,
+          "total": 1744,
+          "cached": 0,
+          "reasoning": 106
+        },
+        "held": 0,
+        "delta": -11976000,
+        "nanousd": 2492000,
+        "ms": 3551
+      }
+    ],
+    "request": "656005bf047a98a32bd52dc3334bbb26b0d5baf8e72e1aec2a391b47e41ff6d8"
+  }
+}

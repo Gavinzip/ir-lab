@@ -1,0 +1,37 @@
+{
+  "request": "c85f751309a62689878ac218cd0cfef77c75fb85300af3b5a99b76ee0200b1bc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both operating systems and the default update notifications are accurately stated and supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1302,
+      "output": 34,
+      "total": 1336,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1472000,
+    "ms": 1680,
+    "attempts": [
+      {
+        "id": "a78a4126585c4ac895e028ca9623be37",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1302,
+          "output": 34,
+          "total": 1336,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11708000,
+        "nanousd": 1472000,
+        "ms": 1640
+      }
+    ],
+    "request": "c85f751309a62689878ac218cd0cfef77c75fb85300af3b5a99b76ee0200b1bc"
+  }
+}

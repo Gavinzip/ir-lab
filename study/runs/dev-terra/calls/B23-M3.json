@@ -1,0 +1,37 @@
+{
+  "request": "a51c7427316f70fb8c150237f4d6d84912403d87cc223585fa4c2c053b789927",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark runs on different platforms and window managers, which apply different styles and may use different versions of the underlying GUI toolkit. These can change its appearance, but not its functionality. [D161]",
+    "finished": true,
+    "usage": {
+      "input": 1409,
+      "output": 45,
+      "total": 1454,
+      "cached": 1406,
+      "reasoning": 0
+    },
+    "nanousd": 298300,
+    "ms": 1927,
+    "attempts": [
+      {
+        "id": "a7bacb99a8cd4129aa9b774f11469dc8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1409,
+          "output": 45,
+          "total": 1454,
+          "cached": 1406,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13518700,
+        "nanousd": 298300,
+        "ms": 1923
+      }
+    ],
+    "request": "a51c7427316f70fb8c150237f4d6d84912403d87cc223585fa4c2c053b789927"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "a6cda4e19d7d58185916c277eff82418215b3eb28c3be4b4238c9f7945fd3fec",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The book is intended for anyone using Wireshark [D017]. It explains all basic features and some advanced ones, but does not cover every feature; Wireshark’s complexity means some advanced features may be omitted [D017].",
+    "finished": true,
+    "usage": {
+      "input": 1264,
+      "output": 51,
+      "total": 1315,
+      "cached": 1261,
+      "reasoning": 0
+    },
+    "nanousd": 38410,
+    "ms": 811,
+    "attempts": [
+      {
+        "id": "ed43d8593391426288dc8127a778764e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1264,
+          "output": 51,
+          "total": 1315,
+          "cached": 1261,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1317490,
+        "nanousd": 38410,
+        "ms": 809
+      }
+    ],
+    "request": "a6cda4e19d7d58185916c277eff82418215b3eb28c3be4b4238c9f7945fd3fec"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "506258288db0d47bb8854b9de2946b256286e2554abb3c78e39085b1e45d8f73",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that possible fields can be searched by name and description.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1300,
+      "output": 31,
+      "total": 1331,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1455000,
+    "ms": 1557,
+    "attempts": [
+      {
+        "id": "e6e0a8cbe14d46ad98376f9a9dfed875",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1300,
+          "output": 31,
+          "total": 1331,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12044000,
+        "nanousd": 1455000,
+        "ms": 1533
+      }
+    ],
+    "request": "506258288db0d47bb8854b9de2946b256286e2554abb3c78e39085b1e45d8f73"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "438cc0d0fb8585e49bc63ef93194dd397a706b6b89ed6edd707bebb821a4d8fc",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "“Remove ignored packets” in Packet Range controls which packets are printed by excluding ignored packets [D384]. “Each packet on a new page” in Packet Format controls how packets are printed by placing each packet on a separate page [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1553,
+      "output": 53,
+      "total": 1606,
+      "cached": 1238,
+      "reasoning": 0
+    },
+    "nanousd": 5135200,
+    "ms": 2122,
+    "attempts": [
+      {
+        "id": "0a89d7f6134544e6a1814c034dd099d3",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1553,
+          "output": 53,
+          "total": 1606,
+          "cached": 1238,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110248800,
+        "nanousd": 5135200,
+        "ms": 2116
+      }
+    ],
+    "request": "438cc0d0fb8585e49bc63ef93194dd397a706b6b89ed6edd707bebb821a4d8fc"
+  }
+}

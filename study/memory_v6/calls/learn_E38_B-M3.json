@@ -1,0 +1,37 @@
+{
+  "request": "ee80c49285be5bae5e273241e44ecb677d30b0cd6b6800f41dfb7a626faf2c3d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Range field describes a range of integers or a group of ranges, such as 1-12 or 39-42,98-2000. [D413]",
+    "finished": true,
+    "usage": {
+      "input": 1093,
+      "output": 39,
+      "total": 1132,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1288000,
+    "ms": 1609,
+    "attempts": [
+      {
+        "id": "1980427270a94b97ac2a9c04a1b6d0d0",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1093,
+          "output": 39,
+          "total": 1132,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11066000,
+        "nanousd": 1288000,
+        "ms": 1591
+      }
+    ],
+    "request": "ee80c49285be5bae5e273241e44ecb677d30b0cd6b6800f41dfb7a626faf2c3d"
+  }
+}

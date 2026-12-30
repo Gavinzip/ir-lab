@@ -1,0 +1,37 @@
+{
+  "request": "58a669735d4a26d60832dd1f009c5a4735be44bccd0a1cf0f06dc97a9ce99326",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It toggles the ignored state of the current packet selection. Wireshark treats ignored packets as if they do not exist in the capture file. [D443]",
+    "finished": true,
+    "usage": {
+      "input": 1226,
+      "output": 37,
+      "total": 1263,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1411000,
+    "ms": 1535,
+    "attempts": [
+      {
+        "id": "c910fcb5906a4ce59126ff60a793d68e",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1226,
+          "output": 37,
+          "total": 1263,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11513000,
+        "nanousd": 1411000,
+        "ms": 1522
+      }
+    ],
+    "request": "58a669735d4a26d60832dd1f009c5a4735be44bccd0a1cf0f06dc97a9ce99326"
+  }
+}

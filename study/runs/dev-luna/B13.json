@@ -1,0 +1,218 @@
+{
+  "id": "B13",
+  "phase": "held",
+  "question": "What does mitmproxy's default user interface view show as new requests come in?",
+  "docs": [
+    {
+      "id": "D060",
+      "title": "User Interface",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-userinterface/",
+      "excerpt": "User Interface First of all, we need to become familiar with mitmproxy’s user interface. Open the terminal window in which you started mitmproxy. You are in the default view of mitmproxy, which shows a list of flows. You should see your browser’s HTTP requests to load this tutorial. mitmproxy adds rows to the view as new requests come in. Video Content Welcome to the mitmproxy tutorial. In this lesson we cover the user interface. 00:00 This is the default view of mitmproxy. 00:14 mitmproxy adds rows to the view as new requests come in. 00:18 Let’s generate some requests using curl in a separate terminal. 00:23 Use curl’s --proxy option to configure mitmproxy as a proxy. 00:31 We use the text-based weather service wttr.in . 00:46 You see the requests to wttr.in in the list of flows. 01:12 mitmproxy is controlled using keyboard shortcuts. 01:17 Use your arrow keys ↑",
+      "score": 0.23548004298424527
+    },
+    {
+      "id": "D088",
+      "title": "What's Next",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-whatsnext/",
+      "excerpt": "What’s Next Congratulations! You have successfully completed the mitmproxy tutorial. 🎉 In this tutorial we have used mitmproxy to inspect requests initiated by curl. You probably also want to inspect web traffic from your browser or some other tool. To do so, you need to configure mitmproxy as your client’s proxy . This tutorial only covered the most fundamental mitmproxy features. We recommend strongly to skim through the following section as well, which describes most core concepts in more detail. Feedback? We hope this tutorial was worthwhile and helped you getting up to speed with mitmproxy. Is there anything you feel is missing? Or anything that is not clear? Please let us know in our dedicated issue on GitHub .",
+      "score": 0.18995720868597857
+    },
+    {
+      "id": "D018",
+      "title": "Getting Started",
+      "url": "https://docs.mitmproxy.org/stable/overview/getting-started/",
+      "excerpt": "Getting Started We assume you have already installed mitmproxy on your machine. Launch the tool you need You can start any of our three tools from the command line / terminal. mitmproxy gives you an interactive command-line interface mitmweb gives you a browser-based GUI mitmdump gives you non-interactive terminal output Configure your browser or device Mitmproxy starts as a regular HTTP proxy by default and listens on http://localhost:8080 . You need to configure your browser or device to route all traffic through mitmproxy. Browser versions and configurations options frequently change, so we recommend to simply search the web on how to configure an HTTP proxy for your system. Some operating system have a global settings, some browser have their own, other applications use environment variables, etc. You can check that your web traffic is going through mitmproxy by browsing to http://mitm.it - it should present you with a simple page",
+      "score": 0.17780659241515023
+    },
+    {
+      "id": "D074",
+      "title": "Modify Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-modifyrequests/",
+      "excerpt": "Modify Requests In the previous step we resumed intercepted requests without changes. The full power of interceptions comes to play when we modify an intercepted request before forwarding it to its destination. You can continue with the window and the already configured interception rule from the previous step. Video Content Welcome to the mitmproxy tutorial. In this lesson we cover the modification of intercepted requests. 00:00 We configure and use the same interception rule as in the last tutorial. 00:16 Press i to prepopulate mitmproxy’s command prompt, enter the flow filter ~u /Dunedin & ~q , and press ENTER . 00:22 Let’s generate a request using curl in a separate terminal. 00:40 We now want to modify the intercepted request. 01:08 Put the focus ( >> ) on the intercepted flow. This is already the case in our example. 01:12 Press ENTER to open the details view for the intercepted",
+      "score": 0.16762374340494265
+    },
+    {
+      "id": "D081",
+      "title": "Replay Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-replayrequests/",
+      "excerpt": "Replay Requests Another powerful feature of mitmproxy is replaying previous flows. Two types of replays are supported: Client-side Replay: mitmproxy replays previous client requests, i.e., sends the same request to the server again. Server-side Replay: mitmproxy replays server responses for requests that match an earlier recorded request. In this tutorial we focus on the more common use case of client-side replays. See the docs for more info on server-side replay . Video Content Welcome to the mitmproxy tutorial. In this lesson we cover replaying requests. 00:00 Let’s generate a request that we can replay. We use curl in a separate terminal. 00:15 We now want to replay the this request. 00:43 Put the focus ( >> ) on the request that should be replayed. This is already the case in our example. 00:47 Press r to replay the request. 00:56 Note that no new rows are added for replayed flows,",
+      "score": 0.15610753557995932
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "The default view is a live list of HTTP flows. Each new request appears as a row showing summary details such as the method, host, path, and response status.",
+      "finished": true,
+      "usage": {
+        "input": 58,
+        "output": 163,
+        "total": 221,
+        "cached": 0,
+        "reasoning": 123
+      },
+      "nanousd": 87300,
+      "ms": 1304,
+      "attempts": [
+        {
+          "id": "a52673b7ffd74aee85895da9d9457e2b",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 58,
+            "output": 163,
+            "total": 221,
+            "cached": 0,
+            "reasoning": 123
+          },
+          "held": 0,
+          "delta": -668100,
+          "nanousd": 87300,
+          "ms": 1302
+        }
+      ],
+      "request": "04972e77ffffe7ee10bac461b8f4b9aa1fbd6c359cfdb1575a646c1baf2f444e",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "It shows a list of flows, adding a row for each new request that comes in. [D060]",
+      "finished": true,
+      "usage": {
+        "input": 1455,
+        "output": 26,
+        "total": 1481,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 158500,
+      "ms": 663,
+      "attempts": [
+        {
+          "id": "4561cbd8fe1f4e25942733628b44937c",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1455,
+            "output": 26,
+            "total": 1481,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1244800,
+          "nanousd": 158500,
+          "ms": 660
+        }
+      ],
+      "request": "72fd68b45110ddbeb9328eb4db79293c2dfb9473ba2928c912053fac21f7d701",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D088",
+        "D018",
+        "D074",
+        "D081"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "The default view shows a list of flows, and mitmproxy adds a row for each new request [D060].",
+      "finished": true,
+      "usage": {
+        "input": 1455,
+        "output": 28,
+        "total": 1483,
+        "cached": 1452,
+        "reasoning": 0
+      },
+      "nanousd": 28820,
+      "ms": 626,
+      "attempts": [
+        {
+          "id": "1c57faa788fc4cb1abc8f563c5b8e9da",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1455,
+            "output": 28,
+            "total": 1483,
+            "cached": 1452,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1374480,
+          "nanousd": 28820,
+          "ms": 624
+        }
+      ],
+      "request": "72fd68b45110ddbeb9328eb4db79293c2dfb9473ba2928c912053fac21f7d701",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D060"
+      ],
+      "documents": [
+        "D060",
+        "D088",
+        "D018",
+        "D074",
+        "D081"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      }
+    },
+    "feedback": "D060 explicitly says incoming requests add rows to a flow list. A live scrolling list with per-request entries was accepted as equivalent.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

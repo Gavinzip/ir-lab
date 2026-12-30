@@ -1,0 +1,37 @@
+{
+  "request": "a1e7933731d37c990f76b635d674135c6f1c965824bb1be71897d0e5e1109dcc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Info field provides additional information about the packet’s content. Protocol dissectors populate the columns, and higher-level protocols can overwrite lower-level information, so the highest available level is typically shown. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1481,
+      "output": 46,
+      "total": 1527,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1711000,
+    "ms": 1900,
+    "attempts": [
+      {
+        "id": "34e2355a57b84c239a90b9823b76d52e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1481,
+          "output": 46,
+          "total": 1527,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12423000,
+        "nanousd": 1711000,
+        "ms": 1881
+      }
+    ],
+    "request": "a1e7933731d37c990f76b635d674135c6f1c965824bb1be71897d0e5e1109dcc"
+  }
+}

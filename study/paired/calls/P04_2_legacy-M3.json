@@ -1,0 +1,37 @@
+{
+  "request": "19b7856f739e780b2d1b71d82f26df989a091cdca2cc1c180391ead4d7e051da",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "No. Wireshark checks syntax as you type, but a valid (green) display filter is not applied automatically [D259]. Press Enter/Return or click the Apply button to activate it [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1585,
+      "output": 47,
+      "total": 1632,
+      "cached": 1274,
+      "reasoning": 0
+    },
+    "nanousd": 4877600,
+    "ms": 2402,
+    "attempts": [
+      {
+        "id": "036a1036118842dcad55f860b4c35ba1",
+        "stage": "settle",
+        "label": "paired",
+        "status": "ok",
+        "usage": {
+          "input": 1585,
+          "output": 47,
+          "total": 1632,
+          "cached": 1274,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111834400,
+        "nanousd": 4877600,
+        "ms": 2394
+      }
+    ],
+    "request": "19b7856f739e780b2d1b71d82f26df989a091cdca2cc1c180391ead4d7e051da"
+  }
+}

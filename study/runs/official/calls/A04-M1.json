@@ -1,0 +1,37 @@
+{
+  "request": "6ecb067a2eb28d79c1b99abadb93af35ed77f1f4ae8ab8e411d948a2b15f3607",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark supports gzip, LZ4, and Zstandard (zstd) compression. Zstandard uses the .zst suffix.",
+    "finished": true,
+    "usage": {
+      "input": 64,
+      "output": 90,
+      "total": 154,
+      "cached": 0,
+      "reasoning": 56
+    },
+    "nanousd": 4112000,
+    "ms": 3013,
+    "attempts": [
+      {
+        "id": "5c8ef649808d4b068c7e842a5ec21d05",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 64,
+          "output": 90,
+          "total": 154,
+          "cached": 0,
+          "reasoning": 56
+        },
+        "held": 0,
+        "delta": -56648000,
+        "nanousd": 4112000,
+        "ms": 3005
+      }
+    ],
+    "request": "6ecb067a2eb28d79c1b99abadb93af35ed77f1f4ae8ab8e411d948a2b15f3607"
+  }
+}

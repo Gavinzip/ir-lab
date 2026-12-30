@@ -1,0 +1,37 @@
+{
+  "request": "de7888948fbbd6042dd9d9171481ac51f4f6ad27928fe245e1cdf55792fec37b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Export Specified Packets exports all or some packets from the capture file to a file [D182]. File Set → Next File navigates to the next file in a file set [D182]. It closes the current file and opens the next one [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1435,
+      "output": 58,
+      "total": 1493,
+      "cached": 1432,
+      "reasoning": 0
+    },
+    "nanousd": 364600,
+    "ms": 2040,
+    "attempts": [
+      {
+        "id": "384be6b3356c443781c039ab26427c7a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1435,
+          "output": 58,
+          "total": 1493,
+          "cached": 1432,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13245400,
+        "nanousd": 364600,
+        "ms": 2016
+      }
+    ],
+    "request": "de7888948fbbd6042dd9d9171481ac51f4f6ad27928fe245e1cdf55792fec37b"
+  }
+}

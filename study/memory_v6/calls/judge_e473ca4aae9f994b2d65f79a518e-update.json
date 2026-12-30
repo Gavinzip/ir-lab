@@ -1,0 +1,37 @@
+{
+  "request": "59333fadf4b1cb5f04b3e01a3ec8cda9d496325b126c00e05314d35962cb4d6d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately lists both search types and all three unused options, supported by D428.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1232,
+      "output": 34,
+      "total": 1266,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1402000,
+    "ms": 1428,
+    "attempts": [
+      {
+        "id": "cd9a8149495148a9acacb39aec9c87f9",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1232,
+          "output": 34,
+          "total": 1266,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11344000,
+        "nanousd": 1402000,
+        "ms": 1394
+      }
+    ],
+    "request": "59333fadf4b1cb5f04b3e01a3ec8cda9d496325b126c00e05314d35962cb4d6d"
+  }
+}

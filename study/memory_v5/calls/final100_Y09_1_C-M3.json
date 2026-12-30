@@ -1,0 +1,37 @@
+{
+  "request": "3b5c5258baa9349f1d040855ff2db47b5745327668d387b1c3942afbb454388b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A form feed character separates packets in the text file [D389]. Use the Packet Range setting in the Print dialog to choose which packets to print [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1630,
+      "output": 37,
+      "total": 1667,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1815000,
+    "ms": 1486,
+    "attempts": [
+      {
+        "id": "6fbb12dbdf174881bbe56003b0333df3",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1630,
+          "output": 37,
+          "total": 1667,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12554000,
+        "nanousd": 1815000,
+        "ms": 1468
+      }
+    ],
+    "request": "3b5c5258baa9349f1d040855ff2db47b5745327668d387b1c3942afbb454388b"
+  }
+}

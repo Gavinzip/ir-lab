@@ -1,0 +1,37 @@
+{
+  "request": "b5808f1c3e6fc38b78509dd26c9a242f0515caa15a1077fcdd3b0324edaa6767",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "mitmproxy’s default view shows a list of flows, adding a new row as each request comes in [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1455,
+      "output": 29,
+      "total": 1484,
+      "cached": 1144,
+      "reasoning": 0
+    },
+    "nanousd": 4105600,
+    "ms": 2031,
+    "attempts": [
+      {
+        "id": "c14602bb1fcf4831b683c988b38775fb",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1455,
+          "output": 29,
+          "total": 1484,
+          "cached": 1144,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -108182400,
+        "nanousd": 4105600,
+        "ms": 2026
+      }
+    ],
+    "request": "b5808f1c3e6fc38b78509dd26c9a242f0515caa15a1077fcdd3b0324edaa6767"
+  }
+}

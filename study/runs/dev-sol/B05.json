@@ -1,0 +1,240 @@
+{
+  "id": "B05",
+  "phase": "held",
+  "question": "Contrast the minimum support lifetime of a Wireshark release with the possible extensions in months.",
+  "docs": [
+    {
+      "id": "D073",
+      "title": "1.4. Release Life Cycle",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroReleaseLifeCycle.html",
+      "excerpt": "1.4. Release Life Cycle Chapter 1. Introduction Next 1.4. Release Life Cycle The Wireshark download page lists three types of releases: Stable , Old Stable , and Development . The Stable release is the latest official version of Wireshark. In most cases this is the version you should use. The Old Stable release is an older official version of Wireshark which is still supported. You may be required to use one of these, for example if your organization has strict software approval policies. The Development version is used for testing new features. Use this if you need one of those features. The Stable and Old Stable release lifetimes conform to the following guidelines: At least two (and preferably exactly two) branches will be supported at any given time. Each release shall be supported for a minimum of 18 months. Support might be extended to 24 or 30 months, e.g. for",
+      "score": 0.13210994106680313
+    },
+    {
+      "id": "D315",
+      "title": "4.6. The “Manage Interfaces” Dialog Box",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapManageInterfacesSection.html",
+      "excerpt": "manage the following: Show Whether or not to show or hide this interface in the welcome screen and the “Capture Options” dialog. Friendly Name A name for the interface that is human readable. Interface Name The device name of the interface. Comment Can be used to add a descriptive comment for the interface. The “Pipes” tab lets you capture from a named pipe. To successfully add a pipe, its associated named pipe must have already been created. Click + and type the name of the pipe including its path. Alternatively, Browse can be used to locate the pipe. To remove a pipe from the list of interfaces, select it and press - . On Microsoft Windows, the “Remote Interfaces” tab lets you capture from an interface on a different machine. The Remote Packet Capture Protocol service must first be running on the target platform before Wireshark can connect to it.",
+      "score": 0.09535817652196119
+    },
+    {
+      "id": "D066",
+      "title": "1.3. System Requirements",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroPlatforms.html",
+      "excerpt": "medium-sized capture files no more than a few hundred MB. Larger capture files will require more memory and disk space. Busy networks mean large captures A busy network can produce huge capture files. Capturing on even a 100 megabit network can produce hundreds of megabytes of capture data in a short time. A computer with a fast processor, and lots of memory and disk space is always a good idea. If Wireshark runs out of memory it will crash. See https://wiki.wireshark.org/KnownBugs/OutOfMemory for details and workarounds. Although Wireshark uses a separate process to capture packets, the packet analysis is single-threaded and won’t benefit much from multi-core systems. 1.3.1. Microsoft Windows Wireshark should support any version of Windows that is still within its extended support lifetime . At the time of writing this includes Windows 11, 10, Server 2022, Server 2019, and Server 2016. It also requires the following: The Universal C",
+      "score": 0.08240292369862709
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered) release branches. The Development channel installs development and release candidate packages when they are available, and stable releases otherwise. To configure your release channel, go to Preferences → Advanced and search for “update.channel”. See Section 11.6, “Preferences” for details. Prev",
+      "score": 0.07643425222304356
+    },
+    {
+      "id": "D161",
+      "title": "3.2. Start Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseStartSection.html",
+      "excerpt": "3.2. Start Wireshark Chapter 3. User Interface Next 3.2. Start Wireshark You can start Wireshark from your shell or window manager. Power user tip When starting Wireshark it’s possible to specify optional settings using the command line. See Section 11.2, “Start Wireshark from the command line” for details. The following chapters contain many screenshots of Wireshark. As Wireshark runs on many different platforms with many different window managers, different styles are applied and there are different versions of the underlying GUI toolkit used, your screen might look different from the provided screenshots. But as there are no real differences in functionality these screenshots should still be well understandable. Prev Up Next Chapter 3. User Interface Home 3.3. The Main window",
+      "score": 0.07240993940878755
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "A Wireshark release is supported for at least 18 months. Support may be extended to 24 or 30 months—6 or 12 months beyond the minimum.",
+      "finished": true,
+      "usage": {
+        "input": 59,
+        "output": 39,
+        "total": 98,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 508000,
+      "ms": 1627,
+      "attempts": [
+        {
+          "id": "6aef387511ee4b44b7be7d6ae0c7a969",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 59,
+            "output": 39,
+            "total": 98,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -14644000,
+          "nanousd": 508000,
+          "ms": 1625
+        }
+      ],
+      "request": "a30b4891cc3fab718716f7c95f4773145e30dac54b402d44666f17bbed90ca08",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Contrast",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.2-sol",
+      "text": "Wireshark’s Stable and Old Stable releases are supported for at least 18 months [D073]; support may be extended to 24 or 30 months total [D073].",
+      "finished": true,
+      "usage": {
+        "input": 1494,
+        "output": 41,
+        "total": 1535,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 3398000,
+      "ms": 1434,
+      "attempts": [
+        {
+          "id": "8c78b5a037ab419aa843c8d49e83033d",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1494,
+            "output": 41,
+            "total": 1535,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -25320000,
+          "nanousd": 3398000,
+          "ms": 1433
+        }
+      ],
+      "request": "cb68df8371d0d3ca5f2d71c9be14fdccc92ea7059bd28de9233c45a8e447c560",
+      "method": "M2",
+      "validation": "valid",
+      "cited": [
+        "D073"
+      ],
+      "documents": [
+        "D073",
+        "D315",
+        "D066",
+        "D147",
+        "D161"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Contrast",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "range",
+          "format"
+        ],
+        "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare"
+      ],
+      "model": "gpt-6.2-sol",
+      "text": "A Wireshark release is supported for at least 18 months [D073]. Support may be extended to 24 or 30 months total, adding 6 or 12 months, respectively [D073].",
+      "finished": true,
+      "usage": {
+        "input": 1519,
+        "output": 47,
+        "total": 1566,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 3508000,
+      "ms": 1315,
+      "attempts": [
+        {
+          "id": "e682a46909554310855135e608972c90",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1519,
+            "output": 47,
+            "total": 1566,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -25486000,
+          "nanousd": 3508000,
+          "ms": 1312
+        }
+      ],
+      "request": "868a7154988c98dbba3878bde86c0cb0e5e4f55486fbf97f02d67ce2e6da1dda",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D073"
+      ],
+      "documents": [
+        "D073",
+        "D315",
+        "D066",
+        "D147",
+        "D161"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": null,
+        "grounded": 1
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 0,
+        "grounded": 1
+      }
+    },
+    "feedback": "D073 states the minimum and both total extensions. The two RAG answers meet the requirements.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

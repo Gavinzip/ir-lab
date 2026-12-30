@@ -1,0 +1,37 @@
+{
+  "request": "5dd009d6ec89f5e15d270682727b016604de7d7deaa4b37442ef108a1716911c",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark creates a temporary capture file in pcapng format.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 39,
+      "total": 95,
+      "cached": 0,
+      "reasoning": 19
+    },
+    "nanousd": 2008000,
+    "ms": 1768,
+    "attempts": [
+      {
+        "id": "6b5e6b259ab941f291f60a24f0e5d4ed",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 39,
+          "total": 95,
+          "cached": 0,
+          "reasoning": 19
+        },
+        "held": 0,
+        "delta": -58432000,
+        "nanousd": 2008000,
+        "ms": 1765
+      }
+    ],
+    "request": "5dd009d6ec89f5e15d270682727b016604de7d7deaa4b37442ef108a1716911c"
+  }
+}

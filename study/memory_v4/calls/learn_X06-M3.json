@@ -1,0 +1,37 @@
+{
+  "request": "5020d9f1fc227c9dd4ccdea8078d8930ae51922618eb027dd334d1fff8ea8748",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Drag the handles between the text areas. [D285]",
+    "finished": true,
+    "usage": {
+      "input": 1607,
+      "output": 16,
+      "total": 1623,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1687000,
+    "ms": 1488,
+    "attempts": [
+      {
+        "id": "8fb8ba275e3c440a921f3cecd4a796ba",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1607,
+          "output": 16,
+          "total": 1623,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12993000,
+        "nanousd": 1687000,
+        "ms": 1475
+      }
+    ],
+    "request": "5020d9f1fc227c9dd4ccdea8078d8930ae51922618eb027dd334d1fff8ea8748"
+  }
+}

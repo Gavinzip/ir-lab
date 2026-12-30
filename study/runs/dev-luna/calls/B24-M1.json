@@ -1,0 +1,37 @@
+{
+  "request": "5f350f699f002a60d5f5385e9a60cd361ef1c7ce502b2c92256e32aef200bce9",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "With one reference packet, Wireshark applies a constant time offset so that packet matches the time you specify; all packet times shift equally. With two reference packets, it matches both specified times, adjusting the timeline between them proportionally—so it can correct clock-rate drift as well as an offset.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 325,
+      "total": 385,
+      "cached": 0,
+      "reasoning": 259
+    },
+    "nanousd": 168500,
+    "ms": 2652,
+    "attempts": [
+      {
+        "id": "cff0f3e0e5644aee94ea3930ef7e8e3d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 325,
+          "total": 385,
+          "cached": 0,
+          "reasoning": 259
+        },
+        "held": 0,
+        "delta": -587700,
+        "nanousd": 168500,
+        "ms": 2649
+      }
+    ],
+    "request": "5f350f699f002a60d5f5385e9a60cd361ef1c7ce502b2c92256e32aef200bce9"
+  }
+}

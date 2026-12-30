@@ -1,0 +1,37 @@
+{
+  "request": "aac6ec300eb7c6ea95daaf692972c8ce5f78a255285f1bbed451020a6787acd6",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Release Notes opens a web browser displaying the release notes for the installed Wireshark version.\n\nAbout Wireshark opens a dialog box showing the installed version, build information, authors, plugins, folders, license, and other application details.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 51,
+      "total": 111,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2520000,
+    "ms": 1874,
+    "attempts": [
+      {
+        "id": "f675279b252b4129a220228c7d128b58",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 51,
+          "total": 111,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57936000,
+        "nanousd": 2520000,
+        "ms": 1866
+      }
+    ],
+    "request": "aac6ec300eb7c6ea95daaf692972c8ce5f78a255285f1bbed451020a6787acd6"
+  }
+}

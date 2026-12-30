@@ -1,0 +1,37 @@
+{
+  "request": "d50be33bc06e359df30b820f36ee61bcc1628897a5e11c27eb01721ba6d771b8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes the unary presence test from binary equality and cites the supporting excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1229,
+      "output": 33,
+      "total": 1262,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1394000,
+    "ms": 1421,
+    "attempts": [
+      {
+        "id": "c0d82b63c2ae40108c35a66927aa5366",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1229,
+          "output": 33,
+          "total": 1262,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11839000,
+        "nanousd": 1394000,
+        "ms": 1389
+      }
+    ],
+    "request": "d50be33bc06e359df30b820f36ee61bcc1628897a5e11c27eb01721ba6d771b8"
+  }
+}

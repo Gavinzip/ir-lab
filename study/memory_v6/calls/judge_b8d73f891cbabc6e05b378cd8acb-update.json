@@ -1,0 +1,37 @@
+{
+  "request": "92599a4916e841a9e3414e3176bb89d4830aa1130f2d1d391ee14a3cadff6702",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both colors and identifies display filters, with direct support from the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1300,
+      "output": 35,
+      "total": 1335,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1475000,
+    "ms": 1479,
+    "attempts": [
+      {
+        "id": "cfba41d332894d96901c71818dae0209",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1300,
+          "output": 35,
+          "total": 1335,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11879000,
+        "nanousd": 1475000,
+        "ms": 1453
+      }
+    ],
+    "request": "92599a4916e841a9e3414e3176bb89d4830aa1130f2d1d391ee14a3cadff6702"
+  }
+}

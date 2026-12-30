@@ -1,0 +1,37 @@
+{
+  "request": "9898270a07e4b6fd3f3c7aaf7659b929274c17ec671ba47da9e80e431b15b8a0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A time-referenced packet is marked with *REF* in the Time column. If the Cumulative Bytes column is displayed, its counter resets at every time-reference packet. [D448]",
+    "finished": true,
+    "usage": {
+      "input": 1307,
+      "output": 42,
+      "total": 1349,
+      "cached": 1304,
+      "reasoning": 0
+    },
+    "nanousd": 278200,
+    "ms": 1921,
+    "attempts": [
+      {
+        "id": "1757540bdb914363b01b9ee231d4275e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1307,
+          "output": 42,
+          "total": 1349,
+          "cached": 1304,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12848800,
+        "nanousd": 278200,
+        "ms": 1896
+      }
+    ],
+    "request": "9898270a07e4b6fd3f3c7aaf7659b929274c17ec671ba47da9e80e431b15b8a0"
+  }
+}

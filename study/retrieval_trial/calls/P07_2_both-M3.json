@@ -1,0 +1,37 @@
+{
+  "request": "86c2acd8c94a032002bd30e795cd0dcd0d8e01f9c469314a5c8c1c28c7be2d59",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Pressing a filter button immediately applies its display filter [D259]. Typing a valid display filter turns the edit area green but does not apply the filter until you click Apply or press Enter/Return [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1562,
+      "output": 48,
+      "total": 1610,
+      "cached": 1247,
+      "reasoning": 0
+    },
+    "nanousd": 4938800,
+    "ms": 2102,
+    "attempts": [
+      {
+        "id": "f4602ee755244656b8ab8886dae744a8",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1562,
+          "output": 48,
+          "total": 1610,
+          "cached": 1247,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111797200,
+        "nanousd": 4938800,
+        "ms": 2092
+      }
+    ],
+    "request": "86c2acd8c94a032002bd30e795cd0dcd0d8e01f9c469314a5c8c1c28c7be2d59"
+  }
+}

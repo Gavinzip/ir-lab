@@ -1,0 +1,37 @@
+{
+  "request": "b2e867b29ead4595212d0cedccbaa6f271fce224aa022a0df34ca8e41fb24436",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"names\",\"changes\"],\"lesson\":\"Match each named person to the specific action in the relevant clause, rather than nearby related tasks.\"}",
+    "finished": true,
+    "usage": {
+      "input": 397,
+      "output": 99,
+      "total": 496,
+      "cached": 0,
+      "reasoning": 59
+    },
+    "nanousd": 892000,
+    "ms": 2639,
+    "attempts": [
+      {
+        "id": "8056963cb4b64551a9bddfe62584570f",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 397,
+          "output": 99,
+          "total": 496,
+          "cached": 0,
+          "reasoning": 59
+        },
+        "held": 0,
+        "delta": -8134000,
+        "nanousd": 892000,
+        "ms": 2637
+      }
+    ],
+    "request": "b2e867b29ead4595212d0cedccbaa6f271fce224aa022a0df34ca8e41fb24436"
+  }
+}

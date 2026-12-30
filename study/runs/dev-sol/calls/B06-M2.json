@@ -1,0 +1,37 @@
+{
+  "request": "27edc56f07ca7ef7d6f8358bcb75548896bf95827f064ef694d58768a8e7c19b",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The book is intended for anyone who uses Wireshark [D017]. It covers all basic features and some advanced features, but it does not explain every feature [D017].",
+    "finished": true,
+    "usage": {
+      "input": 1264,
+      "output": 40,
+      "total": 1304,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2928000,
+    "ms": 1200,
+    "attempts": [
+      {
+        "id": "13181d39682f4056b180729831286b58",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1264,
+          "output": 40,
+          "total": 1304,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24192000,
+        "nanousd": 2928000,
+        "ms": 1198
+      }
+    ],
+    "request": "27edc56f07ca7ef7d6f8358bcb75548896bf95827f064ef694d58768a8e7c19b"
+  }
+}

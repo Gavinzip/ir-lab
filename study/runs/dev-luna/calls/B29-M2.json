@@ -1,0 +1,37 @@
+{
+  "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The idea was brainstormed by @oleavr and @hsorbo. [D255]",
+    "finished": true,
+    "usage": {
+      "input": 1013,
+      "output": 23,
+      "total": 1036,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 112800,
+    "ms": 1329,
+    "attempts": [
+      {
+        "id": "5081f41710b64b77afdee0fb2f26be98",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1013,
+          "output": 23,
+          "total": 1036,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1097500,
+        "nanousd": 112800,
+        "ms": 1324
+      }
+    ],
+    "request": "96d0b12d1dd088d98b0b205a5851549e3f80a8edfe5ad113d28ebcc911874b68"
+  }
+}

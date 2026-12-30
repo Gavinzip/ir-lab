@@ -1,0 +1,37 @@
+{
+  "request": "db9a1318709adf85982aaf374e89ee36ecb5cb4b21f9763ca24110410ff85864",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "PSML provides summary XML [D374]; PDML provides detailed XML [D374].",
+    "finished": true,
+    "usage": {
+      "input": 1569,
+      "output": 22,
+      "total": 1591,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1679000,
+    "ms": 1559,
+    "attempts": [
+      {
+        "id": "f437a786f2434a108443921b556015ed",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1569,
+          "output": 22,
+          "total": 1591,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12745000,
+        "nanousd": 1679000,
+        "ms": 1544
+      }
+    ],
+    "request": "db9a1318709adf85982aaf374e89ee36ecb5cb4b21f9763ca24110410ff85864"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": "B15",
+  "phase": "held",
+  "question": "Compare the Wireshark Windows installer example and the official macOS disk image by filename extension and signer.",
+  "docs": [
+    {
+      "id": "D127",
+      "title": "2.5. Installing Wireshark under macOS",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallOSXInstall.html",
+      "excerpt": "official macOS packages can be downloaded from the Wireshark main page or the download page . They are signed by Wireshark Foundation . Packages are distributed as disk images (.dmg) containing the application bundle. Package names contain the platform and version. To install Wireshark simply open the disk image and drag Wireshark to your /Applications folder. macOS packages automatically update. See Section 2.8, “Updating Wireshark” for details. In order to capture packets, you must install the “ChmodBPF” launch daemon. You can do so by opening the Install ChmodBPF.pkg file in the Wireshark .dmg or from Wireshark itself by opening Wireshark → About Wireshark , selecting the “Folders” tab, and double-clicking “macOS Extras”. The installer package includes Wireshark along with ChmodBPF and system path packages. See the included Read me first.html file for more details. Prev Up Next 2.4. Building from source under Windows Home 2.6. Installing the binaries under UNIX",
+      "score": 0.23678312354798553
+    },
+    {
+      "id": "D059",
+      "title": "1.2. Where To Get Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIntroDownload.html",
+      "excerpt": "1.2. Where To Get Wireshark Chapter 1. Introduction Next 1.2. Where To Get Wireshark You can get the latest copy of the program from the Wireshark website at https://www.wireshark.org/download.html . The download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror. Official Windows and macOS installers are signed by Wireshark Foundation using trusted certificates on those platforms. macOS installers are additionally notarized. A new Wireshark version typically becomes available every six weeks. If you want to be notified about new Wireshark releases you should subscribe to the wireshark-announce mailing list. You will find more details in Section 1.7.5, “Mailing Lists” . Each release includes a list of file hashes which are sent to the wireshark-announce mailing list and placed in a file named SIGNATURES- x . y . z .txt. Announcement messages are archived at https://lists.wireshark.org/archives/wireshark-announce/ and SIGNATURES files can be found",
+      "score": 0.15951072496722693
+    },
+    {
+      "id": "D120",
+      "title": "2.4. Building from source under Windows",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallWinBuild.html",
+      "excerpt": "2.4. Building from source under Windows Chapter 2. Building and Installing Wireshark Next 2.4. Building from source under Windows We strongly recommend using the binary installer for Windows unless you want to start developing Wireshark on the Windows platform. For further information how to obtain sources and build Wireshark for Windows from the sources see the Developer’s Guide at: https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcObtain https://www.wireshark.org/docs/wsdg_html_chunked/ChSetupWindows You may also want to have a look at the Development Wiki ( https://wiki.wireshark.org/Development ) for the latest available development documentation. Prev Up Next 2.3. Installing Wireshark under Windows Home 2.5. Installing Wireshark under macOS",
+      "score": 0.12298026605972992
+    },
+    {
+      "id": "D101",
+      "title": "Chapter 2. Building and Installing Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterBuildInstall.html",
+      "excerpt": "2.3.5. Windows installer command line options 2.3.6. Manual Npcap Installation 2.3.7. Update Npcap 2.3.8. Uninstall Wireshark 2.3.9. Uninstall Npcap 2.4. Building from source under Windows 2.5. Installing Wireshark under macOS 2.6. Installing the binaries under UNIX 2.6.1. Installing from RPMs under Red Hat and alike 2.6.2. Installing from debs under Debian, Ubuntu and other Debian derivatives 2.6.3. Installing from portage under Gentoo Linux 2.6.4. Installing from packages under FreeBSD 2.7. Building from source under UNIX or Linux 2.8. Updating Wireshark 2.1. Introduction As with all things there must be a beginning and so it is with Wireshark. To use Wireshark you must first install it. If you are running Windows or macOS you can download an official release at https://www.wireshark.org/download.html , install it, and skip the rest of this chapter. If you are running another operating system such as Linux or FreeBSD you might want to install from source. Several",
+      "score": 0.1192968006563073
+    },
+    {
+      "id": "D147",
+      "title": "2.8. Updating Wireshark",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChBuildInstallUpdatingWireshark.html",
+      "excerpt": "2.8. Updating Wireshark Chapter 2. Building and Installing Wireshark Next 2.8. Updating Wireshark By default, Wireshark on Windows and macOS will check for new versions and notify you when they are available. If you have the Check for updates preference disabled or if you run Wireshark in an isolated environment you should subscribe to the wireshark-announce mailing list to be notified of new versions. See Section 1.7.5, “Mailing Lists” for details on subscribing to this list. New versions of Wireshark are usually released every four to six weeks. Updating Wireshark is done the same way as installing it. Simply download and run the installer on Windows, or download and drag the application on macOS. A reboot is usually not required and all your personal settings will remain unchanged. We offer two update channels, Stable and Development . The Stable channel is the default, and only installs packages from stable (even-numbered)",
+      "score": 0.11480389766870806
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 62,
+        "output": 122,
+        "total": 184,
+        "cached": 0,
+        "reasoning": 112
+      },
+      "nanousd": 672000,
+      "ms": 3219,
+      "attempts": [
+        {
+          "id": "39afb415a1124de8a79ad8e9c7f89748",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 62,
+            "output": 122,
+            "total": 184,
+            "cached": 0,
+            "reasoning": 112
+          },
+          "held": 0,
+          "delta": -6921000,
+          "nanousd": 672000,
+          "ms": 3216
+        }
+      ],
+      "request": "1985bf6cd25cb7bcd97fdbe36af36eb08693e034602bbafbdd5bf508b584041f",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1666,
+        "output": 23,
+        "total": 1689,
+        "cached": 0,
+        "reasoning": 13
+      },
+      "nanousd": 1781000,
+      "ms": 1182,
+      "attempts": [
+        {
+          "id": "84ab443f3fac4263ad1ecfb1c4c5ca15",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1666,
+            "output": 23,
+            "total": 1689,
+            "cached": 0,
+            "reasoning": 13
+          },
+          "held": 0,
+          "delta": -12845000,
+          "nanousd": 1781000,
+          "ms": 1179
+        }
+      ],
+      "request": "f7f7b376c3c468f78d6afe05f59b1d32cb6575ccddb268c6653d3c3a5c1f71dc",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D127",
+        "D059",
+        "D120",
+        "D101",
+        "D147"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.1-terra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1666,
+        "output": 23,
+        "total": 1689,
+        "cached": 1663,
+        "reasoning": 13
+      },
+      "nanousd": 201150,
+      "ms": 1359,
+      "attempts": [
+        {
+          "id": "3c636fcbd5c34674a0586f42ebcd7a6e",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1666,
+            "output": 23,
+            "total": 1689,
+            "cached": 1663,
+            "reasoning": 13
+          },
+          "held": 0,
+          "delta": -14424850,
+          "nanousd": 201150,
+          "ms": 1357
+        }
+      ],
+      "request": "f7f7b376c3c468f78d6afe05f59b1d32cb6575ccddb268c6653d3c3a5c1f71dc",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D127",
+        "D059",
+        "D120",
+        "D101",
+        "D147"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "D113 is absent. D127 supports macOS and D059 the signers, but not the Windows example extension. Partial, supported statements do not earn full correctness or count as a pure refusal.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

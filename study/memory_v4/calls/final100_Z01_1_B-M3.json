@@ -1,0 +1,37 @@
+{
+  "request": "7a2bbe5b54861199b72905bb135e0dcc3eea6efae4da4521c0bd4166eb8a68a5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Endpoints lists traffic to and from an address [D224]. Conversations lists traffic between two endpoints [D224].",
+    "finished": true,
+    "usage": {
+      "input": 1702,
+      "output": 26,
+      "total": 1728,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1832000,
+    "ms": 1581,
+    "attempts": [
+      {
+        "id": "d85d0be7df244881b208adfbcdd9efc7",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1702,
+          "output": 26,
+          "total": 1728,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12846000,
+        "nanousd": 1832000,
+        "ms": 1555
+      }
+    ],
+    "request": "7a2bbe5b54861199b72905bb135e0dcc3eea6efae4da4521c0bd4166eb8a68a5"
+  }
+}

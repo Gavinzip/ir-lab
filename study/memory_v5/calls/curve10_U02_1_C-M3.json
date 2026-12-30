@@ -1,0 +1,37 @@
+{
+  "request": "36aca4f02efba2fa0207f6aee0c63596254c2a00beeb65af33b16a0679fe6d7a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Expand Subtrees uses Shift + → and expands the selected packet-details tree item and its subtrees [D196] [D168].\n\nExpand All uses Ctrl + → and expands all subtrees in all packets in the capture [D196].",
+    "finished": true,
+    "usage": {
+      "input": 1090,
+      "output": 52,
+      "total": 1142,
+      "cached": 1087,
+      "reasoning": 0
+    },
+    "nanousd": 317350,
+    "ms": 1677,
+    "attempts": [
+      {
+        "id": "7c85dbf1ac5b4babafe76e53adfd3db2",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1090,
+          "output": 52,
+          "total": 1142,
+          "cached": 1087,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12075650,
+        "nanousd": 317350,
+        "ms": 1637
+      }
+    ],
+    "request": "36aca4f02efba2fa0207f6aee0c63596254c2a00beeb65af33b16a0679fe6d7a"
+  }
+}

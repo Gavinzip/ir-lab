@@ -1,0 +1,37 @@
+{
+  "request": "ba9bfc49a8b08ed04ba87ec587452f6b0e3feeb6bdfc615cbbf9ab3be0273c65",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the disk-space requirements and recommended display resolution, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1432,
+      "output": 36,
+      "total": 1468,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1612000,
+    "ms": 1550,
+    "attempts": [
+      {
+        "id": "a745f6960c4c412c98783f3569a6cb09",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1432,
+          "output": 36,
+          "total": 1468,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12244000,
+        "nanousd": 1612000,
+        "ms": 1516
+      }
+    ],
+    "request": "ba9bfc49a8b08ed04ba87ec587452f6b0e3feeb6bdfc615cbbf9ab3be0273c65"
+  }
+}

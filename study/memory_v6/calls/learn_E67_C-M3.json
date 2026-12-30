@@ -1,0 +1,37 @@
+{
+  "request": "31259e04341c9835a5b2d711a639f4ce192e23dff2b06144191e9c6e8ed53029",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Open Capture File can preview a selected capture file’s size and number of packets. [D349]\n\nIn Packet Range, Remove ignored packets excludes ignored packets from export or printing. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1647,
+      "output": 43,
+      "total": 1690,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1862000,
+    "ms": 1653,
+    "attempts": [
+      {
+        "id": "c5e455218beb49a8aa1419d46af15ebf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1647,
+          "output": 43,
+          "total": 1690,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12538000,
+        "nanousd": 1862000,
+        "ms": 1632
+      }
+    ],
+    "request": "31259e04341c9835a5b2d711a639f4ce192e23dff2b06144191e9c6e8ed53029"
+  }
+}

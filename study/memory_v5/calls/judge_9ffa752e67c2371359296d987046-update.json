@@ -1,0 +1,37 @@
+{
+  "request": "ba4d807a67794638c6536ed59a1fefbbc1a89a9d8999324343e0e82ff1519d62",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately compares both commands’ main tasks, and the cited excerpts support each claim.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1372,
+      "output": 34,
+      "total": 1406,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1542000,
+    "ms": 1498,
+    "attempts": [
+      {
+        "id": "aa3935e5bba748eca6fc347077659eed",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1372,
+          "output": 34,
+          "total": 1406,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12041000,
+        "nanousd": 1542000,
+        "ms": 1477
+      }
+    ],
+    "request": "ba4d807a67794638c6536ed59a1fefbbc1a89a9d8999324343e0e82ff1519d62"
+  }
+}

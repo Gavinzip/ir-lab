@@ -1,0 +1,37 @@
+{
+  "request": "190813ada2235fd5c0ae9063f781fb7ba847d996d3740cf321dd3ed60597f836",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The Main Toolbar provides shortcuts to common Wireshark commands, such as starting a packet capture [D300]. The Filter Toolbar applies display filters to control which captured packets are shown; for example, entering `tcp` shows only TCP packets [D259] [D403].",
+    "finished": true,
+    "usage": {
+      "input": 1678,
+      "output": 59,
+      "total": 1737,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3946000,
+    "ms": 1558,
+    "attempts": [
+      {
+        "id": "2e3f405a9cdc46cb8ed757ed523c7592",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1678,
+          "output": 59,
+          "total": 1737,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -25020000,
+        "nanousd": 3946000,
+        "ms": 1556
+      }
+    ],
+    "request": "190813ada2235fd5c0ae9063f781fb7ba847d996d3740cf321dd3ed60597f836"
+  }
+}

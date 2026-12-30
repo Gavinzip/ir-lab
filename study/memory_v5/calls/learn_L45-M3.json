@@ -1,0 +1,37 @@
+{
+  "request": "07e8117cecf2fbe85156be9733e22d3a8597aa7a7b680a18f8c83ed6e1b7a220",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens a web browser showing various FAQs. [D248]",
+    "finished": true,
+    "usage": {
+      "input": 1227,
+      "output": 17,
+      "total": 1244,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1312000,
+    "ms": 1804,
+    "attempts": [
+      {
+        "id": "6764c282f5f541099cb589e8e228d9f8",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1227,
+          "output": 17,
+          "total": 1244,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11490000,
+        "nanousd": 1312000,
+        "ms": 1793
+      }
+    ],
+    "request": "07e8117cecf2fbe85156be9733e22d3a8597aa7a7b680a18f8c83ed6e1b7a220"
+  }
+}

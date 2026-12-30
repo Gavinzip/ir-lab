@@ -1,0 +1,37 @@
+{
+  "request": "e1145385eb77da3063904521dcecff5922ab4e5079baad8753a414a853de9996",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Higher Zstandard compression levels use more CPU and memory and produce smaller files. Level zero selects the library default, which is 3. [D354]",
+    "finished": true,
+    "usage": {
+      "input": 1057,
+      "output": 35,
+      "total": 1092,
+      "cached": 1054,
+      "reasoning": 0
+    },
+    "nanousd": 230700,
+    "ms": 1650,
+    "attempts": [
+      {
+        "id": "4aeae170cc6240deb0bd054facca8fd8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1057,
+          "output": 35,
+          "total": 1092,
+          "cached": 1054,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11780300,
+        "nanousd": 230700,
+        "ms": 1612
+      }
+    ],
+    "request": "e1145385eb77da3063904521dcecff5922ab4e5079baad8753a414a853de9996"
+  }
+}

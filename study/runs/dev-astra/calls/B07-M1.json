@@ -1,0 +1,37 @@
+{
+  "request": "26a751ad78cb24f44ba8c7cfcd370a0c3035b08e608d284fd53d2db73fdf0dea",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Main Toolbar: Provides quick access to common Wireshark functions, such as starting and stopping packet captures, opening and saving files, and navigating packets.\n\nFilter Toolbar: Allows users to enter and apply display filters to show only packets that match specific criteria, making traffic analysis easier without modifying the captured data.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 64,
+      "total": 122,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3024000,
+    "ms": 2494,
+    "attempts": [
+      {
+        "id": "5bb0db9b77864a2281befea9ff302ffd",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 64,
+          "total": 122,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57432000,
+        "nanousd": 3024000,
+        "ms": 2492
+      }
+    ],
+    "request": "26a751ad78cb24f44ba8c7cfcd370a0c3035b08e608d284fd53d2db73fdf0dea"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "56cfc90595315289cd8d6ad965ad12de5816de8420b743823f2bb3174caea489",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet Range frame selects which packets to print, including manually specified ranges and an option to exclude ignored packets [D384]. The Packet Format frame selects what to print for each packet, such as its summary line, details, or a hex dump of its bytes [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1592,
+      "output": 60,
+      "total": 1652,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1892000,
+    "ms": 1627,
+    "attempts": [
+      {
+        "id": "6296f9c09568445da9c389bbbb4df91a",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1592,
+          "output": 60,
+          "total": 1652,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12512000,
+        "nanousd": 1892000,
+        "ms": 1615
+      }
+    ],
+    "request": "56cfc90595315289cd8d6ad965ad12de5816de8420b743823f2bb3174caea489"
+  }
+}

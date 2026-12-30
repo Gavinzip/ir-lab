@@ -1,0 +1,37 @@
+{
+  "request": "6194069b0d4466259b3adbacc728615211b8cb462aec6da73169cc7bf60d90b3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The excerpts support that the separate window retains the selected packet and displays its details and bytes for comparison.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1377,
+      "output": 36,
+      "total": 1413,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1557000,
+    "ms": 1733,
+    "attempts": [
+      {
+        "id": "bc55367397484627bd834d6e4a827276",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1377,
+          "output": 36,
+          "total": 1413,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12156000,
+        "nanousd": 1557000,
+        "ms": 1709
+      }
+    ],
+    "request": "6194069b0d4466259b3adbacc728615211b8cb462aec6da73169cc7bf60d90b3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "4467b649225c35ac1b19edc4a46a600fca55981951eadb72d70f66f0cd43f708",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately lists all three image formats and the ARGB32 clipboard format, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1354,
+      "output": 38,
+      "total": 1392,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1544000,
+    "ms": 1661,
+    "attempts": [
+      {
+        "id": "9d7c38dcc14f46e5979bb31398938ad8",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1354,
+          "output": 38,
+          "total": 1392,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11795000,
+        "nanousd": 1544000,
+        "ms": 1606
+      }
+    ],
+    "request": "4467b649225c35ac1b19edc4a46a600fca55981951eadb72d70f66f0cd43f708"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "3bf8b1a8ebcb7707aaaf7cf926e58d5cfe5002919d881996620b3b6dff0aca1c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Dropping one capture replaces the existing capture [D359]. Dropping multiple captures makes Wireshark attempt to merge packets from the dropped files in chronological order into a new temporary file [D359]. File → Merge is disabled when no capture is loaded [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1641,
+      "output": 58,
+      "total": 1699,
+      "cached": 1638,
+      "reasoning": 0
+    },
+    "nanousd": 374900,
+    "ms": 2000,
+    "attempts": [
+      {
+        "id": "a66a4963b69c49959f4e3b250d336502",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1641,
+          "output": 58,
+          "total": 1699,
+          "cached": 1638,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14300100,
+        "nanousd": 374900,
+        "ms": 1984
+      }
+    ],
+    "request": "3bf8b1a8ebcb7707aaaf7cf926e58d5cfe5002919d881996620b3b6dff0aca1c"
+  }
+}

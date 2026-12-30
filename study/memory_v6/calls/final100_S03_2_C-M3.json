@@ -1,0 +1,37 @@
+{
+  "request": "878ca35977194c6feabcfe0bbe2d2287e097277a72ffa897ac0bce0ad42e0be1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The request arrow points right, and the response arrow points left. The dashed line continues because more DNS packets farther down use the same port numbers. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1309,
+      "output": 37,
+      "total": 1346,
+      "cached": 1306,
+      "reasoning": 0
+    },
+    "nanousd": 253300,
+    "ms": 1614,
+    "attempts": [
+      {
+        "id": "59d3b660db574f3eaedd0b20ac4efdf4",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1309,
+          "output": 37,
+          "total": 1346,
+          "cached": 1306,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13081700,
+        "nanousd": 253300,
+        "ms": 1592
+      }
+    ],
+    "request": "878ca35977194c6feabcfe0bbe2d2287e097277a72ffa897ac0bce0ad42e0be1"
+  }
+}

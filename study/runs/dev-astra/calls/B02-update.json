@@ -1,0 +1,37 @@
+{
+  "request": "ebcd9c231a40d6a5550219d6c5d4387d05c0104ea5c89909a1a3b05ca1408ccf",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"differ\",\"compare\",\"difference\"],\"lesson\":\"use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.\"}",
+    "finished": true,
+    "usage": {
+      "input": 455,
+      "output": 40,
+      "total": 495,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5240000,
+    "ms": 2011,
+    "attempts": [
+      {
+        "id": "982de2da3a3c4aea92c8b09dd74b9826",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 455,
+          "output": 40,
+          "total": 495,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -69896000,
+        "nanousd": 5240000,
+        "ms": 2009
+      }
+    ],
+    "request": "ebcd9c231a40d6a5550219d6c5d4387d05c0104ea5c89909a1a3b05ca1408ccf"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "chosen": "gpt-6.3-astra",
+  "denominators": {
+    "correct": 120,
+    "grounded": 66
+  },
+  "ranking": [
+    {
+      "model": "gpt-6.3-astra",
+      "correct": {
+        "M1": 34,
+        "M2": 32,
+        "M3": 33
+      },
+      "grounded": {
+        "M2": 25,
+        "M3": 25
+      },
+      "score": 99,
+      "grounded_total": 50,
+      "calls": 124,
+      "failures": 0,
+      "error": 0.0,
+      "usd": 0.9837384,
+      "ms": 2010.01
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "correct": {
+        "M1": 31,
+        "M2": 33,
+        "M3": 34
+      },
+      "grounded": {
+        "M2": 25,
+        "M3": 25
+      },
+      "score": 98,
+      "grounded_total": 50,
+      "calls": 124,
+      "failures": 0,
+      "error": 0.0,
+      "usd": 0.242448,
+      "ms": 1329.07
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "correct": {
+        "M1": 28,
+        "M2": 32,
+        "M3": 32
+      },
+      "grounded": {
+        "M2": 25,
+        "M3": 25
+      },
+      "score": 92,
+      "grounded_total": 50,
+      "calls": 124,
+      "failures": 0,
+      "error": 0.0,
+      "usd": 0.1009136,
+      "ms": 1856.16
+    },
+    {
+      "model": "gpt-6-luna",
+      "correct": {
+        "M1": 24,
+        "M2": 32,
+        "M3": 32
+      },
+      "grounded": {
+        "M2": 25,
+        "M3": 25
+      },
+      "score": 88,
+      "grounded_total": 50,
+      "calls": 124,
+      "failures": 0,
+      "error": 0.0,
+      "usd": 0.01226452,
+      "ms": 1157.73
+    }
+  ],
+  "sources": {
+    "dev/gpt-6-luna": {
+      "run": "dev-luna",
+      "reported": "gpt-6-luna",
+      "protocol": "fa7dae15cd56361ea2c87243adc38d8810cf9d4d3d57826a493b24dd960a67ad",
+      "memory": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "seed": null
+    },
+    "dev/gpt-6.1-terra": {
+      "run": "dev-terra",
+      "reported": "gpt-6.1-terra",
+      "protocol": "05e43194e14da7802d911bcf7172a3cf02e8c31367a7581b78496a6565169bd1",
+      "memory": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "seed": null
+    },
+    "dev/gpt-6.2-sol": {
+      "run": "dev-sol",
+      "reported": "gpt-6.2-sol",
+      "protocol": "7d359b28d3b807fbbdaeab18e5b98f63162c0527958148261ba9f54d06399ab1",
+      "memory": "92ea8da23553456dcfbb8b771d4238d717951dca37324e028fc09fad454d0dac",
+      "seed": null
+    },
+    "dev/gpt-6.3-astra": {
+      "run": "dev-astra",
+      "reported": "gpt-6.3-astra",
+      "protocol": "67a233e9e003e24696c87b4fe2b3eb93285b62a1b22c1e988c84291e8bcfb1e9",
+      "memory": "a7c95b9cb099d533c80f7d2fb6cc56df0451f1b4ccfa031ce3d56ba7dd0b6e26",
+      "seed": null
+    }
+  }
+}

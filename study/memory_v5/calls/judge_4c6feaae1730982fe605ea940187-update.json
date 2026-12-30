@@ -1,0 +1,37 @@
+{
+  "request": "f8175d05835cb96999956430be7cfdbaceda8099d7bc84f287bf76aae19cb7d2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the menu item and describes the frames shown, supported by D203.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1385,
+      "output": 34,
+      "total": 1419,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1555000,
+    "ms": 1567,
+    "attempts": [
+      {
+        "id": "238c478a835941c3b036adee33dfc48d",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1385,
+          "output": 34,
+          "total": 1419,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11904000,
+        "nanousd": 1555000,
+        "ms": 1512
+      }
+    ],
+    "request": "f8175d05835cb96999956430be7cfdbaceda8099d7bc84f287bf76aae19cb7d2"
+  }
+}

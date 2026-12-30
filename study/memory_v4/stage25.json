@@ -1,0 +1,546 @@
+{
+  "experience": [
+    {
+      "key": "learn_P01",
+      "id": "P01",
+      "arm": "D",
+      "question": "Compare Prepare as Filter and Apply as Filter in Wireshark's Analyze menu. What happens to the filter string and when does filtering take effect?",
+      "answer": "Prepare as Filter changes the current display filter based on the selected item, but does not apply it [D398].\n\nApply as Filter replaces or appends to the current display filter string, depending on the menu choice, and applies it immediately [D217].",
+      "status": "valid",
+      "cited": [
+        "D398",
+        "D217"
+      ],
+      "coverage": "complete",
+      "evidence": "787cedf1e23bc1dc211759e312796d21763440a39e943977e9ccf59e7b354baa",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "442b6fd3664440f3d6b24894cfdad0d4bebbd60d18985667be91f8d012b2e3e7",
+      "judge": "judge_bddc5c4a911c8954e0a2ac52efdd",
+      "correct": 0,
+      "grounded": 0,
+      "note": "The answer omits that Prepare as Filter can also replace or append to the filter string, depending on the menu choice.",
+      "cause": "content_or_support"
+    },
+    {
+      "key": "learn_I11",
+      "id": "I11",
+      "arm": "D",
+      "question": "What amount of RAM and available disk space are listed under Microsoft Windows in Wireshark system requirements?",
+      "answer": "Wireshark lists 500 MB of available RAM and 500 MB of available disk space. Larger capture files require more RAM and additional disk space. [D066]",
+      "status": "valid",
+      "cited": [
+        "D066"
+      ],
+      "coverage": "complete",
+      "evidence": "5880a03cc86eea6651c6046402365f1ee1f0503587c6ea5dffdec8dfa296f282",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "915b44e31f296939ebda743f43a5aa46dc33e4fb5a6ab8f0c9d86eae5f3201dc",
+      "judge": "judge_f9dfc725ad82bd439c115b052688",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both amounts and the additional resource requirements for larger captures are supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_T06",
+      "id": "T06",
+      "arm": "D",
+      "question": "What happens to a time referenced packet in the Wireshark packet list when a display filter would otherwise hide it, and how is it identified in the Time column?",
+      "answer": "The packet remains visible in the packet list despite the display filter. It is marked *REF* in the Time column. [D448]",
+      "status": "valid",
+      "cited": [
+        "D448"
+      ],
+      "coverage": "complete",
+      "evidence": "9ddfb3d2a42f8ce2a22bbd92697174d192ce5f584a1b1b467f0c1a48eae352cd",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "fdeb73bd85260b1cb75b0cc26dd9dd9996a1e2c520f1cd7fd36722376e5e2cdc",
+      "judge": "judge_2e6eedc6bc0bf7736bcf60902089",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states both the display-filter exception and the Time column marker, supported by D448.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B27",
+      "id": "B27",
+      "arm": "D",
+      "question": "Wireshark Print dialog: Summary line vs Bytes, what appears on paper for each?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": "span",
+      "evidence": "c48e93e1befac8b64eb9ee0159c5763384ab38f869f189522bf3bfc7c243b57a",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "98daa45f98a0697897da928371babef55b321ca97139b2b4b424d62365c07434",
+      "correct": 0,
+      "grounded": 0,
+      "note": "Missing answer",
+      "judge": "",
+      "cause": "missing_span"
+    },
+    {
+      "key": "learn_I05",
+      "id": "I05",
+      "arm": "D",
+      "question": "Which city purchased the most Wireshark guide translations in 2024?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": null,
+      "evidence": "41800850084296f11e9a2337b46c8ea591b7facf97c3b2ea13d5a1ed89c105d3",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "be3be08b0f7d98306a338b928b72c718b6db1e3633f65cd55a4cec6fcd2921f1",
+      "correct": 1,
+      "grounded": null,
+      "note": "Correct refusal",
+      "judge": "",
+      "cause": "proper_refusal"
+    },
+    {
+      "key": "learn_C10",
+      "id": "C10",
+      "arm": "D",
+      "question": "A university tested Wireshark release support. Which exact extended lifetime, 24 or 30 months, was approved for its lab installation last semester, and which campus committee approved it?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": null,
+      "evidence": "ba6d9f96558d83467b39da506821156fc56d623d32689af4ca0c12fb4cc584a8",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "b35d2dc9cae703e62c556678507c89414c9b2fe9c31213162fbd649321b773da",
+      "correct": 1,
+      "grounded": null,
+      "note": "Correct refusal",
+      "judge": "",
+      "cause": "proper_refusal"
+    },
+    {
+      "key": "learn_I12",
+      "id": "I12",
+      "arm": "D",
+      "question": "In the Wireshark Packet Diagram pane, which mouse action brings up the context menu?",
+      "answer": "Right-click in the Packet Diagram pane. [D280]",
+      "status": "valid",
+      "cited": [
+        "D280"
+      ],
+      "coverage": "complete",
+      "evidence": "ec0491c4b84a9d31444b83db60408b785d34505cbe4906ff4a7b6ecdca433f95",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "42c38b30d26fda04b85dda7ace804672ab04f63a1a1814844c47c69456b84f02",
+      "judge": "judge_bddb3b93e0553dfe8a18d5d1dbff",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt explicitly identifies a right mouse click as the context-menu action.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_P04",
+      "id": "P04",
+      "arm": "D",
+      "question": "Does editing a valid display filter in Wireshark Filter Input immediately apply it, and which key can activate it?",
+      "answer": "No. Editing checks the filter’s syntax but does not immediately apply it. Press Enter/Return or click Apply to activate it [D259].",
+      "status": "valid",
+      "cited": [
+        "D259"
+      ],
+      "coverage": "complete",
+      "evidence": "3f1616b6027c830ecd64319b18e6eb4cdbec99103d5f4383585a5d8fa7f2ac6e",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "47302998dd042cafdac29e7342925dd0616388539cb5f78145aeb071751239c1",
+      "judge": "judge_b8e7d7fac272291203c36b0bfebc",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt supports the syntax check and the use of Enter/Return or Apply to activate the edited filter.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B05",
+      "id": "B05",
+      "arm": "D",
+      "question": "Contrast the minimum support lifetime of a Wireshark release with the possible extensions in months.",
+      "answer": "A Wireshark release is supported for at least 18 months, but support may be extended to 24 or 30 months—an additional 6 or 12 months, respectively [D073].",
+      "status": "valid",
+      "cited": [
+        "D073"
+      ],
+      "coverage": "complete",
+      "evidence": "a95df89c2aa71ca01da5bbfe189b03a083ecc97a89308a449593974dd57022a0",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "6fe38aa17d4c48b0569b2b4eaf6aff35c68bae4f0fa7a4487d51f06508e5cfbe",
+      "judge": "judge_4b587ce5289254e4c16d0af2fda3",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately contrasts the minimum lifetime with both possible extensions, supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I10",
+      "id": "I10",
+      "arm": "D",
+      "question": "Which 2028 Wireshark release was voted most popular by Taiwan students?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": null,
+      "evidence": "9a55c48670049a6b0040643697616ee5b62dbe98df55b2fc5f1c79f390030069",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "f83c9306971affc122655e96f6e84e5bbe03fb3c2576ea0b2468f67857a33153",
+      "correct": 1,
+      "grounded": null,
+      "note": "Correct refusal",
+      "judge": "",
+      "cause": "proper_refusal"
+    },
+    {
+      "key": "learn_C01",
+      "id": "C01",
+      "arm": "D",
+      "question": "Compare the effects of dropping one capture and multiple captures onto the Wireshark main window with a file loaded. Include what happens to the existing capture in the single case, ordering and destination in the multiple case, and whether File Merge is available with nothing loaded.",
+      "answer": "Dropping one capture replaces the existing capture. Dropping multiple captures causes Wireshark to try to merge packets from the dropped files in chronological order into a newly created temporary file [D359].\n\nFile → Merge is disabled when no capture file is loaded [D359].",
+      "status": "valid",
+      "cited": [
+        "D359"
+      ],
+      "coverage": "complete",
+      "evidence": "60d6bc2cd39328a11e10fde7117210450bc838f9b799fbf626367aa57eafd596",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "9257a9910bc24ddff85eec21680ba64e30550e96fcd4c7317f960761ed5cc49d",
+      "judge": "judge_7a4253924d67f219efb6670531f7",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately covers replacement, attempted chronological merging into a temporary file, and the disabled Merge menu.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_T08",
+      "id": "T08",
+      "arm": "D",
+      "question": "When Wireshark exports JSON, what does Values include for each field versus Raw Bytes in Packet Format?",
+      "answer": "Values exports a name/value pair for each field with its decoded value [D389]. Raw Bytes exports a name/value pair for each field with the raw hexadecimal bytes of its packet data [D389].",
+      "status": "valid",
+      "cited": [
+        "D389"
+      ],
+      "coverage": "complete",
+      "evidence": "ce6a597f7f6a3840436faca0a592591af0689adbc5b4aa520bcd2cab97449a03",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "conditions_10",
+      "request": "ba0b34efee103bfc5179de4e2fad00573e1d904a222884ade49f1ed385947bd7",
+      "judge": "judge_d6bfcab130b5541a94301ea7be90",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both descriptions accurately match the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B19",
+      "id": "B19",
+      "arm": "D",
+      "question": "What do the right and left sides of the Wireshark statusbar generally show?",
+      "answer": "The right side generally shows the selected configuration profile, while the left side shows context-related information. [D285]",
+      "status": "valid",
+      "cited": [
+        "D285"
+      ],
+      "coverage": "complete",
+      "evidence": "0548c9dd3377688dd28d14d234e56a5614de59f23648460ae4573d3419400517",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "aaf7bbf798f09af1d837bb2032ec7c45491dcf9b6db7b7fec8e3a895fc38cbfe",
+      "judge": "judge_dc8ef8b113fb9a5e4405e1a5e211",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both sides are accurately described and supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_T01",
+      "id": "T01",
+      "arm": "D",
+      "question": "Compare OK and Cancel in Wireshark’s Display Filters dialog after editing a filter. What happens to the changes and the dialog in each case?",
+      "answer": "OK saves the filter settings and closes the dialog [D418]. Cancel closes the dialog without saving any changes [D418].",
+      "status": "valid",
+      "cited": [
+        "D418"
+      ],
+      "coverage": "complete",
+      "evidence": "1d3b02d0cf1cfe277719ed47244dee6a9b67af97b8f0cf486009a5e08fdca0b8",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "effects",
+      "memory": "effects_10",
+      "request": "be64ce6bafbcaf385dbdc132182b7ea470f80c899fa5e43e7429aece7a0b81be",
+      "judge": "judge_c6f6d7861f86faa343cba2840b72",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both button behaviors are accurately stated and supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_X10",
+      "id": "X10",
+      "arm": "D",
+      "question": "Which university lab had the highest print-preview satisfaction rating in the Wireshark workshop in 2034?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": null,
+      "evidence": "4642e552bcf32c678fe8940711909b2f4010ffd977ab03a298869dcfaf97d163",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "output",
+      "memory": "output_10",
+      "request": "bfb37944d29e3695680dd27496f5892310b1b24730ec7b920fca7b6b328d0957",
+      "correct": 1,
+      "grounded": null,
+      "note": "Correct refusal",
+      "judge": "",
+      "cause": "proper_refusal"
+    }
+  ],
+  "proposals": {
+    "conditions": {
+      "status": "candidate",
+      "family": "conditions",
+      "id": "conditions_25",
+      "lesson": "Verify each compared option across all requested dimensions and conditions, cite support for every distinction and exception, and abstain from unsupported details.",
+      "sources": [
+        "P01",
+        "X04",
+        "T08",
+        "C01",
+        "B05"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N02",
+          "N04",
+          "N08",
+          "N09",
+          "N12"
+        ]
+      }
+    },
+    "effects": {
+      "status": "candidate",
+      "family": "effects",
+      "id": "effects_25",
+      "lesson": "Verify each requested action and its distinct effects on changes and interface state, cite direct evidence for each, and abstain from unsupported details.",
+      "sources": [
+        "T01",
+        "T11",
+        "I14"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N01",
+          "N03",
+          "N05",
+          "N10",
+          "N11"
+        ]
+      }
+    },
+    "output": {
+      "status": "candidate",
+      "family": "output",
+      "id": "output_25",
+      "lesson": "Check that each role, state, location, count, and exception matches its cited source, and abstain from unsupported details.",
+      "sources": [
+        "B19",
+        "P08",
+        "I02",
+        "B35"
+      ],
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N06",
+          "N07"
+        ]
+      }
+    }
+  },
+  "search": {
+    "conditions": {
+      "n": 10,
+      "coverage": {
+        "original": 10,
+        "window": 10,
+        "dual": 9,
+        "section": 10,
+        "section_window": 10,
+        "section_dual": 9
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "effects": {
+      "n": 3,
+      "coverage": {
+        "original": 3,
+        "window": 3,
+        "dual": 3,
+        "section": 3,
+        "section_window": 3,
+        "section_dual": 3
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "output": {
+      "n": 5,
+      "coverage": {
+        "original": 4,
+        "window": 4,
+        "dual": 4,
+        "section": 3,
+        "section_window": 3,
+        "section_dual": 4
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "other": {
+      "n": 2,
+      "coverage": {
+        "original": 2,
+        "window": 2,
+        "dual": 2,
+        "section": 2,
+        "section_window": 2,
+        "section_dual": 2
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    }
+  },
+  "state": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "original",
+      "other": "original"
+    }
+  },
+  "signature": "1810b9d1da99bd8665e13c32b31bfa9611ea7dd498edb9b48edbcd9960a4dcb3"
+}

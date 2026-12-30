@@ -1,0 +1,37 @@
+{
+  "request": "01ef732fa0406c20cfe8f2736c1cb08f8b953545fa38007341c586be07ed9e7d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the pinned row’s visibility across filter changes and the fixed maximum.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1370,
+      "output": 33,
+      "total": 1403,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1535000,
+    "ms": 1441,
+    "attempts": [
+      {
+        "id": "85e3c18151af42d5982bae3a5ffae809",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1370,
+          "output": 33,
+          "total": 1403,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12189000,
+        "nanousd": 1535000,
+        "ms": 1412
+      }
+    ],
+    "request": "01ef732fa0406c20cfe8f2736c1cb08f8b953545fa38007341c586be07ed9e7d"
+  }
+}

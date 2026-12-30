@@ -1,0 +1,37 @@
+{
+  "request": "4bfa87217c72255eb6ab61c5624203c9bdc717107c7d5b09088fd2df8f07d4ac",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Summary line: Prints one line per packet using the packet list’s columns, such as No., Time, Source, Destination, Protocol, Length, and Info.\n\nBytes: Prints a hex dump of each packet’s captured bytes, with offsets on the left and an ASCII representation on the right. Nonprintable characters appear as dots.\n\nYou can select both options.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 76,
+      "total": 135,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 878000,
+    "ms": 2172,
+    "attempts": [
+      {
+        "id": "cdb99617d17b45c7a37a008169a8684a",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 76,
+          "total": 135,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14230000,
+        "nanousd": 878000,
+        "ms": 2168
+      }
+    ],
+    "request": "4bfa87217c72255eb6ab61c5624203c9bdc717107c7d5b09088fd2df8f07d4ac"
+  }
+}

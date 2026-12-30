@@ -1,0 +1,37 @@
+{
+  "request": "706b4f4417764c70abc3902344e7b1044f0b5afb04b6ffa75ee1191f107df4ab",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "TShark uses the Zstandard level preference when rewriting a capture [D354], but not during live capture [D354]. Editcap, Mergecap and Dumpcap ignore the preference and use the library default, level 3 [D354]. Negative compression levels require Zstandard 1.4.0 or newer [D354].",
+    "finished": true,
+    "usage": {
+      "input": 1376,
+      "output": 72,
+      "total": 1448,
+      "cached": 1061,
+      "reasoning": 0
+    },
+    "nanousd": 5824400,
+    "ms": 2568,
+    "attempts": [
+      {
+        "id": "dc3d85534e14438a9bf4db1ce28239cc",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1376,
+          "output": 72,
+          "total": 1448,
+          "cached": 1061,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -103479600,
+        "nanousd": 5824400,
+        "ms": 2545
+      }
+    ],
+    "request": "706b4f4417764c70abc3902344e7b1044f0b5afb04b6ffa75ee1191f107df4ab"
+  }
+}

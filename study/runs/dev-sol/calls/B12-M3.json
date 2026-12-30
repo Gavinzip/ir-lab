@@ -1,0 +1,37 @@
+{
+  "request": "5e5534c5538bbc53b0586084fcebce5040723ab3a3b8dcd8e20e5897de70ea2d",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "On Windows, Wireshark’s main menu is at the top of the main window [D175]; on macOS, it’s at the top of the main screen [D175].",
+    "finished": true,
+    "usage": {
+      "input": 1620,
+      "output": 42,
+      "total": 1662,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3660000,
+    "ms": 1189,
+    "attempts": [
+      {
+        "id": "65f11bc726fd41f391f87253055496d1",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1620,
+          "output": 42,
+          "total": 1662,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24738000,
+        "nanousd": 3660000,
+        "ms": 1187
+      }
+    ],
+    "request": "5e5534c5538bbc53b0586084fcebce5040723ab3a3b8dcd8e20e5897de70ea2d"
+  }
+}

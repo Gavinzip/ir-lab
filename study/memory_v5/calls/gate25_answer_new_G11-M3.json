@@ -1,0 +1,37 @@
+{
+  "request": "786d486ed681e0c6908b1402cfe80cecf7506f0ad2147b6699442a557d7c6841",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "In Wireshark’s Edit menu, Preferences uses Cmd + comma on macOS and Ctrl + Shift + P on other systems [D189].",
+    "finished": true,
+    "usage": {
+      "input": 1347,
+      "output": 33,
+      "total": 1380,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1512000,
+    "ms": 1982,
+    "attempts": [
+      {
+        "id": "2cdc488fafa94ccdb5cab93045fbe3ef",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1347,
+          "output": 33,
+          "total": 1380,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11912000,
+        "nanousd": 1512000,
+        "ms": 1956
+      }
+    ],
+    "request": "786d486ed681e0c6908b1402cfe80cecf7506f0ad2147b6699442a557d7c6841"
+  }
+}

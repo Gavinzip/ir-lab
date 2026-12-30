@@ -1,0 +1,37 @@
+{
+  "request": "10c3d60cf747bb6c72d6b4d55565c483e9219f71d7bc4fbe9e89c49ae6a26d43",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states what remains visible and is supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1322,
+      "output": 31,
+      "total": 1353,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1477000,
+    "ms": 1482,
+    "attempts": [
+      {
+        "id": "e72f8e603f284009a56555067ba01590",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1322,
+          "output": 31,
+          "total": 1353,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11961000,
+        "nanousd": 1477000,
+        "ms": 1430
+      }
+    ],
+    "request": "10c3d60cf747bb6c72d6b4d55565c483e9219f71d7bc4fbe9e89c49ae6a26d43"
+  }
+}

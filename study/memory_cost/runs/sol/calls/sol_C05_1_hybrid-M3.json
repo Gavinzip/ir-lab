@@ -1,0 +1,37 @@
+{
+  "request": "4c07657a712c167ec24508239b75984c30b1761f7ba4d31dac22b8f184547167",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "At least two branches must be supported at any given time; exactly two is preferred [D073]. Each release is supported for at least 18 months [D073], with possible extensions to 24 or 30 months [D073].\n\nIf X.Y+4 arrives before X.Y’s minimum lifetime ends, support ends when that lifetime expires [D073]. If X.Y+4 arrives later, support ends when X.Y+4 is released [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1191,
+      "output": 97,
+      "total": 1288,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3352000,
+    "ms": 2030,
+    "attempts": [
+      {
+        "id": "2d3977ab6b6342da8e7c454938c3c1fd",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1191,
+          "output": 97,
+          "total": 1288,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -22528000,
+        "nanousd": 3352000,
+        "ms": 2019
+      }
+    ],
+    "request": "4c07657a712c167ec24508239b75984c30b1761f7ba4d31dac22b8f184547167"
+  }
+}

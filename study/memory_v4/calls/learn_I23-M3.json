@@ -1,0 +1,37 @@
+{
+  "request": "6db5fe81194affd53e564cb4cfb6968c7987f35113c26093197efa9b2a3e6b9a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Go to Packet toolbar lets you enter a packet number and jump to that packet [D433]. Go to Corresponding Packet instead jumps to the packet referenced by a selected protocol field, provided that field points to another packet in the capture file [D433].",
+    "finished": true,
+    "usage": {
+      "input": 1664,
+      "output": 56,
+      "total": 1720,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1944000,
+    "ms": 1776,
+    "attempts": [
+      {
+        "id": "20b821e5c13445b6bbebdfe86037f50e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1664,
+          "output": 56,
+          "total": 1720,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12478000,
+        "nanousd": 1944000,
+        "ms": 1738
+      }
+    ],
+    "request": "6db5fe81194affd53e564cb4cfb6968c7987f35113c26093197efa9b2a3e6b9a"
+  }
+}

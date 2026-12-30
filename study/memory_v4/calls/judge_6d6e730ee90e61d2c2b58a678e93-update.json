@@ -1,0 +1,37 @@
+{
+  "request": "2e8da59588d2f009dc6d6216f656e9fdb0a8685d149dfd9e8f693e6f6ef9758f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both visual cues and the double-click behavior, supported by D269.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1239,
+      "output": 34,
+      "total": 1273,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1409000,
+    "ms": 1571,
+    "attempts": [
+      {
+        "id": "598f6362084a453c86c3b7dd7e8162ef",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1239,
+          "output": 34,
+          "total": 1273,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11230000,
+        "nanousd": 1409000,
+        "ms": 1556
+      }
+    ],
+    "request": "2e8da59588d2f009dc6d6216f656e9fdb0a8685d149dfd9e8f693e6f6ef9758f"
+  }
+}

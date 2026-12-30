@@ -1,0 +1,37 @@
+{
+  "request": "74d9304fb558d8caf010dad464d4cd7f6c2874c482f9d78f305f8cf93a3cc70a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Right-click in the Packet Diagram pane to open its context menu [D280]. The diagrams resemble those used in textbooks and IETF RFCs [D280].",
+    "finished": true,
+    "usage": {
+      "input": 1669,
+      "output": 36,
+      "total": 1705,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1849000,
+    "ms": 2385,
+    "attempts": [
+      {
+        "id": "a94a908445b9486f8ace0fbee3c62eb9",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1669,
+          "output": 36,
+          "total": 1705,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12676000,
+        "nanousd": 1849000,
+        "ms": 2369
+      }
+    ],
+    "request": "74d9304fb558d8caf010dad464d4cd7f6c2874c482f9d78f305f8cf93a3cc70a"
+  }
+}

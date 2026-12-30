@@ -1,0 +1,37 @@
+{
+  "request": "4356dcb7edaa7db7e7094d57efa5cbbee5d0da5ca42fb87c47bdb95d7e3f391b",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "A shell or a window manager.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 77,
+      "total": 133,
+      "cached": 0,
+      "reasoning": 64
+    },
+    "nanousd": 3528000,
+    "ms": 2901,
+    "attempts": [
+      {
+        "id": "0d8f0c34ee2743cc84839e4c0242e567",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 77,
+          "total": 133,
+          "cached": 0,
+          "reasoning": 64
+        },
+        "held": 0,
+        "delta": -57024000,
+        "nanousd": 3528000,
+        "ms": 2898
+      }
+    ],
+    "request": "4356dcb7edaa7db7e7094d57efa5cbbee5d0da5ca42fb87c47bdb95d7e3f391b"
+  }
+}

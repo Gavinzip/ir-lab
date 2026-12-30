@@ -1,0 +1,37 @@
+{
+  "request": "425fb3bf89307bce8d1238faa95051ec6f719aaab3d12654b13e5c96fa6ab1ea",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer lists all three file formats and the raster format, with both actions supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1401,
+      "output": 37,
+      "total": 1438,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1586000,
+    "ms": 1584,
+    "attempts": [
+      {
+        "id": "587bd348c14945a4bef5a7d2b62acf1b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1401,
+          "output": 37,
+          "total": 1438,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11771000,
+        "nanousd": 1586000,
+        "ms": 1541
+      }
+    ],
+    "request": "425fb3bf89307bce8d1238faa95051ec6f719aaab3d12654b13e5c96fa6ab1ea"
+  }
+}

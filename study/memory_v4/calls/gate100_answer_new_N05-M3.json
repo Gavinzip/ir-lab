@@ -1,0 +1,37 @@
+{
+  "request": "1897c92fe8f87e6ea5dac586b886d2c42c8a172eff43cb99560463982a6138f3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Both paths start in the Analyze menu:\n\n- To edit saved display filters, select Analyze → Display Filters… [D418].\n- To define display filter macros, select Analyze → Display Filter Macros… [D423].",
+    "finished": true,
+    "usage": {
+      "input": 1620,
+      "output": 48,
+      "total": 1668,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1860000,
+    "ms": 1884,
+    "attempts": [
+      {
+        "id": "94ce56144ff2482eb5b8a70846723e46",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1620,
+          "output": 48,
+          "total": 1668,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12898000,
+        "nanousd": 1860000,
+        "ms": 1848
+      }
+    ],
+    "request": "1897c92fe8f87e6ea5dac586b886d2c42c8a172eff43cb99560463982a6138f3"
+  }
+}

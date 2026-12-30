@@ -1,0 +1,37 @@
+{
+  "request": "30c5d91c1a44728fe0442c3411e14730cc1d9e4c2965493d066f5d9e8bf51388",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports the syntax check and the use of Enter/Return or Apply to activate the edited filter.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1193,
+      "output": 38,
+      "total": 1231,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1383000,
+    "ms": 1986,
+    "attempts": [
+      {
+        "id": "a5e31b040963431cb88b8e9308fe3abd",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1193,
+          "output": 38,
+          "total": 1231,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11643000,
+        "nanousd": 1383000,
+        "ms": 1959
+      }
+    ],
+    "request": "30c5d91c1a44728fe0442c3411e14730cc1d9e4c2965493d066f5d9e8bf51388"
+  }
+}

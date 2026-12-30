@@ -1,0 +1,37 @@
+{
+  "request": "309b2fc6b217946ddae6a0d684ce1f433db456a9adab79b53be64faf64d86bbc",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The mitmproxy flow details view has three panes: request, response, and detail [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1491,
+      "output": 25,
+      "total": 1516,
+      "cached": 1180,
+      "reasoning": 0
+    },
+    "nanousd": 990000,
+    "ms": 1136,
+    "attempts": [
+      {
+        "id": "a3b9decb89824a2ea15e4ad2e1cdb4f8",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1491,
+          "output": 25,
+          "total": 1516,
+          "cached": 1180,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -26926000,
+        "nanousd": 990000,
+        "ms": 1133
+      }
+    ],
+    "request": "309b2fc6b217946ddae6a0d684ce1f433db456a9adab79b53be64faf64d86bbc"
+  }
+}

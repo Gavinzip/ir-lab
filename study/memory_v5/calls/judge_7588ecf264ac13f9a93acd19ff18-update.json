@@ -1,0 +1,37 @@
+{
+  "request": "cc1e80da7163319479dc5ae69f14007fa059ee405966d17283c2de3bacce6b0f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both timestamps and the final line, all supported by D369.\"}",
+    "finished": true,
+    "usage": {
+      "input": 868,
+      "output": 33,
+      "total": 901,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1033000,
+    "ms": 1518,
+    "attempts": [
+      {
+        "id": "b2732a56fb26489db496b8c5beb3c21a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 868,
+          "output": 33,
+          "total": 901,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10357000,
+        "nanousd": 1033000,
+        "ms": 1505
+      }
+    ],
+    "request": "cc1e80da7163319479dc5ae69f14007fa059ee405966d17283c2de3bacce6b0f"
+  }
+}

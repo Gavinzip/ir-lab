@@ -1,0 +1,37 @@
+{
+  "request": "66923b7f9002aa45791d3b96c1062404fa8cb5b0521f54ad813e2c604c9fb24d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the toolbar’s location and comparison, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1502,
+      "output": 34,
+      "total": 1536,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1672000,
+    "ms": 1615,
+    "attempts": [
+      {
+        "id": "938f4ed5e3f34af4b13a5b082e13256a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1502,
+          "output": 34,
+          "total": 1536,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11891000,
+        "nanousd": 1672000,
+        "ms": 1596
+      }
+    ],
+    "request": "66923b7f9002aa45791d3b96c1062404fa8cb5b0521f54ad813e2c604c9fb24d"
+  }
+}

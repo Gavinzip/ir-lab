@@ -1,0 +1,37 @@
+{
+  "request": "39c8496bc34c0361e1d300c00e8cbd4ef61390df80ef26e8b00fc5342eefee74",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately names the capture filename and both packet counts, supported by D389.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1500,
+      "output": 33,
+      "total": 1533,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1665000,
+    "ms": 1787,
+    "attempts": [
+      {
+        "id": "2f7d91cf9e1f4fa68c0e3c6762126f1c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1500,
+          "output": 33,
+          "total": 1533,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12211000,
+        "nanousd": 1665000,
+        "ms": 1688
+      }
+    ],
+    "request": "39c8496bc34c0361e1d300c00e8cbd4ef61390df80ef26e8b00fc5342eefee74"
+  }
+}

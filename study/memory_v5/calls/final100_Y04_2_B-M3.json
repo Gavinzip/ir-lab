@@ -1,0 +1,37 @@
+{
+  "request": "b9ba68150e351b7454013724958a8a83e34aea09a1365cbf5f6f78922195f008",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Enabled, Auto Scroll scrolls the packet list as new packets arrive, keeping the latest packet visible [D203]. Disabled, Wireshark adds new packets to the list without scrolling the pane [D203] [D310].",
+    "finished": true,
+    "usage": {
+      "input": 1482,
+      "output": 50,
+      "total": 1532,
+      "cached": 1479,
+      "reasoning": 0
+    },
+    "nanousd": 326950,
+    "ms": 1637,
+    "attempts": [
+      {
+        "id": "09ae4c769267472aa89f480b856616f3",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1482,
+          "output": 50,
+          "total": 1532,
+          "cached": 1479,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13790050,
+        "nanousd": 326950,
+        "ms": 1618
+      }
+    ],
+    "request": "b9ba68150e351b7454013724958a8a83e34aea09a1365cbf5f6f78922195f008"
+  }
+}

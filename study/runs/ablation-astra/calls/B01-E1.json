@@ -1,0 +1,37 @@
+{
+  "request": "3b1c8e3b0892eeda2e04b727e7faf57ff082a3de6f21a7567021e0633e529b82",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Gerald Combs converted the Wireshark guide from DocBook/XML to AsciiDoc. [D029]",
+    "finished": true,
+    "usage": {
+      "input": 1076,
+      "output": 27,
+      "total": 1103,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 9688000,
+    "ms": 1689,
+    "attempts": [
+      {
+        "id": "bdaf51e1b1f64929938280094c5b7d7a",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1076,
+          "output": 27,
+          "total": 1103,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -87200000,
+        "nanousd": 9688000,
+        "ms": 1686
+      }
+    ],
+    "request": "3b1c8e3b0892eeda2e04b727e7faf57ff082a3de6f21a7567021e0633e529b82"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "9a0d2f87eff10cd412ad88af51b9ea3096cedba240dc7b4428aa52a457faf7c5",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "In Multiple files ring buffer mode, each “Next file every” switch below the configured maximum creates a new file without replacing any file [D325]. Once the maximum is reached, each switch replaces the oldest previously used file [D325].\n\nWireshark incorrectly treats separate file sets with matching prefixes and suffixes in the same directory as one set [D369]. Conversely, renaming members or spreading them across directories causes Wireshark to miss some members [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1145,
+      "output": 99,
+      "total": 1244,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13120000,
+    "ms": 2814,
+    "attempts": [
+      {
+        "id": "35cf3718fa4f4f028b87672d30df4842",
+        "stage": "settle",
+        "label": "memory_hard",
+        "status": "ok",
+        "usage": {
+          "input": 1145,
+          "output": 99,
+          "total": 1244,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -89240000,
+        "nanousd": 13120000,
+        "ms": 2803
+      }
+    ],
+    "request": "9a0d2f87eff10cd412ad88af51b9ea3096cedba240dc7b4428aa52a457faf7c5"
+  }
+}

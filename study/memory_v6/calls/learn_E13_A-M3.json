@@ -1,0 +1,37 @@
+{
+  "request": "9fcdecde9e9a733483d740f45e7bf8d0713f35bcfcf2c2bf937fa5f17028624b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It copies the packet bytes to the clipboard as an unpunctuated list of hexadecimal digits. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1411,
+      "output": 27,
+      "total": 1438,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1546000,
+    "ms": 1362,
+    "attempts": [
+      {
+        "id": "5204b96b3ed343c8bf31126e4a180f3b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1411,
+          "output": 27,
+          "total": 1438,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11970000,
+        "nanousd": 1546000,
+        "ms": 1337
+      }
+    ],
+    "request": "9fcdecde9e9a733483d740f45e7bf8d0713f35bcfcf2c2bf937fa5f17028624b"
+  }
+}

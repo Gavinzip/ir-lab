@@ -1,0 +1,37 @@
+{
+  "request": "ae6f4d5efd584863ddbd1cc313636c6945cfd5f6bdfd40e96214b16b03cda3c7",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The guide identifies three ways to merge capture files: use File → Merge, drag and drop multiple files onto the main window, or use the command-line mergecap tool. [D359]",
+    "finished": true,
+    "usage": {
+      "input": 1529,
+      "output": 42,
+      "total": 1571,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 173900,
+    "ms": 895,
+    "attempts": [
+      {
+        "id": "60a46604c63b4194ae25bef86a597d31",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1529,
+          "output": 42,
+          "total": 1571,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1238500,
+        "nanousd": 173900,
+        "ms": 892
+      }
+    ],
+    "request": "ae6f4d5efd584863ddbd1cc313636c6945cfd5f6bdfd40e96214b16b03cda3c7"
+  }
+}

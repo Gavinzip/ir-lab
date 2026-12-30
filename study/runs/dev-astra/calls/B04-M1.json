@@ -1,0 +1,37 @@
+{
+  "request": "5cde8e680e3f00b5c3a29104f3f811f4b69d9e901279ae40821cedadf2fede0c",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Every four to six weeks.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 53,
+      "total": 109,
+      "cached": 0,
+      "reasoning": 41
+    },
+    "nanousd": 2568000,
+    "ms": 1942,
+    "attempts": [
+      {
+        "id": "eca0fe232bd74311bca6aa8eea1e6576",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 53,
+          "total": 109,
+          "cached": 0,
+          "reasoning": 41
+        },
+        "held": 0,
+        "delta": -57872000,
+        "nanousd": 2568000,
+        "ms": 1941
+      }
+    ],
+    "request": "5cde8e680e3f00b5c3a29104f3f811f4b69d9e901279ae40821cedadf2fede0c"
+  }
+}

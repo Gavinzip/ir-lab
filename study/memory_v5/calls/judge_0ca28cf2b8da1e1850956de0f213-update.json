@@ -1,0 +1,37 @@
+{
+  "request": "051a20362d7e7d9155c5db42f6cfb11dc8c09e969f03e1e90f1d4849b4556759",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that each tab is preceded by its label and only the first capture-frame-data tab prints when cleared.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1168,
+      "output": 40,
+      "total": 1208,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1368000,
+    "ms": 1734,
+    "attempts": [
+      {
+        "id": "cb9821a2267b4c4eab87c4834448a328",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1168,
+          "output": 40,
+          "total": 1208,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11473000,
+        "nanousd": 1368000,
+        "ms": 1716
+      }
+    ],
+    "request": "051a20362d7e7d9155c5db42f6cfb11dc8c09e969f03e1e90f1d4849b4556759"
+  }
+}

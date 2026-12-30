@@ -1,0 +1,37 @@
+{
+  "request": "16ccb830c780d28bb5b1e032156fccdd1da2a53fbdbf13f95ca75bd241c50e69",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both toolbar actions and their Option-modified behavior are accurately supported by D254.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1601,
+      "output": 32,
+      "total": 1633,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1761000,
+    "ms": 1654,
+    "attempts": [
+      {
+        "id": "6508db4dd71e43a5870062c37396d279",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1601,
+          "output": 32,
+          "total": 1633,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12027000,
+        "nanousd": 1761000,
+        "ms": 1636
+      }
+    ],
+    "request": "16ccb830c780d28bb5b1e032156fccdd1da2a53fbdbf13f95ca75bd241c50e69"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "75d0d0c59a698811564edc636f1804bc4e0c02bbcad835ade59a36cf0b38f7b0",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "F1",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 6,
+      "total": 64,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 704000,
+    "ms": 1519,
+    "attempts": [
+      {
+        "id": "9f2b161a24514d9b9582a17f47d6b58e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 6,
+          "total": 64,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -59680000,
+        "nanousd": 704000,
+        "ms": 1517
+      }
+    ],
+    "request": "75d0d0c59a698811564edc636f1804bc4e0c02bbcad835ade59a36cf0b38f7b0"
+  }
+}

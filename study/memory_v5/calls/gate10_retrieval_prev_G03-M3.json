@@ -1,0 +1,37 @@
+{
+  "request": "b5c5867eae6f59235c6f553fbecc0ad3bc1a5273f0d4b137d62b66596b0bfc38",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet Diagram pane draws the selected packet’s protocols and top-level protocol fields as a series of diagrams. The packet is selected in the Packet List pane. [D280]",
+    "finished": true,
+    "usage": {
+      "input": 1542,
+      "output": 39,
+      "total": 1581,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1737000,
+    "ms": 1726,
+    "attempts": [
+      {
+        "id": "e6f3dafceec347ee83f811cb548595fb",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1542,
+          "output": 39,
+          "total": 1581,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12479000,
+        "nanousd": 1737000,
+        "ms": 1714
+      }
+    ],
+    "request": "b5c5867eae6f59235c6f553fbecc0ad3bc1a5273f0d4b137d62b66596b0bfc38"
+  }
+}

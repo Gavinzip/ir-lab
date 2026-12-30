@@ -1,0 +1,37 @@
+{
+  "request": "7061b55e227e0d470a1847f4dfad9c45a8c11a88b2ac173789c814fcdde05499",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Normal Size restores the zoom level to 100% [D254]. Reset Layout restores the layout to its default size [D254].",
+    "finished": true,
+    "usage": {
+      "input": 1717,
+      "output": 31,
+      "total": 1748,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1872000,
+    "ms": 1639,
+    "attempts": [
+      {
+        "id": "97326104329946a0801210d125ed9ea6",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1717,
+          "output": 31,
+          "total": 1748,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12695000,
+        "nanousd": 1872000,
+        "ms": 1629
+      }
+    ],
+    "request": "7061b55e227e0d470a1847f4dfad9c45a8c11a88b2ac173789c814fcdde05499"
+  }
+}

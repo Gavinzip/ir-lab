@@ -1,0 +1,37 @@
+{
+  "request": "e8edbbe927e0962186c32be9ead9f0f42ccaa49e74b8810c2f9d845ad27218ee",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The Packet List pane shows one row per displayed packet, with summary columns such as time, source, destination, protocol, length, and info.\n\nThe Packet Diagram pane shows the selected packet’s structure visually, laying out its protocol headers and fields to show where they occur in the packet.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 61,
+      "total": 118,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 724000,
+    "ms": 1420,
+    "attempts": [
+      {
+        "id": "6398431350344e8b9b3adf35377172ba",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 61,
+          "total": 118,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14372000,
+        "nanousd": 724000,
+        "ms": 1417
+      }
+    ],
+    "request": "e8edbbe927e0962186c32be9ead9f0f42ccaa49e74b8810c2f9d845ad27218ee"
+  }
+}

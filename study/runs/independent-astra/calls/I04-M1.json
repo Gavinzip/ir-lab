@@ -1,0 +1,37 @@
+{
+  "request": "bd8462adce5fcc5c0f4ac78f1c19d752c18629196e2b1a8e247a79981d24c9f9",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark recommends a Windows display resolution of 1280 × 1024 pixels or higher.",
+    "finished": true,
+    "usage": {
+      "input": 53,
+      "output": 69,
+      "total": 122,
+      "cached": 0,
+      "reasoning": 43
+    },
+    "nanousd": 3184000,
+    "ms": 2628,
+    "attempts": [
+      {
+        "id": "4a8c345611d74a8b9135ca30b4c10576",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 53,
+          "output": 69,
+          "total": 122,
+          "cached": 0,
+          "reasoning": 43
+        },
+        "held": 0,
+        "delta": -57152000,
+        "nanousd": 3184000,
+        "ms": 2622
+      }
+    ],
+    "request": "bd8462adce5fcc5c0f4ac78f1c19d752c18629196e2b1a8e247a79981d24c9f9"
+  }
+}

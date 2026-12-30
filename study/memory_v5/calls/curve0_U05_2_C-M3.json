@@ -1,0 +1,37 @@
+{
+  "request": "3e5ec47f2202b9cc0cc742a58880140d61e6821c0e042ef313e8ad773902f07a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The separate window continues to show only the originally selected packet’s details and bytes, even after you select another packet in the main window. [D196]",
+    "finished": true,
+    "usage": {
+      "input": 1478,
+      "output": 35,
+      "total": 1513,
+      "cached": 1475,
+      "reasoning": 0
+    },
+    "nanousd": 251750,
+    "ms": 2201,
+    "attempts": [
+      {
+        "id": "436d12dbd4ca4895b1a15c1cd97c1800",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1478,
+          "output": 35,
+          "total": 1513,
+          "cached": 1475,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13887250,
+        "nanousd": 251750,
+        "ms": 2188
+      }
+    ],
+    "request": "3e5ec47f2202b9cc0cc742a58880140d61e6821c0e042ef313e8ad773902f07a"
+  }
+}

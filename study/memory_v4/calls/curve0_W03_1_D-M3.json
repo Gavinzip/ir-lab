@@ -1,0 +1,37 @@
+{
+  "request": "2e563a3d3fa32e91a2ab84cf054a34e0c7ae614adf770cba09edadfc4bf02560",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "When no filter is selected, both Delete and Copy are greyed out [D418]. With a filter selected, Delete deletes it, while Copy copies it [D418].",
+    "finished": true,
+    "usage": {
+      "input": 1482,
+      "output": 39,
+      "total": 1521,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1677000,
+    "ms": 1348,
+    "attempts": [
+      {
+        "id": "16c549efe4454675a0a619e17366bb9e",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1482,
+          "output": 39,
+          "total": 1521,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12649000,
+        "nanousd": 1677000,
+        "ms": 1307
+      }
+    ],
+    "request": "2e563a3d3fa32e91a2ab84cf054a34e0c7ae614adf770cba09edadfc4bf02560"
+  }
+}

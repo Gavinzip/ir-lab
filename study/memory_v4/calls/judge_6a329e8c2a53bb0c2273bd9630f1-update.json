@@ -1,0 +1,37 @@
+{
+  "request": "a709dc717749e164705da1ea3dd6e96d08f3a2f1062ed7df6b9d6fb54f16e033",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the distinction, and the cited excerpt supports both claims.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1229,
+      "output": 31,
+      "total": 1260,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1384000,
+    "ms": 1474,
+    "attempts": [
+      {
+        "id": "3dd913ae66db40eb9fc150a4a575ad19",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1229,
+          "output": 31,
+          "total": 1260,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11851000,
+        "nanousd": 1384000,
+        "ms": 1461
+      }
+    ],
+    "request": "a709dc717749e164705da1ea3dd6e96d08f3a2f1062ed7df6b9d6fb54f16e033"
+  }
+}

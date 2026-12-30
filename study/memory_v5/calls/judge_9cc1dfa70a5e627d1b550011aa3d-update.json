@@ -1,0 +1,37 @@
+{
+  "request": "9d511f3e6c2cee0f2decde8759c8005f4ccacdaaa5622348d9f6a9428e7ecd23",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer gives the exact right-click location, menu action, and effect, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1186,
+      "output": 38,
+      "total": 1224,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1376000,
+    "ms": 1411,
+    "attempts": [
+      {
+        "id": "769602818fa745c2b52e728d0ca8b724",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1186,
+          "output": 38,
+          "total": 1224,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11204000,
+        "nanousd": 1376000,
+        "ms": 1388
+      }
+    ],
+    "request": "9d511f3e6c2cee0f2decde8759c8005f4ccacdaaa5622348d9f6a9428e7ecd23"
+  }
+}

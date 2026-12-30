@@ -1,0 +1,37 @@
+{
+  "request": "b2769552598cfd85a3b035272d1336168f1e30cbf24689703e7579593c9e3084",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the print preview and keyboard navigation, and both claims are supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1070,
+      "output": 37,
+      "total": 1107,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1255000,
+    "ms": 1679,
+    "attempts": [
+      {
+        "id": "1fa12d1d2cf84231acb9ce6a28801e5e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1070,
+          "output": 37,
+          "total": 1107,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10763000,
+        "nanousd": 1255000,
+        "ms": 1652
+      }
+    ],
+    "request": "b2769552598cfd85a3b035272d1336168f1e30cbf24689703e7579593c9e3084"
+  }
+}

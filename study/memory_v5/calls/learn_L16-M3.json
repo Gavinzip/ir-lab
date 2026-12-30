@@ -1,0 +1,37 @@
+{
+  "request": "5ca92fac414aee8a7eec2e51673c2818ecafd70fc29dee4e5b9cc586252f0472",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It lets you manage Wireshark configuration profiles. [D175]",
+    "finished": true,
+    "usage": {
+      "input": 1238,
+      "output": 36,
+      "total": 1274,
+      "cached": 0,
+      "reasoning": 16
+    },
+    "nanousd": 1418000,
+    "ms": 1578,
+    "attempts": [
+      {
+        "id": "9d8d460113a24fe382bdc8106ff381c6",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1238,
+          "output": 36,
+          "total": 1274,
+          "cached": 0,
+          "reasoning": 16
+        },
+        "held": 0,
+        "delta": -11441000,
+        "nanousd": 1418000,
+        "ms": 1547
+      }
+    ],
+    "request": "5ca92fac414aee8a7eec2e51673c2818ecafd70fc29dee4e5b9cc586252f0472"
+  }
+}

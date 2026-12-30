@@ -1,0 +1,37 @@
+{
+  "request": "c4558d68680e41fb5e367654875a769c17ba4ee2c4d7da52af2ffac91a89e763",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "A tip suggests how to use Wireshark more efficiently, while a note highlights common mistakes or details that might not be obvious.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 93,
+      "total": 152,
+      "cached": 0,
+      "reasoning": 61
+    },
+    "nanousd": 4192000,
+    "ms": 3461,
+    "attempts": [
+      {
+        "id": "75df3a944a574fad96fc721e23e387a6",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 93,
+          "total": 152,
+          "cached": 0,
+          "reasoning": 61
+        },
+        "held": 0,
+        "delta": -56280000,
+        "nanousd": 4192000,
+        "ms": 3455
+      }
+    ],
+    "request": "c4558d68680e41fb5e367654875a769c17ba4ee2c4d7da52af2ffac91a89e763"
+  }
+}

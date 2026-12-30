@@ -1,0 +1,37 @@
+{
+  "request": "bc0c9f6fb0e67bb0d112543ed127eb86a38dbea3eb425c856ceaa7aeda97dd49",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The search types are String and Regular Expression. The unused options are Search in, Multiple occurrences, and Search backward. [D428]",
+    "finished": true,
+    "usage": {
+      "input": 1350,
+      "output": 31,
+      "total": 1381,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1505000,
+    "ms": 1399,
+    "attempts": [
+      {
+        "id": "793771fb5e574ae3b8c1597263b3920b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1350,
+          "output": 31,
+          "total": 1381,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11905000,
+        "nanousd": 1505000,
+        "ms": 1378
+      }
+    ],
+    "request": "bc0c9f6fb0e67bb0d112543ed127eb86a38dbea3eb425c856ceaa7aeda97dd49"
+  }
+}

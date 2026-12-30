@@ -1,0 +1,37 @@
+{
+  "request": "fa9ebe5e7a6b5a1f962f1cb579c012f10eebff5a953b6baa758415ff4778136a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "In ring buffer mode, a “Next file every” switch creates a new file while the configured file count has not been reached. Once it has, the switch replaces the oldest previously used file [D325].\n\nFor File Sets, Wireshark scans the loaded file’s directory for matching prefixes and suffixes. Different sets with the same prefix and suffix can be mistaken for one set; renamed files or files spread across directories can cause members to be missed [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1115,
+      "output": 98,
+      "total": 1213,
+      "cached": 1112,
+      "reasoning": 0
+    },
+    "nanousd": 548600,
+    "ms": 4273,
+    "attempts": [
+      {
+        "id": "1f9e7872a5a64413b24e6e0192b0eb95",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1115,
+          "output": 98,
+          "total": 1213,
+          "cached": 1112,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12067400,
+        "nanousd": 548600,
+        "ms": 4262
+      }
+    ],
+    "request": "fa9ebe5e7a6b5a1f962f1cb579c012f10eebff5a953b6baa758415ff4778136a"
+  }
+}

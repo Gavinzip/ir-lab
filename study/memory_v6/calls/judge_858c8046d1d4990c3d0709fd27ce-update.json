@@ -1,0 +1,37 @@
+{
+  "request": "4c24409bbde3608176d41134908f35431279853cdbf1b2abda036c4498826749",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states that available capture formats depend on the packet types captured.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1229,
+      "output": 31,
+      "total": 1260,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1384000,
+    "ms": 1714,
+    "attempts": [
+      {
+        "id": "32f3dc342dd5455498d99010387b6d1b",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1229,
+          "output": 31,
+          "total": 1260,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11547000,
+        "nanousd": 1384000,
+        "ms": 1671
+      }
+    ],
+    "request": "4c24409bbde3608176d41134908f35431279853cdbf1b2abda036c4498826749"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "fe574764bfc99dc0ba0bc92691c3da8d5c11de66a049bd576b308ecb93706596",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Stable is the default channel. It installs the latest stable release of Wireshark. Development installs the latest development release, which includes new features and changes that may not yet be fully tested.",
+    "finished": true,
+    "usage": {
+      "input": 65,
+      "output": 42,
+      "total": 107,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2200000,
+    "ms": 1799,
+    "attempts": [
+      {
+        "id": "91b879e8e5c545cd8258c6620b537fad",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 65,
+          "output": 42,
+          "total": 107,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58664000,
+        "nanousd": 2200000,
+        "ms": 1792
+      }
+    ],
+    "request": "fe574764bfc99dc0ba0bc92691c3da8d5c11de66a049bd576b308ecb93706596"
+  }
+}

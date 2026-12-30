@@ -1,0 +1,37 @@
+{
+  "request": "ece36a56cc3d889edf121f859d955150037e95e08fd457bce3c81c21db3f42df",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately gives the save action and button location, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1412,
+      "output": 34,
+      "total": 1446,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1582000,
+    "ms": 1635,
+    "attempts": [
+      {
+        "id": "fa71cecdbe2844439c1d70a4edb0c24a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1412,
+          "output": 34,
+          "total": 1446,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12214000,
+        "nanousd": 1582000,
+        "ms": 1614
+      }
+    ],
+    "request": "ece36a56cc3d889edf121f859d955150037e95e08fd457bce3c81c21db3f42df"
+  }
+}

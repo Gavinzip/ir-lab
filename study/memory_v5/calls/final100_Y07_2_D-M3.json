@@ -1,0 +1,37 @@
+{
+  "request": "e0e5ddb7acd5a0151febdcc7a37790fbe6761889c1ecfaa051bf88d65932eac9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Drag the handles between the statusbar’s text areas to resize them [D285]. With a capture loaded, the left side shows the capture file name by default [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1545,
+      "output": 40,
+      "total": 1585,
+      "cached": 1542,
+      "reasoning": 0
+    },
+    "nanousd": 280100,
+    "ms": 1502,
+    "attempts": [
+      {
+        "id": "bcb099f467fa48459fadafb09c5fa445",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1545,
+          "output": 40,
+          "total": 1585,
+          "cached": 1542,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13953900,
+        "nanousd": 280100,
+        "ms": 1484
+      }
+    ],
+    "request": "e0e5ddb7acd5a0151febdcc7a37790fbe6761889c1ecfaa051bf88d65932eac9"
+  }
+}

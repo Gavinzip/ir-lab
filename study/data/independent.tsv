@@ -1,0 +1,25 @@
+id	kind	question	reference	anchors	route
+I01	fact	Which Wireshark mailing list announces new releases?	wireshark-announce.	73:wireshark-announce mailing list	general
+I02	compare	In the Wireshark Filter toolbar, what is the difference between red and green backgrounds?	Red indicates invalid or incomplete input. Green means valid.	259:turn red|259:become green	comparison
+I03	fact	Which Wireshark dialog does the statusbar edit icon use to add a comment?	Capture File Properties.	285:add a comment|285:Capture File Properties dialog	general
+I04	number	Which resolution does Wireshark recommend for a Windows display?	1280 by 1024 or higher.	66:1280 × 1024 or higher	general
+I05	missing	Which city purchased the most Wireshark guide translations in 2024?	No sales data by city.	-	general
+I06	compare	Compare dragging one file and dragging several files onto Wireshark during merging.	One replaces the existing capture. Several are merged chronologically into a temporary file.	359:chronological order|359:temporary file|359:replace the existing capture	comparison
+I07	fact	Which two wireless technologies does Wireshark's Wireless menu cover?	Bluetooth and IEEE 802.11 wireless LAN.	237:Bluetooth and IEEE 802.11	general
+I08	fact	How can a mitmproxy user display all available keyboard shortcuts from any view?	Press the question mark key.	60:Press ?|60:every view	general
+I09	compare	Wireshark Help menu: Release Notes versus About Wireshark, what does each open?	Release Notes opens the current release notes in a web browser. About opens a build and plugins information window.	248:Release Notes of the current version|248:information window|248:plugins loaded	comparison
+I10	missing	Which 2028 Wireshark release was voted most popular by Taiwan students?	No survey or result available.	-	general
+I11	number	What amount of RAM and available disk space are listed under Microsoft Windows in Wireshark system requirements?	500 MB each, more space for capture files.	66:500 MB available RAM|66:500 MB available disk space	general
+I12	fact	In the Wireshark Packet Diagram pane, which mouse action brings up the context menu?	Right click.	280:right mouse click	general
+I13	compare	How do the Captured and Displayed options differ in Wireshark's packet range selection?	Captured selects all packets. Displayed restricts to those matching the display filter.	384:match the current display filter|384:all packets	comparison
+I14	fact	In the Wireshark Print preview, what key resets zoom?	Zero.	379:0 key	general
+I15	missing	Compare the printing cost in TWD of the Packet Details tree and Packet Bytes output on the library printer.	No price list or output lengths supplied.	-	comparison
+I16	fact	What shortcut brings up Go to Packet in Wireshark's Go menu?	Ctrl+G.	203:Ctrl + G	general
+I17	compare	How does Seconds Since Previous Captured Packet differ from Seconds Since Previous Displayed Packet?	Elapsed time since the preceding captured packet versus the preceding visible packet.	448:relative to the previous captured packet|448:relative to the previous displayed packet	comparison
+I18	fact	What does Undo all shifts do in Time Shifting Packets?	Removes all unsaved time shifts.	453:removes all unsaved time shifts	general
+I19	fact	Which file format does Open Capture Files identify as native to Wireshark?	pcapng.	349:native file format (pcapng)	general
+I20	compare	Compare the purpose of a tip and a note in the Wireshark typographic conventions.	Tips help everyday work. Notes call attention to mistakes or nonobvious details.	47:everyday work|47:common mistakes	comparison
+I21	fact	How does Wireshark's download page help with choosing a platform and mirror?	Highlights the platform download and directs users to the nearest mirror.	59:automatically highlight|59:nearest mirror	general
+I22	missing	How much energy did the Wireshark user guide website consume last November in kilowatt hours?	No website energy consumption data.	-	general
+I23	compare	How do the Go to Packet toolbar and Go to Corresponding Packet differ in choosing a destination?	One accepts a packet number, the other follows a selected field pointing to a packet.	433:enter a packet number|433:field is selected which points	comparison
+I24	fact	Which part of the Wireshark team handles ongoing development and maintenance, and what two responsibilities are mentioned?	The Wireshark team fixes bugs and provides new functionality.	87:handled by the Wireshark team|87:fix bugs and provide new functionality	general

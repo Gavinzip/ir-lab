@@ -1,0 +1,37 @@
+{
+  "request": "8e121d5c293775041c9f25fb0ebeed8b9c6ebd2cd4077283bc1def0ebcb7f4fc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "For Preferences in the Edit menu, use Cmd + , on macOS; on other systems, use Ctrl + Shift + P [D189].",
+    "finished": true,
+    "usage": {
+      "input": 1322,
+      "output": 33,
+      "total": 1355,
+      "cached": 1319,
+      "reasoning": 0
+    },
+    "nanousd": 233950,
+    "ms": 1549,
+    "attempts": [
+      {
+        "id": "a3a8f7ee43384a31bed464135686e964",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1322,
+          "output": 33,
+          "total": 1355,
+          "cached": 1319,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13049050,
+        "nanousd": 233950,
+        "ms": 1536
+      }
+    ],
+    "request": "8e121d5c293775041c9f25fb0ebeed8b9c6ebd2cd4077283bc1def0ebcb7f4fc"
+  }
+}

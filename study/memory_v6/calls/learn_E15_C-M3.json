@@ -1,0 +1,37 @@
+{
+  "request": "3b9b18f7fd1366b0b35209aadd33bfe7b6ef4abf8443600562ace2cd8509d6e0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The “Show bytes as bits” option displays byte data as binary digits. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1408,
+      "output": 23,
+      "total": 1431,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1523000,
+    "ms": 1785,
+    "attempts": [
+      {
+        "id": "212e695916b340b69d1d7ac96977011c",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1408,
+          "output": 23,
+          "total": 1431,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12206000,
+        "nanousd": 1523000,
+        "ms": 1763
+      }
+    ],
+    "request": "3b9b18f7fd1366b0b35209aadd33bfe7b6ef4abf8443600562ace2cd8509d6e0"
+  }
+}

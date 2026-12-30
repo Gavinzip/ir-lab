@@ -1,0 +1,106 @@
+{
+  "phase": "demo",
+  "reviewer": "AI",
+  "ledger": [
+    {
+      "model": "gpt-6.3-astra",
+      "method": "M2",
+      "start": "2026-12-27T01:48:32.549+08:00",
+      "status": "ok",
+      "usage": {
+        "cached": 0,
+        "input": 1320,
+        "output": 26,
+        "reasoning": 0,
+        "total": 1346
+      },
+      "nanousd": 11600000,
+      "ledger_ms": 3717
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "method": "M3",
+      "start": "2026-12-27T01:48:44.500+08:00",
+      "status": "ok",
+      "usage": {
+        "cached": 0,
+        "input": 1624,
+        "output": 43,
+        "reasoning": 0,
+        "total": 1667
+      },
+      "nanousd": 14712000,
+      "ledger_ms": 1957
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "method": "M3",
+      "start": "2026-12-27T01:48:52.474+08:00",
+      "status": "ok",
+      "usage": {
+        "cached": 0,
+        "input": 1565,
+        "output": 69,
+        "reasoning": 0,
+        "total": 1634
+      },
+      "nanousd": 15280000,
+      "ledger_ms": 3786
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "method": "update",
+      "start": "2026-12-27T01:49:04.761+08:00",
+      "status": "ok",
+      "usage": {
+        "cached": 0,
+        "input": 480,
+        "output": 41,
+        "reasoning": 0,
+        "total": 521
+      },
+      "nanousd": 5480000,
+      "ledger_ms": 2494
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "method": "M3",
+      "start": "2026-12-27T01:49:36.928+08:00",
+      "status": "ok",
+      "usage": {
+        "cached": 0,
+        "input": 1712,
+        "output": 53,
+        "reasoning": 0,
+        "total": 1765
+      },
+      "nanousd": 15816000,
+      "ledger_ms": 2172
+    }
+  ],
+  "observed": [
+    {
+      "question": "Who converted the Wireshark guide from DocBook/XML to AsciiDoc?",
+      "text": "Gerald Combs converted the Wireshark guide from DocBook/XML to AsciiDoc [D029].",
+      "ms": 3726,
+      "lesson_source": null
+    },
+    {
+      "question": "How do Windows and macOS differ in the location of the Wireshark main menu?",
+      "text": "On Windows, Wireshark’s main menu is at the top of the main application window [D175]. On macOS, it is at the top of the main screen [D175].",
+      "ms": 1962,
+      "lesson_source": "A01"
+    }
+  ],
+  "official_digest_before": "93850f3e35df7d990a286bfcbd2fc77714cac3e50ca847c010905e1598bf6116",
+  "official_digest_after": "93850f3e35df7d990a286bfcbd2fc77714cac3e50ca847c010905e1598bf6116",
+  "browser_segments_ms": [
+    7219,
+    2896,
+    4954,
+    3861,
+    1291,
+    3710,
+    6578
+  ]
+}

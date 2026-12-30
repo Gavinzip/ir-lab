@@ -1,0 +1,21 @@
+{
+  "study/paired/PLAN.md": "6905ce1222ab1cff409eec1555d3ea3f62eef1bc5c6215f09f7b237b6ffc2873",
+  "study/paired/cases.tsv": "c6436836c8f25c0cc5b5118fc5b7833af35ffcaa4c99b0f210b80eac3ee0dc3a",
+  "study/runs/official/memory.json": "8e1544af4528f8eed2b6f2210d8d5bc4b46a2597658a419a61d1532c59ab9334",
+  "release-review/live-gpt/learn.json": "ca86816e2bc88aee58e16d5667742feaef5b2781d07225f7ac9b3d3f239acb05",
+  "data/index-v8.1.json.gz": "4eebfa9c8b22d773db53274c0e9f06b0ddb1a3db5d57be281eb4d9ed325e0bd4",
+  "code/qa/engine.py": "66da97617dc9e6f6b0f5fefa4e0396a29dfb4dc4be1723eb5ad6144a833127d7",
+  "code/search.py": "8f21c34e62fa7e30ea5f805d4846841999edcf14ce6382e662e41321925bd024",
+  "code/preprocess.py": "b2ecd2922316c0f5b8d85fad5dd8fa6064c3945a00415a198f6dfb2de18f52b2",
+  "code/study/agent.py": "691b6e380c571d62191a1d1b6643e268fb4fb274c3e2b1ad56c0c8578a0ff609",
+  "code/study/context.md": "5d232034d5be530f00d7663b5655e58eb5c620a6db596e67579664d845d66f9a",
+  "code/study/skill_router.py": "d33154967e23a920db5378a22b19707c0a8a8330f9a471c372cf0147e754f56a",
+  "code/study/matching.py": "1ab726273e0a478329fd18ae5e65147cd682b908a7612935e59d6e62ace105d6",
+  "code/study/evidence.py": "32070eac5b1f6f44d443ee3484360336bafec414b4eab51e25b6e218540d4d1b",
+  "code/study/provider.py": "d082a4c4bc466e20a022c4f082c3951d7de1b2cfa09bf9b857e10d3e8d7c5533",
+  "code/study/journal.py": "069a18c10d279f645bb86db1822f545e0c11ffe89f9f59ae7885d5af7c7b954f",
+  "code/study/skills/evidence-based-answering/SKILL.md": "16df15284d2c0fd3f2e9175ade09318a50a71d13d3bf40360f0fe6d375c730db",
+  "code/study/skills/evidence-based-comparison/SKILL.md": "09d8baaa9f25963ac5d82d774b2dee44d130975bc7a69399b48789efd3b53493",
+  "code/paired/experiment.py": "d764f17bfca0fc9c23749cef7bcc222880e91fa2fd8934cff203ce555b2e75ff",
+  "code/paired/selector.py": "0a198ce660d0e74858c385d4c3410217898f25a76b4c746ab8d799e0c4f6413d"
+}

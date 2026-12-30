@@ -1,0 +1,37 @@
+{
+  "request": "7e3ba475c97eb810ba55487d773ee039a5e03b88dccb1c81ef61796112adea39",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Next Mark (Ctrl + Shift + N) finds the next marked packet. [D189]\n\nPrevious Mark (Ctrl + Shift + B) finds the previous marked packet. [D189]",
+    "finished": true,
+    "usage": {
+      "input": 1567,
+      "output": 42,
+      "total": 1609,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1777000,
+    "ms": 1885,
+    "attempts": [
+      {
+        "id": "113bb799715d46529beda0b75886b4b1",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1567,
+          "output": 42,
+          "total": 1609,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12466000,
+        "nanousd": 1777000,
+        "ms": 1833
+      }
+    ],
+    "request": "7e3ba475c97eb810ba55487d773ee039a5e03b88dccb1c81ef61796112adea39"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "37df70337175bda00e38398a56c72cb68fda1d90e79f3bf03be5346db2ddcfcc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Verify the selected action, its immediate effect and relevant context against cited evidence, and abstain from unsupported details.",
+    "finished": true,
+    "usage": {
+      "input": 535,
+      "output": 44,
+      "total": 579,
+      "cached": 0,
+      "reasoning": 16
+    },
+    "nanousd": 755000,
+    "ms": 2268,
+    "attempts": [
+      {
+        "id": "2c4262072ab04f8abf3356531bab6555",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 535,
+          "output": 44,
+          "total": 579,
+          "cached": 0,
+          "reasoning": 16
+        },
+        "held": 0,
+        "delta": -9114000,
+        "nanousd": 755000,
+        "ms": 2255
+      }
+    ],
+    "request": "37df70337175bda00e38398a56c72cb68fda1d90e79f3bf03be5346db2ddcfcc"
+  }
+}

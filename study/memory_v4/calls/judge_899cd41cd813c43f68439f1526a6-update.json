@@ -1,0 +1,37 @@
+{
+  "request": "3e06503c6d914bd2e768bba3487b63ba4fa0e3d83d9a6fad3f5e9f776febbfc5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the line contents, quantities, and representation of non-printable bytes, all supported by D274.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1293,
+      "output": 40,
+      "total": 1333,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1493000,
+    "ms": 1880,
+    "attempts": [
+      {
+        "id": "1e02c462404342e483b027607248de5d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1293,
+          "output": 40,
+          "total": 1333,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11359000,
+        "nanousd": 1493000,
+        "ms": 1806
+      }
+    ],
+    "request": "3e06503c6d914bd2e768bba3487b63ba4fa0e3d83d9a6fad3f5e9f776febbfc5"
+  }
+}

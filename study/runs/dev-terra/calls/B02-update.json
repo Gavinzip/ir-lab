@@ -1,0 +1,37 @@
+{
+  "request": "aee0fb9138a3fa4f15bfd848d8d87b9f5773e9c056c973c1e70944a0b065c0e1",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"compare\",\"format\"],\"lesson\":\"compare selection controls with output content controls, using documented options when explicit definitions are absent.\"}",
+    "finished": true,
+    "usage": {
+      "input": 457,
+      "output": 90,
+      "total": 547,
+      "cached": 0,
+      "reasoning": 52
+    },
+    "nanousd": 907000,
+    "ms": 2279,
+    "attempts": [
+      {
+        "id": "6a4b309b377d46d1a5dcb11ddf179ae3",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 457,
+          "output": 90,
+          "total": 547,
+          "cached": 0,
+          "reasoning": 52
+        },
+        "held": 0,
+        "delta": -8478000,
+        "nanousd": 907000,
+        "ms": 2277
+      }
+    ],
+    "request": "aee0fb9138a3fa4f15bfd848d8d87b9f5773e9c056c973c1e70944a0b065c0e1"
+  }
+}

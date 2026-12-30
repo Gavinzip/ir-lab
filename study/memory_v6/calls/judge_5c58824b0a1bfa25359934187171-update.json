@@ -1,0 +1,37 @@
+{
+  "request": "505343d5f8e9d83f6e49aca2248d169ca6805b969b61df6690fceb991bbd8939",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately distinguishes export from file-set navigation and describes file closure and availability.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1328,
+      "output": 32,
+      "total": 1360,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1488000,
+    "ms": 1678,
+    "attempts": [
+      {
+        "id": "ab17eb9c0b704db695a1f057ab2ad1c6",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1328,
+          "output": 32,
+          "total": 1360,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11583000,
+        "nanousd": 1488000,
+        "ms": 1655
+      }
+    ],
+    "request": "505343d5f8e9d83f6e49aca2248d169ca6805b969b61df6690fceb991bbd8939"
+  }
+}

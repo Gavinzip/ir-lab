@@ -1,0 +1,37 @@
+{
+  "request": "7d05eb1a725bde14d97ea086521b686a1bad66876615f51d952464705ee05e57",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It deletes all comments from all packets. [D189]",
+    "finished": true,
+    "usage": {
+      "input": 1526,
+      "output": 16,
+      "total": 1542,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1606000,
+    "ms": 1286,
+    "attempts": [
+      {
+        "id": "e73653fc4691477c9e22ce2e0de8a330",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1526,
+          "output": 16,
+          "total": 1542,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12276000,
+        "nanousd": 1606000,
+        "ms": 1223
+      }
+    ],
+    "request": "7d05eb1a725bde14d97ea086521b686a1bad66876615f51d952464705ee05e57"
+  }
+}

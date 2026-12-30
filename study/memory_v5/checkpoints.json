@@ -1,0 +1,42 @@
+{
+  "0": {
+    "bank": {},
+    "policy": {
+      "action": "original",
+      "conditional": "original",
+      "comparison": "original"
+    }
+  },
+  "10": {
+    "bank": {},
+    "policy": {
+      "action": "original",
+      "conditional": "original",
+      "comparison": "original"
+    }
+  },
+  "25": {
+    "bank": {},
+    "policy": {
+      "action": "original",
+      "conditional": "original",
+      "comparison": "original"
+    }
+  },
+  "50": {
+    "bank": {},
+    "policy": {
+      "action": "original",
+      "conditional": "original",
+      "comparison": "original"
+    }
+  },
+  "100": {
+    "bank": {},
+    "policy": {
+      "action": "original",
+      "conditional": "original",
+      "comparison": "original"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{% set groups=experiment_overview() %}
+{% if groups %}
+<h2 id="batches">各批用量與成績</h2>
+<p>依已儲存的呼叫顯示用量。分數在整批完成、重算通過後顯示。AI 初判待組員核對。</p>
+{% for title,results in groups %}
+<h3>{{title}}</h3>
+{% for trial in results %}
+<details class="qa-source">
+<summary><b>{{trial.model}}</b>　{% if trial.error %}資料未通過核對{% else %}已評 {{trial.done}} / {{trial.total}} 題　·　US$ {{'%.5f'|format(trial.usd)}}　·　{{'已核算' if trial.summary else '進行中'}}{% endif %}</summary>
+{% if not trial.error %}
+<p>已記錄 {{trial.attempts}} 次請求，含 {{trial.failures}} 次失敗。金額只計已知用量，含更新與有用量的重試。</p>
+{% if trial.summary %}
+<div class="table-scroll" tabindex="0"><table>
+<thead><tr><th>階段／方法</th><th>答對</th><th>有據</th><th>回答 tokens</th><th>更新 tokens</th><th>費用 USD</th></tr></thead>
+<tbody>{% for key,r in trial.summary.items() %}
+<tr><td>{{key|replace('adapt/','學習 / ')|replace('held/','保留 / ')|replace('dev/','開發 / ')|replace('independent/','獨立 / ')}}</td>
+<td>{{r.accuracy.n}} / {{r.accuracy.d}}</td><td>{% if r.grounded and r.grounded.d %}{{r.grounded.n}} / {{r.grounded.d}}{% else %}—{% endif %}</td>
+<td>{{r.usage.total-r.update_tokens}}</td><td>{{r.update_tokens}}</td><td>{{'%.5f'|format(r.usd)}}</td></tr>
+{% endfor %}</tbody></table></div>
+{% endif %}
+{% for l in trial.lessons %}<p><b>{{l.id}}　來自 {{l.source}}</b>　{{l.keywords|join('、')}}</p><p>{{l.lesson}}</p>{% else %}<p>這批目前沒有記憶。</p>{% endfor %}
+{% endif %}</details>
+{% endfor %}
+{% endfor %}
+{% endif %}

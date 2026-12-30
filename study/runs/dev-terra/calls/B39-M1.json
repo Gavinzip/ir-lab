@@ -1,0 +1,37 @@
+{
+  "request": "96bc14ca6ef64d7e9249db702ab488c8369d270227f00af231021542c4a050c8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark will crash.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 146,
+      "total": 203,
+      "cached": 0,
+      "reasoning": 134
+    },
+    "nanousd": 787000,
+    "ms": 2997,
+    "attempts": [
+      {
+        "id": "e1c66e72f03143e18cd5bfa6f46ab3b6",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 146,
+          "total": 203,
+          "cached": 0,
+          "reasoning": 134
+        },
+        "held": 0,
+        "delta": -6775000,
+        "nanousd": 787000,
+        "ms": 2992
+      }
+    ],
+    "request": "96bc14ca6ef64d7e9249db702ab488c8369d270227f00af231021542c4a050c8"
+  }
+}

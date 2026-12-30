@@ -1,0 +1,37 @@
+{
+  "request": "97b33672d25821f14abc2b70ffffc6dcc60e245d30265e06061a893e63306fbd",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The wireshark-announce mailing list (wireshark-announce@wireshark.org) announces new Wireshark releases.",
+    "finished": true,
+    "usage": {
+      "input": 51,
+      "output": 31,
+      "total": 82,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1648000,
+    "ms": 1785,
+    "attempts": [
+      {
+        "id": "d1bd2c4aab7248de92ab8bea272c5a5e",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 51,
+          "output": 31,
+          "total": 82,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58592000,
+        "nanousd": 1648000,
+        "ms": 1781
+      }
+    ],
+    "request": "97b33672d25821f14abc2b70ffffc6dcc60e245d30265e06061a893e63306fbd"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "82d962da6be254043822622bf63af0d777df31a51db6138694ec79c7a64a1ae4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It restores the layout to its default size. [D254]",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 17,
+      "total": 1576,
+      "cached": 1556,
+      "reasoning": 0
+    },
+    "nanousd": 165800,
+    "ms": 1395,
+    "attempts": [
+      {
+        "id": "de48a00cafdf426a9f945143c14b2cea",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 17,
+          "total": 1576,
+          "cached": 1556,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14011200,
+        "nanousd": 165800,
+        "ms": 1356
+      }
+    ],
+    "request": "82d962da6be254043822622bf63af0d777df31a51db6138694ec79c7a64a1ae4"
+  }
+}

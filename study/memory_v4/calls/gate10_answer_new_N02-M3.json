@@ -1,0 +1,37 @@
+{
+  "request": "77d3840a9ad06a038e1410b940abdddf675016ada0241307f051f525814069ce",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "While dissecting a packet, Wireshark fills columns with information from protocol dissectors. Higher-level protocols can overwrite information from lower levels, so the columns typically show the highest available level [D264].\n\nSquare brackets mean Wireshark generated the information; it was not present in the captured data [D269].",
+    "finished": true,
+    "usage": {
+      "input": 901,
+      "output": 67,
+      "total": 968,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1236000,
+    "ms": 2250,
+    "attempts": [
+      {
+        "id": "ef930650debd4f82bd46f3eb55ac0daf",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 901,
+          "output": 67,
+          "total": 968,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10376000,
+        "nanousd": 1236000,
+        "ms": 2215
+      }
+    ],
+    "request": "77d3840a9ad06a038e1410b940abdddf675016ada0241307f051f525814069ce"
+  }
+}

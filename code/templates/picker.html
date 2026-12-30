@@ -1,0 +1,17 @@
+{% macro picker(id, name, caption, current, items) %}
+<details class="picker" id="{{id}}">
+  <summary>
+    <span class="picker-caption">{{caption}}</span>
+    {% for value,label,hint in items %}<span class="picked-value c{{loop.index}}">{{label}}</span>{% endfor %}
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+  </summary>
+  <div class="choices" role="radiogroup" aria-label="{{caption}}">
+    {% for value,label,hint in items %}
+    <label class="c{{loop.index}}">
+      <input type="radio" name="{{name}}" value="{{value}}" {% if current==value %}checked{% endif %}>
+      <span><b>{{label}}</b><small>{{hint}}</small></span>
+    </label>
+    {% endfor %}
+  </div>
+</details>
+{% endmacro %}

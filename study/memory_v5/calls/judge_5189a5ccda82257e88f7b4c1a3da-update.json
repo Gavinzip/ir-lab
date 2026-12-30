@@ -1,0 +1,37 @@
+{
+  "request": "0cd52ecfb2e4b2eae52a6107066f182e267b640454b096f55d497b446f6e967b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the slowdown and both activities, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1336,
+      "output": 32,
+      "total": 1368,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1496000,
+    "ms": 1608,
+    "attempts": [
+      {
+        "id": "fe7ae00cbee14d59b9a87aaf9f9391bc",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1336,
+          "output": 32,
+          "total": 1368,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12061000,
+        "nanousd": 1496000,
+        "ms": 1548
+      }
+    ],
+    "request": "0cd52ecfb2e4b2eae52a6107066f182e267b640454b096f55d497b446f6e967b"
+  }
+}

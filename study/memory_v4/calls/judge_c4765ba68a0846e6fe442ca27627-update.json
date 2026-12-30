@@ -1,0 +1,37 @@
+{
+  "request": "73999e1c586699aa147c47950325a264b90b5caa2eb0a702ea7b884ef8b97505",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately includes the offset, both quantities, and the representation of non-printable bytes, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1294,
+      "output": 42,
+      "total": 1336,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1504000,
+    "ms": 1768,
+    "attempts": [
+      {
+        "id": "6f45e06723594201a35287510b688936",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1294,
+          "output": 42,
+          "total": 1336,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11334000,
+        "nanousd": 1504000,
+        "ms": 1754
+      }
+    ],
+    "request": "73999e1c586699aa147c47950325a264b90b5caa2eb0a702ea7b884ef8b97505"
+  }
+}

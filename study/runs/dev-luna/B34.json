@@ -1,0 +1,214 @@
+{
+  "id": "B34",
+  "phase": "held",
+  "question": "Compare Wireshark and mitmproxy by their monthly active user counts in Taiwan in May 2025.",
+  "docs": [
+    {
+      "id": "D197",
+      "title": "Wireshark and SSL/TLS",
+      "url": "https://docs.mitmproxy.org/stable/howto/wireshark-tls/",
+      "excerpt": "Wireshark and SSL/TLS Master Secrets The SSL/TLS master keys can be logged by mitmproxy so that external programs can decrypt SSL/TLS connections both from and to the proxy. Recent versions of Wireshark can use these log files to decrypt packets. See the Wireshark wiki for more information. Key logging is enabled by setting the environment variable SSLKEYLOGFILE so that it points to a writable text file: SSLKEYLOGFILE = \" $PWD /.mitmproxy/sslkeylogfile.txt\" mitmproxy You can also export this environment variable to make it persistent for all applications started from your current shell session. You can specify the key file path in Wireshark via Edit -> Preferences -> Protocols -> TLS -> (Pre)-Master-Secret log filename . If your SSLKEYLOGFILE does not exist yet, just create an empty text file, so you can select it in Wireshark (or run mitmproxy to create and collect master secrets). Note that SSLKEYLOGFILE is respected by other",
+      "score": 0.11292908648727587
+    },
+    {
+      "id": "D791",
+      "title": "darkstat | Kali Linux Tools",
+      "url": "https://www.kali.org/tools/darkstat/",
+      "excerpt": "and monthly global input and output graphics. It is known to be smaller (in terms of memory footprint) and stabler than ntop. Installed size: 190 KB How to install: sudo apt install darkstat Dependencies: debconf | debconf-2.0 init-system-helpers libc6 libpcap0.8t64 zlib1g darkstat Network statistics gatherer root@kali:~# darkstat --help darkstat 3.0.722 (using libpcap version 1.10.6 (64-bit time_t, with TPACKET_V3)) usage: darkstat [ -i interface ] [ -f filter ] [ -r capfile ] [ -p port ] [ -b bindaddr ] [ -l network/netmask ] [ --base path ] [ --local-only ] [ --snaplen bytes ] [ --pppoe ] [ --syslog ] [ --verbose ] [ --no-daemon ] [ --no-promisc ] [ --no-dns ] [ --no-macs ] [ --no-lastseen ] [ --chroot dir ] [ --user username ] [ --daylog filename ] [ --import filename ] [ --export filename ] [ --pidfile filename ] [ --hosts-max count ] [ --hosts-keep count",
+      "score": 0.10665639067729686
+    },
+    {
+      "id": "D088",
+      "title": "What's Next",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-whatsnext/",
+      "excerpt": "What’s Next Congratulations! You have successfully completed the mitmproxy tutorial. 🎉 In this tutorial we have used mitmproxy to inspect requests initiated by curl. You probably also want to inspect web traffic from your browser or some other tool. To do so, you need to configure mitmproxy as your client’s proxy . This tutorial only covered the most fundamental mitmproxy features. We recommend strongly to skim through the following section as well, which describes most core concepts in more detail. Feedback? We hope this tutorial was worthwhile and helped you getting up to speed with mitmproxy. Is there anything you feel is missing? Or anything that is not clear? Please let us know in our dedicated issue on GitHub .",
+      "score": 0.08695527577879957
+    },
+    {
+      "id": "D018",
+      "title": "Getting Started",
+      "url": "https://docs.mitmproxy.org/stable/overview/getting-started/",
+      "excerpt": "Getting Started We assume you have already installed mitmproxy on your machine. Launch the tool you need You can start any of our three tools from the command line / terminal. mitmproxy gives you an interactive command-line interface mitmweb gives you a browser-based GUI mitmdump gives you non-interactive terminal output Configure your browser or device Mitmproxy starts as a regular HTTP proxy by default and listens on http://localhost:8080 . You need to configure your browser or device to route all traffic through mitmproxy. Browser versions and configurations options frequently change, so we recommend to simply search the web on how to configure an HTTP proxy for your system. Some operating system have a global settings, some browser have their own, other applications use environment variables, etc. You can check that your web traffic is going through mitmproxy by browsing to http://mitm.it - it should present you with a simple page",
+      "score": 0.08047988913047074
+    },
+    {
+      "id": "D081",
+      "title": "Replay Requests",
+      "url": "https://docs.mitmproxy.org/stable/mitmproxytutorial-replayrequests/",
+      "excerpt": "Replay Requests Another powerful feature of mitmproxy is replaying previous flows. Two types of replays are supported: Client-side Replay: mitmproxy replays previous client requests, i.e., sends the same request to the server again. Server-side Replay: mitmproxy replays server responses for requests that match an earlier recorded request. In this tutorial we focus on the more common use case of client-side replays. See the docs for more info on server-side replay . Video Content Welcome to the mitmproxy tutorial. In this lesson we cover replaying requests. 00:00 Let’s generate a request that we can replay. We use curl in a separate terminal. 00:15 We now want to replay the this request. 00:43 Put the focus ( >> ) on the request that should be replayed. This is already the case in our example. 00:47 Press r to replay the request. 00:56 Note that no new rows are added for replayed flows,",
+      "score": 0.07224567465137992
+    }
+  ],
+  "memory_before": [],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 63,
+        "output": 52,
+        "total": 115,
+        "cached": 0,
+        "reasoning": 42
+      },
+      "nanousd": 32300,
+      "ms": 997,
+      "attempts": [
+        {
+          "id": "a41d81981a7b475d9e7ae0f3b6c12486",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 63,
+            "output": 52,
+            "total": 115,
+            "cached": 0,
+            "reasoning": 42
+          },
+          "held": 0,
+          "delta": -724200,
+          "nanousd": 32300,
+          "ms": 994
+        }
+      ],
+      "request": "2594cdaff65ab0b04dd30fb9f63989a8d36618b3591198a59dedcf3570cb5542",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1532,
+        "output": 8,
+        "total": 1540,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 157200,
+      "ms": 681,
+      "attempts": [
+        {
+          "id": "b7d4ed446e084834a84b13a924faa6ff",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1532,
+            "output": 8,
+            "total": 1540,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1252700,
+          "nanousd": 157200,
+          "ms": 677
+        }
+      ],
+      "request": "29d4e0e6f0f5fcbbfb908bd02d3adac76027dc0225a90d425da25b9660725ee7",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D197",
+        "D791",
+        "D088",
+        "D018",
+        "D081"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "explicit",
+      "matched": "Compare",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6-luna",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1532,
+        "output": 8,
+        "total": 1540,
+        "cached": 1529,
+        "reasoning": 0
+      },
+      "nanousd": 19590,
+      "ms": 517,
+      "attempts": [
+        {
+          "id": "0d966c3af8a14b758717e769fcc16fd2",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1532,
+            "output": 8,
+            "total": 1540,
+            "cached": 1529,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -1390310,
+          "nanousd": 19590,
+          "ms": 511
+        }
+      ],
+      "request": "29d4e0e6f0f5fcbbfb908bd02d3adac76027dc0225a90d425da25b9660725ee7",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D197",
+        "D791",
+        "D088",
+        "D018",
+        "D081"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "M3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No usage statistics with matching geography and period exist. Neither learned comparison tactic addresses the missing numerical evidence.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

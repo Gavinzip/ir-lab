@@ -1,0 +1,37 @@
+{
+  "request": "a467dae67dde1828d0f1a95dab388a2b31679195dc84635c74c4db40d536eb2b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "No. Display filters do not hide time reference packets; they always appear in the packet list [D448].\n\nTo print all captured packets, select Captured and All packets in Packet Range [D384].",
+    "finished": true,
+    "usage": {
+      "input": 1611,
+      "output": 45,
+      "total": 1656,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1836000,
+    "ms": 2022,
+    "attempts": [
+      {
+        "id": "2d4a1826f30b4f658b86754c2d472c64",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1611,
+          "output": 45,
+          "total": 1656,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12847000,
+        "nanousd": 1836000,
+        "ms": 2008
+      }
+    ],
+    "request": "a467dae67dde1828d0f1a95dab388a2b31679195dc84635c74c4db40d536eb2b"
+  }
+}

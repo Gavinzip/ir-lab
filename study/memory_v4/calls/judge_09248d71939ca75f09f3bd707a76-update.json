@@ -1,0 +1,37 @@
+{
+  "request": "6d1fb4174db6c32c2edbfbe2788a910d60eaf588384de56a1819b507cfa0d70f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both column descriptions and their relationship to display filtering are supported by D264.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1204,
+      "output": 31,
+      "total": 1235,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1359000,
+    "ms": 1497,
+    "attempts": [
+      {
+        "id": "31ffc16916d149b699a9997708e49f97",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1204,
+          "output": 31,
+          "total": 1235,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11504000,
+        "nanousd": 1359000,
+        "ms": 1472
+      }
+    ],
+    "request": "6d1fb4174db6c32c2edbfbe2788a910d60eaf588384de56a1819b507cfa0d70f"
+  }
+}

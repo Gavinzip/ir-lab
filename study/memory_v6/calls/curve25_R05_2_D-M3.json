@@ -1,0 +1,37 @@
+{
+  "request": "aedb8cedcebed2c362c72e90dd5ada358c9476668bd9186af61bf8d6b385063b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It adds the capture filename, the total number of packets, and the number of shown packets. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1470,
+      "output": 27,
+      "total": 1497,
+      "cached": 1467,
+      "reasoning": 0
+    },
+    "nanousd": 211350,
+    "ms": 1290,
+    "attempts": [
+      {
+        "id": "b7a7672f637f4881a918f5ccead660f5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1470,
+          "output": 27,
+          "total": 1497,
+          "cached": 1467,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14135650,
+        "nanousd": 211350,
+        "ms": 1269
+      }
+    ],
+    "request": "aedb8cedcebed2c362c72e90dd5ada358c9476668bd9186af61bf8d6b385063b"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "a867785af5bdd05ed59c9363594de3fca1b4c970f4e5bb2a7587306991aefac5",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Right-click in the Packet Diagram pane to open the context menu [D280].",
+    "finished": true,
+    "usage": {
+      "input": 1513,
+      "output": 20,
+      "total": 1533,
+      "cached": 1202,
+      "reasoning": 0
+    },
+    "nanousd": 3768800,
+    "ms": 1523,
+    "attempts": [
+      {
+        "id": "7e4ce90b0988422a8317d8ce66a793f5",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1513,
+          "output": 20,
+          "total": 1533,
+          "cached": 1202,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110183200,
+        "nanousd": 3768800,
+        "ms": 1516
+      }
+    ],
+    "request": "a867785af5bdd05ed59c9363594de3fca1b4c970f4e5bb2a7587306991aefac5"
+  }
+}

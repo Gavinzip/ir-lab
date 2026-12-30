@@ -1,0 +1,37 @@
+{
+  "request": "0537ad66a36ac785936efa8621486799cb9543c9736c4fc6a7531f313851b378",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the handles between the text areas, as stated in the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1207,
+      "output": 34,
+      "total": 1241,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1377000,
+    "ms": 1609,
+    "attempts": [
+      {
+        "id": "a2a90fc1c304477d89a6b17c2605ba67",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1207,
+          "output": 34,
+          "total": 1241,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11626000,
+        "nanousd": 1377000,
+        "ms": 1597
+      }
+    ],
+    "request": "0537ad66a36ac785936efa8621486799cb9543c9736c4fc6a7531f313851b378"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "selections": {
+    "off": {
+      "selected": 0,
+      "target": 9,
+      "applicable": 0,
+      "all_match": 3,
+      "answer_ms": 2136,
+      "by_turn": [
+        {
+          "turn": 1,
+          "correct": 12,
+          "grounded": 10
+        },
+        {
+          "turn": 2,
+          "correct": 12,
+          "grounded": 10
+        }
+      ]
+    },
+    "keyword": {
+      "selected": 6,
+      "target": 9,
+      "applicable": 5,
+      "all_match": 8,
+      "answer_ms": 2094,
+      "by_turn": [
+        {
+          "turn": 1,
+          "correct": 12,
+          "grounded": 10
+        },
+        {
+          "turn": 2,
+          "correct": 12,
+          "grounded": 10
+        }
+      ]
+    },
+    "hybrid": {
+      "selected": 7,
+      "target": 9,
+      "applicable": 4,
+      "all_match": 7,
+      "answer_ms": 1983,
+      "by_turn": [
+        {
+          "turn": 1,
+          "correct": 12,
+          "grounded": 10
+        },
+        {
+          "turn": 2,
+          "correct": 12,
+          "grounded": 10
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "keyword_vs_off": {
+      "counts": {
+        "different": 12,
+        "different_correct_tie": 12,
+        "different_grounded_tie": 12,
+        "different_wording_changed": 7,
+        "same": 12,
+        "same_wording_changed": 6,
+        "same_correct_tie": 12,
+        "same_grounded_tie": 8
+      },
+      "changed_scores": {}
+    },
+    "hybrid_vs_off": {
+      "counts": {
+        "different": 14,
+        "different_correct_tie": 14,
+        "different_grounded_tie": 14,
+        "different_wording_changed": 10,
+        "same": 10,
+        "same_wording_changed": 3,
+        "same_correct_tie": 10,
+        "same_grounded_tie": 6
+      },
+      "changed_scores": {}
+    },
+    "hybrid_vs_keyword": {
+      "counts": {
+        "different": 10,
+        "different_correct_tie": 10,
+        "different_grounded_tie": 10,
+        "different_wording_changed": 4,
+        "same": 14,
+        "same_wording_changed": 6,
+        "same_correct_tie": 14,
+        "same_grounded_tie": 10
+      },
+      "changed_scores": {}
+    }
+  },
+  "attempts": 75,
+  "success": 75,
+  "nanousd": 635616000,
+  "total_tokens": 104405
+}

@@ -1,0 +1,37 @@
+{
+  "request": "bba8d498cafbf1b496ceed19015f110d04bbc8dd8ddca2beec5eb598cc22fd8d",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Press F1 to open Wireshark’s User’s Guide [D248].",
+    "finished": true,
+    "usage": {
+      "input": 1535,
+      "output": 20,
+      "total": 1555,
+      "cached": 1224,
+      "reasoning": 0
+    },
+    "nanousd": 944400,
+    "ms": 1343,
+    "attempts": [
+      {
+        "id": "9776a340767f43a3951c9d3832479a27",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1535,
+          "output": 20,
+          "total": 1555,
+          "cached": 1224,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27401600,
+        "nanousd": 944400,
+        "ms": 1340
+      }
+    ],
+    "request": "bba8d498cafbf1b496ceed19015f110d04bbc8dd8ddca2beec5eb598cc22fd8d"
+  }
+}

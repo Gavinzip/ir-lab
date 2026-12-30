@@ -1,0 +1,37 @@
+{
+  "request": "b641d0a57b47714d2da4f58a6a8934e4a3a42cc6407a1ce7ea6fa8888ada6b9f",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Press 0 (zero) to reset the zoom.",
+    "finished": true,
+    "usage": {
+      "input": 54,
+      "output": 40,
+      "total": 94,
+      "cached": 0,
+      "reasoning": 23
+    },
+    "nanousd": 2032000,
+    "ms": 3201,
+    "attempts": [
+      {
+        "id": "b154892fd61e4b67837c93457225a485",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 54,
+          "output": 40,
+          "total": 94,
+          "cached": 0,
+          "reasoning": 23
+        },
+        "held": 0,
+        "delta": -58216000,
+        "nanousd": 2032000,
+        "ms": 3193
+      }
+    ],
+    "request": "b641d0a57b47714d2da4f58a6a8934e4a3a42cc6407a1ce7ea6fa8888ada6b9f"
+  }
+}

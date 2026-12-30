@@ -1,0 +1,37 @@
+{
+  "request": "eefa90afd18c1b1c96446015677fa2cce6a28a823613bae488bb9a11a770c724",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark creates a temporary pcapng capture file when importing a hex dump.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 21,
+      "total": 77,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 322000,
+    "ms": 1095,
+    "attempts": [
+      {
+        "id": "33db46abe5a24ee3a9ab96010ba59684",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 21,
+          "total": 77,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14784000,
+        "nanousd": 322000,
+        "ms": 1092
+      }
+    ],
+    "request": "eefa90afd18c1b1c96446015677fa2cce6a28a823613bae488bb9a11a770c724"
+  }
+}

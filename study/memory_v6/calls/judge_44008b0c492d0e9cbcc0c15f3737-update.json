@@ -1,0 +1,37 @@
+{
+  "request": "59404da7274647ca1e8ecb5be8168be88a55990bd8c68ba482bd17709612fae0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately gives the potential delay and the benefit of marking, with a supported caveat.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1363,
+      "output": 35,
+      "total": 1398,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1538000,
+    "ms": 1904,
+    "attempts": [
+      {
+        "id": "570415e385bd4084a66f848d8d83573e",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1363,
+          "output": 35,
+          "total": 1398,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12086000,
+        "nanousd": 1538000,
+        "ms": 1886
+      }
+    ],
+    "request": "59404da7274647ca1e8ecb5be8168be88a55990bd8c68ba482bd17709612fae0"
+  }
+}

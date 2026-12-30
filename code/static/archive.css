@@ -1,0 +1,91 @@
+:root{--paper:#fbf8ef;--ink:#242125;--iris:#503bde;--ease:cubic-bezier(.21,.82,.23,1)}
+body{min-height:100svh;background:radial-gradient(ellipse at 50% 35%,#fffdf8 5%,transparent 76%),var(--paper)}
+.top{width:min(91%,1680px)}
+.brand b{font:bold italic 29px/1 Georgia,serif;letter-spacing:-1.8px}
+.holding{font-size:14px;font-weight:600;color:#625d55;display:flex;align-items:center;gap:9px}
+.holding i{height:15px;width:17px;background:linear-gradient(76deg,transparent 70%,currentColor 72% 80%,transparent 82%),repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 5px) left/12px 100% no-repeat}
+.composer{padding:22px 23px 18px;border:1px solid #d9d5c9;border-radius:24px;box-shadow:0 2px 1px #45280c09,0 14px 34px #5c482412,0 4px 0 -1px #fffcf4,0 5px 0 -1px #ded8ca;position:relative;transition:box-shadow .26s,border-color .26s}
+.composer:focus-within{border-color:#907df6;box-shadow:0 4px 0 -1px #ded7ff,0 16px 35px #5335ab12}
+textarea::placeholder{color:#897f75}
+nav{background:#f3f2ee}
+nav a[aria-current]{box-shadow:0 1px 3px #31285019}
+button{transition:background .2s,transform .2s}
+button span{display:inline-block;transition:transform .25s var(--ease)}
+button:hover span{transform:translateY(-3px)}
+#pending{font-size:12px;margin:12px 0 0;color:#766e66}
+#pending:empty{display:none}
+.examples{align-items:center;gap:12px;margin-top:18px}
+.examples.saved::before{content:"實答範例";font-size:14px;font-weight:500;color:#6d685e}
+.examples a{border-radius:10px;padding:9px 14px;letter-spacing:-.01em}
+.examples a:nth-child(1){background:#ffdfa0}
+.examples a:nth-child(2){background:#dcd6ff;color:#3c2a77}
+.examples a:nth-child(2) i{background:#7255df}
+.examples a:hover{transform:translateY(-4px) rotate(-1deg)}
+[data-paper="1"],.hit:nth-of-type(5n+1){--tone:#a898ff}
+[data-paper="2"],.hit:nth-of-type(5n+2){--tone:#ff8654}
+[data-paper="3"],.hit:nth-of-type(5n+3){--tone:#ffc947}
+[data-paper="4"],.hit:nth-of-type(5n+4){--tone:#70cfbc}
+[data-paper="5"],.hit:nth-of-type(5n){--tone:#7cafff}
+
+/* Retrieval and response share a single desk and the same source colours. */
+.consulting .hero,.consulting .examples,.consulting #pending{display:none}
+.consulting .finder{padding-top:16px}
+.consulting .composer{padding:16px 18px}
+.consulting textarea{font-size:17px}
+.consulting .shell{padding-bottom:60px;min-height:calc(100svh - var(--top,86px))}
+body.consulting{overflow-x:clip}
+.workbench{padding:38px 0;text-align:left}
+.activity{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:650;margin-bottom:24px}
+.activity i{height:20px;width:17px;border-radius:3px;background:var(--iris);box-shadow:-4px 2px 0 #ffb349,4px -2px 0 #b1a4ff;margin-left:6px}
+.matches{display:grid;gap:9px;counter-reset:file}
+.hit small{font:600 14px/1.2 var(--mono);background:var(--paper-tint,var(--tone));padding:8px 10px;border-radius:6px;color:var(--ink)}
+#answer,.response:has(.hit){margin-top:24px;padding:26px 30px 14px;border-radius:19px;background:#fffefa;border:1px solid #e6e0d4;position:relative;box-shadow:0 6px 20px #2e232008}
+.response h2{margin-top:0}
+.response .cite-link{background:color-mix(in srgb,var(--paper-tint,#c2b5ff) 54%,white);color:var(--ink);transition:transform .22s var(--ease)}
+.cite-link:hover{transform:translateY(-3px)}
+.sources{align-items:center}
+.hit a{color:var(--ink);font-weight:650}
+.hit small{display:inline-block;margin-right:12px;font-size:13px}
+#reader header{background:#d7ceff}
+#reader::backdrop{background:#231c348c;backdrop-filter:blur(4px)}
+@media(prefers-reduced-motion:no-preference){
+ .hero,.examples,.response:not(#answer),.workbench,details[open]>:not(summary){animation:arrive .45s var(--ease) backwards}
+ .examples{animation-delay:.12s}
+ .activity i{animation:flip 1.2s ease-in-out infinite}
+ .hit{animation:pull .46s var(--ease) backwards}
+ .hit:nth-of-type(2){animation-delay:75ms}
+ .hit:nth-of-type(3){animation-delay:150ms}
+ .hit:nth-of-type(4){animation-delay:225ms}
+ .hit:nth-of-type(n+5){animation-delay:300ms}
+ .answer-text{animation-delay:.12s}
+ .sources{animation-delay:.24s}
+ .cite-link{animation:stamp .42s .27s var(--ease) backwards}
+ #reader[open]{animation:openpaper .38s var(--ease)}
+ #reader[open]::backdrop{animation:veil .28s ease-out}
+ .folio mark.picked{animation:highlight .6s .09s var(--ease) backwards}
+ form[aria-busy=true] button span{animation:beat .78s alternate infinite}
+}
+@keyframes arrive{from{opacity:0;transform:translateY(15px)}}
+@keyframes pull{from{opacity:0;transform:translate(-22px,14px) rotate(-1deg)}}
+@keyframes flip{50%{transform:rotate(-13deg) translateY(-4px);box-shadow:-7px 1px 0 #ffb349,7px 2px 0 #b1a4ff}}
+@keyframes beat{to{transform:translateY(-6px)}}
+@keyframes stamp{from{opacity:0;transform:translateY(-8px) scale(1.23) rotate(-4deg)}}
+@keyframes openpaper{from{opacity:0;transform:translateY(45px) scale(.95) rotate(-1deg)}}
+@keyframes veil{from{opacity:0}}
+@keyframes highlight{from{background:transparent}55%{background:var(--tone,#ffbe39)}}
+@media(max-width:620px){
+ .composer,.consulting .composer{padding:15px}
+ .examples{gap:8px;margin-top:14px}
+ .examples.saved::before{font-size:12px}
+ .examples a{padding:9px 12px}
+ .consulting .shell{padding-bottom:20px}
+ .consulting .finder{padding-top:6px}
+ .consulting textarea{font-size:16px}
+ .workbench{padding-top:24px}
+ .activity{font-size:16px;margin-bottom:18px}
+ #answer,.response:has(.hit){padding:18px 15px 10px;margin-top:20px}
+ .answer-text{font-size:17px}
+ .hit a{font-size:17px}
+ .brand b{font-size:25px}
+ .holding{font-size:12px}
+}

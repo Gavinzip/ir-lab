@@ -1,0 +1,37 @@
+{
+  "request": "0d6bd4e8f79e24405ea8840d6be541f97c1b4d9d3819661ef3e1456f5a6151d3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately gives the marking benefit and both usual sources of additional tabs; its extra details are supported.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1411,
+      "output": 37,
+      "total": 1448,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1596000,
+    "ms": 1617,
+    "attempts": [
+      {
+        "id": "f2bc674c34bb45f283e93940e4f5f045",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1411,
+          "output": 37,
+          "total": 1448,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12258000,
+        "nanousd": 1596000,
+        "ms": 1597
+      }
+    ],
+    "request": "0d6bd4e8f79e24405ea8840d6be541f97c1b4d9d3819661ef3e1456f5a6151d3"
+  }
+}

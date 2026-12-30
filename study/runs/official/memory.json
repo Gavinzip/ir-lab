@@ -1,0 +1,12 @@
+[
+  {
+    "id": "L1",
+    "keywords": [
+      "compare",
+      "each",
+      "changes"
+    ],
+    "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+    "source": "A01"
+  }
+]

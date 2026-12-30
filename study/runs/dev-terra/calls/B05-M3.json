@@ -1,0 +1,37 @@
+{
+  "request": "cd4e26400f134e83aa9aca407a9fea56f044335b5e6eda79ed899c2a052b8365",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Stable and Old Stable releases are supported for at least 18 months. Support may be extended to 24 or 30 months—an additional 6 or 12 months, respectively [D073].",
+    "finished": true,
+    "usage": {
+      "input": 1494,
+      "output": 44,
+      "total": 1538,
+      "cached": 1491,
+      "reasoning": 0
+    },
+    "nanousd": 297550,
+    "ms": 1544,
+    "attempts": [
+      {
+        "id": "6ec604a4504a44f289df43bc39c14dfb",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1494,
+          "output": 44,
+          "total": 1538,
+          "cached": 1491,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14063450,
+        "nanousd": 297550,
+        "ms": 1543
+      }
+    ],
+    "request": "cd4e26400f134e83aa9aca407a9fea56f044335b5e6eda79ed899c2a052b8365"
+  }
+}

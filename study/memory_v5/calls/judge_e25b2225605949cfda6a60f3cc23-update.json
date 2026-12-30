@@ -1,0 +1,37 @@
+{
+  "request": "281db20dc6f3fb35172e916263f54d9ef961b20b68a4cfbcb71de9b43917a876",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the icon’s function, dialog, and location, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1498,
+      "output": 37,
+      "total": 1535,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1683000,
+    "ms": 1610,
+    "attempts": [
+      {
+        "id": "34606f2af1ec4e24b2db454463f69c9d",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1498,
+          "output": 37,
+          "total": 1535,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11966000,
+        "nanousd": 1683000,
+        "ms": 1597
+      }
+    ],
+    "request": "281db20dc6f3fb35172e916263f54d9ef961b20b68a4cfbcb71de9b43917a876"
+  }
+}

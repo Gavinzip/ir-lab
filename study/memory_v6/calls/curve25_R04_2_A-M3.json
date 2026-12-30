@@ -1,0 +1,37 @@
+{
+  "request": "1f700740726315982335d9e2518c45677f1bf9ea2c9c74db5c68a681ea42e1f4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Each option copies the summary fields as displayed, but in a different clipboard format:\n\nText: tab-separated text. [D398]\nCSV: comma-separated text. [D398]\nYAML: YAML data. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1484,
+      "output": 50,
+      "total": 1534,
+      "cached": 1481,
+      "reasoning": 0
+    },
+    "nanousd": 327050,
+    "ms": 1781,
+    "attempts": [
+      {
+        "id": "d278a9c1fc8b42afa182d533a9c22f27",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1484,
+          "output": 50,
+          "total": 1534,
+          "cached": 1481,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13965950,
+        "nanousd": 327050,
+        "ms": 1760
+      }
+    ],
+    "request": "1f700740726315982335d9e2518c45677f1bf9ea2c9c74db5c68a681ea42e1f4"
+  }
+}

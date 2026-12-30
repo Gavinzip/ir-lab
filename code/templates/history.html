@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}實驗中心{% endblock %}
+{% block content %}
+{% from 'reader.html' import annotated,trail %}
+
+
+<section class="qa-body lab-width"><p class="eyebrow">IR LAB　／　EXPERIMENTS</p><h1>實驗中心</h1>
+<div class="pair-entry"><a class="cta" href="{{url_for('growth')}}">學習前後對照</a><a class="cta" href="{{url_for('compare')}}">同題三答與記憶歷程</a><a href="{{url_for('compare',q='P08')}}">比較記憶選法</a></div>
+{% include 'lab_charts.html' %}
+<h2 id="official">正式 GPT 實驗 · 歷史回放</h2>
+<p>展開題號，對照回答與引文。分數為 AI 初判，待組員複核。</p>
+<div class="actions filters"><button data-filter="all">全部題目</button><button data-filter="diff">方法間有差異</button><button data-filter="miss">有方法未答對</button></div>
+{% for r in current %}{% include "official_record.html" %}{% endfor %}
+
+{% include "research_summary.html" %}
+<h2 id="baseline">Gemma 4 初版 · 歷史回放</h2>
+<p>本機模型的原始八題。判定由 AI 完成，待組員核對。M1 直接回答，M2 加入檢索與技能，M3 再加入記憶。</p>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th>階段</th><th>方法</th><th>答對</th><th>有據</th><th>總 tokens</th></tr></thead><tbody>
+{% for row in table %}<tr><td>{{'學習' if row.phase=='adapt' else '保留'}}</td><td>{{row.method}}</td><td>{{row.correct}} / {{row.n}}</td><td>{{(row.grounded|string ~ ' / ' ~ row.answerable|string) if row.grounded is not none else '—'}}</td><td>{{row.total}}</td></tr>{% endfor %}
+</tbody></table></div>
+<p>有據率以可回答題為分母。M3 的總量含反思。引用格式錯誤的原始回答僅供查核。</p>
+{% for item,r,docs in records %}
+<details class="qa-source"><summary><b>{{item.id}}</b>　{{item.question}}</summary>
+<p>事前參考　{{item.reference}}</p>
+{% for a in r.answers %}<article><h3>{{a.method}}　{{'正確' if a.correct else '錯誤'}} · {{a.validation}}</h3>
+<p class="study-meta">{{a.skill or '沒有技能'}} · {{a.memory or '未用記憶'}} · {{a.usage.total_tokens}} tokens</p><p>{{annotated(a.text,docs)}}</p></article>{% endfor %}
+<p>評分依據　{{r.review}}</p>{% if r.get('update') %}<p>{{r.get('update').action}} · {{r.get('update').reason}} · {{r.get('update').usage.total_tokens}} tokens</p><p>{{r.get('update').text}}</p>{% endif %}
+{% for d in docs %}<details><summary>{{d.id}}　{{d.title}}</summary><p>{{d.excerpt}}</p></details>{% endfor %}
+</details>{% endfor %}</section>{% endblock %}

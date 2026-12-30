@@ -1,0 +1,37 @@
+{
+  "request": "fb576cd43c617ff67a988eb71c849eb9c16effbf70a568eadd1cbbe4c9d0fda6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the effects and corresponding clock problems, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1352,
+      "output": 34,
+      "total": 1386,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1522000,
+    "ms": 1716,
+    "attempts": [
+      {
+        "id": "7036f16dd3134939ac256df26898a064",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1352,
+          "output": 34,
+          "total": 1386,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12152000,
+        "nanousd": 1522000,
+        "ms": 1650
+      }
+    ],
+    "request": "fb576cd43c617ff67a988eb71c849eb9c16effbf70a568eadd1cbbe4c9d0fda6"
+  }
+}

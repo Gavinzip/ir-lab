@@ -1,0 +1,13 @@
+id	question	answer	sources	target
+T01	Compare OK and Cancel in Wireshark’s Display Filters dialog after editing a filter. What happens to the changes and the dialog in each case?	OK 儲存後關閉，Cancel 關閉且不儲存。	D418	effects
+T02	How do the No duplicate keys and Compact options change Wireshark JSON export in Packet Format?	前者將重複鍵合成一個鍵並用陣列保留所有值，後者去掉縮排及多餘空白。	D389	output
+T03	When quitting Wireshark with an unsaved capture, what prompt can appear and can a preference disable it?	提示儲存擷取檔，可由偏好設定停用。	D182	conditions
+T04	In the Wireshark File Set List Files dialog, what location does the last line report, and when is the dialog content updated?	末行顯示檔案組所在的目前目錄，每次開啟或關閉擷取檔時更新。	D369	none
+T05	In Wireshark printing, how does Remove ignored packets in Packet Range differ from Each packet on a new page in Packet Format?	前者排除被忽略的封包，後者讓每個封包分頁。	D384 D389	output
+T06	What happens to a time referenced packet in the Wireshark packet list when a display filter would otherwise hide it, and how is it identified in the Time column?	依然可見，Time 欄標為 *REF*。	D448	conditions
+T07	In the Wireshark Print dialog, compare Print and Cancel. Which printer is used and what does Cancel do?	Print 使用預設印表機，Cancel 關閉且不列印。	D379	effects
+T08	When Wireshark exports JSON, what does Values include for each field versus Raw Bytes in Packet Format?	兩者輸出名稱和值，前者為解碼後欄位值，後者為原始十六進位位元組。	D389	output
+T09	Compare Normal Size and Reset Layout on the Wireshark Main Toolbar. Which setting does each restore, and to what?	前者將縮放重設至 100%，後者將版面恢復預設大小。	D254	effects
+T10	Which option got a higher student satisfaction score in the campus lab trial of Wireshark JSON export, Values or Raw Bytes?	拒答	-	none
+T11	In Wireshark’s Capture Options dialog, does clicking Cancel discard or apply the changes, and does it leave the dialog open?	Cancel 套用變更並關閉視窗。	D310	effects
+T12	How many minutes did the fastest student need to complete the Wireshark Print dialog exercise at the 2025 campus competition?	拒答	-	none

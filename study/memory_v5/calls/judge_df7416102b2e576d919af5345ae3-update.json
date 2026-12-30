@@ -1,0 +1,37 @@
+{
+  "request": "7d98eaa98484577110eb4c2a8c99aff3f17970a754c39370df5c5031467559e3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the shortcut, single-packet scope, and comment support for both formats, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1188,
+      "output": 42,
+      "total": 1230,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1398000,
+    "ms": 3381,
+    "attempts": [
+      {
+        "id": "49251a91ffd54f618e604f9c5e0418f8",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1188,
+          "output": 42,
+          "total": 1230,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11275000,
+        "nanousd": 1398000,
+        "ms": 3325
+      }
+    ],
+    "request": "7d98eaa98484577110eb4c2a8c99aff3f17970a754c39370df5c5031467559e3"
+  }
+}

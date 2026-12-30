@@ -1,0 +1,37 @@
+{
+  "request": "9010d688bb3763d596fa3b0004516f2965230d3162b37c9cfd1fd6456f0f9819",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Use Up (↑) and Down (↓) to change which flow is focused in the flow list [D060]. Use Left (←) and Right (→) to switch between the request, response, and detail panes for that flow [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1603,
+      "output": 56,
+      "total": 1659,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3766000,
+    "ms": 1685,
+    "attempts": [
+      {
+        "id": "8f4bd23edc07424582f531f5257fb13c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1603,
+          "output": 56,
+          "total": 1659,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24722000,
+        "nanousd": 3766000,
+        "ms": 1680
+      }
+    ],
+    "request": "9010d688bb3763d596fa3b0004516f2965230d3162b37c9cfd1fd6456f0f9819"
+  }
+}

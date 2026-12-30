@@ -1,0 +1,37 @@
+{
+  "request": "470a777c470b46b283cd392546a58e20cdf61b5c865b75b967ced757b4ab025d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both counts and the conditions for displaying Marked and Dropped, all supported by D285.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1367,
+      "output": 39,
+      "total": 1406,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1562000,
+    "ms": 1660,
+    "attempts": [
+      {
+        "id": "66ee54edfb684678b43229c26fb1f97c",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1367,
+          "output": 39,
+          "total": 1406,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11787000,
+        "nanousd": 1562000,
+        "ms": 1638
+      }
+    ],
+    "request": "470a777c470b46b283cd392546a58e20cdf61b5c865b75b967ced757b4ab025d"
+  }
+}

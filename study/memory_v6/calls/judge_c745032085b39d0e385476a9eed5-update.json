@@ -1,0 +1,37 @@
+{
+  "request": "991aadaf6b7109f43a3e896dea9752cc6fb5ac292fe535927db9f2f6c7544cd3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both resource increases, the smaller file size, and the library default level.\"}",
+    "finished": true,
+    "usage": {
+      "input": 910,
+      "output": 35,
+      "total": 945,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1085000,
+    "ms": 1465,
+    "attempts": [
+      {
+        "id": "1b16a1ba047c4d09834a7847cfc9d407",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 910,
+          "output": 35,
+          "total": 945,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10249000,
+        "nanousd": 1085000,
+        "ms": 1446
+      }
+    ],
+    "request": "991aadaf6b7109f43a3e896dea9752cc6fb5ac292fe535927db9f2f6c7544cd3"
+  }
+}

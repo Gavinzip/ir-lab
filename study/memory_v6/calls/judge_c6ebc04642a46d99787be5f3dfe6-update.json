@@ -1,0 +1,37 @@
+{
+  "request": "aa9e814648143db5a861d3873731e381c948df739426c539eeddd10e5d6faa25",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies both typical data sources and explains how to view them.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1353,
+      "output": 31,
+      "total": 1384,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1508000,
+    "ms": 1673,
+    "attempts": [
+      {
+        "id": "82ec3d1c9b384393a6c3a31231fe9137",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1353,
+          "output": 31,
+          "total": 1384,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12094000,
+        "nanousd": 1508000,
+        "ms": 1648
+      }
+    ],
+    "request": "aa9e814648143db5a861d3873731e381c948df739426c539eeddd10e5d6faa25"
+  }
+}

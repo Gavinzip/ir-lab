@@ -1,0 +1,37 @@
+{
+  "request": "6294e47f34266296265163fc412352f70fbe5529ddaddd059ca7b16eb825359e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "One-packet time shifting applies a constant offset to all packet timestamps, preserving the time intervals between packets.\n\nTwo-packet time shifting uses two reference packets with known correct timestamps to calculate both an offset and a scaling factor. It adjusts timestamps proportionally, correcting clock drift as well as the initial time offset.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 65,
+      "total": 125,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3080000,
+    "ms": 2585,
+    "attempts": [
+      {
+        "id": "10ed7392a2754af7a62f41998cac55d7",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 65,
+          "total": 125,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57440000,
+        "nanousd": 3080000,
+        "ms": 2582
+      }
+    ],
+    "request": "6294e47f34266296265163fc412352f70fbe5529ddaddd059ca7b16eb825359e"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "11aadbeed5d0a08a7299d8b2714b7781eee7d7650d5e171a9bc70003282a4d62",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Checked: The packet bytes include additional data sources, such as reassembled or decrypted data.\nUnchecked: Only the original captured packet bytes are included.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 56,
+      "total": 114,
+      "cached": 0,
+      "reasoning": 21
+    },
+    "nanousd": 2704000,
+    "ms": 2965,
+    "attempts": [
+      {
+        "id": "f7bb4a131054427e9b3b5db6fa97f43c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 56,
+          "total": 114,
+          "cached": 0,
+          "reasoning": 21
+        },
+        "held": 0,
+        "delta": -57944000,
+        "nanousd": 2704000,
+        "ms": 2961
+      }
+    ],
+    "request": "11aadbeed5d0a08a7299d8b2714b7781eee7d7650d5e171a9bc70003282a4d62"
+  }
+}

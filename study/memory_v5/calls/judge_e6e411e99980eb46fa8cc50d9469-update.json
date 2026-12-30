@@ -1,0 +1,37 @@
+{
+  "request": "7d5f9963581c7926bb6d6ef18f98872ceccb936d8a127970c14350322efc6314",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly says Reset Layout resets the layout to its default size.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1395,
+      "output": 31,
+      "total": 1426,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1550000,
+    "ms": 1592,
+    "attempts": [
+      {
+        "id": "927b51852c4f4984a5a0890fd64dae41",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1395,
+          "output": 31,
+          "total": 1426,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11870000,
+        "nanousd": 1550000,
+        "ms": 1568
+      }
+    ],
+    "request": "7d5f9963581c7926bb6d6ef18f98872ceccb936d8a127970c14350322efc6314"
+  }
+}

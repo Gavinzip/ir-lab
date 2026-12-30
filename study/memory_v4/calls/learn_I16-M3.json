@@ -1,0 +1,37 @@
+{
+  "request": "1705e711bb4033f166f681aa34091ab71aad6574e24550cce7f9d83d5e63982e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Ctrl + G [D203]",
+    "finished": true,
+    "usage": {
+      "input": 1630,
+      "output": 11,
+      "total": 1641,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1685000,
+    "ms": 1520,
+    "attempts": [
+      {
+        "id": "37a85496ab134d1a84c7ab5b182b899d",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1630,
+          "output": 11,
+          "total": 1641,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12669000,
+        "nanousd": 1685000,
+        "ms": 1511
+      }
+    ],
+    "request": "1705e711bb4033f166f681aa34091ab71aad6574e24550cce7f9d83d5e63982e"
+  }
+}

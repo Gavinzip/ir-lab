@@ -1,0 +1,37 @@
+{
+  "request": "ff4746b09b91f230fb5951a74f12237e5cf93e4602109ce2ff105739f72141c9",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Main Toolbar: Provides quick access to common actions such as opening and saving capture files and starting or stopping packet captures.\n\nFilter Toolbar: Lets you enter and apply display filters to control which packets appear in the packet list without changing what was captured.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 52,
+      "total": 110,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 636000,
+    "ms": 1455,
+    "attempts": [
+      {
+        "id": "4718bc2f5f7a4ebaadf5a5711a7352ad",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 52,
+          "total": 110,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14474000,
+        "nanousd": 636000,
+        "ms": 1452
+      }
+    ],
+    "request": "ff4746b09b91f230fb5951a74f12237e5cf93e4602109ce2ff105739f72141c9"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "2ad0cfc7c85a6b12fc3ceabfdac8fd7ad76886d3825009caecb2de1588e66c5c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Verify shared and distinct conditions, outcomes, timing, and relationships for each option, cite support for every claim, and abstain from unsupported details.",
+    "finished": true,
+    "usage": {
+      "input": 599,
+      "output": 65,
+      "total": 664,
+      "cached": 0,
+      "reasoning": 30
+    },
+    "nanousd": 924000,
+    "ms": 2530,
+    "attempts": [
+      {
+        "id": "2ca3f48d1bb3409ca63ac7a6fc0ff3e7",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 599,
+          "output": 65,
+          "total": 664,
+          "cached": 0,
+          "reasoning": 30
+        },
+        "held": 0,
+        "delta": -9283000,
+        "nanousd": 924000,
+        "ms": 2515
+      }
+    ],
+    "request": "2ad0cfc7c85a6b12fc3ceabfdac8fd7ad76886d3825009caecb2de1588e66c5c"
+  }
+}

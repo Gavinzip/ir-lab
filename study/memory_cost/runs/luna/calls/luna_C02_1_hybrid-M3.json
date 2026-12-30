@@ -1,0 +1,37 @@
+{
+  "request": "c687f316df87af61f72c0ed352e186ac5794598ab6b4a20776095afdc9281bb8",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The preference sets the Zstandard level for saved/exported captures and applies when TShark rewrites a capture [D354]. It does not change TShark’s live-capture compression level [D354]. Editcap, Mergecap and Dumpcap ignore the preference and use the Zstandard library’s default level [D354]. Negative levels require Zstandard 1.4.0 or newer [D354].",
+    "finished": true,
+    "usage": {
+      "input": 1376,
+      "output": 166,
+      "total": 1542,
+      "cached": 0,
+      "reasoning": 76
+    },
+    "nanousd": 220600,
+    "ms": 1503,
+    "attempts": [
+      {
+        "id": "877ad50f9d7640f4bad1153ca589381e",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1376,
+          "output": 166,
+          "total": 1542,
+          "cached": 0,
+          "reasoning": 76
+        },
+        "held": 0,
+        "delta": -1145400,
+        "nanousd": 220600,
+        "ms": 1488
+      }
+    ],
+    "request": "c687f316df87af61f72c0ed352e186ac5794598ab6b4a20776095afdc9281bb8"
+  }
+}

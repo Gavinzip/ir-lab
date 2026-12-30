@@ -1,0 +1,37 @@
+{
+  "request": "7028a3e41ee3966165f25e71043bdf79c14d57658a6d340d54e9d2bcd1063009",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A shell or a window manager. [D161]",
+    "finished": true,
+    "usage": {
+      "input": 1419,
+      "output": 15,
+      "total": 1434,
+      "cached": 1416,
+      "reasoning": 0
+    },
+    "nanousd": 148800,
+    "ms": 1274,
+    "attempts": [
+      {
+        "id": "92e743f2c3a8441ab909a54f653a818d",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1419,
+          "output": 15,
+          "total": 1434,
+          "cached": 1416,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13567200,
+        "nanousd": 148800,
+        "ms": 1271
+      }
+    ],
+    "request": "7028a3e41ee3966165f25e71043bdf79c14d57658a6d340d54e9d2bcd1063009"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "19f88c9c1f2b42b19188d5afdbe5df6e95e0213b93387363ac3b1a5718b0cb5e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The filter input background turns green. Press Enter or Return to apply the filter. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1516,
+      "output": 24,
+      "total": 1540,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1636000,
+    "ms": 1551,
+    "attempts": [
+      {
+        "id": "317ca16c8a80471da161e604e3ad5727",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1516,
+          "output": 24,
+          "total": 1540,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12712000,
+        "nanousd": 1636000,
+        "ms": 1534
+      }
+    ],
+    "request": "19f88c9c1f2b42b19188d5afdbe5df6e95e0213b93387363ac3b1a5718b0cb5e"
+  }
+}

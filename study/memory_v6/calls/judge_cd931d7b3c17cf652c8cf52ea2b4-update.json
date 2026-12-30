@@ -1,0 +1,37 @@
+{
+  "request": "850f6db5aebe959800dada2de943472b74b053e0f5b1988e7719b80972837c2a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both saved-filter buttons and macro confirmation, with each claim supported by its cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1419,
+      "output": 37,
+      "total": 1456,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1604000,
+    "ms": 1998,
+    "attempts": [
+      {
+        "id": "334965eafa484d039673787ae42f0d3d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1419,
+          "output": 37,
+          "total": 1456,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12122000,
+        "nanousd": 1604000,
+        "ms": 1977
+      }
+    ],
+    "request": "850f6db5aebe959800dada2de943472b74b053e0f5b1988e7719b80972837c2a"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "493387d42a6f5cbc269b8d7ea182ff753842df97757ca034ffdd5e80d4fc5c89",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The character is drawn over its first byte’s column, and a dim “]” marks its last byte’s column. Hovering over any of its bytes highlights the whole character. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1653,
+      "output": 44,
+      "total": 1697,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1873000,
+    "ms": 2044,
+    "attempts": [
+      {
+        "id": "dcb80a63fe3f4dea85a42cd8117e4e08",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1653,
+          "output": 44,
+          "total": 1697,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12542000,
+        "nanousd": 1873000,
+        "ms": 1937
+      }
+    ],
+    "request": "493387d42a6f5cbc269b8d7ea182ff753842df97757ca034ffdd5e80d4fc5c89"
+  }
+}

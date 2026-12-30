@@ -1,0 +1,37 @@
+{
+  "request": "3b772603822d3719f3681e5e8376b628feae0d41449b559110b04790176fba83",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Wireshark guide identifies three ways to merge capture files [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1529,
+      "output": 20,
+      "total": 1549,
+      "cached": 1526,
+      "reasoning": 0
+    },
+    "nanousd": 179300,
+    "ms": 1158,
+    "attempts": [
+      {
+        "id": "3d7df9dcb6e74b3687f2b57bedfe5f9c",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1529,
+          "output": 20,
+          "total": 1549,
+          "cached": 1526,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13947700,
+        "nanousd": 179300,
+        "ms": 1153
+      }
+    ],
+    "request": "3b772603822d3719f3681e5e8376b628feae0d41449b559110b04790176fba83"
+  }
+}

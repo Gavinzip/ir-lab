@@ -1,0 +1,1386 @@
+{
+  "models": {
+    "luna": "gpt-6-luna",
+    "terra": "gpt-6.1-terra",
+    "sol": "gpt-6.2-sol",
+    "astra": "gpt-6.3-astra"
+  },
+  "prices": {
+    "gpt-6-luna": [
+      100,
+      10,
+      500
+    ],
+    "gpt-6.1-terra": [
+      1000,
+      50,
+      5000
+    ],
+    "gpt-6.2-sol": [
+      2000,
+      100,
+      10000
+    ],
+    "gpt-6.3-astra": [
+      8000,
+      400,
+      40000
+    ]
+  },
+  "max_output": 1024,
+  "files": {
+    "code/memory_v3/cost_trial.py": "cb6d3ded4039b977122b3fafd29f6c7f7fb0198b33e3d1fd19ffbae63238510b",
+    "study/memory_cost/PLAN.md": "306e36f41385fb8b6fc2bc71d419f3e06c8542dd40c913020bd5e52b2be2ace1",
+    "study/memory_hard/locked.json": "6381ca09d79035dc4bc467f904f22061d9e9e4c4fec5c047723d6a9e2a2de8b3",
+    "study/memory_hard/evidence.json": "42212dc06150245c4c90f43403bfa4ec93ba7618fc92cc9683c9e3a04bfc86cf",
+    "study/memory_v3/summary.json": "5733310dafe0361db51cda969474a8b01d10f063a452a802944384f684b90708",
+    "code/study/provider.py": "d082a4c4bc466e20a022c4f082c3951d7de1b2cfa09bf9b857e10d3e8d7c5533",
+    "code/study/journal.py": "069a18c10d279f645bb86db1822f545e0c11ffe89f9f59ae7885d5af7c7b954f"
+  },
+  "inputs": [
+    {
+      "key": "luna_C01_1_off",
+      "model": "gpt-6-luna",
+      "request": "eef413b8c9908791f629913c1f067f3207571b4d335507f938f5d482d8877caa",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C01_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "73f201683384a7d5e34a40249f1ad416228c6b62bac55def08641686e6fac632",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C02_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "c687f316df87af61f72c0ed352e186ac5794598ab6b4a20776095afdc9281bb8",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C02_1_off",
+      "model": "gpt-6-luna",
+      "request": "dd5350434794256d06067721dddc1e63922080c0a32b0d7e9608d434e18547df",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C03_1_off",
+      "model": "gpt-6-luna",
+      "request": "d36a72858af1cc780c7da55f33543ec5db2ede2a4e090ef5237607e192cada55",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C03_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "66172086421f5e5b48e683b4e711cb4292df8c3b3e53e6ae3e2e63c89eb238bd",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C04_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "9f25517e22aa22a683ee6cc4e44aa7be450f0cfc9093ca56da3dbe27d72a7c7f",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C04_1_off",
+      "model": "gpt-6-luna",
+      "request": "17fdc2f5b2da4de81219d409354b917767661f6e18192d9f9da1708bb3abe34a",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C05_1_off",
+      "model": "gpt-6-luna",
+      "request": "95506c0d7f86e26f39b18677f9456a5d3bdf2c714fa423d8dec709fbd7f13be2",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C05_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "14ee5f866a6f1abf08f41d1dab6f15d57eb8fbfb9ae617ef445b9c29fa96c572",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C06_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "178362c88b89cf5451eff7f3925fa32dfa2b85be1beb56e7a83e7b48b0ddf384",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C06_1_off",
+      "model": "gpt-6-luna",
+      "request": "1ea66ade905797239d436100206824131b8b29cbfb582bd46d20c1d2458dff90",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C07_1_off",
+      "model": "gpt-6-luna",
+      "request": "8b8aa037fbb59a78050676d553e1e6c6c76d68fe4824db49c3191e74164140da",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C07_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "cce131af76706d10130eec465ab93c85cb368b469cf35e778fa896cccfa046ef",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C08_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "3e7c0d6b2d0b8547421577fb89b3ad3dc0805878562a8b2df12ff5bc75a82542",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C08_1_off",
+      "model": "gpt-6-luna",
+      "request": "3b0cf3e196a0b596dad253acd29dbf65a362e9a36ac16b90d44d21401b56da37",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C09_1_off",
+      "model": "gpt-6-luna",
+      "request": "5f2660cc390e98693f31eacad4c4748b5204e072ab871eba21a9586f753bb0a4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C09_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "498b25da6b907df5835984c7ad653f593737028d757ce7324f73910cc1eb39d5",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C10_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "a396a91a681460c8b71c5916dac3265c43f39e44ed399092c5063390fbdb9b4a",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C10_1_off",
+      "model": "gpt-6-luna",
+      "request": "ff595465bbb3d2cb0edff6790fb41a5baddf59a827b8ffb59ed484bf38e4ca0d",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C11_1_off",
+      "model": "gpt-6-luna",
+      "request": "b86b78d52deb2faab0d8c7bc07df571177756c195bce4fd7c56b80d28f7c0e6a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C11_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "77dc44150b9952e8607f24328e914f852a7535ba05c608b016bb6de6b0ff2111",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C12_1_hybrid",
+      "model": "gpt-6-luna",
+      "request": "ae3a344601a5bbc360ecaa27928aac552fb5550cca002834b8a69b631e4d6fa3",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C12_1_off",
+      "model": "gpt-6-luna",
+      "request": "ae3a344601a5bbc360ecaa27928aac552fb5550cca002834b8a69b631e4d6fa3",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C01_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "73f201683384a7d5e34a40249f1ad416228c6b62bac55def08641686e6fac632",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C01_2_off",
+      "model": "gpt-6-luna",
+      "request": "eef413b8c9908791f629913c1f067f3207571b4d335507f938f5d482d8877caa",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C02_2_off",
+      "model": "gpt-6-luna",
+      "request": "dd5350434794256d06067721dddc1e63922080c0a32b0d7e9608d434e18547df",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C02_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "c687f316df87af61f72c0ed352e186ac5794598ab6b4a20776095afdc9281bb8",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C03_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "66172086421f5e5b48e683b4e711cb4292df8c3b3e53e6ae3e2e63c89eb238bd",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C03_2_off",
+      "model": "gpt-6-luna",
+      "request": "d36a72858af1cc780c7da55f33543ec5db2ede2a4e090ef5237607e192cada55",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C04_2_off",
+      "model": "gpt-6-luna",
+      "request": "17fdc2f5b2da4de81219d409354b917767661f6e18192d9f9da1708bb3abe34a",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C04_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "9f25517e22aa22a683ee6cc4e44aa7be450f0cfc9093ca56da3dbe27d72a7c7f",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C05_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "14ee5f866a6f1abf08f41d1dab6f15d57eb8fbfb9ae617ef445b9c29fa96c572",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C05_2_off",
+      "model": "gpt-6-luna",
+      "request": "95506c0d7f86e26f39b18677f9456a5d3bdf2c714fa423d8dec709fbd7f13be2",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C06_2_off",
+      "model": "gpt-6-luna",
+      "request": "1ea66ade905797239d436100206824131b8b29cbfb582bd46d20c1d2458dff90",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C06_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "178362c88b89cf5451eff7f3925fa32dfa2b85be1beb56e7a83e7b48b0ddf384",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C07_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "cce131af76706d10130eec465ab93c85cb368b469cf35e778fa896cccfa046ef",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C07_2_off",
+      "model": "gpt-6-luna",
+      "request": "8b8aa037fbb59a78050676d553e1e6c6c76d68fe4824db49c3191e74164140da",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C08_2_off",
+      "model": "gpt-6-luna",
+      "request": "3b0cf3e196a0b596dad253acd29dbf65a362e9a36ac16b90d44d21401b56da37",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C08_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "3e7c0d6b2d0b8547421577fb89b3ad3dc0805878562a8b2df12ff5bc75a82542",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C09_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "498b25da6b907df5835984c7ad653f593737028d757ce7324f73910cc1eb39d5",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C09_2_off",
+      "model": "gpt-6-luna",
+      "request": "5f2660cc390e98693f31eacad4c4748b5204e072ab871eba21a9586f753bb0a4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C10_2_off",
+      "model": "gpt-6-luna",
+      "request": "ff595465bbb3d2cb0edff6790fb41a5baddf59a827b8ffb59ed484bf38e4ca0d",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C10_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "a396a91a681460c8b71c5916dac3265c43f39e44ed399092c5063390fbdb9b4a",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C11_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "77dc44150b9952e8607f24328e914f852a7535ba05c608b016bb6de6b0ff2111",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C11_2_off",
+      "model": "gpt-6-luna",
+      "request": "b86b78d52deb2faab0d8c7bc07df571177756c195bce4fd7c56b80d28f7c0e6a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "luna_C12_2_off",
+      "model": "gpt-6-luna",
+      "request": "ae3a344601a5bbc360ecaa27928aac552fb5550cca002834b8a69b631e4d6fa3",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "luna_C12_2_hybrid",
+      "model": "gpt-6-luna",
+      "request": "ae3a344601a5bbc360ecaa27928aac552fb5550cca002834b8a69b631e4d6fa3",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C01_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "0b12fb7431444c8986713b80dc0d9281061e01f78dce5c2caf822be703a77a69",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C01_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "3bf8b1a8ebcb7707aaaf7cf926e58d5cfe5002919d881996620b3b6dff0aca1c",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C02_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "4c10c3f9699b29c1ba4c690184c28f0242f8d7a1f53354aa6a88e10a6334a6c1",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C02_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "e220b6c11c199ce20ea49294da403c0c673eca2c43996ac45f434db0c57d9ec2",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C03_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "2ff96db63b9132ff7abade5d05abf04c015c052053ac48b9251d8f6435b76af5",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C03_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "d5b83af8a8cae9bb5536d5e9737ae622e2670598b70ddf16dd82bd4c8cb17b73",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C04_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "ef051d8beb179439b6c1f1441fe66fc1017d0f5b0b38ce0d9ccfc464063f57a4",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C04_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "c23eaae422ade8eb8002c984ba0303f7d959db1ec9ccc40c2e9d9d92433b820a",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C05_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "07343c18fe472da41e9700054d3dd8acda125f687f17e2ba76f0d97b4012094a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C05_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "9caf5c5b028c3ade6280783620c540a1776fe7b6e39bcdeffba235550b243928",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C06_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "da9c98aca437d39884a79fff2ec6f9fa9f0e81296fbc067095509402d6e07ca2",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C06_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "493b5b12f876190105558d949a295ab87ffbb9201c8bec390b03426bf5ab5ef4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C07_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "6d18fd598cb447b95d569dadec2d8beef75ecccbecbd87d018d8127163f68de4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C07_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "56bd1389bab1db57fea215fef37d20aad80a17e92d767a8b26dd277fe5f2dbc8",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C08_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "a6e336df37552a7df297e6d7d5036e53635af5be85366b52eedf7bc163010b05",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C08_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "0ebb5b1adb418864fa09f924ff3cd37f394be30ec5941c964371f6ec406a3157",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C09_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "3bf2bd990274cd1f130278f4f75ea9c0ad96119e1a65efb8fb4889ae710475c4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C09_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "9cb861a26f251ebe2f3e514027d948e74fde558289e77301e15319d114826979",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C10_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "3c68a08421d6dfe7c8355a8bf3bbf8dfdbb075bf61e4e35d9df1a35fef6b4657",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C10_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "cb6dbd3b11df0cfbd5dcdb0a8a405722d648387c9afda285c146481335eb46b9",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C11_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "fa9ebe5e7a6b5a1f962f1cb579c012f10eebff5a953b6baa758415ff4778136a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C11_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "ccd25ce13b7b7c73f4bc021dc9e8c4767b5bd1584c2834db3d8504a81308ed48",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C12_1_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "00f5d3eae8610d78e7f0bf4a4eb45e5ddf31f9ee5ab8970af1b03bf2d5f5cc00",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C12_1_off",
+      "model": "gpt-6.1-terra",
+      "request": "00f5d3eae8610d78e7f0bf4a4eb45e5ddf31f9ee5ab8970af1b03bf2d5f5cc00",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C01_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "3bf8b1a8ebcb7707aaaf7cf926e58d5cfe5002919d881996620b3b6dff0aca1c",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C01_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "0b12fb7431444c8986713b80dc0d9281061e01f78dce5c2caf822be703a77a69",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C02_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "e220b6c11c199ce20ea49294da403c0c673eca2c43996ac45f434db0c57d9ec2",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C02_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "4c10c3f9699b29c1ba4c690184c28f0242f8d7a1f53354aa6a88e10a6334a6c1",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C03_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "d5b83af8a8cae9bb5536d5e9737ae622e2670598b70ddf16dd82bd4c8cb17b73",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C03_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "2ff96db63b9132ff7abade5d05abf04c015c052053ac48b9251d8f6435b76af5",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C04_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "c23eaae422ade8eb8002c984ba0303f7d959db1ec9ccc40c2e9d9d92433b820a",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C04_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "ef051d8beb179439b6c1f1441fe66fc1017d0f5b0b38ce0d9ccfc464063f57a4",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C05_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "9caf5c5b028c3ade6280783620c540a1776fe7b6e39bcdeffba235550b243928",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C05_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "07343c18fe472da41e9700054d3dd8acda125f687f17e2ba76f0d97b4012094a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C06_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "493b5b12f876190105558d949a295ab87ffbb9201c8bec390b03426bf5ab5ef4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C06_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "da9c98aca437d39884a79fff2ec6f9fa9f0e81296fbc067095509402d6e07ca2",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C07_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "56bd1389bab1db57fea215fef37d20aad80a17e92d767a8b26dd277fe5f2dbc8",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C07_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "6d18fd598cb447b95d569dadec2d8beef75ecccbecbd87d018d8127163f68de4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C08_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "0ebb5b1adb418864fa09f924ff3cd37f394be30ec5941c964371f6ec406a3157",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C08_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "a6e336df37552a7df297e6d7d5036e53635af5be85366b52eedf7bc163010b05",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C09_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "9cb861a26f251ebe2f3e514027d948e74fde558289e77301e15319d114826979",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C09_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "3bf2bd990274cd1f130278f4f75ea9c0ad96119e1a65efb8fb4889ae710475c4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C10_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "cb6dbd3b11df0cfbd5dcdb0a8a405722d648387c9afda285c146481335eb46b9",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C10_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "3c68a08421d6dfe7c8355a8bf3bbf8dfdbb075bf61e4e35d9df1a35fef6b4657",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C11_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "ccd25ce13b7b7c73f4bc021dc9e8c4767b5bd1584c2834db3d8504a81308ed48",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C11_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "fa9ebe5e7a6b5a1f962f1cb579c012f10eebff5a953b6baa758415ff4778136a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "terra_C12_2_off",
+      "model": "gpt-6.1-terra",
+      "request": "00f5d3eae8610d78e7f0bf4a4eb45e5ddf31f9ee5ab8970af1b03bf2d5f5cc00",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "terra_C12_2_hybrid",
+      "model": "gpt-6.1-terra",
+      "request": "00f5d3eae8610d78e7f0bf4a4eb45e5ddf31f9ee5ab8970af1b03bf2d5f5cc00",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C01_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "bbc4345e0586d28d368c2cf28df76cde4031c7b43b3ab030ea6e742f42773eb4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C01_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "8baf17d2c7917bee53b935f94498f9f8665e588cc66a93575a9f739ef9a62c85",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C02_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "4ee4d45b15605f5b7d69ca78cfc06ba3589e8ef05c9d1f4f290dbe68247c21f2",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C02_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "dac71941d3a4391ec0982a905d12ab333f91317f388c5a8637a73cb8e037b5dc",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C03_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "8ba4953caea315561df5b2b106308e850dda993d9e67c2dac9c252db2bc2079b",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C03_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "22f2f302b4412397ff3f5a59bc0ff93a522cfef48657604d683f43dd76e234a9",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C04_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "e3efe020dfa501a3260f058123e013cb806e700a124ab0fc704f2364917483c4",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C04_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "53cb706dc1fa8576f0107d9f0eb37e1531c3f0ff4f91739d3106d378dcb13954",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C05_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "02b757dd01e829d0038a68702bb7578d133d207d38b509d8d4abf763e70f24b5",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C05_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "4c07657a712c167ec24508239b75984c30b1761f7ba4d31dac22b8f184547167",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C06_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "309ef554f294c01cc850e82d00fcb97f0e3e98453cb0bad4eb8135c7dbbc811a",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C06_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "cbda8eb3c5db20d96658eaf61f5361b67747712d7273f88f214e98ae260c7382",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C07_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "69a36dcdce14d3a0991254bfe11cb46ae23df41f6eefc9767d71fb913d1efeb7",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C07_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "6aef26c71b0611461d6c043b199e8e45bcbe881488d8089820b2d1ea0a02ac97",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C08_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "11e76908b871ffb740b16a51b3b8d15ced6e0644a42484ff987563ee7c035a40",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C08_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "93746dbfa0dd26b3025de3f0a05be7859fdc07ef7f87d2952f1cfd9cd663d0fb",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C09_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "1925f4dc4484acf47b31125216aac663f72980c6e329913ba5534354509b269b",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C09_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "184914c62807362f7c36c29c1fba6f5d77e487ac487159acad835becf2e417ab",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C10_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "a046c87956c627030195439bdc8e0913960e75663c4e6eb6ef465b69521b6380",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C10_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "e12799c5b9979aca0da4bfeb14878a5e30e1a9757935912dfbf5e4a160fb5355",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C11_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "5a418e150ddb6e7351cd8b5ef642db30b14a45f513815bd06a1036f9a5ea13a0",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C11_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "c369d51c7b0900183b4116feebdaee6af61c9237943f690739a6e91f67872512",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C12_1_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "f59383930eaff1271b26df6950c47acfec3f9ecb43b4770fb339100dbc86a1c0",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C12_1_off",
+      "model": "gpt-6.2-sol",
+      "request": "f59383930eaff1271b26df6950c47acfec3f9ecb43b4770fb339100dbc86a1c0",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C01_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "8baf17d2c7917bee53b935f94498f9f8665e588cc66a93575a9f739ef9a62c85",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C01_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "bbc4345e0586d28d368c2cf28df76cde4031c7b43b3ab030ea6e742f42773eb4",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C02_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "dac71941d3a4391ec0982a905d12ab333f91317f388c5a8637a73cb8e037b5dc",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C02_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "4ee4d45b15605f5b7d69ca78cfc06ba3589e8ef05c9d1f4f290dbe68247c21f2",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C03_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "22f2f302b4412397ff3f5a59bc0ff93a522cfef48657604d683f43dd76e234a9",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C03_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "8ba4953caea315561df5b2b106308e850dda993d9e67c2dac9c252db2bc2079b",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C04_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "53cb706dc1fa8576f0107d9f0eb37e1531c3f0ff4f91739d3106d378dcb13954",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C04_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "e3efe020dfa501a3260f058123e013cb806e700a124ab0fc704f2364917483c4",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C05_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "4c07657a712c167ec24508239b75984c30b1761f7ba4d31dac22b8f184547167",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C05_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "02b757dd01e829d0038a68702bb7578d133d207d38b509d8d4abf763e70f24b5",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C06_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "cbda8eb3c5db20d96658eaf61f5361b67747712d7273f88f214e98ae260c7382",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C06_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "309ef554f294c01cc850e82d00fcb97f0e3e98453cb0bad4eb8135c7dbbc811a",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C07_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "6aef26c71b0611461d6c043b199e8e45bcbe881488d8089820b2d1ea0a02ac97",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C07_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "69a36dcdce14d3a0991254bfe11cb46ae23df41f6eefc9767d71fb913d1efeb7",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C08_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "93746dbfa0dd26b3025de3f0a05be7859fdc07ef7f87d2952f1cfd9cd663d0fb",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C08_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "11e76908b871ffb740b16a51b3b8d15ced6e0644a42484ff987563ee7c035a40",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C09_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "184914c62807362f7c36c29c1fba6f5d77e487ac487159acad835becf2e417ab",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C09_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "1925f4dc4484acf47b31125216aac663f72980c6e329913ba5534354509b269b",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C10_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "e12799c5b9979aca0da4bfeb14878a5e30e1a9757935912dfbf5e4a160fb5355",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C10_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "a046c87956c627030195439bdc8e0913960e75663c4e6eb6ef465b69521b6380",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C11_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "c369d51c7b0900183b4116feebdaee6af61c9237943f690739a6e91f67872512",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C11_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "5a418e150ddb6e7351cd8b5ef642db30b14a45f513815bd06a1036f9a5ea13a0",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "sol_C12_2_off",
+      "model": "gpt-6.2-sol",
+      "request": "f59383930eaff1271b26df6950c47acfec3f9ecb43b4770fb339100dbc86a1c0",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "sol_C12_2_hybrid",
+      "model": "gpt-6.2-sol",
+      "request": "f59383930eaff1271b26df6950c47acfec3f9ecb43b4770fb339100dbc86a1c0",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C01_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "22398fff08355bc963817f8b1379be1ce854ac99a2e8747d3edabd8731931634",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C01_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "9a7ee95875157c9434caf6151ae4a949a3ea89bd73ed8c59f55eb3aa15267778",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C02_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "706b4f4417764c70abc3902344e7b1044f0b5afb04b6ffa75ee1191f107df4ab",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C02_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "3258decbeb019d8fa2258acd8aa61fde5672f44880833d9be7f4583b44ad70ab",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C03_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "65519a97d5312f88f33aee3ddb7fb04ce544e4f493e14039a39b8fdd09633694",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C03_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "cc964c927a1fe6378b9ddccca6385cabbac11c81bb4c469dc112e98aca25871c",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C04_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "04709916e35ec251213f3701a77c9b2a44aedb63d712c816e6ee1d3005ef1819",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C04_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "44e71d10f8f629e57a374c6ab7a0100389f8b92d133013e60e0d4703b88b1617",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C05_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "36c81c9d2955b41c7c2fe6c07f5e7c2954f9d13f8f8a47fdc8146d3a8ff15e3e",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C05_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "ea8d041c9d41ff0d33d0c6a08e780c71be372f74e82e9718df4a55706894c9e0",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C06_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "86d7465cde32cc90877286983131d1ff5030afb438f02ed243116218c2e005f9",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C06_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "4c20ebae76c89d4ee9a360a5b4d687792b9dd7a7d910f9de2dd350dda232ea6b",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C07_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "3d9daf68f5951b745359309fee1f4ebd36723ae7a6c84c216cda6fb87bd8469d",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C07_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "a2ea0c3d94f1011e3831bef59adfc86a7e3b0b9132bf9aeb5bfa4e4dafb47a3a",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C08_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "27fc29a10843ddcfd0e8e96188d7d05d33fdaf82e74cf5568a9e91ed3a7469bf",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C08_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "172e1d5feb6b9c554bca4a97e1b46b16c4019a0af14cd4d964dd624754dc74f2",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C09_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "6d5933e57914993383f1e9da706935e6330f9c06d774572272d0d3acb662ea8a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C09_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "8e715e29d0a2d7b85ba79851ec090f5fe63d6f9c00c05c6e2786b6a26ab66b75",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C10_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "71c3e276499147a8d014ddec9b39391a29b8796578dc5c023eb2f52c17fdde0b",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C10_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "66933735118e9682257fbcdbe81ecc65081c5f68c95f2c710aa37088c3bf00ba",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C11_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "e4ad47e86ad89006f38e0c3ce6c0e2ef1799931b5f0a2ad8c1a5edc811d60b0e",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C11_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "9a0d2f87eff10cd412ad88af51b9ea3096cedba240dc7b4428aa52a457faf7c5",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C12_1_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "6e8c9aca2a5d79461feefa42249a912c2f153b873f1be909c281257b37523819",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C12_1_off",
+      "model": "gpt-6.3-astra",
+      "request": "6e8c9aca2a5d79461feefa42249a912c2f153b873f1be909c281257b37523819",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C01_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "9a7ee95875157c9434caf6151ae4a949a3ea89bd73ed8c59f55eb3aa15267778",
+      "memory": "V1",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C01_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "22398fff08355bc963817f8b1379be1ce854ac99a2e8747d3edabd8731931634",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C02_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "3258decbeb019d8fa2258acd8aa61fde5672f44880833d9be7f4583b44ad70ab",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C02_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "706b4f4417764c70abc3902344e7b1044f0b5afb04b6ffa75ee1191f107df4ab",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C03_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "cc964c927a1fe6378b9ddccca6385cabbac11c81bb4c469dc112e98aca25871c",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C03_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "65519a97d5312f88f33aee3ddb7fb04ce544e4f493e14039a39b8fdd09633694",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C04_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "44e71d10f8f629e57a374c6ab7a0100389f8b92d133013e60e0d4703b88b1617",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C04_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "04709916e35ec251213f3701a77c9b2a44aedb63d712c816e6ee1d3005ef1819",
+      "memory": "V1",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C05_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "ea8d041c9d41ff0d33d0c6a08e780c71be372f74e82e9718df4a55706894c9e0",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C05_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "36c81c9d2955b41c7c2fe6c07f5e7c2954f9d13f8f8a47fdc8146d3a8ff15e3e",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C06_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "4c20ebae76c89d4ee9a360a5b4d687792b9dd7a7d910f9de2dd350dda232ea6b",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C06_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "86d7465cde32cc90877286983131d1ff5030afb438f02ed243116218c2e005f9",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C07_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "a2ea0c3d94f1011e3831bef59adfc86a7e3b0b9132bf9aeb5bfa4e4dafb47a3a",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C07_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "3d9daf68f5951b745359309fee1f4ebd36723ae7a6c84c216cda6fb87bd8469d",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C08_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "172e1d5feb6b9c554bca4a97e1b46b16c4019a0af14cd4d964dd624754dc74f2",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C08_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "27fc29a10843ddcfd0e8e96188d7d05d33fdaf82e74cf5568a9e91ed3a7469bf",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C09_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "8e715e29d0a2d7b85ba79851ec090f5fe63d6f9c00c05c6e2786b6a26ab66b75",
+      "memory": "V2",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C09_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "6d5933e57914993383f1e9da706935e6330f9c06d774572272d0d3acb662ea8a",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C10_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "66933735118e9682257fbcdbe81ecc65081c5f68c95f2c710aa37088c3bf00ba",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C10_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "71c3e276499147a8d014ddec9b39391a29b8796578dc5c023eb2f52c17fdde0b",
+      "memory": "V3",
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C11_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "9a0d2f87eff10cd412ad88af51b9ea3096cedba240dc7b4428aa52a457faf7c5",
+      "memory": "V3",
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C11_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "e4ad47e86ad89006f38e0c3ce6c0e2ef1799931b5f0a2ad8c1a5edc811d60b0e",
+      "memory": null,
+      "skill": "evidence-based-comparison"
+    },
+    {
+      "key": "astra_C12_2_off",
+      "model": "gpt-6.3-astra",
+      "request": "6e8c9aca2a5d79461feefa42249a912c2f153b873f1be909c281257b37523819",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    },
+    {
+      "key": "astra_C12_2_hybrid",
+      "model": "gpt-6.3-astra",
+      "request": "6e8c9aca2a5d79461feefa42249a912c2f153b873f1be909c281257b37523819",
+      "memory": null,
+      "skill": "evidence-based-answering"
+    }
+  ]
+}

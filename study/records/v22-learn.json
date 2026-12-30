@@ -1,0 +1,107 @@
+{
+  "id": "Q9e9c26d183",
+  "question": "How does Wireshark’s Packet Range frame differ from the Packet Format frame when printing?",
+  "docs": [
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "5.8. Printing Packets Chapter 5. File Input, Output, And Printing Next 5.8. Printing Packets To print packets, select the File → Print…​ menu item. Wireshark will display the “Print” dialog box as shown below. It’s easy to waste paper doing this Printed output can contain lots of text, particularly if you print packet details and bytes. 5.8.1. The “Print” Dialog Box Figure 5.16. The “Print” dialog box The “Print” dialog box shows a preview area which shows the result of changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the",
+      "score": 0.22376870435034207
+    },
+    {
+      "id": "D384",
+      "title": "5.9. The “Packet Range” Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "excerpt": "“Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a range of packets, e.g., 5,10-15,20- will process the packet number five, the packets from packet number ten to fifteen (inclusive) and every packet from number twenty to the end of the capture. Remove ignored packets Don’t export or print ignored packets. See Section 6.11, “Ignoring Packets” . Prev Up Next 5.8. Printing Packets Home 5.10. The Packet Format Frame",
+      "score": 0.21951433933300124
+    },
+    {
+      "id": "D389",
+      "title": "5.10. The Packet Format Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketFormatSection.html",
+      "excerpt": "Export or print as if the “Packet Details” tree is in the “all collapsed” state. As displayed Export or print each packet as if its “Packet Details” tree were expanded in the same way as the most recently selected packet. All expanded Export or print as if the “Packet Details” tree is in the “all expanded” state. Packet Bytes Export or print the contents of the “Packet Bytes” pane. Include secondary data sources Export or print the contents of all tabs of “Packet Bytes” pane, each preceded by the tab label. When unchecked, export or print only the first tab, which contains the frame data directly from the capture file, and not the other tabs, which contain secondary data sources such as decrypted, reassembled, or aligned data. Include timestamp preamble Export or print each packet timestamp on a line before the “Packet Bytes” contents, using the time format from View",
+      "score": 0.15753739476468942
+    },
+    {
+      "id": "D438",
+      "title": "6.10. Marking Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkMarkPacketSection.html",
+      "excerpt": "6.10. Marking Packets Chapter 6. Working With Captured Packets Next 6.10. Marking Packets You can mark packets in the “Packet List” pane. A marked packet will be shown with black background, regardless of the coloring rules set. Marking a packet can be useful to find it later while analyzing in a large capture file. Marked packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. You can use packet marking to control the output of packets when saving, exporting, or printing. To do so, an option in the packet range is available, see Section 5.9, “The “Packet Range” Frame” . There are several ways to mark and unmark packets. From the Edit menu you can select from the following: Mark/Unmark Selected toggles the marked state of the current selection. This option is also available in the packet list",
+      "score": 0.15171340482154352
+    },
+    {
+      "id": "D203",
+      "title": "3.8. The “Go” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseGoMenuSection.html",
+      "excerpt": "3.8. The “Go” Menu Chapter 3. User Interface Next 3.8. The “Go” Menu The Wireshark Go menu contains the fields shown in Table 3.6, “Go menu items” . Figure 3.6. The “Go” Menu Table 3.6. Go menu items Menu Item Accelerator Description Go to Packet…​ Ctrl + G Bring up a window frame that allows you to specify a packet number, and then goes to that packet. See Section 6.9, “Go To A Specific Packet” for details. Go to Linked Packet Go to the corresponding packet of the currently selected protocol field (e.g., the reply corresponding to a request packet, or vice versa). If the selected field doesn’t correspond to a packet, this item is greyed out. Next Packet Ctrl + ↓ Move to the next packet in the list. This can be used to move to the next packet even if the packet list doesn’t have keyboard focus. Previous",
+      "score": 0.1412590590283296
+    }
+  ],
+  "elapsed": 8.9,
+  "result": {
+    "skill": "evidence-based-comparison",
+    "rule": "explicit",
+    "matched": "differ",
+    "lesson": null,
+    "memory_cues": [],
+    "model": "gpt-6.3-astra",
+    "text": "The Packet Range frame controls which packets are printed, such as displayed, captured, selected, marked, or manually specified packet ranges [D384]. The Packet Format frame controls what information is printed for each packet, such as the summary line [D379], packet details and their expansion level, and packet bytes [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1565,
+      "output": 69,
+      "total": 1634,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15280000,
+    "ms": 3793,
+    "method": "M3",
+    "validation": "valid",
+    "cited": [
+      "D384",
+      "D379",
+      "D389"
+    ],
+    "documents": [
+      "D379",
+      "D384",
+      "D389",
+      "D438",
+      "D203"
+    ]
+  },
+  "score": 1,
+  "feedback": "Correct. The strongest part is that each option is explained by what it changes, then backed by its own concrete examples. The range examples are in D384, while the format examples require both D379 and D389. Keep the separate evidence for each side.",
+  "update": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"compare\",\"differ\",\"changes\"],\"lesson\":\"State what each option changes, then pair its examples with evidence supporting that side of the comparison.\"}",
+    "finished": true,
+    "usage": {
+      "input": 480,
+      "output": 41,
+      "total": 521,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5480000,
+    "ms": 2504
+  },
+  "decision": [
+    "ADD",
+    "L1"
+  ],
+  "stored_memory": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "changes"
+      ],
+      "lesson": "State what each option changes, then pair its examples with evidence supporting that side of the comparison.",
+      "source": "Q9e9c26d183"
+    }
+  ]
+}

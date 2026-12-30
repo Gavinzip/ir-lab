@@ -1,0 +1,37 @@
+{
+  "request": "164e8550206471396183d0259a607a5fda9a7f15969e36bede421fa9cebe7aee",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Clear removes the display filter and shows all captured packets. Apply activates the filter entered in the toolbar, showing only packets that match its criteria.",
+    "finished": true,
+    "usage": {
+      "input": 62,
+      "output": 32,
+      "total": 94,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1776000,
+    "ms": 1663,
+    "attempts": [
+      {
+        "id": "0249513f2f804eaf8aa60c986cabc1f7",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 62,
+          "output": 32,
+          "total": 94,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -58824000,
+        "nanousd": 1776000,
+        "ms": 1654
+      }
+    ],
+    "request": "164e8550206471396183d0259a607a5fda9a7f15969e36bede421fa9cebe7aee"
+  }
+}

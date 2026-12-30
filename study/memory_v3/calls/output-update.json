@@ -1,0 +1,37 @@
+{
+  "request": "d68ef89ff8c8569cd284367acc944fcfeecd93622a3937b48775a164e368476e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"sources\":[\"B02\",\"B21\",\"B07\"],\"skill\":\"comparison\",\"lesson\":\"Verify each output role independently, cite selection and content claims separately, and abstain from generalizing beyond the evidence.\",\"apply_when\":\"contrasting components that select format or display output\",\"avoid_when\":\"only isolated actions suggest a broader component purpose\",\"keywords\":[\"output\",\"selection\",\"format\",\"display\",\"contents\",\"printed\",\"panes\",\"summary\"],\"avoid\":[\"shortcut\",\"operation\",\"prerequisite\",\"exception\"]}",
+    "finished": true,
+    "usage": {
+      "input": 910,
+      "output": 104,
+      "total": 1014,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 11440000,
+    "ms": 5171,
+    "attempts": [
+      {
+        "id": "3e886a131ff0483eac71a52fbbd45503",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 910,
+          "output": 104,
+          "total": 1014,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -81376000,
+        "nanousd": 11440000,
+        "ms": 5165
+      }
+    ],
+    "request": "d68ef89ff8c8569cd284367acc944fcfeecd93622a3937b48775a164e368476e"
+  }
+}

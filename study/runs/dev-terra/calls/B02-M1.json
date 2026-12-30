@@ -1,0 +1,37 @@
+{
+  "request": "591857d3aa603f3411bf757cdc718fbac2cdb1cee993ce31185bfae52d56de36",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet Range frame selects which packets to print, such as all packets, selected packets, marked packets, or a specified range.\n\nThe Packet Format frame selects what information to print for each packet, such as the summary line, protocol details, and packet bytes.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 108,
+      "total": 167,
+      "cached": 0,
+      "reasoning": 50
+    },
+    "nanousd": 599000,
+    "ms": 2439,
+    "attempts": [
+      {
+        "id": "0bcedce43a224d9eb69a1003156e2e16",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 108,
+          "total": 167,
+          "cached": 0,
+          "reasoning": 50
+        },
+        "held": 0,
+        "delta": -6969000,
+        "nanousd": 599000,
+        "ms": 2438
+      }
+    ],
+    "request": "591857d3aa603f3411bf757cdc718fbac2cdb1cee993ce31185bfae52d56de36"
+  }
+}

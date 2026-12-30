@@ -1,0 +1,37 @@
+{
+  "request": "1f1f4142e63178bb1d7c0afe786ef28104432dd1ab6e1a381b5ca9ae35efc433",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Print dialog: Cancel closes the dialog without printing [D379].\n\nMain window: You can customize its layout by changing preference settings [D168].",
+    "finished": true,
+    "usage": {
+      "input": 1476,
+      "output": 33,
+      "total": 1509,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1641000,
+    "ms": 1609,
+    "attempts": [
+      {
+        "id": "eb990e7407ac4ec891679fef9d3e0780",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1476,
+          "output": 33,
+          "total": 1509,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12374000,
+        "nanousd": 1641000,
+        "ms": 1586
+      }
+    ],
+    "request": "1f1f4142e63178bb1d7c0afe786ef28104432dd1ab6e1a381b5ca9ae35efc433"
+  }
+}

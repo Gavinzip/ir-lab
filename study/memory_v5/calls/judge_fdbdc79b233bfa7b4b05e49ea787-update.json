@@ -1,0 +1,37 @@
+{
+  "request": "9e1200b45fcf425e64f85f2a2792e7ca33965ef68b7830ad40055a529f1b1268",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt says the Edit menu handles configuration profiles, matching the answer.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1075,
+      "output": 31,
+      "total": 1106,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1230000,
+    "ms": 1778,
+    "attempts": [
+      {
+        "id": "ff56f053b6e644cc97104ead14218a3f",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1075,
+          "output": 31,
+          "total": 1106,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10881000,
+        "nanousd": 1230000,
+        "ms": 1755
+      }
+    ],
+    "request": "9e1200b45fcf425e64f85f2a2792e7ca33965ef68b7830ad40055a529f1b1268"
+  }
+}

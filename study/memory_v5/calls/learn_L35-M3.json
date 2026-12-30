@@ -1,0 +1,37 @@
+{
+  "request": "197b3f1516b2528252f71d8f67b07fcbb2802b758808e95f2748515e778c325a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It opens a dialog where you can create and edit capture filters, name them, and save them for future use. [D210]",
+    "finished": true,
+    "usage": {
+      "input": 1531,
+      "output": 31,
+      "total": 1562,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1686000,
+    "ms": 1490,
+    "attempts": [
+      {
+        "id": "8bfceb848a7843e0984f94d5a281b3d0",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1531,
+          "output": 31,
+          "total": 1562,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12660000,
+        "nanousd": 1686000,
+        "ms": 1474
+      }
+    ],
+    "request": "197b3f1516b2528252f71d8f67b07fcbb2802b758808e95f2748515e778c325a"
+  }
+}

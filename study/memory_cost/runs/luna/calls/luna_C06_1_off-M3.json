@@ -1,0 +1,37 @@
+{
+  "request": "1ea66ade905797239d436100206824131b8b29cbfb582bd46d20c1d2458dff90",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Marked packets appear with a black background despite coloring rules [D438]. In Packet Range, selecting “Marked packets” prints only marked packets [D384]. Their marked state is lost when the capture is closed [D438].\n\nIgnored packets appear with a white background and grey foreground despite coloring rules [D443]. Selecting “Remove ignored packets” excludes ignored packets from printing [D384]. Their ignored state is lost when the capture is closed [D443].",
+    "finished": true,
+    "usage": {
+      "input": 1542,
+      "output": 95,
+      "total": 1637,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 201700,
+    "ms": 1216,
+    "attempts": [
+      {
+        "id": "516dd32a332c439eace64045d41fb78b",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1542,
+          "output": 95,
+          "total": 1637,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1243600,
+        "nanousd": 201700,
+        "ms": 1206
+      }
+    ],
+    "request": "1ea66ade905797239d436100206824131b8b29cbfb582bd46d20c1d2458dff90"
+  }
+}

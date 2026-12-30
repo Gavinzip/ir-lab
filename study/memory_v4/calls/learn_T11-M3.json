@@ -1,0 +1,37 @@
+{
+  "request": "501dea735603777a21ef67109275452733bf95db0da652d544e6e972bba066ce",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Clicking Cancel applies the changes and closes the Capture Options dialog; it does not leave it open. [D310]",
+    "finished": true,
+    "usage": {
+      "input": 1555,
+      "output": 28,
+      "total": 1583,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1695000,
+    "ms": 1839,
+    "attempts": [
+      {
+        "id": "3b4e5084523843868e6ee14980970115",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1555,
+          "output": 28,
+          "total": 1583,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12633000,
+        "nanousd": 1695000,
+        "ms": 1808
+      }
+    ],
+    "request": "501dea735603777a21ef67109275452733bf95db0da652d544e6e972bba066ce"
+  }
+}

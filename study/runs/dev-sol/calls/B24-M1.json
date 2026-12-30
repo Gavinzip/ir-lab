@@ -1,0 +1,37 @@
+{
+  "request": "531b958e3d43ff4051d6615984e6a8975adee99f2aeb9a4e921c3ab87d9a3708",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "With one reference packet, Wireshark shifts every timestamp by the same amount so that the selected packet matches the time you specify. Packet spacing stays unchanged. With two reference packets, Wireshark adjusts both the offset and the time scale so that both packets match their specified times. This can correct clock drift, and it may change the intervals between packets.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 75,
+      "total": 135,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 870000,
+    "ms": 1697,
+    "attempts": [
+      {
+        "id": "937d640d78624249a6c59fa4e0c5597e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 75,
+          "total": 135,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14256000,
+        "nanousd": 870000,
+        "ms": 1694
+      }
+    ],
+    "request": "531b958e3d43ff4051d6615984e6a8975adee99f2aeb9a4e921c3ab87d9a3708"
+  }
+}

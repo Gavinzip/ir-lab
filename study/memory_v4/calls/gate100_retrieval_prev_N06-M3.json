@@ -1,0 +1,37 @@
+{
+  "request": "6961ba281bfcb5f0cd777faa527ad7624d992f6fe0cb3e721eeb9bcb15bb3cf6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "“Is present” is unary and needs no comparison value; it checks whether the selected field is present in a packet [D413]. Equality is binary and requires additional data, such as a value to match [D413].",
+    "finished": true,
+    "usage": {
+      "input": 1544,
+      "output": 49,
+      "total": 1593,
+      "cached": 1541,
+      "reasoning": 0
+    },
+    "nanousd": 325050,
+    "ms": 1752,
+    "attempts": [
+      {
+        "id": "069555067657489780c7e49d6c3c806b",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1544,
+          "output": 49,
+          "total": 1593,
+          "cached": 1541,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14370950,
+        "nanousd": 325050,
+        "ms": 1737
+      }
+    ],
+    "request": "6961ba281bfcb5f0cd777faa527ad7624d992f6fe0cb3e721eeb9bcb15bb3cf6"
+  }
+}

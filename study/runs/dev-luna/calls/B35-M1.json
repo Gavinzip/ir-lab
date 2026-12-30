@@ -1,0 +1,37 @@
+{
+  "request": "695759edfc0db7be7ba69fb5e4058151ad8caa5d216b792a5aa12d62b090bacc",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The number of packets in the capture.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 150,
+      "total": 208,
+      "cached": 0,
+      "reasoning": 136
+    },
+    "nanousd": 80800,
+    "ms": 3020,
+    "attempts": [
+      {
+        "id": "aba2917a6b614d3e9794feca195479a6",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 150,
+          "total": 208,
+          "cached": 0,
+          "reasoning": 136
+        },
+        "held": 0,
+        "delta": -674800,
+        "nanousd": 80800,
+        "ms": 3015
+      }
+    ],
+    "request": "695759edfc0db7be7ba69fb5e4058151ad8caa5d216b792a5aa12d62b090bacc"
+  }
+}

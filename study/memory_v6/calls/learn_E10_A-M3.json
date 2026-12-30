@@ -1,0 +1,37 @@
+{
+  "request": "d687161438b01da995ae4b266724de53bdcaf0d58a40f2382a81588dba1f5792",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The first column shows how each packet relates to the selected packet. In the guide’s DNS example, a rightward arrow marks the request, a leftward arrow marks the response, and a dashed line connects further packets treated as part of the same conversation because they use the same port numbers. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1288,
+      "output": 66,
+      "total": 1354,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1618000,
+    "ms": 1911,
+    "attempts": [
+      {
+        "id": "c28e5880a3014b4c90a09a88eb73d516",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1288,
+          "output": 66,
+          "total": 1354,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11582000,
+        "nanousd": 1618000,
+        "ms": 1872
+      }
+    ],
+    "request": "d687161438b01da995ae4b266724de53bdcaf0d58a40f2382a81588dba1f5792"
+  }
+}

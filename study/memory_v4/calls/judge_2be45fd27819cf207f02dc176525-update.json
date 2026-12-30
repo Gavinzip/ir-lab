@@ -1,0 +1,37 @@
+{
+  "request": "0ed32649352d8e4f884f3a183bc98d57ecb47ca8cc54b0891fd1f046a7177fcc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"All requested behavior and File Set detection mistakes are accurately stated and supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 873,
+      "output": 34,
+      "total": 907,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1043000,
+    "ms": 2085,
+    "attempts": [
+      {
+        "id": "3afc833f28eb46169fdcf4997b4a7feb",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 873,
+          "output": 34,
+          "total": 907,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10541000,
+        "nanousd": 1043000,
+        "ms": 2036
+      }
+    ],
+    "request": "0ed32649352d8e4f884f3a183bc98d57ecb47ca8cc54b0891fd1f046a7177fcc"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "b4b39885077ca0d917e7415daeb14227368b054977911c5f3ce7dde63568f85f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":0,\"supported\":1,\"note\":\"The answer omits that the inclusive range runs from the first marked packet through the last marked packet.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1432,
+      "output": 112,
+      "total": 1544,
+      "cached": 0,
+      "reasoning": 74
+    },
+    "nanousd": 1992000,
+    "ms": 3364,
+    "attempts": [
+      {
+        "id": "f6ce9da7b7034992ae057131c4c6a371",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1432,
+          "output": 112,
+          "total": 1544,
+          "cached": 0,
+          "reasoning": 74
+        },
+        "held": 0,
+        "delta": -11707000,
+        "nanousd": 1992000,
+        "ms": 3288
+      }
+    ],
+    "request": "b4b39885077ca0d917e7415daeb14227368b054977911c5f3ce7dde63568f85f"
+  }
+}

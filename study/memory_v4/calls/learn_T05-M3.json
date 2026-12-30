@@ -1,0 +1,37 @@
+{
+  "request": "a1fd98827a825de36ff6b393499fa681e3bb173a671be27b93166ef1e8401dbe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Remove ignored packets controls which packets are printed: it excludes packets marked as ignored [D384]. Each packet on a new page controls the layout: it puts each printed packet on a separate page [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1578,
+      "output": 46,
+      "total": 1624,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1808000,
+    "ms": 1715,
+    "attempts": [
+      {
+        "id": "568a562f169f48028dad3e953ed61386",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1578,
+          "output": 46,
+          "total": 1624,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12762000,
+        "nanousd": 1808000,
+        "ms": 1705
+      }
+    ],
+    "request": "a1fd98827a825de36ff6b393499fa681e3bb173a671be27b93166ef1e8401dbe"
+  }
+}

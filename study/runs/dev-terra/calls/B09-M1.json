@@ -1,0 +1,37 @@
+{
+  "request": "267e8497fa913a71dd517ce3f324daadfbad27b239e3bc45f690261e068f1811",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go Back selects the previously visited packet in your packet-selection history. Go Forward moves to the next packet in that history after you’ve gone back. These commands follow your viewing history, not the packets’ numerical order.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 94,
+      "total": 152,
+      "cached": 0,
+      "reasoning": 45
+    },
+    "nanousd": 528000,
+    "ms": 3898,
+    "attempts": [
+      {
+        "id": "932fd098f7b84d06838d36ecbfacd5ce",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 94,
+          "total": 152,
+          "cached": 0,
+          "reasoning": 45
+        },
+        "held": 0,
+        "delta": -7032000,
+        "nanousd": 528000,
+        "ms": 3895
+      }
+    ],
+    "request": "267e8497fa913a71dd517ce3f324daadfbad27b239e3bc45f690261e068f1811"
+  }
+}

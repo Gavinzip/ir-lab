@@ -1,0 +1,37 @@
+{
+  "request": "3811df2b11673ad1fc03a0b9bd8c161ae8be0031f854ef202cc708a365874fac",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "View → Main Toolbar can hide the main toolbar to free screen space for packet data. The toolbar provides quick access to frequently used menu items. [D254]",
+    "finished": true,
+    "usage": {
+      "input": 1662,
+      "output": 69,
+      "total": 1731,
+      "cached": 0,
+      "reasoning": 31
+    },
+    "nanousd": 2007000,
+    "ms": 1809,
+    "attempts": [
+      {
+        "id": "d68ef245c7e04f25afb9f201ef8ecac0",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1662,
+          "output": 69,
+          "total": 1731,
+          "cached": 0,
+          "reasoning": 31
+        },
+        "held": 0,
+        "delta": -12253000,
+        "nanousd": 2007000,
+        "ms": 1796
+      }
+    ],
+    "request": "3811df2b11673ad1fc03a0b9bd8c161ae8be0031f854ef202cc708a365874fac"
+  }
+}

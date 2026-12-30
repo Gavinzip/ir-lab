@@ -1,0 +1,37 @@
+{
+  "request": "0f90eee5db25152fe8b5775cab9a312dc356966355a73240a06448bee41e9c00",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"compare\",\"range\",\"format\"],\"lesson\":\"Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.\"}",
+    "finished": true,
+    "usage": {
+      "input": 467,
+      "output": 43,
+      "total": 510,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1364000,
+    "ms": 1406,
+    "attempts": [
+      {
+        "id": "7d8882f5a84049c0b43a05d6e7fcbdad",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 467,
+          "output": 43,
+          "total": 510,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -17522000,
+        "nanousd": 1364000,
+        "ms": 1404
+      }
+    ],
+    "request": "0f90eee5db25152fe8b5775cab9a312dc356966355a73240a06448bee41e9c00"
+  }
+}

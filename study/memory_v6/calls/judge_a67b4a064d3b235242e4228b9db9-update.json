@@ -1,0 +1,37 @@
+{
+  "request": "e1931c08376dec4ad384645f022a798513973e009789c27d9a1533af9e316283",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpts support the disk image container and both default capture formats.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1303,
+      "output": 30,
+      "total": 1333,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1453000,
+    "ms": 1716,
+    "attempts": [
+      {
+        "id": "07260619cc604844a48f6b05ab4e5058",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1303,
+          "output": 30,
+          "total": 1333,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11300000,
+        "nanousd": 1453000,
+        "ms": 1631
+      }
+    ],
+    "request": "e1931c08376dec4ad384645f022a798513973e009789c27d9a1533af9e316283"
+  }
+}

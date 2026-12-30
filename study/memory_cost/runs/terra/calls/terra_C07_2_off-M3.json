@@ -1,0 +1,37 @@
+{
+  "request": "6d18fd598cb447b95d569dadec2d8beef75ecccbecbd87d018d8127163f68de4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Now the filename order is Prefix_DateTime_NumberSuffix; prior to 4.4.0, it was Prefix_Number_DateTimeSuffix [D369].\n\nAll members must share the prefix and primary suffix, such as “test” and “.pcap”. An optional second compression suffix may vary if it is a type Wireshark can open [D369].\n\nWireshark scans the directory containing the currently loaded file for matching members [D369].",
+    "finished": true,
+    "usage": {
+      "input": 1284,
+      "output": 95,
+      "total": 1379,
+      "cached": 1281,
+      "reasoning": 0
+    },
+    "nanousd": 542050,
+    "ms": 2298,
+    "attempts": [
+      {
+        "id": "bea233e8cb0a4b5eaea304d8f6e955d2",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1284,
+          "output": 95,
+          "total": 1379,
+          "cached": 1281,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12661950,
+        "nanousd": 542050,
+        "ms": 2289
+      }
+    ],
+    "request": "6d18fd598cb447b95d569dadec2d8beef75ecccbecbd87d018d8127163f68de4"
+  }
+}

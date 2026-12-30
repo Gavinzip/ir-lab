@@ -1,0 +1,37 @@
+{
+  "request": "365e6dc3e85074731a35b1bd1249a9d40e978c5a5ca21e4ccfa16243e4c74e22",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Checked: Wireshark exports or prints all Packet Bytes tabs, each preceded by its tab label [D389].\nUnchecked: Wireshark exports or prints only the first tab, which contains the original frame data from the capture file. Secondary tabs, such as those containing decrypted, reassembled, or aligned data, are omitted [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1546,
+      "output": 73,
+      "total": 1619,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 3822000,
+    "ms": 1578,
+    "attempts": [
+      {
+        "id": "6a378807b8714176bb1b3377b06d55ed",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1546,
+          "output": 73,
+          "total": 1619,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -24964000,
+        "nanousd": 3822000,
+        "ms": 1573
+      }
+    ],
+    "request": "365e6dc3e85074731a35b1bd1249a9d40e978c5a5ca21e4ccfa16243e4c74e22"
+  }
+}

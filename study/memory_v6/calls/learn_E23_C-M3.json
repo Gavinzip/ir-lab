@@ -1,0 +1,37 @@
+{
+  "request": "99ef090fccae9ca6d3bd3ad44e15622e196c1c84db494324068c45690be028ce",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Read filter field specifies a filter used when opening the file to exclude types of traffic, which can be useful for large captures. It uses display-filter syntax. The field turns green for a valid filter string and red for an invalid one. [D349]",
+    "finished": true,
+    "usage": {
+      "input": 1419,
+      "output": 56,
+      "total": 1475,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1699000,
+    "ms": 1625,
+    "attempts": [
+      {
+        "id": "fa4464cc3ec742539a16d0e6e60c2a83",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1419,
+          "output": 56,
+          "total": 1475,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12244000,
+        "nanousd": 1699000,
+        "ms": 1566
+      }
+    ],
+    "request": "99ef090fccae9ca6d3bd3ad44e15622e196c1c84db494324068c45690be028ce"
+  }
+}

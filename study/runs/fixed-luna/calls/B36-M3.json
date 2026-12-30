@@ -1,0 +1,37 @@
+{
+  "request": "39fbe648ebad3470456ab9efa4f29340105c383c3377e38e8e368f1addcfb25f",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "When checked, it exports or prints the contents of every Packet Bytes tab, each preceded by its tab label [D389]. When unchecked, it exports or prints only the first tab—the frame data from the capture file—and omits secondary-source tabs, such as decrypted, reassembled, or aligned data [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1571,
+      "output": 68,
+      "total": 1639,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 191100,
+    "ms": 833,
+    "attempts": [
+      {
+        "id": "8f58de65737d4889b9353b62ea5a9ed3",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1571,
+          "output": 68,
+          "total": 1639,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1261900,
+        "nanousd": 191100,
+        "ms": 827
+      }
+    ],
+    "request": "39fbe648ebad3470456ab9efa4f29340105c383c3377e38e8e368f1addcfb25f"
+  }
+}

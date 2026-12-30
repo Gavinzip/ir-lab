@@ -1,0 +1,37 @@
+{
+  "request": "876fe4848ac6a5402675cc3408b73faa2888efe1c64c0504e152552d39c30201",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Wireshark core development team handles ongoing development and maintenance, including fixing bugs and adding new features.",
+    "finished": true,
+    "usage": {
+      "input": 62,
+      "output": 41,
+      "total": 103,
+      "cached": 0,
+      "reasoning": 14
+    },
+    "nanousd": 2136000,
+    "ms": 2164,
+    "attempts": [
+      {
+        "id": "805eadffeec344d8aad0eee4c43fde8c",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 62,
+          "output": 41,
+          "total": 103,
+          "cached": 0,
+          "reasoning": 14
+        },
+        "held": 0,
+        "delta": -58664000,
+        "nanousd": 2136000,
+        "ms": 2156
+      }
+    ],
+    "request": "876fe4848ac6a5402675cc3408b73faa2888efe1c64c0504e152552d39c30201"
+  }
+}

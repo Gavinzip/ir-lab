@@ -1,0 +1,37 @@
+{
+  "request": "13f25ffca50fa004ba9b889827ebe4f30542038afee081b1f1d631f7a147aa79",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states which columns remain visible and what the renamed menu item does.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1069,
+      "output": 32,
+      "total": 1101,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1229000,
+    "ms": 1640,
+    "attempts": [
+      {
+        "id": "52a78f0becfc4cb68940a4000fe0f5f4",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1069,
+          "output": 32,
+          "total": 1101,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10786000,
+        "nanousd": 1229000,
+        "ms": 1623
+      }
+    ],
+    "request": "13f25ffca50fa004ba9b889827ebe4f30542038afee081b1f1d631f7a147aa79"
+  }
+}

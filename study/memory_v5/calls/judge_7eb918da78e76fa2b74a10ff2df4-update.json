@@ -1,0 +1,37 @@
+{
+  "request": "a3b09e0b1f718e4c2e330a3e24a45d1e68408ea6726997a2136c500f82ceeab6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes both outputs, the timestamp placement, and the selected time format.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1338,
+      "output": 33,
+      "total": 1371,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1503000,
+    "ms": 1603,
+    "attempts": [
+      {
+        "id": "90acce9e85ff484795b212ccd2c2216f",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1338,
+          "output": 33,
+          "total": 1371,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11964000,
+        "nanousd": 1503000,
+        "ms": 1591
+      }
+    ],
+    "request": "a3b09e0b1f718e4c2e330a3e24a45d1e68408ea6726997a2136c500f82ceeab6"
+  }
+}

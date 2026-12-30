@@ -1,0 +1,37 @@
+{
+  "request": "84430f90304a6c35af3fe9da8e136a949c9983daef00a2ee14d2034aa71db855",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Packet Details pane uses square brackets for Wireshark-generated protocol information not present in the captured data, such as response times and checksum validation [D269]. On the statusbar, parentheses contain the display filter field for the selected protocol item, such as “ipv6.src” [D285].",
+    "finished": true,
+    "usage": {
+      "input": 1628,
+      "output": 64,
+      "total": 1692,
+      "cached": 1625,
+      "reasoning": 0
+    },
+    "nanousd": 404250,
+    "ms": 1820,
+    "attempts": [
+      {
+        "id": "a4aefd7b24644c8c9819f0e1feddbf50",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1628,
+          "output": 64,
+          "total": 1692,
+          "cached": 1625,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14026750,
+        "nanousd": 404250,
+        "ms": 1804
+      }
+    ],
+    "request": "84430f90304a6c35af3fe9da8e136a949c9983daef00a2ee14d2034aa71db855"
+  }
+}

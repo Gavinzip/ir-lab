@@ -1,0 +1,37 @@
+{
+  "request": "beb061178e2bc6e7a3744b7bb8b20bcbcd7bc53d329a62eba6d199d0a8d70f84",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"frequency\",\"range\",\"units\"],\"lesson\":\"Check both endpoints and the unit of a frequency range, and preserve wording that marks it as typical rather than guaranteed.\"}",
+    "finished": true,
+    "usage": {
+      "input": 452,
+      "output": 44,
+      "total": 496,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1344000,
+    "ms": 1908,
+    "attempts": [
+      {
+        "id": "9eb62b0a379f4c63a8d4744ae1371bc9",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 452,
+          "output": 44,
+          "total": 496,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -17266000,
+        "nanousd": 1344000,
+        "ms": 1906
+      }
+    ],
+    "request": "beb061178e2bc6e7a3744b7bb8b20bcbcd7bc53d329a62eba6d199d0a8d70f84"
+  }
+}

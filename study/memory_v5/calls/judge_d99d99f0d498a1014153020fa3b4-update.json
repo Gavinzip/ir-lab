@@ -1,0 +1,37 @@
+{
+  "request": "f051087e665f5201c112ee50636aca33cb1846ae0975534bfaa07e62140a6267",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately identifies the separator and group name, both supported by D259.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1337,
+      "output": 32,
+      "total": 1369,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1497000,
+    "ms": 1836,
+    "attempts": [
+      {
+        "id": "230a0d0dc3324f5abb1bba603e75d9ac",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1337,
+          "output": 32,
+          "total": 1369,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11838000,
+        "nanousd": 1497000,
+        "ms": 1814
+      }
+    ],
+    "request": "f051087e665f5201c112ee50636aca33cb1846ae0975534bfaa07e62140a6267"
+  }
+}

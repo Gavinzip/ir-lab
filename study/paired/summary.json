@@ -1,0 +1,633 @@
+{
+  "selection": {
+    "off": {
+      "counts": {
+        "selected": 0,
+        "applicable": 0,
+        "missed": 7,
+        "wrong": 0,
+        "exact": 5
+      },
+      "rows": [
+        {
+          "id": "P01",
+          "target": "state",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P02",
+          "target": "scope",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P03",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P04",
+          "target": "state",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P05",
+          "target": "scope",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P06",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P07",
+          "target": "state",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P08",
+          "target": "scope",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P09",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P10",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P11",
+          "target": "state",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P12",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        }
+      ]
+    },
+    "legacy": {
+      "counts": {
+        "selected": 7,
+        "applicable": 2,
+        "missed": 5,
+        "wrong": 5,
+        "exact": 4
+      },
+      "rows": [
+        {
+          "id": "P01",
+          "target": "state",
+          "got": "state",
+          "signals": [
+            "compare"
+          ]
+        },
+        {
+          "id": "P02",
+          "target": "scope",
+          "got": "scope",
+          "signals": [
+            "compare",
+            "format",
+            "range"
+          ]
+        },
+        {
+          "id": "P03",
+          "target": "none",
+          "got": "state",
+          "signals": [
+            "compare"
+          ]
+        },
+        {
+          "id": "P04",
+          "target": "state",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P05",
+          "target": "scope",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P06",
+          "target": "none",
+          "got": "state",
+          "signals": [
+            "compare"
+          ]
+        },
+        {
+          "id": "P07",
+          "target": "state",
+          "got": "scope",
+          "signals": [
+            "compare",
+            "differ"
+          ]
+        },
+        {
+          "id": "P08",
+          "target": "scope",
+          "got": "state",
+          "signals": [
+            "compare"
+          ]
+        },
+        {
+          "id": "P09",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P10",
+          "target": "none",
+          "got": "scope",
+          "signals": [
+            "compare",
+            "format",
+            "range"
+          ]
+        },
+        {
+          "id": "P11",
+          "target": "state",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P12",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        }
+      ]
+    },
+    "context": {
+      "counts": {
+        "selected": 8,
+        "applicable": 7,
+        "missed": 0,
+        "wrong": 1,
+        "exact": 11
+      },
+      "rows": [
+        {
+          "id": "P01",
+          "target": "state",
+          "got": "state",
+          "signals": [
+            "apply",
+            "effect",
+            "prepare",
+            "string"
+          ]
+        },
+        {
+          "id": "P02",
+          "target": "scope",
+          "got": "scope",
+          "signals": [
+            "format",
+            "include",
+            "marked",
+            "range",
+            "summary"
+          ]
+        },
+        {
+          "id": "P03",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P04",
+          "target": "state",
+          "got": "state",
+          "signals": [
+            "activate",
+            "apply",
+            "editing",
+            "immediately",
+            "input"
+          ]
+        },
+        {
+          "id": "P05",
+          "target": "scope",
+          "got": "scope",
+          "signals": [
+            "contents",
+            "details",
+            "include",
+            "restrict",
+            "selected"
+          ]
+        },
+        {
+          "id": "P06",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P07",
+          "target": "state",
+          "got": "state",
+          "signals": [
+            "application",
+            "edit",
+            "immediate",
+            "typing"
+          ]
+        },
+        {
+          "id": "P08",
+          "target": "scope",
+          "got": "scope",
+          "signals": [
+            "bytes",
+            "selected",
+            "visible"
+          ]
+        },
+        {
+          "id": "P09",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        },
+        {
+          "id": "P10",
+          "target": "none",
+          "got": "scope",
+          "signals": [
+            "format",
+            "range"
+          ]
+        },
+        {
+          "id": "P11",
+          "target": "state",
+          "got": "state",
+          "signals": [
+            "applied",
+            "immediately",
+            "prepare",
+            "string"
+          ]
+        },
+        {
+          "id": "P12",
+          "target": "none",
+          "got": "none",
+          "signals": []
+        }
+      ]
+    }
+  },
+  "held": [
+    {
+      "id": "H01",
+      "same_input": false,
+      "input_delta": 25,
+      "output_delta": 0,
+      "original": true,
+      "context": false,
+      "same_text": true,
+      "extra": 25,
+      "applicable": 0
+    },
+    {
+      "id": "H02",
+      "same_input": true,
+      "input_delta": 0,
+      "output_delta": -6,
+      "original": false,
+      "context": false,
+      "same_text": false,
+      "extra": -6,
+      "applicable": null
+    },
+    {
+      "id": "H03",
+      "same_input": false,
+      "input_delta": 25,
+      "output_delta": 0,
+      "original": true,
+      "context": false,
+      "same_text": true,
+      "extra": 25,
+      "applicable": 0
+    },
+    {
+      "id": "H04",
+      "same_input": false,
+      "input_delta": 25,
+      "output_delta": 0,
+      "original": true,
+      "context": false,
+      "same_text": true,
+      "extra": 25,
+      "applicable": 0
+    }
+  ],
+  "exploratory": {
+    "dev": {
+      "total": 40,
+      "hits": {
+        "off": [],
+        "legacy": [
+          {
+            "id": "B02",
+            "source": "Q3273ee3136",
+            "signals": [
+              "compare",
+              "differ",
+              "format",
+              "range"
+            ]
+          },
+          {
+            "id": "B05",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B07",
+            "source": "A01",
+            "signals": [
+              "compare",
+              "each"
+            ]
+          },
+          {
+            "id": "B09",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B12",
+            "source": "Q3273ee3136",
+            "signals": [
+              "compare",
+              "differ"
+            ]
+          },
+          {
+            "id": "B15",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B18",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B20",
+            "source": "Q3273ee3136",
+            "signals": [
+              "range"
+            ]
+          },
+          {
+            "id": "B21",
+            "source": "A01",
+            "signals": [
+              "compare",
+              "each"
+            ]
+          },
+          {
+            "id": "B24",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B26",
+            "source": "Q3273ee3136",
+            "signals": [
+              "format"
+            ]
+          },
+          {
+            "id": "B27",
+            "source": "A01",
+            "signals": [
+              "compare",
+              "each"
+            ]
+          },
+          {
+            "id": "B30",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B33",
+            "source": "Q3273ee3136",
+            "signals": [
+              "compare",
+              "differ"
+            ]
+          },
+          {
+            "id": "B34",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "B36",
+            "source": "A01",
+            "signals": [
+              "changes",
+              "compare"
+            ]
+          },
+          {
+            "id": "B40",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          }
+        ],
+        "context": [
+          {
+            "id": "B02",
+            "source": "Q3273ee3136",
+            "signals": [
+              "format",
+              "range"
+            ]
+          },
+          {
+            "id": "B36",
+            "source": "Q3273ee3136",
+            "signals": [
+              "format",
+              "include"
+            ]
+          }
+        ]
+      }
+    },
+    "independent": {
+      "total": 24,
+      "hits": {
+        "off": [],
+        "legacy": [
+          {
+            "id": "I02",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "I06",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "I09",
+            "source": "A01",
+            "signals": [
+              "compare",
+              "each"
+            ]
+          },
+          {
+            "id": "I13",
+            "source": "Q3273ee3136",
+            "signals": [
+              "compare",
+              "differ",
+              "range"
+            ]
+          },
+          {
+            "id": "I15",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "I17",
+            "source": "Q3273ee3136",
+            "signals": [
+              "compare",
+              "differ"
+            ]
+          },
+          {
+            "id": "I19",
+            "source": "Q3273ee3136",
+            "signals": [
+              "format"
+            ]
+          },
+          {
+            "id": "I20",
+            "source": "A01",
+            "signals": [
+              "compare"
+            ]
+          },
+          {
+            "id": "I23",
+            "source": "Q3273ee3136",
+            "signals": [
+              "compare",
+              "differ"
+            ]
+          }
+        ],
+        "context": []
+      }
+    }
+  },
+  "observed": 72,
+  "answers": {
+    "off": {
+      "correct": 16,
+      "grounded": 12,
+      "both": 6,
+      "abstain": 12,
+      "tokens": 38384,
+      "nanousd": 179989200,
+      "up": 0,
+      "tie": 20,
+      "down": 0,
+      "same_input_change": 0,
+      "attempts": 24
+    },
+    "legacy": {
+      "correct": 16,
+      "grounded": 12,
+      "both": 6,
+      "abstain": 12,
+      "tokens": 38714,
+      "nanousd": 181246400,
+      "up": 0,
+      "tie": 20,
+      "down": 0,
+      "same_input_change": 0,
+      "attempts": 24
+    },
+    "context": {
+      "correct": 16,
+      "grounded": 12,
+      "both": 6,
+      "abstain": 12,
+      "tokens": 38766,
+      "nanousd": 180521200,
+      "up": 0,
+      "tie": 20,
+      "down": 0,
+      "same_input_change": 0,
+      "attempts": 24
+    }
+  }
+}

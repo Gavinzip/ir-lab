@@ -1,0 +1,37 @@
+{
+  "request": "8e119c064998e56111d1369f6829bf3dad2eef4d692db12907ce349b79a48eeb",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Wireshark can be launched from your shell or your window manager. [D161]",
+    "finished": true,
+    "usage": {
+      "input": 1419,
+      "output": 22,
+      "total": 1441,
+      "cached": 1416,
+      "reasoning": 0
+    },
+    "nanousd": 25460,
+    "ms": 780,
+    "attempts": [
+      {
+        "id": "24256edf8ce94bdd9153716055d71c57",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1419,
+          "output": 22,
+          "total": 1441,
+          "cached": 1416,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1345840,
+        "nanousd": 25460,
+        "ms": 776
+      }
+    ],
+    "request": "8e119c064998e56111d1369f6829bf3dad2eef4d692db12907ce349b79a48eeb"
+  }
+}

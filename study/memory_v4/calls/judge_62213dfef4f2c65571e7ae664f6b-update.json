@@ -1,0 +1,37 @@
+{
+  "request": "06a79cf9c6f425aea8210f9c7ac33859d189b75f818ec814ab29d75e3dbd4fd8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both shortcuts and their shared Find Packet search settings are accurately supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1010,
+      "output": 33,
+      "total": 1043,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1175000,
+    "ms": 1801,
+    "attempts": [
+      {
+        "id": "f404d8e53eb24e0ca696c083d9a26a25",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1010,
+          "output": 33,
+          "total": 1043,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10763000,
+        "nanousd": 1175000,
+        "ms": 1772
+      }
+    ],
+    "request": "06a79cf9c6f425aea8210f9c7ac33859d189b75f818ec814ab29d75e3dbd4fd8"
+  }
+}

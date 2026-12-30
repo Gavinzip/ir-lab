@@ -1,0 +1,37 @@
+{
+  "request": "f0f37f9f0d43451353d589264a57de5046a123c974b745dbe69d177a6cf9afe3",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Packet Range frame controls which packets are printed, such as displayed, captured, selected, marked, or manually specified ranges of packets [D384]. The Packet Format frame controls what information is printed for each packet, including summary lines [D379], packet details and their expansion level, packet bytes, and optional timestamps [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1559,
+      "output": 71,
+      "total": 1630,
+      "cached": 1244,
+      "reasoning": 0
+    },
+    "nanousd": 5857600,
+    "ms": 2613,
+    "attempts": [
+      {
+        "id": "5fb0428a56074ee79d3b57e9910b1a2f",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1559,
+          "output": 71,
+          "total": 1630,
+          "cached": 1244,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -108566400,
+        "nanousd": 5857600,
+        "ms": 2611
+      }
+    ],
+    "request": "f0f37f9f0d43451353d589264a57de5046a123c974b745dbe69d177a6cf9afe3"
+  }
+}

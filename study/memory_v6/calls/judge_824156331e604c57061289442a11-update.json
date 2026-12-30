@@ -1,0 +1,37 @@
+{
+  "request": "bc02de23f6c3eae7412f55b8d9242cf713d30432a6784fee1fb14e7f9a73f6fa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the temporary and persistent controls and the setting’s storage location.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1184,
+      "output": 32,
+      "total": 1216,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1344000,
+    "ms": 1631,
+    "attempts": [
+      {
+        "id": "ce851805f3ef4eeeadce6213482ff901",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1184,
+          "output": 32,
+          "total": 1216,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11711000,
+        "nanousd": 1344000,
+        "ms": 1601
+      }
+    ],
+    "request": "bc02de23f6c3eae7412f55b8d9242cf713d30432a6784fee1fb14e7f9a73f6fa"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "b9706174dea61713d048a0c55986b95d4cb10723e42bed1e9df5cfe729d5d1d2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the toggle and how Wireshark treats ignored packets, both supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1082,
+      "output": 38,
+      "total": 1120,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1272000,
+    "ms": 1395,
+    "attempts": [
+      {
+        "id": "b53bb0b70ae542708895dbd81345b15b",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1082,
+          "output": 38,
+          "total": 1120,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10991000,
+        "nanousd": 1272000,
+        "ms": 1382
+      }
+    ],
+    "request": "b9706174dea61713d048a0c55986b95d4cb10723e42bed1e9df5cfe729d5d1d2"
+  }
+}

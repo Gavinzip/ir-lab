@@ -1,0 +1,37 @@
+{
+  "request": "12c6609f30ae2cc4f77658c68a36432d1a987f8045449937e7419f0ef4a3bcc8",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Go Back returns to the previously selected packet in your navigation history. Go Forward moves to the next packet in that history after you’ve gone back. They navigate selection history, not packet order.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 142,
+      "total": 200,
+      "cached": 0,
+      "reasoning": 98
+    },
+    "nanousd": 76800,
+    "ms": 1432,
+    "attempts": [
+      {
+        "id": "106ce1bf9386455286f7d53e3de0d798",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 142,
+          "total": 200,
+          "cached": 0,
+          "reasoning": 98
+        },
+        "held": 0,
+        "delta": -678900,
+        "nanousd": 76800,
+        "ms": 1430
+      }
+    ],
+    "request": "12c6609f30ae2cc4f77658c68a36432d1a987f8045449937e7419f0ef4a3bcc8"
+  }
+}

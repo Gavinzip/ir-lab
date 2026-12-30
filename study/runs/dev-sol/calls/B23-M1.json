@@ -1,0 +1,37 @@
+{
+  "request": "5548595d732d3ed167c4b7b15ebfd9c493a7df3f5a6103e2e3855972e3271f10",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The screenshots may show a different Wireshark version, operating system, or display theme. Your settings can also change the layout, and the network interfaces listed depend on your device. Even if the screen looks different, the basic steps—choosing an interface and starting a capture—are usually the same.",
+    "finished": true,
+    "usage": {
+      "input": 57,
+      "output": 65,
+      "total": 122,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 764000,
+    "ms": 1572,
+    "attempts": [
+      {
+        "id": "645b1f0ba8464f8e98444acb348b3e71",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 57,
+          "output": 65,
+          "total": 122,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14346000,
+        "nanousd": 764000,
+        "ms": 1568
+      }
+    ],
+    "request": "5548595d732d3ed167c4b7b15ebfd9c493a7df3f5a6103e2e3855972e3271f10"
+  }
+}

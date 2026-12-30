@@ -1,0 +1,37 @@
+{
+  "request": "7daca99ab4a925306df68a40ac2d1d016e81f3d2f0dd4087632383af9d7bf416",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Edit → Find Packet opens a toolbar for finding packets in captured data or a previously saved capture file. [D428]",
+    "finished": true,
+    "usage": {
+      "input": 1538,
+      "output": 28,
+      "total": 1566,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1678000,
+    "ms": 1689,
+    "attempts": [
+      {
+        "id": "c4097202b9874246846472c431dc7bf7",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1538,
+          "output": 28,
+          "total": 1566,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12145000,
+        "nanousd": 1678000,
+        "ms": 1636
+      }
+    ],
+    "request": "7daca99ab4a925306df68a40ac2d1d016e81f3d2f0dd4087632383af9d7bf416"
+  }
+}

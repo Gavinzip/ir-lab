@@ -1,0 +1,37 @@
+{
+  "request": "de7888948fbbd6042dd9d9171481ac51f4f6ad27928fe245e1cdf55792fec37b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Export Specified Packets writes all or some packets from the current capture file to a file [D182]. File Set → Next File instead moves to the next file in the set, closing the current file and opening the next one [D369]. It is unavailable if the current file is not in a file set or is the last file in the set [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1435,
+      "output": 79,
+      "total": 1514,
+      "cached": 1432,
+      "reasoning": 0
+    },
+    "nanousd": 469600,
+    "ms": 2568,
+    "attempts": [
+      {
+        "id": "247a9509b3d44bfdab07308f3d9639db",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1435,
+          "output": 79,
+          "total": 1514,
+          "cached": 1432,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13140400,
+        "nanousd": 469600,
+        "ms": 2546
+      }
+    ],
+    "request": "de7888948fbbd6042dd9d9171481ac51f4f6ad27928fe245e1cdf55792fec37b"
+  }
+}

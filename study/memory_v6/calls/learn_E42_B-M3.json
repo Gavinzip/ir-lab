@@ -1,0 +1,37 @@
+{
+  "request": "39536648ef9454424b7d24d6616a2183a4480866712089bec19960d54df30d5e",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "If the syntax check fails, the entry field’s background turns red [D428].",
+    "finished": true,
+    "usage": {
+      "input": 1421,
+      "output": 21,
+      "total": 1442,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1526000,
+    "ms": 1214,
+    "attempts": [
+      {
+        "id": "60398aebca6143d2a749e05eea869256",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1421,
+          "output": 21,
+          "total": 1442,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12359000,
+        "nanousd": 1526000,
+        "ms": 1187
+      }
+    ],
+    "request": "39536648ef9454424b7d24d6616a2183a4480866712089bec19960d54df30d5e"
+  }
+}

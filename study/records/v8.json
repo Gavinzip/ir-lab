@@ -1,0 +1,1009 @@
+{
+  "summary": {
+    "literal": {
+      "n": 40,
+      "eligible": 23,
+      "hits": 8,
+      "correct": 7,
+      "errors": [
+        "B37"
+      ],
+      "missed": [
+        "B02",
+        "B03",
+        "B05",
+        "B11",
+        "B12",
+        "B14",
+        "B17",
+        "B18",
+        "B20",
+        "B21",
+        "B24",
+        "B27",
+        "B31",
+        "B33",
+        "B36"
+      ],
+      "precision": 0.875,
+      "coverage": 0.30434782608695654
+    },
+    "comparison": {
+      "n": 40,
+      "eligible": 23,
+      "hits": 17,
+      "correct": 16,
+      "errors": [
+        "B37"
+      ],
+      "missed": [
+        "B03",
+        "B11",
+        "B14",
+        "B17",
+        "B20",
+        "B31"
+      ],
+      "precision": 0.9411764705882353,
+      "coverage": 0.6956521739130435
+    },
+    "task": {
+      "n": 40,
+      "eligible": 23,
+      "hits": 19,
+      "correct": 19,
+      "errors": [],
+      "missed": [
+        "B14",
+        "B17",
+        "B20",
+        "B37"
+      ],
+      "precision": 1.0,
+      "coverage": 0.8260869565217391
+    }
+  },
+  "items": [
+    {
+      "id": "B01",
+      "allowed": [],
+      "reason": "文件格式轉換者",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B02",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "兩種框架的功能差別",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B03",
+      "allowed": [
+        "L3"
+      ],
+      "reason": "有地點和年份限定的數量",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [
+          "number"
+        ],
+        "selected": "L3",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B04",
+      "allowed": [
+        "L1",
+        "L3"
+      ],
+      "reason": "釋出週期",
+      "literal": {
+        "cues": [
+          "released"
+        ],
+        "selected": "L1",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "released"
+        ],
+        "selected": "L1",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "released"
+        ],
+        "selected": "L1",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B05",
+      "allowed": [
+        "L2",
+        "L3"
+      ],
+      "reason": "以月份比較支援長度",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B06",
+      "allowed": [],
+      "reason": "讀者及涵蓋程度",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B07",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "各工具列用途",
+      "literal": {
+        "cues": [
+          "versus"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "compare",
+          "versus"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare",
+          "versus"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B08",
+      "allowed": [],
+      "reason": "兩個角色的姓名",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B09",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "歷史前後移動",
+      "literal": {
+        "cues": [
+          "difference"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "compare",
+          "difference"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare",
+          "difference"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B10",
+      "allowed": [],
+      "reason": "要求列舉兩種環境而非估算數量",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B11",
+      "allowed": [
+        "L3"
+      ],
+      "reason": "窗格總數",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [
+          "number"
+        ],
+        "selected": "L3",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B12",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "平台間位置",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B13",
+      "allowed": [],
+      "reason": "預設介面的行為",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B14",
+      "allowed": [
+        "L1"
+      ],
+      "reason": "特定功能鍵代號",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B15",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "兩平台副檔名與簽署者",
+      "literal": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B16",
+      "allowed": [],
+      "reason": "工具列位置",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B17",
+      "allowed": [
+        "L3"
+      ],
+      "reason": "經費數字",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B18",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "兩種檔案操作",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B19",
+      "allowed": [],
+      "reason": "狀態列位置",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B20",
+      "allowed": [
+        "L3"
+      ],
+      "reason": "範圍上下界",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B21",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "清單與圖解",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B22",
+      "allowed": [],
+      "reason": "對話框控制項",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B23",
+      "allowed": [],
+      "reason": "說明畫面不同的原因",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B24",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "一筆與兩筆參考時間",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B25",
+      "allowed": [],
+      "reason": "詢問得獎者而非日期",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B26",
+      "allowed": [],
+      "reason": "暫存格式",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B27",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "列印內容差異",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B28",
+      "allowed": [],
+      "reason": "停用狀態條件",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B29",
+      "allowed": [],
+      "reason": "人名",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B30",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "兩套程式的列表",
+      "literal": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B31",
+      "allowed": [
+        "L3"
+      ],
+      "reason": "計算方法數",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [
+          "number"
+        ],
+        "selected": "L3",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B32",
+      "allowed": [],
+      "reason": "自訂限制",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B33",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "鍵盤用途的對照",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B34",
+      "allowed": [
+        "L2",
+        "L3"
+      ],
+      "reason": "依期間比較使用人數",
+      "literal": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B35",
+      "allowed": [],
+      "reason": "缺失欄位的含義",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B36",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "選項開關前後",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    },
+    {
+      "id": "B37",
+      "allowed": [
+        "L1"
+      ],
+      "reason": "特定出版品編號",
+      "literal": {
+        "cues": [
+          "exact"
+        ],
+        "selected": "L3",
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [
+          "exact"
+        ],
+        "selected": "L3",
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B38",
+      "allowed": [],
+      "reason": "無匹配",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B39",
+      "allowed": [],
+      "reason": "缺少記憶體的後果",
+      "literal": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "comparison": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      },
+      "task": {
+        "cues": [],
+        "selected": null,
+        "relevant": false
+      }
+    },
+    {
+      "id": "B40",
+      "allowed": [
+        "L2"
+      ],
+      "reason": "預設與特定場域對照",
+      "literal": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "comparison": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      },
+      "task": {
+        "cues": [
+          "compare"
+        ],
+        "selected": "L2",
+        "relevant": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request": "d211b4e7d4a4f35486a8b2ff65ec62ab0f99784eb76bd98e180b6386d8f900a3",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "File Open lets you browse for and open a file. Open Recent provides a list of recently opened files for quick access.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 28,
+      "total": 84,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 19600,
+    "ms": 616,
+    "attempts": [
+      {
+        "id": "f7df69ffcf284a8e947a92b2fe3d2ea1",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 28,
+          "total": 84,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -735000,
+        "nanousd": 19600,
+        "ms": 613
+      }
+    ],
+    "request": "d211b4e7d4a4f35486a8b2ff65ec62ab0f99784eb76bd98e180b6386d8f900a3"
+  }
+}

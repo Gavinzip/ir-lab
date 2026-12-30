@@ -1,0 +1,37 @@
+{
+  "request": "37945ba536b3ea748b04ca5ac2e845d08efb7951ebad370a5648ecb8aa7e4e42",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states both timestamps and the final line’s directory information, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1125,
+      "output": 37,
+      "total": 1162,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1310000,
+    "ms": 1748,
+    "attempts": [
+      {
+        "id": "9a678b5881194ed7a1966a5b229cd59a",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1125,
+          "output": 37,
+          "total": 1162,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11095000,
+        "nanousd": 1310000,
+        "ms": 1737
+      }
+    ],
+    "request": "37945ba536b3ea748b04ca5ac2e845d08efb7951ebad370a5648ecb8aa7e4e42"
+  }
+}

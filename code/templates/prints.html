@@ -1,0 +1,43 @@
+{# Seven original, clipped relief prints in the same 342 × 200 press. #}
+<g class="print wave" stroke="currentColor" fill="none" stroke-width="1.45">
+  {% for i in range(35) %}<path d="M98 {{233+i*2.4}} C177 {{238+i*2.6}} 183 {{117+i*5.4}} 256 {{225+i*2.9}} S362 {{176+i*3.7}} 449 {{184+i*3.8}}"/>{% endfor %}
+  <circle cx="347" cy="196" r="11" fill="#ff6639" stroke="none"/>
+</g>
+<g class="print peaks">
+  <circle cx="318" cy="209" r="42" fill="#ff6840"/>
+  <path fill="#92d3ee" d="M98 304 206 199 252 245 286 218 340 268 412 205 458 251V365H98Z"/>
+  <path fill="#2441bd" d="M91 293 160 239 185 265 275 175 453 344V368H91Z"/>
+  <path fill="#fffae7" d="M229 221 275 175 309 207 284 197 267 214 267 201Z"/>
+  {% for i in range(18) %}<path d="M92 {{305+i*5}}l69 -49 31 28 86 -67 105 85 67 -48" stroke="#fff7d2" stroke-width="1.4" fill="none"/>{% endfor %}
+</g>
+<g class="print orbit" transform="translate(265 276)" stroke="currentColor" fill="none">
+  {% for i in range(11) %}<ellipse rx="{{25+i*15}}" ry="{{16+i*9}}" stroke-width="1.45" transform="rotate(-14)"/>{% endfor %}
+  <path d="M-165 -4H177M0 -115V102M0 0L102 -106" stroke-dasharray="4 3"/>
+  <path d="M0 0L92 -109Q136 -92 170 -47Z" fill="#35bca7" opacity=".48" stroke="none"/>
+  <circle r="18" fill="#ff5f39" stroke="none"/><circle cx="-81" cy="-46" r="8" fill="currentColor"/>
+  <circle cx="94" cy="-38" r="7" fill="#ffbb27" stroke="none"/>
+</g>
+<g class="print bridge" fill="none">
+  {% for i in range(13) %}<path d="M94 {{175+i*5}}H180 C244 {{175+i*5}} 232 {{275+i*5}} 309 {{275+i*5}} H452" stroke="#f45a38" stroke-width="2.7"/>{% endfor %}
+  {% for i in range(13) %}<path d="M94 {{280+i*5}}H212 C305 {{280+i*5}} 270 {{182+i*5}} 362 {{182+i*5}}H452" stroke="#2275cd" stroke-width="2.7"/>{% endfor %}
+  <circle cx="265" cy="258" r="17" stroke="#fffaf2" fill="#362854" stroke-width="4"/>
+</g>
+<g class="print helix" transform="translate(106 250)" fill="none">
+  {% for i in range(31) %}<ellipse cx="{{i*11}}" cy="0" rx="36" ry="79" transform="rotate({{i*8-30}} {{i*11}} 0)" stroke="currentColor" stroke-width="1.8"/>{% endfor %}
+  <circle cx="220" cy="-56" r="15" fill="#ffa51f"/>
+</g>
+<g class="print blocks" transform="translate(132 206)">
+  {% for j in range(2) %}{% for i in range(5) %}
+  <g transform="translate({{i*63+j*21}} {{j*90+(i%2)*24}})">
+    <path d="M0 -33L30 -16 0 1 -30 -16Z" fill="#ffa33a"/>
+    <path d="M-30 -16L0 1V36L-30 19Z" fill="{{'#fc674b' if (i+j)%3 else '#7b6bf6'}}"/>
+    <path d="M0 1L30 -16V19L0 36Z" fill="#34265d"/>
+  </g>
+  {% endfor %}{% endfor %}
+</g>
+<g class="print type" fill="currentColor">
+  <rect x="115" y="171" width="320" height="165" rx="5" fill="#ffe29b"/>
+  {% for i in range(10) %}<path d="M{{125+6*i}} 178h3v147h-3zM{{369+6*i}} 178h3v147h-3z" opacity="{{0.22+i*0.075}}"/>{% endfor %}
+  <text x="274" y="293" text-anchor="middle" font-family="Georgia,serif" font-size="148" font-weight="bold" letter-spacing="4">{ }</text>
+  <circle cx="276" cy="248" r="16" fill="#ff652d"/>
+</g>

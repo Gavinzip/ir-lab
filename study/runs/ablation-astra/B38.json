@@ -1,0 +1,248 @@
+{
+  "id": "B38",
+  "phase": "held",
+  "question": "Zxqvnrul?",
+  "docs": [],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "difference"
+      ],
+      "lesson": "Compare both sides in parallel, giving each a distinct function, a concrete example, and its own supporting citation.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "count",
+        "many",
+        "location",
+        "year"
+      ],
+      "lesson": "Verify that direct evidence ties the requested count to both the specified location and year before reporting it.",
+      "source": "B03"
+    },
+    {
+      "id": "L3",
+      "keywords": [
+        "frequency",
+        "often",
+        "range"
+      ],
+      "lesson": "Preserve frequency qualifiers, both endpoints of the stated interval, and the time unit.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "E1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 89,
+        "output": 8,
+        "total": 97,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 1032000,
+      "ms": 1360,
+      "attempts": [
+        {
+          "id": "a899767b24474d3687031856241a7d56",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 89,
+            "output": 8,
+            "total": 97,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -60368000,
+          "nanousd": 1032000,
+          "ms": 1354
+        }
+      ],
+      "request": "afc6650d3a77dc5c82ea28b708ea44a7593f6e3c31a73fa66a441d71a157ed4c",
+      "method": "E1",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "E2": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2216000,
+      "ms": 1467,
+      "attempts": [
+        {
+          "id": "53303f175e5c47eabf765f3674e95f91",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -65048000,
+          "nanousd": 2216000,
+          "ms": 1458
+        }
+      ],
+      "request": "add86186a4162864dfaf91030a5dd989610b224e7bbcdc21aa432748a1b69d2e",
+      "method": "E2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "E3": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2216000,
+      "ms": 1356,
+      "attempts": [
+        {
+          "id": "c4f1d4a286d54ae7a6634e406b2b78b6",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -65048000,
+          "nanousd": 2216000,
+          "ms": 1350
+        }
+      ],
+      "request": "add86186a4162864dfaf91030a5dd989610b224e7bbcdc21aa432748a1b69d2e",
+      "method": "E3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    },
+    "E4": {
+      "skill": null,
+      "rule": "no_documents",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 237,
+        "output": 8,
+        "total": 245,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 2216000,
+      "ms": 1375,
+      "attempts": [
+        {
+          "id": "5b0512b2f2d540cf8bf68c819ce59408",
+          "stage": "settle",
+          "label": "ablation",
+          "status": "ok",
+          "usage": {
+            "input": 237,
+            "output": 8,
+            "total": 245,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -65048000,
+          "nanousd": 2216000,
+          "ms": 1368
+        }
+      ],
+      "request": "add86186a4162864dfaf91030a5dd989610b224e7bbcdc21aa432748a1b69d2e",
+      "method": "E4",
+      "validation": "abstain",
+      "cited": [],
+      "documents": []
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "E1": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "E2": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "E3": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      },
+      "E4": {
+        "correct": 1,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": null
+      }
+    },
+    "feedback": "No matching source and no answer fabricated.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

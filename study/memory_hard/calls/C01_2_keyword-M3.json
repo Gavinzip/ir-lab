@@ -1,0 +1,37 @@
+{
+  "request": "9a7ee95875157c9434caf6151ae4a949a3ea89bd73ed8c59f55eb3aa15267778",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Dropping one capture onto Wireshark’s main window replaces the existing capture [D359]. Dropping multiple captures makes Wireshark try to merge packets from the dropped files in chronological order into a newly created temporary file [D359]. File → Merge is disabled when no capture file is loaded [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1641,
+      "output": 67,
+      "total": 1708,
+      "cached": 1326,
+      "reasoning": 0
+    },
+    "nanousd": 5730400,
+    "ms": 1934,
+    "attempts": [
+      {
+        "id": "087637584e7e433782c8628a4ec21a7b",
+        "stage": "settle",
+        "label": "memory_hard",
+        "status": "ok",
+        "usage": {
+          "input": 1641,
+          "output": 67,
+          "total": 1708,
+          "cached": 1326,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111669600,
+        "nanousd": 5730400,
+        "ms": 1921
+      }
+    ],
+    "request": "9a7ee95875157c9434caf6151ae4a949a3ea89bd73ed8c59f55eb3aa15267778"
+  }
+}

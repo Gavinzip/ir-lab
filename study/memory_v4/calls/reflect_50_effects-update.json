@@ -1,0 +1,37 @@
+{
+  "request": "abe52c0ce334b29613366522f6352721f7cca8dd7b83053d20483adbf4fea8ef",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Verify each compared state separately, including triggers, immediate effects, persistence and exceptions, cite evidence for each dimension, and abstain from unsupported details.",
+    "finished": true,
+    "usage": {
+      "input": 709,
+      "output": 33,
+      "total": 742,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 874000,
+    "ms": 1522,
+    "attempts": [
+      {
+        "id": "aa947d4a70ed4178b225bef461df862c",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 709,
+          "output": 33,
+          "total": 742,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9911000,
+        "nanousd": 874000,
+        "ms": 1511
+      }
+    ],
+    "request": "abe52c0ce334b29613366522f6352721f7cca8dd7b83053d20483adbf4fea8ef"
+  }
+}

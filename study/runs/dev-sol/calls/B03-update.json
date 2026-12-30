@@ -1,0 +1,37 @@
+{
+  "request": "7b8ae7b6e06d84abcc14d259661b605626d5a6ab0ab97b82343a97ef67103db4",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"count\",\"location\",\"year\"],\"lesson\":\"Verify that the source ties the count to both the requested location and year before reporting it.\"}",
+    "finished": true,
+    "usage": {
+      "input": 442,
+      "output": 39,
+      "total": 481,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1274000,
+    "ms": 1381,
+    "attempts": [
+      {
+        "id": "45d8661eef4c47cca361f49936b090e4",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 442,
+          "output": 39,
+          "total": 481,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -17172000,
+        "nanousd": 1274000,
+        "ms": 1379
+      }
+    ],
+    "request": "7b8ae7b6e06d84abcc14d259661b605626d5a6ab0ab97b82343a97ef67103db4"
+  }
+}

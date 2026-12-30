@@ -1,0 +1,37 @@
+{
+  "request": "0a3b2e10c7fcfc9a583b13100a17a6bc0286511c57ef5f76cb039e25d1c94c36",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "The “Page Setup…” control in Wireshark’s Print dialog sets the page size and orientation [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 27,
+      "total": 1584,
+      "cached": 1246,
+      "reasoning": 0
+    },
+    "nanousd": 1016600,
+    "ms": 1244,
+    "attempts": [
+      {
+        "id": "3f3bee48fd7f40bd921e35ea7a0ffe22",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 27,
+          "total": 1584,
+          "cached": 1246,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -27131400,
+        "nanousd": 1016600,
+        "ms": 1240
+      }
+    ],
+    "request": "0a3b2e10c7fcfc9a583b13100a17a6bc0286511c57ef5f76cb039e25d1c94c36"
+  }
+}

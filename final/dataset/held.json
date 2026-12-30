@@ -1,0 +1,6 @@
+[
+ {"id":"H1","question":"Compare the background colors of marked packets versus ignored packets in Wireshark.","answerable":true,"reference":"In the packet list, marked packets have a black background and ignored packets a white background.","sources":["D438","D443"]},
+ {"id":"H2","question":"What does each line of the Wireshark Packet Bytes pane contain and how are non-printable bytes displayed?","answerable":true,"reference":"Data offset, sixteen hex bytes and sixteen ASCII bytes. A period replaces non-printable bytes.","sources":["D274"]},
+ {"id":"H3","question":"Which font styles does the Wireshark guide use for file names and environment variables?","answerable":true,"reference":"Italic for file names, monospace for environment variables.","sources":["D047"]},
+ {"id":"H4","question":"How many students at NUK used Wireshark on April 3, 2025?","answerable":false,"reference":"Insufficient evidence. No campus usage statistics.","sources":[]}
+]

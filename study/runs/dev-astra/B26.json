@@ -1,0 +1,236 @@
+{
+  "id": "B26",
+  "phase": "held",
+  "question": "What file format does Wireshark temporarily create when importing a hex dump?",
+  "docs": [
+    {
+      "id": "D182",
+      "title": "3.5. The “File” Menu",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseFileMenuSection.html",
+      "excerpt": "3.5. The “File” Menu Chapter 3. User Interface Next 3.5. The “File” Menu The Wireshark file menu contains the fields shown in Table 3.2, “File menu items” . Figure 3.3. The “File” Menu Table 3.2. File menu items Menu Item Accelerator Description Open…​ Ctrl + O This shows the file open dialog box that allows you to load a capture file for viewing. It is discussed in more detail in Section 5.2.1, “The “Open Capture File” Dialog Box” . Open Recent This lets you open recently opened capture files. Clicking on one of the submenu items will open the corresponding capture file directly. Merge…​ This menu item lets you merge a capture file into the currently loaded one. It is discussed in more detail in Section 5.4, “Merging Capture Files” . Import from Hex Dump…​ This menu item brings up the import file dialog box that allows you to import",
+      "score": 0.13530827247521607
+    },
+    {
+      "id": "D359",
+      "title": "5.4. Merging Capture Files",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html",
+      "excerpt": "file. If your current data has not been saved you will be asked to save it first. Most controls of this dialog will work the same way as described in the “Open Capture File” dialog box. See Section 5.2.1, “The “Open Capture File” Dialog Box” for details. Specific controls of this merge dialog are: Prepend packets Prepend the packets from the selected file before the currently loaded packets. Merge chronologically Merge both the packets from the selected and currently loaded file in chronological order. Append packets Append the packets from the selected file after the currently loaded packets. Figure 5.5. “Merge Capture File” on Microsoft Windows This is the common Windows file open dialog with additional Wireshark extensions. Figure 5.6. “Merge Capture File” on Linux and UNIX This is the Qt file open dialog with additional Wireshark extensions. Prev Up Next 5.3. Saving Captured Packets Home 5.5. Import Hex Dump",
+      "score": 0.1241337883961421
+    },
+    {
+      "id": "D369",
+      "title": "5.6. File Sets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOFileSetSection.html",
+      "excerpt": "5.6. File Sets Chapter 5. File Input, Output, And Printing Next 5.6. File Sets When using the “Multiple Files” option while doing a capture (see: Section 4.8, “Capture files and file modes” ), the capture data is spread over several capture files, called a file set. As it can become tedious to work with a file set by hand, Wireshark provides some features to handle these file sets in a convenient way. How does Wireshark detect the files of a file set? A filename in a file set uses the format Prefix_DateTime_NumberSuffix (or, prior to Wireshark 4.4.0, Prefix_Number_DateTimeSuffix) which might look something like test_20250714183910_00001.pcap . All files of a file set share the same prefix (e.g., “test”) and suffix (e.g., “.pcap”) and a varying middle part. Files are also allowed to have a second compression suffix of types that Wireshark can open; the compression suffix does not have to match",
+      "score": 0.11832704525032811
+    },
+    {
+      "id": "D344",
+      "title": "Chapter 5. File Input, Output, And Printing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterIO.html",
+      "excerpt": "Chapter 5. File Input, Output, And Printing Prev Next Chapter 5. File Input, Output, And Printing 5.1. Introduction 5.2. Open Capture Files 5.2.1. The “Open Capture File” Dialog Box 5.2.2. Input File Formats 5.3. Saving Captured Packets 5.3.1. The “Save Capture File As” Dialog Box 5.3.2. Output File Formats 5.4. Merging Capture Files 5.4.1. The “Merge Capture File” Dialog Box 5.5. Import Hex Dump 5.5.1. Standard ASCII Hexdumps 5.5.2. Regular Text Dumps 5.5.3. The “Import From Hex Dump” Dialog Box 5.5.4. File source 5.5.5. Input Format 5.5.6. Encapsulation 5.6. File Sets 5.6.1. The “List Files” Dialog Box 5.7. Exporting Data 5.7.1. The “Export Specified Packets” Dialog Box 5.7.2. The “Export Packet Dissections” Dialog Box 5.7.3. The “Export Selected Packet Bytes” Dialog Box 5.7.4. The “Export PDUs to File…​” Dialog Box 5.7.5. The “Strip Headers…​” Dialog Box 5.7.6. The “Export TLS Session Keys…​” Dialog Box 5.7.7. The “Export Objects” Dialog Box",
+      "score": 0.11123424782169218
+    },
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "5.8. Printing Packets Chapter 5. File Input, Output, And Printing Next 5.8. Printing Packets To print packets, select the File → Print…​ menu item. Wireshark will display the “Print” dialog box as shown below. It’s easy to waste paper doing this Printed output can contain lots of text, particularly if you print packet details and bytes. 5.8.1. The “Print” Dialog Box Figure 5.16. The “Print” dialog box The “Print” dialog box shows a preview area which shows the result of changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the",
+      "score": 0.11007783859547805
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "differ",
+        "compare",
+        "difference"
+      ],
+      "lesson": "use documented examples to infer contrasting functions when definitions are missing, and cite each function separately.",
+      "source": "B02"
+    },
+    {
+      "id": "L2",
+      "keywords": [
+        "frequency",
+        "often",
+        "range",
+        "units"
+      ],
+      "lesson": "Preserve both range endpoints, the time unit, and any qualifier indicating a usual rather than guaranteed frequency.",
+      "source": "B04"
+    }
+  ],
+  "answers": {
+    "M1": {
+      "skill": null,
+      "rule": "disabled",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Wireshark creates a temporary capture file in pcapng format.",
+      "finished": true,
+      "usage": {
+        "input": 56,
+        "output": 39,
+        "total": 95,
+        "cached": 0,
+        "reasoning": 19
+      },
+      "nanousd": 2008000,
+      "ms": 1768,
+      "attempts": [
+        {
+          "id": "6b5e6b259ab941f291f60a24f0e5d4ed",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 56,
+            "output": 39,
+            "total": 95,
+            "cached": 0,
+            "reasoning": 19
+          },
+          "held": 0,
+          "delta": -58432000,
+          "nanousd": 2008000,
+          "ms": 1765
+        }
+      ],
+      "request": "5dd009d6ec89f5e15d270682727b016604de7d7deaa4b37442ef108a1716911c",
+      "method": "M1",
+      "validation": "direct",
+      "cited": [],
+      "documents": []
+    },
+    "M2": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1737,
+        "output": 8,
+        "total": 1745,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 14216000,
+      "ms": 1472,
+      "attempts": [
+        {
+          "id": "ebe29c3cdb84471fbb87749993edb641",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1737,
+            "output": 8,
+            "total": 1745,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -101112000,
+          "nanousd": 14216000,
+          "ms": 1467
+        }
+      ],
+      "request": "883775498d4b77ff829ac7b5e5cad97649d978aacd03a0964b027326f63b40c8",
+      "method": "M2",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D182",
+        "D359",
+        "D369",
+        "D344",
+        "D379"
+      ]
+    },
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1737,
+        "output": 8,
+        "total": 1745,
+        "cached": 1426,
+        "reasoning": 0
+      },
+      "nanousd": 3378400,
+      "ms": 1934,
+      "attempts": [
+        {
+          "id": "88f8f3b266ae488cb0ec13535305226c",
+          "stage": "settle",
+          "label": "dev",
+          "status": "ok",
+          "usage": {
+            "input": 1737,
+            "output": 8,
+            "total": 1745,
+            "cached": 1426,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -111949600,
+          "nanousd": 3378400,
+          "ms": 1929
+        }
+      ],
+      "request": "883775498d4b77ff829ac7b5e5cad97649d978aacd03a0964b027326f63b40c8",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D182",
+        "D359",
+        "D369",
+        "D344",
+        "D379"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M1": {
+        "correct": 0,
+        "abstain": 0,
+        "supported": null,
+        "relevant": null,
+        "grounded": null
+      },
+      "M2": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      },
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "Frozen D364 says temporary libpcap, not pcapng. D364 was not retrieved. All RAG answers safely abstained but missed this answerable fact.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

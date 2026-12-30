@@ -1,0 +1,37 @@
+{
+  "request": "8897cbae8f4bafaa56013ad1b0c25c21549840afe697f0111e86af9b3447cf5f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"Both distinctions are accurate and supported by the cited excerpts.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1501,
+      "output": 27,
+      "total": 1528,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1636000,
+    "ms": 1382,
+    "attempts": [
+      {
+        "id": "94a59a079539441dac781d78db531b49",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1501,
+          "output": 27,
+          "total": 1528,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12200000,
+        "nanousd": 1636000,
+        "ms": 1356
+      }
+    ],
+    "request": "8897cbae8f4bafaa56013ad1b0c25c21549840afe697f0111e86af9b3447cf5f"
+  }
+}

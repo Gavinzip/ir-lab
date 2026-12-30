@@ -1,0 +1,37 @@
+{
+  "request": "821684d47461a79c2a4b70e9852baef28c02eca1126b86a15f145f3e2d6c9f9a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "“Remove ignored packets” excludes ignored packets from export or printing. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1535,
+      "output": 21,
+      "total": 1556,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1640000,
+    "ms": 1718,
+    "attempts": [
+      {
+        "id": "276987aea86e40999ba8634bd337d24d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1535,
+          "output": 21,
+          "total": 1556,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12639000,
+        "nanousd": 1640000,
+        "ms": 1615
+      }
+    ],
+    "request": "821684d47461a79c2a4b70e9852baef28c02eca1126b86a15f145f3e2d6c9f9a"
+  }
+}

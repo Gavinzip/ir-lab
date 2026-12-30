@@ -1,0 +1,37 @@
+{
+  "request": "4a5eeb9556bb188f4b7082e0ba3e46d038d51018e62197379ea19e2bc23d3b1d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately lists all three file formats and the clipboard raster format, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1451,
+      "output": 36,
+      "total": 1487,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1631000,
+    "ms": 1624,
+    "attempts": [
+      {
+        "id": "62906bb87f934bb59c9bb9ad0cc28b0a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1451,
+          "output": 36,
+          "total": 1487,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11961000,
+        "nanousd": 1631000,
+        "ms": 1590
+      }
+    ],
+    "request": "4a5eeb9556bb188f4b7082e0ba3e46d038d51018e62197379ea19e2bc23d3b1d"
+  }
+}

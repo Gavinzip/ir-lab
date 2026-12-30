@@ -1,0 +1,37 @@
+{
+  "request": "c91f7e348859fe45a8ba758b6f2243906dba481d6a1da180d4fae610180ec679",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "The supplied documentation confirms that users can hide or show the main toolbar via View → Main Toolbar [D196]. It doesn’t establish whether or how the toolbar can be customized.",
+    "finished": true,
+    "usage": {
+      "input": 1723,
+      "output": 39,
+      "total": 1762,
+      "cached": 1720,
+      "reasoning": 0
+    },
+    "nanousd": 37000,
+    "ms": 608,
+    "attempts": [
+      {
+        "id": "2d82c9080bd4482397993ae264b9e949",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1723,
+          "output": 39,
+          "total": 1762,
+          "cached": 1720,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1394700,
+        "nanousd": 37000,
+        "ms": 604
+      }
+    ],
+    "request": "c91f7e348859fe45a8ba758b6f2243906dba481d6a1da180d4fae610180ec679"
+  }
+}

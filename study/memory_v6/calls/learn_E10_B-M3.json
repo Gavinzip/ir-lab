@@ -1,0 +1,37 @@
+{
+  "request": "6c5a6a2ca56cb216beec69c80dc52d4acb81fb8d2258729cd016e197718ccfc8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The first column shows how each packet relates to the selected packet. In the guide’s example, a selected DNS request has a rightward arrow, and its response in packet 2 has a leftward arrow [D264].",
+    "finished": true,
+    "usage": {
+      "input": 1160,
+      "output": 49,
+      "total": 1209,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1405000,
+    "ms": 2008,
+    "attempts": [
+      {
+        "id": "b9225e51046b45ec896ae68946afaeaa",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1160,
+          "output": 49,
+          "total": 1209,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11276000,
+        "nanousd": 1405000,
+        "ms": 1980
+      }
+    ],
+    "request": "6c5a6a2ca56cb216beec69c80dc52d4acb81fb8d2258729cd016e197718ccfc8"
+  }
+}

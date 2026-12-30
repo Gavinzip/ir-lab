@@ -1,0 +1,101 @@
+{
+  "id": "Q66782a6c80",
+  "question": "Compare how Wireshark display filters and the packet diagram affect the view of captured packets.",
+  "docs": [
+    {
+      "id": "D154",
+      "title": "Chapter 3. User Interface",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterUsing.html",
+      "excerpt": "Chapter 3. User Interface Prev Next Chapter 3. User Interface 3.1. Introduction 3.2. Start Wireshark 3.3. The Main window 3.3.1. Main Window Navigation 3.4. The Menu 3.5. The “File” Menu 3.6. The “Edit” Menu 3.7. The “View” Menu 3.8. The “Go” Menu 3.9. The “Capture” Menu 3.10. The “Analyze” Menu 3.11. The “Statistics” Menu 3.12. The “Telephony” Menu 3.13. The “Wireless” Menu 3.14. The “Tools” Menu 3.15. The “Help” Menu 3.16. The “Main” Toolbar 3.17. The “Filter” Toolbar 3.18. The “Packet List” Pane 3.19. The “Packet Details” Pane 3.20. The “Packet Bytes” Pane 3.21. The “Packet Diagram” Pane 3.22. The Statusbar 3.1. Introduction By now you have installed Wireshark and are likely keen to get started capturing your first packets. In the next chapters we will explore: How the Wireshark user interface works How to capture packets in Wireshark How to view packets in Wireshark How to filter packets in",
+      "score": 0.18911662539879354
+    },
+    {
+      "id": "D168",
+      "title": "3.3. The Main window",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html",
+      "excerpt": "3.3. The Main window Chapter 3. User Interface Next 3.3. The Main window Let’s look at Wireshark’s user interface. Figure 3.1, “The Main window” shows Wireshark as you would usually see it after some packets are captured or loaded (how to do this will be described later). Figure 3.1. The Main window Wireshark’s main window consists of parts that are commonly known from many other GUI programs. The menu (see Section 3.4, “The Menu” ) is used to start actions. The main toolbar (see Section 3.16, “The “Main” Toolbar” ) provides quick access to frequently used items from the menu. The filter toolbar (see Section 3.17, “The “Filter” Toolbar” ) allows users to set display filters to filter which packets are displayed (see Section 6.3, “Filtering Packets While Viewing” ). The packet list pane (see Section 3.18, “The “Packet List” Pane” ) displays a summary of each packet captured. By",
+      "score": 0.17991789921915682
+    },
+    {
+      "id": "D280",
+      "title": "3.21. The “Packet Diagram” Pane",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChUsePacketDiagramPaneSection.html",
+      "excerpt": "3.21. The “Packet Diagram” Pane Chapter 3. User Interface Next 3.21. The “Packet Diagram” Pane The packet diagram pane shows the current packet (selected in the “Packet List” pane) as a diagram, similar to ones used in textbooks and IETF RFCs. Figure 3.20. The “Packet Diagram” pane This pane shows the protocols and top-level protocol fields of the packet selected in the “Packet List” pane as a series of diagrams. There is a context menu (right mouse click) available. For details see Figure 6.7, “Pop-up menu of the “Packet Diagram” pane” . Prev Up Next 3.20. The “Packet Bytes” Pane Home 3.22. The Statusbar",
+      "score": 0.179311304914073
+    },
+    {
+      "id": "D393",
+      "title": "Chapter 6. Working With Captured Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChapterWork.html",
+      "excerpt": "Chapter 6. Working With Captured Packets Prev Next Chapter 6. Working With Captured Packets 6.1. Viewing Packets You Have Captured 6.2. Pop-up Menus 6.2.1. Pop-up Menu Of The “Packet List” Column Header 6.2.2. Pop-up Menu Of The “Packet List” Pane 6.2.3. Pop-up Menu Of The “Packet Details” Pane 6.2.4. Pop-up Menu Of The “Packet Bytes” Pane 6.2.5. Pop-up Menu Of The “Packet Diagram” Pane 6.3. Filtering Packets While Viewing 6.4. Building Display Filter Expressions 6.4.1. Display Filter Fields 6.4.2. Comparing Values 6.4.3. Combining Expressions 6.4.4. Slice Operator 6.4.5. The Layer Operator 6.4.6. The At Operator 6.4.7. Membership Operator 6.4.8. Arithmetic operators 6.4.9. Functions 6.4.10. Field References 6.4.11. Implicit type conversions 6.4.12. Sometimes Fields Change Names 6.4.13. Some protocol names can be ambiguous 6.5. The “Display Filter Expression” Dialog Box 6.6. Defining And Saving Filters 6.7. Defining And Saving Filter Macros 6.7.1. Display Filter Macros syntax 6.8. Finding Packets 6.8.1. The",
+      "score": 0.17700282000754403
+    },
+    {
+      "id": "D403",
+      "title": "6.3. Filtering Packets While Viewing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html",
+      "excerpt": "6.3. Filtering Packets While Viewing Chapter 6. Working With Captured Packets Next 6.3. Filtering Packets While Viewing Wireshark has two filtering languages: capture filters and display filters . Capture filters are used for filtering when capturing packets and are discussed in Section 4.10, “Filtering while capturing” . Display filters are used for filtering which packets are displayed and are discussed below. For more information about display filter syntax, see the wireshark-filter(4) man page. Display filters allow you to concentrate on the packets you are interested in while hiding the currently uninteresting ones. They allow you to only display packets based on: Protocol The presence of a field The values of fields A comparison between fields …​ and a lot more! To only display packets containing a particular protocol, type the protocol name in the display filter toolbar of the Wireshark window and press enter to apply the filter. Figure 6.8,",
+      "score": 0.1716488246309974
+    }
+  ],
+  "elapsed": 5.9,
+  "result": {
+    "skill": "evidence-based-comparison",
+    "rule": "explicit",
+    "matched": "Compare",
+    "lesson": {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish which items are included from what each item contains, and cite examples for each side separately.",
+      "source": "Q3273ee3136"
+    },
+    "memory_cues": [
+      "compare"
+    ],
+    "model": "gpt-6.3-astra",
+    "text": "Display filters control which captured packets are visible, hiding those that do not match criteria such as protocol, field presence, or field values [D403]. The packet diagram controls how a selected packet is presented, showing its protocols and top-level protocol fields as a series of diagrams [D280].",
+    "finished": true,
+    "usage": {
+      "input": 1806,
+      "output": 62,
+      "total": 1868,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 16928000,
+    "ms": 2678,
+    "method": "M3",
+    "validation": "valid",
+    "cited": [
+      "D403",
+      "D280"
+    ],
+    "documents": [
+      "D154",
+      "D168",
+      "D280",
+      "D393",
+      "D403"
+    ]
+  },
+  "memory": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "differ",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish which items are included from what each item contains, and cite examples for each side separately.",
+      "source": "Q3273ee3136"
+    }
+  ],
+  "reviewer": "AI",
+  "official": "93850f3e35df7d990a286bfcbd2fc77714cac3e50ca847c010905e1598bf6116"
+}

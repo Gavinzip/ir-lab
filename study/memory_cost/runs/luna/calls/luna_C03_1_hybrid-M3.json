@@ -1,0 +1,37 @@
+{
+  "request": "66172086421f5e5b48e683b4e711cb4292df8c3b3e53e6ae3e2e63c89eb238bd",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "“Marked packets” outputs only marked packets; “First to last marked” processes the inclusive range between the first and last marked packets. [D384] Yes, that range can span unmarked packets: it is an inclusive packet range, not a selection of marked packets only. [D384]\n\nFor Packet Details, “As displayed” prints each packet’s tree expanded as it was for the most recently selected packet. [D389] “Include column headings” puts the column headers before each packet summary line. [D389]",
+    "finished": true,
+    "usage": {
+      "input": 1606,
+      "output": 111,
+      "total": 1717,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 216100,
+    "ms": 1098,
+    "attempts": [
+      {
+        "id": "5b32c1b6c14f45e29aba8837cbdbf207",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1606,
+          "output": 111,
+          "total": 1717,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1264000,
+        "nanousd": 216100,
+        "ms": 1088
+      }
+    ],
+    "request": "66172086421f5e5b48e683b4e711cb4292df8c3b3e53e6ae3e2e63c89eb238bd"
+  }
+}

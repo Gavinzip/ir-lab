@@ -1,0 +1,37 @@
+{
+  "request": "1bd574b11fe21036759d1f2702f156299eb31054be16dd06f4109d0e0c19e7d3",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "A menu item is greyed out when its feature isn’t available. For example, you cannot save a capture file if you haven’t captured or loaded any packets [D175]. The Save item is also greyed out if the current capture has already been saved; a live capture must be stopped before it can be saved [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1337,
+      "output": 72,
+      "total": 1409,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1697000,
+    "ms": 1887,
+    "attempts": [
+      {
+        "id": "41b1fbdaf18c439f9f9197c69c335607",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1337,
+          "output": 72,
+          "total": 1409,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11506000,
+        "nanousd": 1697000,
+        "ms": 1880
+      }
+    ],
+    "request": "1bd574b11fe21036759d1f2702f156299eb31054be16dd06f4109d0e0c19e7d3"
+  }
+}

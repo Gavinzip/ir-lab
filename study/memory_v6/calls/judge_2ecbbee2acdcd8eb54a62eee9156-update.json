@@ -1,0 +1,37 @@
+{
+  "request": "3795eb5659a0aa08a6f5ce0403e81866d438c7a68cb7d22f78e0b221b52358ca",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both shortcut directions and confirms that neither requires packet-list focus.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1183,
+      "output": 32,
+      "total": 1215,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1343000,
+    "ms": 1543,
+    "attempts": [
+      {
+        "id": "c2cd0e5551c84528b8972e03ea557731",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1183,
+          "output": 32,
+          "total": 1215,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11085000,
+        "nanousd": 1343000,
+        "ms": 1515
+      }
+    ],
+    "request": "3795eb5659a0aa08a6f5ce0403e81866d438c7a68cb7d22f78e0b221b52358ca"
+  }
+}

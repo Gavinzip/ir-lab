@@ -1,0 +1,37 @@
+{
+  "request": "19b7856f739e780b2d1b71d82f26df989a091cdca2cc1c180391ead4d7e051da",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "No. Wireshark checks the filter’s syntax as you type, but editing a valid filter does not automatically apply it [D259]. Press the Enter/Return key or click the Apply button to activate it [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1585,
+      "output": 50,
+      "total": 1635,
+      "cached": 1274,
+      "reasoning": 0
+    },
+    "nanousd": 4997600,
+    "ms": 2157,
+    "attempts": [
+      {
+        "id": "ea52bd3322634bbe9d46be685c128ad1",
+        "stage": "settle",
+        "label": "paired",
+        "status": "ok",
+        "usage": {
+          "input": 1585,
+          "output": 50,
+          "total": 1635,
+          "cached": 1274,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111714400,
+        "nanousd": 4997600,
+        "ms": 2150
+      }
+    ],
+    "request": "19b7856f739e780b2d1b71d82f26df989a091cdca2cc1c180391ead4d7e051da"
+  }
+}

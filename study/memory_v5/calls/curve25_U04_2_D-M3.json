@@ -1,0 +1,37 @@
+{
+  "request": "f6a352e8ea424c217522f861f59601f6b596992b3939ab4c39beec093b8f3b84",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The separator is “//”. The Rabbits and Capybaras examples appear under the group “Not Squirrels” [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1572,
+      "output": 33,
+      "total": 1605,
+      "cached": 1569,
+      "reasoning": 0
+    },
+    "nanousd": 246450,
+    "ms": 1294,
+    "attempts": [
+      {
+        "id": "d3644888625b4f4b82a3c77ca94cc9f9",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1572,
+          "output": 33,
+          "total": 1605,
+          "cached": 1569,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14097550,
+        "nanousd": 246450,
+        "ms": 1276
+      }
+    ],
+    "request": "f6a352e8ea424c217522f861f59601f6b596992b3939ab4c39beec093b8f3b84"
+  }
+}

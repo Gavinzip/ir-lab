@@ -1,0 +1,37 @@
+{
+  "request": "3b076058afc7193017b0d61afe1587d46f803fd01856df42831a48f9528eaa21",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "@oleavr and @hsorbo. [D255]",
+    "finished": true,
+    "usage": {
+      "input": 774,
+      "output": 17,
+      "total": 791,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 6872000,
+    "ms": 1813,
+    "attempts": [
+      {
+        "id": "6237460865ed45cda98bf96b3e61658a",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 774,
+          "output": 17,
+          "total": 791,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -80232000,
+        "nanousd": 6872000,
+        "ms": 1807
+      }
+    ],
+    "request": "3b076058afc7193017b0d61afe1587d46f803fd01856df42831a48f9528eaa21"
+  }
+}

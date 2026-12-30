@@ -1,0 +1,37 @@
+{
+  "request": "e3550e5a24ae180778f7b524caa17ef857646085740699ce0a843a6e9ae59ad5",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "When quitting Wireshark with an unsaved capture, you may be prompted to save the capture file [D182]. This prompt can be disabled through a preference setting [D182].",
+    "finished": true,
+    "usage": {
+      "input": 1332,
+      "output": 41,
+      "total": 1373,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 12296000,
+    "ms": 2698,
+    "attempts": [
+      {
+        "id": "0dedb956de7346069505f8e5c0b3b90e",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1332,
+          "output": 41,
+          "total": 1373,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -94424000,
+        "nanousd": 12296000,
+        "ms": 2689
+      }
+    ],
+    "request": "e3550e5a24ae180778f7b524caa17ef857646085740699ce0a843a6e9ae59ad5"
+  }
+}

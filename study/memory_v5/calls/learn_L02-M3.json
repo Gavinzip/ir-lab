@@ -1,0 +1,37 @@
+{
+  "request": "e5be62fcfc9f88a86a1c1644fb1cccf1d2dc1c7d64daab0708cd8a814047acc0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "File → Merge combines another capture file with the currently loaded capture file. [D182]",
+    "finished": true,
+    "usage": {
+      "input": 1434,
+      "output": 22,
+      "total": 1456,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1544000,
+    "ms": 1875,
+    "attempts": [
+      {
+        "id": "369df85b876d40f7b2d7b97836af1e11",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1434,
+          "output": 22,
+          "total": 1456,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12118000,
+        "nanousd": 1544000,
+        "ms": 1855
+      }
+    ],
+    "request": "e5be62fcfc9f88a86a1c1644fb1cccf1d2dc1c7d64daab0708cd8a814047acc0"
+  }
+}

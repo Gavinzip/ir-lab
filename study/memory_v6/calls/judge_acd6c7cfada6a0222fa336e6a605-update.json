@@ -1,0 +1,37 @@
+{
+  "request": "5f51c46e96fa5077664c432b0e47501554886ab89a8d6097570be5940946aaaa",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states what each format copies and omits, supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1086,
+      "output": 34,
+      "total": 1120,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1256000,
+    "ms": 1770,
+    "attempts": [
+      {
+        "id": "feb196589b2c4eae9b23d8cc4c8a8e83",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1086,
+          "output": 34,
+          "total": 1120,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10894000,
+        "nanousd": 1256000,
+        "ms": 1738
+      }
+    ],
+    "request": "5f51c46e96fa5077664c432b0e47501554886ab89a8d6097570be5940946aaaa"
+  }
+}

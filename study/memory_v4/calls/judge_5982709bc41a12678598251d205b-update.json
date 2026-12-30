@@ -1,0 +1,37 @@
+{
+  "request": "8e30f532d2be03cbcafbff2652a78be6c9c187d52de72a56c2a3824ea030058b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the selection change, temporary and persistent hover behavior, and setting location.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1032,
+      "output": 34,
+      "total": 1066,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1202000,
+    "ms": 1955,
+    "attempts": [
+      {
+        "id": "424b34d9d1504b2c9f1854a0a20d2ab3",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1032,
+          "output": 34,
+          "total": 1066,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11218000,
+        "nanousd": 1202000,
+        "ms": 1935
+      }
+    ],
+    "request": "8e30f532d2be03cbcafbff2652a78be6c9c187d52de72a56c2a3824ea030058b"
+  }
+}

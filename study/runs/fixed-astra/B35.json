@@ -1,0 +1,119 @@
+{
+  "id": "B35",
+  "phase": "dev",
+  "question": "According to Saving Captured Packets, what count is missing in most file formats?",
+  "docs": [
+    {
+      "id": "D300",
+      "title": "4.3. Start Capturing",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapCapturingSection.html",
+      "excerpt": "4.3. Start Capturing Chapter 4. Capturing Live Network Data Next 4.3. Start Capturing The following methods can be used to start capturing packets with Wireshark: You can double-click on an interface in the welcome screen . You can select an interface in the welcome screen , then select Capture → Start or click the first toolbar button. You can get more detailed information about available interfaces using Section 4.5, “The “Capture Options” Dialog Box” ( Capture → Options…​ ). If you already know the name of the capture interface you can start Wireshark from the command line: $ wireshark -i eth0 -k This will start Wireshark capturing on interface eth0 . More details can be found at Section 11.2, “Start Wireshark from the command line” . Prev Up Next 4.2. Prerequisites Home 4.4. The “Capture” Section Of The Welcome Screen",
+      "score": 0.10561937042569003
+    },
+    {
+      "id": "D384",
+      "title": "5.9. The “Packet Range” Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "excerpt": "5.9. The “Packet Range” Frame Chapter 5. File Input, Output, And Printing Next 5.9. The “Packet Range” Frame The packet range frame is a part of the “ Export Specified Packets ,” “ Export Packet Dissections ,” and “ Print ” dialog boxes. You can use it to specify which packets will be exported or printed. Figure 5.17. The “Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a",
+      "score": 0.10234161338521723
+    },
+    {
+      "id": "D438",
+      "title": "6.10. Marking Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkMarkPacketSection.html",
+      "excerpt": "6.10. Marking Packets Chapter 6. Working With Captured Packets Next 6.10. Marking Packets You can mark packets in the “Packet List” pane. A marked packet will be shown with black background, regardless of the coloring rules set. Marking a packet can be useful to find it later while analyzing in a large capture file. Marked packet information is not stored in the capture file or anywhere else. It will be lost when the capture file is closed. You can use packet marking to control the output of packets when saving, exporting, or printing. To do so, an option in the packet range is available, see Section 5.9, “The “Packet Range” Frame” . There are several ways to mark and unmark packets. From the Edit menu you can select from the following: Mark/Unmark Selected toggles the marked state of the current selection. This option is also available in the packet list",
+      "score": 0.098896117054841
+    },
+    {
+      "id": "D359",
+      "title": "5.4. Merging Capture Files",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOMergeSection.html",
+      "excerpt": "file. If your current data has not been saved you will be asked to save it first. Most controls of this dialog will work the same way as described in the “Open Capture File” dialog box. See Section 5.2.1, “The “Open Capture File” Dialog Box” for details. Specific controls of this merge dialog are: Prepend packets Prepend the packets from the selected file before the currently loaded packets. Merge chronologically Merge both the packets from the selected and currently loaded file in chronological order. Append packets Append the packets from the selected file after the currently loaded packets. Figure 5.5. “Merge Capture File” on Microsoft Windows This is the common Windows file open dialog with additional Wireshark extensions. Figure 5.6. “Merge Capture File” on Linux and UNIX This is the Qt file open dialog with additional Wireshark extensions. Prev Up Next 5.3. Saving Captured Packets Home 5.5. Import Hex Dump",
+      "score": 0.09269384245459497
+    },
+    {
+      "id": "D296",
+      "title": "4.2. Prerequisites",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChCapPrerequisitesSection.html",
+      "excerpt": "4.2. Prerequisites Chapter 4. Capturing Live Network Data Next 4.2. Prerequisites Setting up Wireshark to capture packets for the first time can be tricky. A comprehensive guide “How To setup a Capture” is available at https://wiki.wireshark.org/CaptureSetup . Here are some common pitfalls: You may need special privileges to start a live capture. You need to choose the right network interface to capture packet data from. You need to capture at the right place in the network to see the traffic you want to see. If you have any problems setting up your capture environment, you should have a look at the guide mentioned above. Prev Up Next Chapter 4. Capturing Live Network Data Home 4.3. Start Capturing",
+      "score": 0.09189806263429424
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-answering",
+      "rule": "default",
+      "matched": "",
+      "lesson": null,
+      "memory_cues": [],
+      "model": "gpt-6.3-astra",
+      "text": "Insufficient evidence.",
+      "finished": true,
+      "usage": {
+        "input": 1511,
+        "output": 8,
+        "total": 1519,
+        "cached": 1200,
+        "reasoning": 0
+      },
+      "nanousd": 3288000,
+      "ms": 1629,
+      "attempts": [
+        {
+          "id": "bc03982fedba495097be4af78ef7a6f8",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1511,
+            "output": 8,
+            "total": 1519,
+            "cached": 1200,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -109400000,
+          "nanousd": 3288000,
+          "ms": 1624
+        }
+      ],
+      "request": "4286b0fbee42f487b7fad8db327519c6b2828fcbb6740ae225520b0bc1b80977",
+      "method": "M3",
+      "validation": "abstain",
+      "cited": [],
+      "documents": [
+        "D300",
+        "D384",
+        "D438",
+        "D359",
+        "D296"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 0,
+        "abstain": 1,
+        "supported": 0,
+        "relevant": null,
+        "grounded": 0
+      }
+    },
+    "feedback": "D354 is missing from the evidence and all decline.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

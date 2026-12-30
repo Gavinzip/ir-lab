@@ -1,0 +1,37 @@
+{
+  "request": "2c37ec54d434004f3de83894ed42fbc39d3490a002d87a662f9e1ac069d3ac9a",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Go Back moves backward through packet history; Go Forward moves forward through it, much like browser page history. [D433]",
+    "finished": true,
+    "usage": {
+      "input": 1388,
+      "output": 29,
+      "total": 1417,
+      "cached": 1385,
+      "reasoning": 0
+    },
+    "nanousd": 217250,
+    "ms": 1876,
+    "attempts": [
+      {
+        "id": "17871bf7d0ee4bc9a1f2fb85865b8e89",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1388,
+          "output": 29,
+          "total": 1417,
+          "cached": 1385,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13248750,
+        "nanousd": 217250,
+        "ms": 1874
+      }
+    ],
+    "request": "2c37ec54d434004f3de83894ed42fbc39d3490a002d87a662f9e1ac069d3ac9a"
+  }
+}

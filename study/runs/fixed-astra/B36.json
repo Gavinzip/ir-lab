@@ -1,0 +1,133 @@
+{
+  "id": "B36",
+  "phase": "dev",
+  "question": "What changes between checking and unchecking Include secondary data sources in the Packet Format frame?",
+  "docs": [
+    {
+      "id": "D389",
+      "title": "5.10. The Packet Format Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketFormatSection.html",
+      "excerpt": "All expanded Export or print as if the “Packet Details” tree is in the “all expanded” state. Packet Bytes Export or print the contents of the “Packet Bytes” pane. Include secondary data sources Export or print the contents of all tabs of “Packet Bytes” pane, each preceded by the tab label. When unchecked, export or print only the first tab, which contains the frame data directly from the capture file, and not the other tabs, which contain secondary data sources such as decrypted, reassembled, or aligned data. Include timestamp preamble Export or print each packet timestamp on a line before the “Packet Bytes” contents, using the time format from View → Time Display Format . Each packet on a new page For printing and some export formats, put each packet on a separate page. For example, when exporting to a text file this will put a form feed character between",
+      "score": 0.2746850536832774
+    },
+    {
+      "id": "D428",
+      "title": "6.8. Finding Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkFindPacketSection.html",
+      "excerpt": "the main menu. Wireshark will open a toolbar between the main toolbar and the packet list shown in Figure 6.12, “The “Find Packet” toolbar” . The same toolbar can also search within the currently selected packet: see Section 6.8.2, “Finding Text in the Selected Packet” . 6.8.1. The “Find Packet” Toolbar Figure 6.12. The “Find Packet” toolbar You can search using the following criteria: Display filter Enter a display filter string into the text entry field and click the Find button. + For example, to find the three-way handshake for a connection from host 192.168.0.1, use the following filter string: ip.src==192.168.0.1 and tcp.flags.syn==1 The value to be found will be syntax checked while you type it in. If the syntax check of your value succeeds, the background of the entry field will turn green, if it fails, it will turn red. For more details see Section 6.3, “Filtering Packets While",
+      "score": 0.10902547229525873
+    },
+    {
+      "id": "D379",
+      "title": "5.8. Printing Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPrintSection.html",
+      "excerpt": "changing the packet format settings. You can zoom in and out using the + (or = ) and - keys and reset the zoom level using the 0 key. The following settings are available in the Print dialog box: Packet Format Lets you specify what gets printed. See Figure 5.18, “The “Packet Format” frame” for details. Summary line Include a summary line for each packet. The line will contain the same fields as the packet list. Details Print details for each packet. Bytes Print a hex dump of each packet. Packet Range Select the packets to be printed. See Section 5.9, “The “Packet Range” Frame” for details. Page Setup…​ lets you select the page size and orientation. Print…​ prints to your default printer. Cancel will close the dialog without printing. Help will display this section of the “User’s Guide”. Prev Up Next 5.7. Exporting Data Home 5.9. The “Packet Range”",
+      "score": 0.09891927928969714
+    },
+    {
+      "id": "D384",
+      "title": "5.9. The “Packet Range” Frame",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChIOPacketRangeSection.html",
+      "excerpt": "“Packet Range” frame By default, the Displayed button is set, which only exports or prints the packets that match the current display filter. Selecting Captured will export or print all packets. You can further limit what you export or print to the following: All packets All captured or displayed packets depending on the primary selection above. Selected packet Only the selected packet. Marked packets Only marked packets. See Section 6.10, “Marking Packets” . First to last marked Lets you mark an inclusive range of packets. Range Lets you manually specify a range of packets, e.g., 5,10-15,20- will process the packet number five, the packets from packet number ten to fifteen (inclusive) and every packet from number twenty to the end of the capture. Remove ignored packets Don’t export or print ignored packets. See Section 6.11, “Ignoring Packets” . Prev Up Next 5.8. Printing Packets Home 5.10. The Packet Format Frame",
+      "score": 0.09876414041945912
+    },
+    {
+      "id": "D453",
+      "title": "6.13. Time Shifting Packets",
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/ChWorkShiftTimePacketSection.html",
+      "excerpt": "or because the capture was originally saved with timestamps in local time (perhaps even to a capture file format that only writes times in local time, or only writes the time of day but not the date). One common use is to synchronize timestamps between captures made on different machines with relative clock skew or clock drift before merging them. Selecting Edit → Time Shift…​ from the main menu opens the \"Time Shift\" dialog. Figure 6.15. The “Time Shift” dialog Shift all packets by…​ Apply a fixed offset, entered as a relative time in hours, minutes, and seconds, to the timestamps for all packets. This is useful for correcting small known errors or timezones. Set the time for packet…​ Apply offsets based on one or, if the box is checked, two given packets to the timestamps for all packets. Enter the packet number and absolute date and time for the",
+      "score": 0.06362416897412562
+    }
+  ],
+  "memory_before": [
+    {
+      "id": "L1",
+      "keywords": [
+        "compare",
+        "range",
+        "format"
+      ],
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "source": "B02"
+    }
+  ],
+  "answers": {
+    "M3": {
+      "skill": "evidence-based-comparison",
+      "rule": "transition",
+      "matched": "changes between",
+      "lesson": {
+        "id": "L1",
+        "keywords": [
+          "compare",
+          "range",
+          "format"
+        ],
+        "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+        "source": "B02"
+      },
+      "memory_cues": [
+        "compare",
+        "format"
+      ],
+      "model": "gpt-6.3-astra",
+      "text": "Checked: Wireshark exports or prints all tabs in the Packet Bytes pane, each preceded by its tab label [D389].\n\nUnchecked: Wireshark exports or prints only the first tab, containing frame data directly from the capture file, excluding secondary data such as decrypted, reassembled, or aligned data [D389].",
+      "finished": true,
+      "usage": {
+        "input": 1571,
+        "output": 69,
+        "total": 1640,
+        "cached": 0,
+        "reasoning": 0
+      },
+      "nanousd": 15328000,
+      "ms": 2425,
+      "attempts": [
+        {
+          "id": "4232265ad1ba476b807d5156b05da8fd",
+          "stage": "settle",
+          "label": "fixed",
+          "status": "ok",
+          "usage": {
+            "input": 1571,
+            "output": 69,
+            "total": 1640,
+            "cached": 0,
+            "reasoning": 0
+          },
+          "held": 0,
+          "delta": -100936000,
+          "nanousd": 15328000,
+          "ms": 2420
+        }
+      ],
+      "request": "9b8f4a26363b996404431143fe36568c1b062fa358291cc198d3051106a97724",
+      "method": "M3",
+      "validation": "valid",
+      "cited": [
+        "D389"
+      ],
+      "documents": [
+        "D389",
+        "D428",
+        "D379",
+        "D384",
+        "D453"
+      ]
+    }
+  },
+  "evaluation": {
+    "scores": {
+      "M3": {
+        "correct": 1,
+        "abstain": 0,
+        "supported": 1,
+        "relevant": 1,
+        "grounded": 1
+      }
+    },
+    "feedback": "D389 covers all labeled tabs versus first only. L1 separates included content and labels.",
+    "reviewer": "AI"
+  },
+  "done": true
+}

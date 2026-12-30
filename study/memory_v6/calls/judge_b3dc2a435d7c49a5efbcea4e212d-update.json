@@ -1,0 +1,37 @@
+{
+  "request": "a39f32186fc961c7a6f68637467ab654e2220e10e2ea6330b80847b76e87253c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately gives both colors and identifies display filters, all supported by D349.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1303,
+      "output": 33,
+      "total": 1336,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1468000,
+    "ms": 1691,
+    "attempts": [
+      {
+        "id": "3d95213fb1134b18ae0bf5c99e6fdace",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1303,
+          "output": 33,
+          "total": 1336,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11902000,
+        "nanousd": 1468000,
+        "ms": 1668
+      }
+    ],
+    "request": "a39f32186fc961c7a6f68637467ab654e2220e10e2ea6330b80847b76e87253c"
+  }
+}

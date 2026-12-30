@@ -1,0 +1,37 @@
+{
+  "request": "35b451be5ed0d2af07a8d8c57e8a405b1a5310288783f4b7c631032d81a723d5",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Each raster line represents one packet. The map’s capacity depends on the physical display and the height of the Packet List pane [D264].",
+    "finished": true,
+    "usage": {
+      "input": 1499,
+      "output": 32,
+      "total": 1531,
+      "cached": 1496,
+      "reasoning": 0
+    },
+    "nanousd": 237800,
+    "ms": 1700,
+    "attempts": [
+      {
+        "id": "3772a95c49c64201889aa69588f16a96",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1499,
+          "output": 32,
+          "total": 1531,
+          "cached": 1496,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13747200,
+        "nanousd": 237800,
+        "ms": 1647
+      }
+    ],
+    "request": "35b451be5ed0d2af07a8d8c57e8a405b1a5310288783f4b7c631032d81a723d5"
+  }
+}

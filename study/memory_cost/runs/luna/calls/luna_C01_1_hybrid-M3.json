@@ -1,0 +1,37 @@
+{
+  "request": "73f201683384a7d5e34a40249f1ad416228c6b62bac55def08641686e6fac632",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "With a capture loaded, dropping one file onto the main window replaces the existing capture [D359]. Dropping multiple files merges their packets in chronological order into a newly created temporary file [D359]. File → Merge is disabled when no capture file is loaded [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1641,
+      "output": 59,
+      "total": 1700,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 193600,
+    "ms": 997,
+    "attempts": [
+      {
+        "id": "500597cdd92848f186c40e6398a907df",
+        "stage": "settle",
+        "label": "memory_cost",
+        "status": "ok",
+        "usage": {
+          "input": 1641,
+          "output": 59,
+          "total": 1700,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1273600,
+        "nanousd": 193600,
+        "ms": 987
+      }
+    ],
+    "request": "73f201683384a7d5e34a40249f1ad416228c6b62bac55def08641686e6fac632"
+  }
+}

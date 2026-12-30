@@ -1,0 +1,37 @@
+{
+  "request": "1eb970b31a3ab7097c08d18541f009786d380e7676c5568f5b4e3992c2fee31f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Three panes: Request, Response, and Detail.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 108,
+      "total": 167,
+      "cached": 0,
+      "reasoning": 92
+    },
+    "nanousd": 599000,
+    "ms": 2475,
+    "attempts": [
+      {
+        "id": "f4e59818511c41cea3e66dc485f7f330",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 108,
+          "total": 167,
+          "cached": 0,
+          "reasoning": 92
+        },
+        "held": 0,
+        "delta": -6961000,
+        "nanousd": 599000,
+        "ms": 2473
+      }
+    ],
+    "request": "1eb970b31a3ab7097c08d18541f009786d380e7676c5568f5b4e3992c2fee31f"
+  }
+}

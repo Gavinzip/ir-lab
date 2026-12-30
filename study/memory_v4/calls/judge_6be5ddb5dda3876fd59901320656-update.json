@@ -1,0 +1,37 @@
+{
+  "request": "5c7a505e0c8e2f2f733c2721f0809d166998e206c7cc2b16524dff64077ae64b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both function keys and their behavior when the Packet List pane lacks focus.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1165,
+      "output": 34,
+      "total": 1199,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1335000,
+    "ms": 1578,
+    "attempts": [
+      {
+        "id": "5fe72d375c044e9cb2b18682ad319d0f",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1165,
+          "output": 34,
+          "total": 1199,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11442000,
+        "nanousd": 1335000,
+        "ms": 1540
+      }
+    ],
+    "request": "5c7a505e0c8e2f2f733c2721f0809d166998e206c7cc2b16524dff64077ae64b"
+  }
+}

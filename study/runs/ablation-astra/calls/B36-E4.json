@@ -1,0 +1,37 @@
+{
+  "request": "bf402549e19e4bae1d36c43afc38478f3e7c2b445bc61e29001b83cb3dadefe1",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Checked: Exports or prints all tabs in the Packet Bytes pane, each preceded by its tab label, including secondary data such as decrypted, reassembled, or aligned data [D389].\n\nUnchecked: Exports or prints only the first tab, containing the original frame data directly from the capture file, excluding all secondary data sources [D389].",
+    "finished": true,
+    "usage": {
+      "input": 1571,
+      "output": 73,
+      "total": 1644,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 15488000,
+    "ms": 2517,
+    "attempts": [
+      {
+        "id": "05f96496173242a9965ba3ebbb2e1f53",
+        "stage": "settle",
+        "label": "ablation",
+        "status": "ok",
+        "usage": {
+          "input": 1571,
+          "output": 73,
+          "total": 1644,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100736000,
+        "nanousd": 15488000,
+        "ms": 2510
+      }
+    ],
+    "request": "bf402549e19e4bae1d36c43afc38478f3e7c2b445bc61e29001b83cb3dadefe1"
+  }
+}

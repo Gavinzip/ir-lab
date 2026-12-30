@@ -1,0 +1,37 @@
+{
+  "request": "64101d64e16d7c5a19f65eac33a4b1281d1690bed973cdee17119f6d6d767307",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "- Down arrow: Pressing it moves to the next packet; holding it moves rapidly through the packet list. [D168] [D264]\n- Show Field Values: This packet diagram context-menu item displays the current value for each field on the diagram. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1510,
+      "output": 132,
+      "total": 1642,
+      "cached": 0,
+      "reasoning": 70
+    },
+    "nanousd": 2170000,
+    "ms": 2812,
+    "attempts": [
+      {
+        "id": "a61128d04c0a41bda12995c40c34de7f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1510,
+          "output": 132,
+          "total": 1642,
+          "cached": 0,
+          "reasoning": 70
+        },
+        "held": 0,
+        "delta": -11916000,
+        "nanousd": 2170000,
+        "ms": 2771
+      }
+    ],
+    "request": "64101d64e16d7c5a19f65eac33a4b1281d1690bed973cdee17119f6d6d767307"
+  }
+}

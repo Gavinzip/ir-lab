@@ -1,0 +1,37 @@
+{
+  "request": "0d44a323b69dfd2dea958ca00b9e45b8eeb812db40e67cb5066e7a6556529014",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the installation format, update process, reboot, and personal settings, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1316,
+      "output": 61,
+      "total": 1377,
+      "cached": 0,
+      "reasoning": 22
+    },
+    "nanousd": 1621000,
+    "ms": 1951,
+    "attempts": [
+      {
+        "id": "84f98921ee614d259021daeb812e4c11",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1316,
+          "output": 61,
+          "total": 1377,
+          "cached": 0,
+          "reasoning": 22
+        },
+        "held": 0,
+        "delta": -11736000,
+        "nanousd": 1621000,
+        "ms": 1929
+      }
+    ],
+    "request": "0d44a323b69dfd2dea958ca00b9e45b8eeb812db40e67cb5066e7a6556529014"
+  }
+}

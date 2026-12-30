@@ -1,0 +1,37 @@
+{
+  "request": "524846a7c17c7f267723143f1cac6378b821fdb0924cbc4346c1e8ed068875fa",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Wireshark’s download page should automatically highlight the appropriate download for your platform and direct you to the nearest mirror [D059].",
+    "finished": true,
+    "usage": {
+      "input": 1488,
+      "output": 30,
+      "total": 1518,
+      "cached": 1177,
+      "reasoning": 0
+    },
+    "nanousd": 4158800,
+    "ms": 1854,
+    "attempts": [
+      {
+        "id": "5e9a03a4f7d54af18a82d788226311bd",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1488,
+          "output": 30,
+          "total": 1518,
+          "cached": 1177,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -109209200,
+        "nanousd": 4158800,
+        "ms": 1843
+      }
+    ],
+    "request": "524846a7c17c7f267723143f1cac6378b821fdb0924cbc4346c1e8ed068875fa"
+  }
+}

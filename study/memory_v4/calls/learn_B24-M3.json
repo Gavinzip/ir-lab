@@ -1,0 +1,37 @@
+{
+  "request": "bf8ef14373e75836a295c76dd190da32807f38142565dc8fe7fb82921fe0e03f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "With one reference packet, Wireshark applies a fixed offset to correct for clock skew [D453]. With two reference packets, it computes corrections linearly for the other packets, which can correct for clock drift [D453]. In either case, you enter the packet number and absolute date and time for each reference packet [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1557,
+      "output": 72,
+      "total": 1629,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1917000,
+    "ms": 2264,
+    "attempts": [
+      {
+        "id": "4bc0bc7188554a718636085acdd2b504",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1557,
+          "output": 72,
+          "total": 1629,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12548000,
+        "nanousd": 1917000,
+        "ms": 2222
+      }
+    ],
+    "request": "bf8ef14373e75836a295c76dd190da32807f38142565dc8fe7fb82921fe0e03f"
+  }
+}

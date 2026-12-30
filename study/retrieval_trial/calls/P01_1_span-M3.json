@@ -1,0 +1,37 @@
+{
+  "request": "b8cde5b2acbd3cf5fc27c80eb6f61da1f0490ace5b79693d5f5b68c3b7db868c",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Prepare as Filter replaces or appends to the current display filter string, depending on the submenu option, but does not apply it. The active filtering remains unchanged until you apply it [D217] [D398].\n\nApply as Filter also replaces or appends to the current display filter string, depending on the submenu option, but applies the new filter immediately [D217] [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1670,
+      "output": 82,
+      "total": 1752,
+      "cached": 1355,
+      "reasoning": 0
+    },
+    "nanousd": 6342000,
+    "ms": 2721,
+    "attempts": [
+      {
+        "id": "ad8923f4371c4aaabad929e69edb17a6",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1670,
+          "output": 82,
+          "total": 1752,
+          "cached": 1355,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111066000,
+        "nanousd": 6342000,
+        "ms": 2713
+      }
+    ],
+    "request": "b8cde5b2acbd3cf5fc27c80eb6f61da1f0490ace5b79693d5f5b68c3b7db868c"
+  }
+}

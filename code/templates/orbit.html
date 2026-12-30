@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}V6 檢索實驗{% endblock %}
+{% block content %}
+{% from 'reader.html' import annotated,trail %}
+
+<section class="orbital">
+ <p class="signal">V6　 /　 檢索實驗</p>
+ <h1>經驗會改變搜尋嗎？</h1>
+ <p>輸入英文問題，切換經驗量，看哪一種檢索方法得分最高。只讀取本機紀錄，不呼叫 GPT。</p>
+ <form action="{{url_for('orbit')}}">
+ <label for="query" class="sr-only">輸入英文問題</label>
+ <div class="askline"><textarea id="query" name="q" rows="2" maxlength="512" required>{{q}}</textarea><button>比較</button></div>
+ </form>
+ <div class="examples">換一題 {% for id,label in [('R01','封包捲軸'),('S05','儲存篩選器'),('R04','複製欄位'),('S10','硬碟空間')] %}<a href="{{url_for('orbit',q=questions[id])}}" {% if q==questions[id] %}aria-current="true"{% endif %}>{{label}}</a>{% endfor %}<a href="{{url_for('home',q=q)}}">回原搜尋 ↗</a></div>
+ {% if error %}<p role="alert">{{error}}</p>{% else %}
+ {% if item and item.startswith('R') %}<a class="growth-link" href="{{url_for('growth',case=item,stage=n or 100)}}">同題學習前後對照 ↗</a>{% endif %}
+ <div id="route"><h2>每個階段會選哪一種？</h2>
+ <div class="steps">{% for k,d in choices.items() %}<a href="{{url_for('orbit',q=q,n=k)}}#route" {% if k==n %}aria-current="step"{% endif %}>{{k}} 題<b>{{d.arm}}</b><span>{{labels[d.arm]}}</span></a>{% endfor %}</div>
+ <div class="split"><div>
+ <h2>累積 {{n}} 題 · 選擇 {{pick.arm}}</h2>
+ <p>{{'取最相近的九題，按相似度加權。分數用於排序，平手依 C、B、A 選擇。' if n else '還沒有練習紀錄，從原始摘錄開始。'}}</p>
+ {% for a,label in labels.items() %}
+ <a class="method" href="{{url_for('orbit',q=q,n=n,arm=a)}}#evidence" {% if a==arm %}aria-current="true"{% endif %}>{{a}}　{{label}} <meter value="{{pick.scores[a]}}" max="1"></meter>{{'%.3f'|format(pick.scores[a]) if n else '—'}}</a>
+ {% endfor %}
+ <a class="jump" href="#evidence">跳至原文與實答 ↓</a>
+ {% if n %}<h3>相似題的成功與失敗</h3><p>展開看舊題。✓ 通過　× 未通過</p>
+ {% for r in pick.neighbors %}<details><summary>{{r.id}} · {{'%.2f'|format(r.similarity)}}　{% for a in labels %} {{a}}{{'✓' if r.outcome[a] else '×'}} {% endfor %}</summary><p>{{questions[r.id]}}</p></details>{% endfor %}{% endif %}
+ </div><div id="evidence">
+ <h2>{{arm}} · {{labels[arm]}} 的原文</h2>
+ <p>{{'這是自動選擇。' if arm==pick.arm else '手動對照中，系統選擇 '~pick.arm~'。'}}只顯示可用摘錄，請核對是否足以回答。</p>
+ {% if records %}<section class="playback"><b>{{item}} · Terra 實答回放</b>
+ <p>{% if arm==pick.arm %}自動組與固定 {{arm}} 分別實答。{% else %}固定 {{arm}} 的兩輪實答。{% endif %}分數由 AI 初判。</p>
+ {% for r in records %}<details {% if loop.first %}open{% endif %}><summary>{{"自動 D" if r.arm=="D" else "固定 "~arm}}　第 {{(loop.index0%2)+1}} 輪　{{'正確拒答' if r.correct and r.grounded==none else '有據' if r.grounded else '未通過'}}</summary><p lang="en">{{annotated(r.answer,docs)}}</p></details>{% endfor %}</section>
+ {% elif item %}<p>終驗題只在 100 題時實答。此階段僅重算檢索。</p>{% endif %}
+ {% for d in docs %}<details {% if loop.first %}open{% endif %}><summary>{{d.id}}　{{d.title}}</summary><p lang="en">{{d.excerpt}}</p><a data-read href="{{source_link(d,q)}}">定位摘錄</a>　<a href="{{url_for('document',doc_id=d.id[1:]|int,back=back,via='orbit')}}">查看索引原文 ↗</a></details>{% else %}沒有可顯示的證據。請調整英文關鍵字。{% endfor %}
+ </div></div></div>
+ {% endif %}
+</section>
+{% endblock %}

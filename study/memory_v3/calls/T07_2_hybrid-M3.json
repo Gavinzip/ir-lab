@@ -1,0 +1,37 @@
+{
+  "request": "4ad8717da2dc0c2b8a1734dcdc5f8f0c24bcd371120466b95d8bcdf20c32b2ed",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Print sends the output to your default printer [D379]. Cancel closes the dialog without printing [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1388,
+      "output": 26,
+      "total": 1414,
+      "cached": 1073,
+      "reasoning": 0
+    },
+    "nanousd": 3989200,
+    "ms": 1649,
+    "attempts": [
+      {
+        "id": "5a77554904f6470a9c61b3870f366979",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1388,
+          "output": 26,
+          "total": 1414,
+          "cached": 1073,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -104586800,
+        "nanousd": 3989200,
+        "ms": 1641
+      }
+    ],
+    "request": "4ad8717da2dc0c2b8a1734dcdc5f8f0c24bcd371120466b95d8bcdf20c32b2ed"
+  }
+}

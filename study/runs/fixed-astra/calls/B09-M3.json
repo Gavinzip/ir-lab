@@ -1,0 +1,37 @@
+{
+  "request": "c789dedbe1fa33f7d958977c52f07b489c0ecc681de5619615a592861a3160c1",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Go Back moves backward through previously visited packets [D433]. Go Forward moves forward through packet history after going back [D433]. Both work like the Back and Forward buttons in a web browser [D433].",
+    "finished": true,
+    "usage": {
+      "input": 1413,
+      "output": 46,
+      "total": 1459,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13144000,
+    "ms": 2178,
+    "attempts": [
+      {
+        "id": "93b534ac2a784865aa8d89ae91c6eda8",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1413,
+          "output": 46,
+          "total": 1459,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -95688000,
+        "nanousd": 13144000,
+        "ms": 2174
+      }
+    ],
+    "request": "c789dedbe1fa33f7d958977c52f07b489c0ecc681de5619615a592861a3160c1"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "9e342b80e83750bd1c8134138fdbce7b8cc98f82732ae84c12ff2038771b5af6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "On macOS, Wireshark is distributed as a disk image (.dmg) containing the application bundle [D127].\n\nBy default, both Windows and macOS check for new versions and notify users. Updating follows the installation process: download and run the installer on Windows, or download and drag the application on macOS [D147].\n\nPersonal settings remain unchanged, and a reboot is usually unnecessary [D147].",
+    "finished": true,
+    "usage": {
+      "input": 1665,
+      "output": 87,
+      "total": 1752,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2100000,
+    "ms": 2046,
+    "attempts": [
+      {
+        "id": "41989a88766648ce890b3a1eb7a92a00",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1665,
+          "output": 87,
+          "total": 1752,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12503000,
+        "nanousd": 2100000,
+        "ms": 2025
+      }
+    ],
+    "request": "9e342b80e83750bd1c8134138fdbce7b8cc98f82732ae84c12ff2038771b5af6"
+  }
+}

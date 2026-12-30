@@ -1,0 +1,37 @@
+{
+  "request": "42977ce0b30c00553a545c75f2e02b2492599766ec1a555f997788b7aa8f5536",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the specified colors, output effects, and loss of both states upon closing.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1238,
+      "output": 35,
+      "total": 1273,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1413000,
+    "ms": 1457,
+    "attempts": [
+      {
+        "id": "0a1496154d804f788a6973cb11c1d706",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1238,
+          "output": 35,
+          "total": 1273,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11837000,
+        "nanousd": 1413000,
+        "ms": 1447
+      }
+    ],
+    "request": "42977ce0b30c00553a545c75f2e02b2492599766ec1a555f997788b7aa8f5536"
+  }
+}

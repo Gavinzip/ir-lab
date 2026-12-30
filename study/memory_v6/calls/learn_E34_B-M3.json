@@ -1,0 +1,37 @@
+{
+  "request": "fabdbe9220235a19b419db5e1a105b5bbf3dbaa83207c0a2d425692aed71ee67",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Print preview area shows the result of changing the packet format settings [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1080,
+      "output": 21,
+      "total": 1101,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1185000,
+    "ms": 1468,
+    "attempts": [
+      {
+        "id": "eaae8b912dd546289e64f245a4e20ae5",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1080,
+          "output": 21,
+          "total": 1101,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10913000,
+        "nanousd": 1185000,
+        "ms": 1445
+      }
+    ],
+    "request": "fabdbe9220235a19b419db5e1a105b5bbf3dbaa83207c0a2d425692aed71ee67"
+  }
+}

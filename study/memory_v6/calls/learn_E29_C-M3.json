@@ -1,0 +1,37 @@
+{
+  "request": "8f4f2027e1486965b804f2079ee37d6bb34076f0820b1e318193abb7660549db",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Recent control lists recently applied filters for selection. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1413,
+      "output": 18,
+      "total": 1431,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1503000,
+    "ms": 1269,
+    "attempts": [
+      {
+        "id": "70e3487aa01743dcb84b74a3ea7be8cf",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1413,
+          "output": 18,
+          "total": 1431,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12387000,
+        "nanousd": 1503000,
+        "ms": 1240
+      }
+    ],
+    "request": "8f4f2027e1486965b804f2079ee37d6bb34076f0820b1e318193abb7660549db"
+  }
+}

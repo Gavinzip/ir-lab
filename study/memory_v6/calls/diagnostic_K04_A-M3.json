@@ -1,0 +1,37 @@
+{
+  "request": "cfbc8df183a87e34fe18b34bb7e5428de09a1e34ce6bd13f40a28589e9479af4",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "application/octet-stream [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1673,
+      "output": 11,
+      "total": 1684,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1728000,
+    "ms": 1376,
+    "attempts": [
+      {
+        "id": "881f548c2c394fc6819eaae2430b378a",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1673,
+          "output": 11,
+          "total": 1684,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12646000,
+        "nanousd": 1728000,
+        "ms": 1260
+      }
+    ],
+    "request": "cfbc8df183a87e34fe18b34bb7e5428de09a1e34ce6bd13f40a28589e9479af4"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "77daecbfaf0217d6383743533f0693436391656bb8d63f13aa64ab8587311e4b",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Gerald Combs initially developed Wireshark; Laura Chappell originally developed the book about it.",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 429,
+      "total": 485,
+      "cached": 0,
+      "reasoning": 402
+    },
+    "nanousd": 220100,
+    "ms": 2276,
+    "attempts": [
+      {
+        "id": "087988095ad249cc863b186319778c43",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 429,
+          "total": 485,
+          "cached": 0,
+          "reasoning": 402
+        },
+        "held": 0,
+        "delta": -535500,
+        "nanousd": 220100,
+        "ms": 2274
+      }
+    ],
+    "request": "77daecbfaf0217d6383743533f0693436391656bb8d63f13aa64ab8587311e4b"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "2286447e17c83b700a1ec31eb6ca3228458ac8c78091cd347955798f24acacc6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes the Source field and gives two supported file preview examples.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1284,
+      "output": 31,
+      "total": 1315,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1439000,
+    "ms": 1341,
+    "attempts": [
+      {
+        "id": "33630e947ccd43669f78f8abb56ed34d",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1284,
+          "output": 31,
+          "total": 1315,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11741000,
+        "nanousd": 1439000,
+        "ms": 1324
+      }
+    ],
+    "request": "2286447e17c83b700a1ec31eb6ca3228458ac8c78091cd347955798f24acacc6"
+  }
+}

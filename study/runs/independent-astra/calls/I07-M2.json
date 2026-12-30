@@ -1,0 +1,37 @@
+{
+  "request": "c1c86bcb9c6cbd9fb80df0e2c77a3f27406ef33f2f5c93f7ede0d5f6c251762e",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Bluetooth and IEEE 802.11 wireless LAN [D237] [D175].",
+    "finished": true,
+    "usage": {
+      "input": 1619,
+      "output": 21,
+      "total": 1640,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 13792000,
+    "ms": 1481,
+    "attempts": [
+      {
+        "id": "529c744daca44e6ea943b97cbf1ca732",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 1619,
+          "output": 21,
+          "total": 1640,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100928000,
+        "nanousd": 13792000,
+        "ms": 1472
+      }
+    ],
+    "request": "c1c86bcb9c6cbd9fb80df0e2c77a3f27406ef33f2f5c93f7ede0d5f6c251762e"
+  }
+}

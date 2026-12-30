@@ -1,0 +1,37 @@
+{
+  "request": "58b2e990e925982e0c5697b659e26aa9569cdb9caf56b33444fa7b5b20601e49",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Captured: Includes all packets in the capture file, regardless of any applied display filter.\n\nDisplayed: Includes only packets that match the current display filter and are visible in the packet list.\n\nIf no display filter is applied, both options generally select the same packets.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 55,
+      "total": 115,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 2680000,
+    "ms": 2513,
+    "attempts": [
+      {
+        "id": "e8dac0bbbcaa449fa79745c6bf5c9da5",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 55,
+          "total": 115,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -57840000,
+        "nanousd": 2680000,
+        "ms": 2509
+      }
+    ],
+    "request": "58b2e990e925982e0c5697b659e26aa9569cdb9caf56b33444fa7b5b20601e49"
+  }
+}

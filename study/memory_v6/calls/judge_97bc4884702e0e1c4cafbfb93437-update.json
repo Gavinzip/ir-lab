@@ -1,0 +1,37 @@
+{
+  "request": "e32f9b5eec849e351812ff3c30f257375ff7add85a11e26b8dfe04b6ca1b6a0c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately gives the packet representation and both capacity factors, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1343,
+      "output": 35,
+      "total": 1378,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1518000,
+    "ms": 1961,
+    "attempts": [
+      {
+        "id": "417ce1b3253b4a53a37f5c750928c8ba",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1343,
+          "output": 35,
+          "total": 1378,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11845000,
+        "nanousd": 1518000,
+        "ms": 1913
+      }
+    ],
+    "request": "e32f9b5eec849e351812ff3c30f257375ff7add85a11e26b8dfe04b6ca1b6a0c"
+  }
+}

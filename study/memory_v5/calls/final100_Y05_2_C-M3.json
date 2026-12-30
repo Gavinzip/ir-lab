@@ -1,0 +1,37 @@
+{
+  "request": "e0c468488fd2886beff12bf5c17f3d26052a1deda40cc1306c498daf2c3d8c70",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Normally, Go Back and Go Forward jump backward and forward, respectively, in the packet history [D254].\n\nWith Option held on macOS, they jump backward and forward, respectively, in the selection history instead [D254].",
+    "finished": true,
+    "usage": {
+      "input": 1549,
+      "output": 50,
+      "total": 1599,
+      "cached": 1546,
+      "reasoning": 0
+    },
+    "nanousd": 330300,
+    "ms": 2020,
+    "attempts": [
+      {
+        "id": "7ce552e313fd4f9db3bc826f6d9eeaf5",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1549,
+          "output": 50,
+          "total": 1599,
+          "cached": 1546,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13516700,
+        "nanousd": 330300,
+        "ms": 1998
+      }
+    ],
+    "request": "e0c468488fd2886beff12bf5c17f3d26052a1deda40cc1306c498daf2c3d8c70"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "7dfe6d6b39482ca760d8158c212185349ffc3dee75fa5166ab6117fb78c51dc0",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately explains protocol overwriting and identifies bracketed fields as generated information absent from captured data.\"}",
+    "finished": true,
+    "usage": {
+      "input": 628,
+      "output": 36,
+      "total": 664,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 808000,
+    "ms": 1589,
+    "attempts": [
+      {
+        "id": "7ef58cb4841f4e299a85db6331989f85",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 628,
+          "output": 36,
+          "total": 664,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -9646000,
+        "nanousd": 808000,
+        "ms": 1570
+      }
+    ],
+    "request": "7dfe6d6b39482ca760d8158c212185349ffc3dee75fa5166ab6117fb78c51dc0"
+  }
+}

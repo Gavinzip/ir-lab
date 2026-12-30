@@ -1,0 +1,37 @@
+{
+  "request": "52a832e6df2ba5234112282e6d2193c0b74d871b9b598e5a0853d5b9e6ed891c",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "With one reference packet, Wireshark applies offsets to all packet timestamps based on that packet’s specified absolute time [D453]. With two reference packets, you enable the checkbox and provide two packets as the basis for adjusting all packet timestamps [D453].",
+    "finished": true,
+    "usage": {
+      "input": 1614,
+      "output": 71,
+      "total": 1685,
+      "cached": 0,
+      "reasoning": 14
+    },
+    "nanousd": 15752000,
+    "ms": 3938,
+    "attempts": [
+      {
+        "id": "3f530937cb174049afed89e36072f64f",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1614,
+          "output": 71,
+          "total": 1685,
+          "cached": 0,
+          "reasoning": 14
+        },
+        "held": 0,
+        "delta": -100984000,
+        "nanousd": 15752000,
+        "ms": 3934
+      }
+    ],
+    "request": "52a832e6df2ba5234112282e6d2193c0b74d871b9b598e5a0853d5b9e6ed891c"
+  }
+}

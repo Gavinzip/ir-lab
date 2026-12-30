@@ -1,0 +1,37 @@
+{
+  "request": "16180aec81c9d6d7ac281bec3e0955bff3ac29355d34c48a78a7a9e8a6e018d5",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Up and down arrows change which flow is focused in the flow list [D060]. Left and right arrows switch between the request, response, and detail panes in the flow details view [D060].",
+    "finished": true,
+    "usage": {
+      "input": 1603,
+      "output": 44,
+      "total": 1647,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 182300,
+    "ms": 972,
+    "attempts": [
+      {
+        "id": "9f3fc1904f4141c6ae1129e3eda4392e",
+        "stage": "settle",
+        "label": "fixed",
+        "status": "ok",
+        "usage": {
+          "input": 1603,
+          "output": 44,
+          "total": 1647,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1242000,
+        "nanousd": 182300,
+        "ms": 967
+      }
+    ],
+    "request": "16180aec81c9d6d7ac281bec3e0955bff3ac29355d34c48a78a7a9e8a6e018d5"
+  }
+}

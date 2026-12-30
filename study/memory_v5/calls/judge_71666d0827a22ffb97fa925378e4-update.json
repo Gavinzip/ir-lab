@@ -1,0 +1,37 @@
+{
+  "request": "8e4d4f0a4cd8d5ea1ce2f2e65a1b6d1642410078f0183420abe34fd19d0136c2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers both navigation keys and both ways to close the bar and clear highlighting.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1143,
+      "output": 34,
+      "total": 1177,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1313000,
+    "ms": 1497,
+    "attempts": [
+      {
+        "id": "02c50852e1464d9382bf479f3e44a3c4",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1143,
+          "output": 34,
+          "total": 1177,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11147000,
+        "nanousd": 1313000,
+        "ms": 1480
+      }
+    ],
+    "request": "8e4d4f0a4cd8d5ea1ce2f2e65a1b6d1642410078f0183420abe34fd19d0136c2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "f60482c4101d22b06a58aa9dc496f17a23783797537f889d7d9bd8d6e97ecdec",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies a right mouse click as the context-menu action.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1156,
+      "output": 31,
+      "total": 1187,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1311000,
+    "ms": 1514,
+    "attempts": [
+      {
+        "id": "26610a6c163b421caaaac80e6c7ea859",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1156,
+          "output": 31,
+          "total": 1187,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11451000,
+        "nanousd": 1311000,
+        "ms": 1472
+      }
+    ],
+    "request": "f60482c4101d22b06a58aa9dc496f17a23783797537f889d7d9bd8d6e97ecdec"
+  }
+}

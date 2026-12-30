@@ -1,0 +1,37 @@
+{
+  "request": "71a2347d3235f489f4d4926580ec5c0f9764124e1eec3665a5f21bc16187777e",
+  "result": {
+    "model": "gpt-6.2-sol",
+    "text": "Wireshark does not support customizing the individual buttons on the main toolbar. To hide it, open the View menu and uncheck Main Toolbar. Select the same option again to show it.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 42,
+      "total": 101,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 538000,
+    "ms": 1324,
+    "attempts": [
+      {
+        "id": "ec2131770c6342e1ad3d78f4dd11c497",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 42,
+          "total": 101,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14576000,
+        "nanousd": 538000,
+        "ms": 1321
+      }
+    ],
+    "request": "71a2347d3235f489f4d4926580ec5c0f9764124e1eec3665a5f21bc16187777e"
+  }
+}

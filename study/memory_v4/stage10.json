@@ -1,0 +1,435 @@
+{
+  "experience": [
+    {
+      "key": "learn_I14",
+      "id": "I14",
+      "arm": "D",
+      "question": "In the Wireshark Print preview, what key resets zoom?",
+      "answer": "Press the 0 key. [D379]",
+      "status": "valid",
+      "cited": [
+        "D379"
+      ],
+      "coverage": "complete",
+      "evidence": "00962fa5c584dc9e71fd044984a0bc489f0280e02cf1df78da70f99c850b4b60",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "effects",
+      "memory": "",
+      "request": "bcaabc5b87596ca6bdbf5ab04366ef74210e6f42adbbe58a94d27577030ca413",
+      "judge": "judge_5e9fc45d06ff4a97f2bfff7514cc",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt states that the 0 key resets the preview zoom level.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_P09",
+      "id": "P09",
+      "arm": "D",
+      "question": "What happens to marked packet information when a Wireshark capture file is closed?",
+      "answer": "Marked packet information is lost when the capture file is closed; it is not stored in the capture file or anywhere else [D438].",
+      "status": "valid",
+      "cited": [
+        "D438"
+      ],
+      "coverage": "complete",
+      "evidence": "3ea2fa230284ba8e5c737765025bd065d4a28bcdeda1de93c5b6ef96fbd09728",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "",
+      "request": "7ed8bdeb5f9d9a0259b0e1c737935bc3ca7e10172b37c33a9bc590e90b1150d5",
+      "judge": "judge_670514c52f2ee8822c62fa4d49b6",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states that marking information is not saved and is lost when the capture file closes.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B35",
+      "id": "B35",
+      "arm": "D",
+      "question": "According to Saving Captured Packets, what count is missing in most file formats?",
+      "answer": "Most file formats don’t record the number of dropped packets. [D354]",
+      "status": "valid",
+      "cited": [
+        "D354"
+      ],
+      "coverage": "complete",
+      "evidence": "df614968d84a4cd7f56524dd2791e8d5154df2a8f666952b9ae3e66068e9f1fc",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "output",
+      "memory": "",
+      "request": "8bded7770bb01ac0aa2a87333ce8ab4e821d986af853c07daba56850279557ab",
+      "judge": "judge_ea176d2dc392cdc90d2b5c5bf31c",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately identifies the number of dropped packets, as stated in the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_X04",
+      "id": "X04",
+      "arm": "D",
+      "question": "Which Wireshark menu item opens the current version's release notes in a browser?",
+      "answer": "Help → Release Notes [D248].",
+      "status": "valid",
+      "cited": [
+        "D248"
+      ],
+      "coverage": "complete",
+      "evidence": "4efc2e57ece62adb7bb66db41dd03d4023713b332af182284054cdaaf382fd8b",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "",
+      "request": "0168ff3e61664cd8b631279c62a0a43afdc23b9de3cf3a19b4223f118c1f2544",
+      "judge": "judge_5011dfd89059ba3bf1e3f6806750",
+      "correct": 0,
+      "grounded": 0,
+      "note": "The excerpt identifies Release Notes but does not establish that it is under Help.",
+      "cause": "content_or_support"
+    },
+    {
+      "key": "learn_T11",
+      "id": "T11",
+      "arm": "D",
+      "question": "In Wireshark’s Capture Options dialog, does clicking Cancel discard or apply the changes, and does it leave the dialog open?",
+      "answer": "Clicking Cancel applies the changes and closes the Capture Options dialog; it does not leave it open. [D310]",
+      "status": "valid",
+      "cited": [
+        "D310"
+      ],
+      "coverage": "complete",
+      "evidence": "7d366b2ab2f0771656fac132f7213e0dcc1948992018ca354528372be1dbfc31",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "effects",
+      "memory": "",
+      "request": "501dea735603777a21ef67109275452733bf95db0da652d544e6e972bba066ce",
+      "judge": "judge_0d592ed2d1330a4a32d2f84ec2c0",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The cited excerpt explicitly says Cancel applies changes and closes the dialog.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_X07",
+      "id": "X07",
+      "arm": "D",
+      "question": "What two kinds of details can Wireshark's Open Capture File preview show for the selected file?",
+      "answer": "The preview can show the selected capture file’s size and number of packets [D349].",
+      "status": "valid",
+      "cited": [
+        "D349"
+      ],
+      "coverage": "complete",
+      "evidence": "3d6610378a4e8d13c4fb1850a2dbad1e794cd13606bc841b50cf62a258d3ee81",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": "conditions",
+      "memory": "",
+      "request": "07c8cef7229d573c87f69f390d7f89434d22801409c99873e98678a048dac6b3",
+      "judge": "judge_ebd73cd5aa3320019eaa2412b000",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately identifies file size and packet count, both supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_I02",
+      "id": "I02",
+      "arm": "D",
+      "question": "In the Wireshark Filter toolbar, what is the difference between red and green backgrounds?",
+      "answer": "A red background means the display filter string is incomplete or invalid; a green background means it is valid. Wireshark checks the syntax as you type. [D259]",
+      "status": "valid",
+      "cited": [
+        "D259"
+      ],
+      "coverage": "complete",
+      "evidence": "fa3c7d57118576c8b99682decdbd172ea9fd10b2952c120ca30d378c03ef655a",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "",
+      "request": "94ba5b7ddfcca2747e1499aab0df705c2f9a477413ba5adc1d0ee734438b3f3c",
+      "judge": "judge_2aecefb20798aedcfe5c89fa71a4",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states both color meanings and the real-time syntax check, supported by the cited excerpt.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_B17",
+      "id": "B17",
+      "arm": "D",
+      "question": "Which university designed Wireshark's statusbar and what was its design budget in TWD?",
+      "answer": "Insufficient evidence.",
+      "status": "abstain",
+      "cited": [],
+      "coverage": null,
+      "evidence": "a1c117448d374bfdbedb0a6aec9484876b7ad73812d24b4f9a89a5c1dbe1fee6",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "3575dce575de4373b988b01d5f4b965b4050bd985028083418919b5b14c5b46c",
+      "correct": 1,
+      "grounded": null,
+      "note": "Correct refusal",
+      "judge": "",
+      "cause": "proper_refusal"
+    },
+    {
+      "key": "learn_I18",
+      "id": "I18",
+      "arm": "D",
+      "question": "What does Undo all shifts do in Time Shifting Packets?",
+      "answer": "Undo all shifts removes all unsaved time shifts from packets. [D453]",
+      "status": "valid",
+      "cited": [
+        "D453"
+      ],
+      "coverage": "complete",
+      "evidence": "fa888869b0af0500c635b8486a0ec58dcd58c6207cbe8c19f6a94bbf083d347a",
+      "skill": "evidence-based-answering",
+      "policy": "original",
+      "family": null,
+      "memory": "",
+      "request": "49cd9054fdc5331b5d084f2a73b5ff05bbea07c807fe84f14c84869d52e67d17",
+      "judge": "judge_25daf2fae66226c7c37f3de35fd6",
+      "correct": 1,
+      "grounded": 1,
+      "note": "The answer accurately states the documented effect and is directly supported by the citation.",
+      "cause": "supported"
+    },
+    {
+      "key": "learn_P08",
+      "id": "P08",
+      "arm": "D",
+      "question": "Compare the role of display filters with the Packet Bytes pane in Wireshark. Which controls the visible packets and which displays data for one selected packet?",
+      "answer": "Display filters control which packets are visible without changing the capture file [D403]. The Packet Bytes pane displays the data of the packet selected in the Packet List, in hex dump form [D274].",
+      "status": "valid",
+      "cited": [
+        "D403",
+        "D274"
+      ],
+      "coverage": "complete",
+      "evidence": "d3a62062904c36ae0f0cc8ca8bc64bb4203125c68dc8395c7cce659fb34bbca1",
+      "skill": "evidence-based-comparison",
+      "policy": "original",
+      "family": "output",
+      "memory": "",
+      "request": "1e5880651b7b82f678003027fab3fe30978e71af719c1cbb1b0dd70d5be6cd0a",
+      "judge": "judge_8acd76785ac3446fc5d2ded1882a",
+      "correct": 1,
+      "grounded": 1,
+      "note": "Both roles and the additional details are accurately supported by the cited excerpts.",
+      "cause": "supported"
+    }
+  ],
+  "proposals": {
+    "conditions": {
+      "status": "candidate",
+      "family": "conditions",
+      "id": "conditions_10",
+      "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+      "sources": [
+        "X04",
+        "X07",
+        "P09"
+      ],
+      "action": "trial",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N02",
+          "N04",
+          "N08",
+          "N09",
+          "N12"
+        ]
+      }
+    },
+    "effects": {
+      "status": "candidate",
+      "family": "effects",
+      "id": "effects_10",
+      "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+      "sources": [
+        "T11",
+        "I14"
+      ],
+      "action": "trial",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N01",
+          "N03",
+          "N05",
+          "N10",
+          "N11"
+        ]
+      }
+    },
+    "output": {
+      "status": "candidate",
+      "family": "output",
+      "id": "output_10",
+      "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+      "sources": [
+        "P08",
+        "I02",
+        "B35"
+      ],
+      "action": "trial",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": [
+          "N06",
+          "N07"
+        ]
+      }
+    }
+  },
+  "search": {
+    "conditions": {
+      "n": 3,
+      "coverage": {
+        "original": 3,
+        "window": 3,
+        "dual": 3,
+        "section": 3,
+        "section_window": 3,
+        "section_dual": 3
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "effects": {
+      "n": 2,
+      "coverage": {
+        "original": 2,
+        "window": 2,
+        "dual": 2,
+        "section": 2,
+        "section_window": 2,
+        "section_dual": 2
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "output": {
+      "n": 3,
+      "coverage": {
+        "original": 3,
+        "window": 3,
+        "dual": 2,
+        "section": 2,
+        "section_window": 2,
+        "section_dual": 2
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    },
+    "other": {
+      "n": 1,
+      "coverage": {
+        "original": 1,
+        "window": 1,
+        "dual": 1,
+        "section": 1,
+        "section_window": 1,
+        "section_dual": 1
+      },
+      "proposed": "original",
+      "previous": "original",
+      "action": "keep",
+      "changes": {
+        "gain": [],
+        "loss": [],
+        "wrong": [],
+        "recovered": [],
+        "different_input": []
+      }
+    }
+  },
+  "state": {
+    "bank": {
+      "conditions": {
+        "status": "candidate",
+        "family": "conditions",
+        "id": "conditions_10",
+        "lesson": "Verify that cited sources support every condition, relationship, and exception in the answer, and abstain from unsupported details.",
+        "sources": [
+          "X04",
+          "X07",
+          "P09"
+        ]
+      },
+      "effects": {
+        "status": "candidate",
+        "family": "effects",
+        "id": "effects_10",
+        "lesson": "Verify the requested effect and resulting interface state separately, cite evidence for each, and abstain from unsupported details.",
+        "sources": [
+          "T11",
+          "I14"
+        ]
+      },
+      "output": {
+        "status": "candidate",
+        "family": "output",
+        "id": "output_10",
+        "lesson": "Check that each contrasted role, state, or exception matches the cited source, and abstain when the source does not support it.",
+        "sources": [
+          "P08",
+          "I02",
+          "B35"
+        ]
+      }
+    },
+    "policy": {
+      "conditions": "original",
+      "effects": "original",
+      "output": "original",
+      "other": "original"
+    }
+  },
+  "signature": "1810b9d1da99bd8665e13c32b31bfa9611ea7dd498edb9b48edbcd9960a4dcb3"
+}

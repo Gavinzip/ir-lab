@@ -1,0 +1,37 @@
+{
+  "request": "5219302b2aabb96db1c492e1ae9164e37de1172b694fc9ec8f686cbea379aed6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "“Show Field Values” is an item in the Packet Diagram pane’s pop-up menu that displays the current value for each field on the diagram. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1436,
+      "output": 37,
+      "total": 1473,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1621000,
+    "ms": 2077,
+    "attempts": [
+      {
+        "id": "fe69060ff89d4471bd4d5bff27c303d0",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1436,
+          "output": 37,
+          "total": 1473,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12283000,
+        "nanousd": 1621000,
+        "ms": 2059
+      }
+    ],
+    "request": "5219302b2aabb96db1c492e1ae9164e37de1172b694fc9ec8f686cbea379aed6"
+  }
+}

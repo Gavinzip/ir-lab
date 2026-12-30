@@ -1,0 +1,25 @@
+{
+  "splits": {
+    "dev": {
+      "n": 40,
+      "insufficient": 7,
+      "sha256": "d1620afab8adaf0c434ef36bd1c496f5841727ca6c168a7da3a79509d25ba0f6"
+    },
+    "independent": {
+      "n": 24,
+      "insufficient": 4,
+      "sha256": "8b24949a4cc60c4b32846beff73a1150e75cd1398d2250bfb150b81c710f07f7"
+    },
+    "adapt": {
+      "n": 4,
+      "insufficient": 1,
+      "sha256": "a5e46480c01c069b26d894ea41eb37466a3e3ae0e938387735bf2622e6f12899"
+    },
+    "held": {
+      "n": 4,
+      "insufficient": 1,
+      "sha256": "879048328aada5ec690156d78ee20f091239f233ee9f882762e1a95c21de9e3b"
+    }
+  },
+  "official_source_requirement": true
+}

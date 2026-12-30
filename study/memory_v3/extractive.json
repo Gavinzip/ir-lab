@@ -1,0 +1,840 @@
+{
+  "bank": [
+    {
+      "id": "V1",
+      "family": "effects",
+      "observations": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "sources": [
+        "A01",
+        "B18",
+        "B36"
+      ],
+      "skill": "both",
+      "lesson": "Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.",
+      "keywords": [
+        "compare",
+        "each",
+        "changes",
+        "distinguishes",
+        "unchecking",
+        "secondary",
+        "checking",
+        "between",
+        "display",
+        "include"
+      ],
+      "apply_when": "distinguishes unchecking secondary checking between changes display include",
+      "avoid_when": "compression extensions according libraries",
+      "avoid": [
+        "compression",
+        "extensions",
+        "according",
+        "libraries"
+      ]
+    },
+    {
+      "id": "V2",
+      "family": "output",
+      "observations": [
+        "supported",
+        "supported"
+      ],
+      "sources": [
+        "B02",
+        "B21"
+      ],
+      "skill": "both",
+      "lesson": "Distinguish controls that select items from controls that change their presentation, and cite a separate example for each.",
+      "keywords": [
+        "compare",
+        "range",
+        "format",
+        "packet",
+        "printing",
+        "diagram",
+        "panes",
+        "list",
+        "show",
+        "frame"
+      ],
+      "apply_when": "packet printing diagram panes range list show format",
+      "avoid_when": "distinguishes compression extensions unchecking",
+      "avoid": [
+        "distinguishes",
+        "compression",
+        "extensions",
+        "unchecking"
+      ]
+    },
+    {
+      "id": "V3",
+      "family": "conditions",
+      "observations": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "sources": [
+        "A04",
+        "B04",
+        "B05"
+      ],
+      "skill": "both",
+      "lesson": "Check whether available choices depend on build or configuration, and preserve that qualification when listing them.",
+      "keywords": [
+        "which",
+        "formats",
+        "compression",
+        "extensions",
+        "according",
+        "libraries",
+        "zstandard",
+        "contrast",
+        "lifetime",
+        "possible"
+      ],
+      "apply_when": "compression extensions according libraries zstandard contrast lifetime possible",
+      "avoid_when": "packet format frame distinguishes",
+      "avoid": [
+        "packet",
+        "format",
+        "frame",
+        "distinguishes"
+      ]
+    }
+  ],
+  "groups": {
+    "keyword": {
+      "selected": 10,
+      "correct_selection": 7,
+      "rows": [
+        {
+          "q": "T01",
+          "skill": "evidence-based-comparison",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "hits": [
+              "changes",
+              "compare",
+              "display",
+              "each"
+            ]
+          }
+        },
+        {
+          "q": "T02",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "output",
+          "trace": {
+            "hits": [
+              "format",
+              "packet"
+            ]
+          }
+        },
+        {
+          "q": "T03",
+          "skill": "evidence-based-answering",
+          "selected": "none",
+          "target": "conditions",
+          "trace": {
+            "hits": []
+          }
+        },
+        {
+          "q": "T04",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "none",
+          "trace": {
+            "hits": [
+              "list"
+            ]
+          }
+        },
+        {
+          "q": "T05",
+          "skill": "evidence-based-comparison",
+          "selected": "output",
+          "target": "output",
+          "trace": {
+            "hits": [
+              "compare",
+              "format",
+              "packet",
+              "printing",
+              "range"
+            ]
+          }
+        },
+        {
+          "q": "T06",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "conditions",
+          "trace": {
+            "hits": [
+              "list",
+              "packet"
+            ]
+          }
+        },
+        {
+          "q": "T07",
+          "skill": "evidence-based-comparison",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "hits": [
+              "compare"
+            ]
+          }
+        },
+        {
+          "q": "T08",
+          "skill": "evidence-based-comparison",
+          "selected": "effects",
+          "target": "output",
+          "trace": {
+            "hits": [
+              "compare",
+              "each",
+              "include"
+            ]
+          }
+        },
+        {
+          "q": "T09",
+          "skill": "evidence-based-comparison",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "hits": [
+              "compare",
+              "each"
+            ]
+          }
+        },
+        {
+          "q": "T10",
+          "skill": "evidence-based-answering",
+          "selected": "conditions",
+          "target": "none",
+          "trace": {
+            "hits": [
+              "which"
+            ]
+          }
+        },
+        {
+          "q": "T11",
+          "skill": "evidence-based-answering",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "hits": [
+              "changes"
+            ]
+          }
+        },
+        {
+          "q": "T12",
+          "skill": "evidence-based-answering",
+          "selected": "none",
+          "target": "none",
+          "trace": {
+            "hits": []
+          }
+        }
+      ]
+    },
+    "hybrid": {
+      "selected": 10,
+      "correct_selection": 7,
+      "rows": [
+        {
+          "q": "T01",
+          "skill": "evidence-based-comparison",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V1",
+                "hits": [
+                  "change",
+                  "display"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 1.975056,
+                "semantic": 0.800085,
+                "negative": 0.537956,
+                "score": 0.723637,
+                "gate": "eligible"
+              },
+              {
+                "id": "V2",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.476972,
+                "semantic": 0.841372,
+                "negative": 0.486637,
+                "score": 0.31864,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.756094,
+                "negative": 0.741092,
+                "score": 0.138797,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T02",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "output",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "format",
+                  "packet"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 2.492109,
+                "semantic": 0.885647,
+                "negative": 0.632614,
+                "score": 0.753327,
+                "gate": "eligible"
+              },
+              {
+                "id": "V1",
+                "hits": [
+                  "change"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.639828,
+                "semantic": 0.854752,
+                "negative": 0.685818,
+                "score": 0.469121,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [
+                  "format"
+                ],
+                "avoid": [
+                  "format",
+                  "packet"
+                ],
+                "skill_ok": true,
+                "bm25": 0.470004,
+                "semantic": 0.854267,
+                "negative": 0.843928,
+                "score": 0.417943,
+                "gate": "excluded"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T03",
+          "skill": "evidence-based-answering",
+          "selected": "none",
+          "target": "conditions",
+          "trace": {
+            "reason": "no_match",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.749177,
+                "negative": 0.472954,
+                "score": 0.184572,
+                "gate": "weak"
+              },
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.681792,
+                "negative": 0.540784,
+                "score": 0.148104,
+                "gate": "weak"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.68148,
+                "negative": 0.687609,
+                "score": 0.121563,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T04",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "none",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "list"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.652812,
+                "semantic": 0.855268,
+                "negative": 0.572106,
+                "score": 0.491308,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.470004,
+                "semantic": 0.85846,
+                "negative": 0.735389,
+                "score": 0.278989,
+                "gate": "eligible"
+              },
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.85926,
+                "negative": 0.642707,
+                "score": 0.193646,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T05",
+          "skill": "evidence-based-comparison",
+          "selected": "output",
+          "target": "output",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "format",
+                  "packet",
+                  "print",
+                  "range"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 4.739785,
+                "semantic": 0.918976,
+                "negative": 0.569897,
+                "score": 0.812499,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [
+                  "format"
+                ],
+                "avoid": [
+                  "format",
+                  "packet"
+                ],
+                "skill_ok": true,
+                "bm25": 0.470004,
+                "semantic": 0.845945,
+                "negative": 0.865531,
+                "score": 0.411058,
+                "gate": "excluded"
+              },
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.859824,
+                "negative": 0.631884,
+                "score": 0.195798,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T06",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "conditions",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "list",
+                  "packet"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 2.015137,
+                "semantic": 0.916611,
+                "negative": 0.542922,
+                "score": 0.766123,
+                "gate": "eligible"
+              },
+              {
+                "id": "V1",
+                "hits": [
+                  "display"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 1.335228,
+                "semantic": 0.860879,
+                "negative": 0.610783,
+                "score": 0.542944,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [
+                  "packet"
+                ],
+                "skill_ok": true,
+                "bm25": 0.470004,
+                "semantic": 0.823588,
+                "negative": 0.856881,
+                "score": 0.244566,
+                "gate": "excluded"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T07",
+          "skill": "evidence-based-comparison",
+          "selected": "output",
+          "target": "effects",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "print"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 1.362324,
+                "semantic": 0.798856,
+                "negative": 0.514162,
+                "score": 0.539579,
+                "gate": "eligible"
+              },
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.7368,
+                "negative": 0.572034,
+                "score": 0.162282,
+                "gate": "weak"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.735586,
+                "negative": 0.735458,
+                "score": 0.132429,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T08",
+          "skill": "evidence-based-comparison",
+          "selected": "output",
+          "target": "output",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "format",
+                  "packet"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 2.015137,
+                "semantic": 0.888937,
+                "negative": 0.56747,
+                "score": 0.751742,
+                "gate": "eligible"
+              },
+              {
+                "id": "V1",
+                "hits": [
+                  "include"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 1.335228,
+                "semantic": 0.839496,
+                "negative": 0.643943,
+                "score": 0.529277,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [
+                  "format"
+                ],
+                "avoid": [
+                  "format",
+                  "packet"
+                ],
+                "skill_ok": true,
+                "bm25": 0.470004,
+                "semantic": 0.819787,
+                "negative": 0.862865,
+                "score": 0.402121,
+                "gate": "excluded"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T09",
+          "skill": "evidence-based-comparison",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.966705,
+                "semantic": 0.837984,
+                "negative": 0.658916,
+                "score": 0.340361,
+                "gate": "eligible"
+              },
+              {
+                "id": "V2",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.795236,
+                "negative": 0.591208,
+                "score": 0.179867,
+                "gate": "weak"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.807725,
+                "negative": 0.682925,
+                "score": 0.167855,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T10",
+          "skill": "evidence-based-answering",
+          "selected": "none",
+          "target": "none",
+          "trace": {
+            "reason": "no_match",
+            "scores": [
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.845586,
+                "negative": 0.681332,
+                "score": 0.181771,
+                "gate": "weak"
+              },
+              {
+                "id": "V2",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.806569,
+                "negative": 0.603369,
+                "score": 0.181758,
+                "gate": "weak"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.840684,
+                "negative": 0.721495,
+                "score": 0.172777,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T11",
+          "skill": "evidence-based-answering",
+          "selected": "effects",
+          "target": "effects",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V1",
+                "hits": [
+                  "change"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.639828,
+                "semantic": 0.764736,
+                "negative": 0.551968,
+                "score": 0.460808,
+                "gate": "eligible"
+              },
+              {
+                "id": "V2",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.476972,
+                "semantic": 0.829546,
+                "negative": 0.517048,
+                "score": 0.308909,
+                "gate": "eligible"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.74126,
+                "negative": 0.739941,
+                "score": 0.133664,
+                "gate": "weak"
+              }
+            ]
+          }
+        },
+        {
+          "q": "T12",
+          "skill": "evidence-based-answering",
+          "selected": "output",
+          "target": "none",
+          "trace": {
+            "reason": "selected",
+            "scores": [
+              {
+                "id": "V2",
+                "hits": [
+                  "print"
+                ],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 1.362324,
+                "semantic": 0.810618,
+                "negative": 0.493871,
+                "score": 0.547466,
+                "gate": "eligible"
+              },
+              {
+                "id": "V1",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.800778,
+                "negative": 0.572484,
+                "score": 0.185233,
+                "gate": "weak"
+              },
+              {
+                "id": "V3",
+                "hits": [],
+                "avoid": [],
+                "skill_ok": true,
+                "bm25": 0.0,
+                "semantic": 0.781058,
+                "negative": 0.72618,
+                "score": 0.150469,
+                "gate": "weak"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "0fcfdea685f40a588ed15cc75c8ef15a96845db0556c83d4ffc293337b87b92d",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It adds the selected protocol item from the packet details pane as a column in the packet list. [D217]",
+    "finished": true,
+    "usage": {
+      "input": 1215,
+      "output": 27,
+      "total": 1242,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1350000,
+    "ms": 1791,
+    "attempts": [
+      {
+        "id": "31419eaad6ca46d5a6bf68e93b337eef",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1215,
+          "output": 27,
+          "total": 1242,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11555000,
+        "nanousd": 1350000,
+        "ms": 1759
+      }
+    ],
+    "request": "0fcfdea685f40a588ed15cc75c8ef15a96845db0556c83d4ffc293337b87b92d"
+  }
+}

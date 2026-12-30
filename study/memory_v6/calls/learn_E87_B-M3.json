@@ -1,0 +1,37 @@
+{
+  "request": "157a04cb549372fe7313bdc4c31ef451b99172bf8d0dc21b2f25b2edfcc6b04b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Find Packet filter: If the syntax check fails, the entry field’s background turns red. [D428]\n\nPacket list: The first column shows how each packet relates to the selected packet. For example, it can show a rightward arrow for a selected DNS request and a leftward arrow for its response. [D264]",
+    "finished": true,
+    "usage": {
+      "input": 1530,
+      "output": 70,
+      "total": 1600,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1880000,
+    "ms": 1825,
+    "attempts": [
+      {
+        "id": "5a1b2f72e32245db9b29acb8c295dede",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1530,
+          "output": 70,
+          "total": 1600,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12530000,
+        "nanousd": 1880000,
+        "ms": 1729
+      }
+    ],
+    "request": "157a04cb549372fe7313bdc4c31ef451b99172bf8d0dc21b2f25b2edfcc6b04b"
+  }
+}

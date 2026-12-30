@@ -1,0 +1,37 @@
+{
+  "request": "b0a0cd2c3a866f25b363834ca25487ed6d52ae242eee24a1b3c6d96bdc79efab",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately describes both saved-filter buttons and the macro’s OK action, with supporting citations.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1415,
+      "output": 35,
+      "total": 1450,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1590000,
+    "ms": 1688,
+    "attempts": [
+      {
+        "id": "936f56ecad60407493b8faa393404055",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1415,
+          "output": 35,
+          "total": 1450,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12112000,
+        "nanousd": 1590000,
+        "ms": 1658
+      }
+    ],
+    "request": "b0a0cd2c3a866f25b363834ca25487ed6d52ae242eee24a1b3c6d96bdc79efab"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "a79e1598b2c41ef78d751d9935bbb04f8cbee361844fe4b3421beb8ea3d1b5df",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Main Toolbar provides quick access to common tasks, such as starting or stopping a capture and opening or saving files.\n\nThe Filter Toolbar lets you enter and apply display filters to control which captured packets are shown.",
+    "finished": true,
+    "usage": {
+      "input": 58,
+      "output": 82,
+      "total": 140,
+      "cached": 0,
+      "reasoning": 35
+    },
+    "nanousd": 468000,
+    "ms": 1928,
+    "attempts": [
+      {
+        "id": "67ea33faf60445a5838c487d296cf1d4",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 58,
+          "output": 82,
+          "total": 140,
+          "cached": 0,
+          "reasoning": 35
+        },
+        "held": 0,
+        "delta": -7089000,
+        "nanousd": 468000,
+        "ms": 1926
+      }
+    ],
+    "request": "a79e1598b2c41ef78d751d9935bbb04f8cbee361844fe4b3421beb8ea3d1b5df"
+  }
+}

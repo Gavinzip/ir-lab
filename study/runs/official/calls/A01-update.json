@@ -1,0 +1,37 @@
+{
+  "request": "aad21efd078f6bedfec4c27a51e079a1566b779420de01f7af65b71debf4cafc",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "{\"action\":\"ADD\",\"keywords\":[\"compare\",\"each\",\"changes\"],\"lesson\":\"Check how each control affects both the active state and the editable input, including any clearing or resetting side effects.\"}",
+    "finished": true,
+    "usage": {
+      "input": 423,
+      "output": 43,
+      "total": 466,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 5104000,
+    "ms": 2163,
+    "attempts": [
+      {
+        "id": "e7da60d72cb344689086959cb13a3830",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 423,
+          "output": 43,
+          "total": 466,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -68416000,
+        "nanousd": 5104000,
+        "ms": 2154
+      }
+    ],
+    "request": "aad21efd078f6bedfec4c27a51e079a1566b779420de01f7af65b71debf4cafc"
+  }
+}

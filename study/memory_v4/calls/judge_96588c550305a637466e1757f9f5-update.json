@@ -1,0 +1,37 @@
+{
+  "request": "2c9f0367db06279c415c833b39662d8d6f3356f568af92cb56b499348dd87087",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately covers the packet ranges, selection qualifier, tree expansion, and placement of column headings.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1268,
+      "output": 36,
+      "total": 1304,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1448000,
+    "ms": 1682,
+    "attempts": [
+      {
+        "id": "61aa44ca70b141cc951b90e3e6768f16",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1268,
+          "output": 36,
+          "total": 1304,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11975000,
+        "nanousd": 1448000,
+        "ms": 1672
+      }
+    ],
+    "request": "2c9f0367db06279c415c833b39662d8d6f3356f568af92cb56b499348dd87087"
+  }
+}

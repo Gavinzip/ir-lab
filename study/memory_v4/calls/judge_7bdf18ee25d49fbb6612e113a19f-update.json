@@ -1,0 +1,37 @@
+{
+  "request": "35e6b9649fef4c0801357fa9630291b7dea762af0c2be6c1b3f9c616f4c5eabe",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt explicitly identifies a shell and a window manager.\"}",
+    "finished": true,
+    "usage": {
+      "input": 837,
+      "output": 28,
+      "total": 865,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 977000,
+    "ms": 1452,
+    "attempts": [
+      {
+        "id": "aa0f879dc6844dd685181a08c45e9cf1",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 837,
+          "output": 28,
+          "total": 865,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10255000,
+        "nanousd": 977000,
+        "ms": 1432
+      }
+    ],
+    "request": "35e6b9649fef4c0801357fa9630291b7dea762af0c2be6c1b3f9c616f4c5eabe"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "66af62b44f943e966522208c6e062e58598c954cc4636e26d18bbe72e90ecbd8",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Wireshark’s native file format is pcapng [D349].",
+    "finished": true,
+    "usage": {
+      "input": 1519,
+      "output": 19,
+      "total": 1538,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1614000,
+    "ms": 1602,
+    "attempts": [
+      {
+        "id": "1c90d139348145f791d6cd636b7c697b",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1519,
+          "output": 19,
+          "total": 1538,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12567000,
+        "nanousd": 1614000,
+        "ms": 1593
+      }
+    ],
+    "request": "66af62b44f943e966522208c6e062e58598c954cc4636e26d18bbe72e90ecbd8"
+  }
+}

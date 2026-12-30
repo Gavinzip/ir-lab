@@ -1,0 +1,37 @@
+{
+  "request": "2a77188ae6d311a290eb406b5f15e01473c10b4e22c6e52e3f75643519951aa2",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Page Setup controls the page size and orientation. [D379]",
+    "finished": true,
+    "usage": {
+      "input": 1457,
+      "output": 17,
+      "total": 1474,
+      "cached": 1454,
+      "reasoning": 0
+    },
+    "nanousd": 160700,
+    "ms": 1452,
+    "attempts": [
+      {
+        "id": "daeed754ad6a4d4da13650333a6f2b1e",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1457,
+          "output": 17,
+          "total": 1474,
+          "cached": 1454,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13808300,
+        "nanousd": 160700,
+        "ms": 1394
+      }
+    ],
+    "request": "2a77188ae6d311a290eb406b5f15e01473c10b4e22c6e52e3f75643519951aa2"
+  }
+}

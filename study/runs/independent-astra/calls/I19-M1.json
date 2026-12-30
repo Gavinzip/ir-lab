@@ -1,0 +1,37 @@
+{
+  "request": "cc74cb3a7085a5f5a92f3db242b40541b04ee3da670975c0ca772a8e2471c436",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "pcapng (PCAP Next Generation Capture File Format).",
+    "finished": true,
+    "usage": {
+      "input": 56,
+      "output": 63,
+      "total": 119,
+      "cached": 0,
+      "reasoning": 45
+    },
+    "nanousd": 2968000,
+    "ms": 2340,
+    "attempts": [
+      {
+        "id": "103a2f9b94d841f0b7c516c782bb23a3",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 56,
+          "output": 63,
+          "total": 119,
+          "cached": 0,
+          "reasoning": 45
+        },
+        "held": 0,
+        "delta": -57448000,
+        "nanousd": 2968000,
+        "ms": 2331
+      }
+    ],
+    "request": "cc74cb3a7085a5f5a92f3db242b40541b04ee3da670975c0ca772a8e2471c436"
+  }
+}

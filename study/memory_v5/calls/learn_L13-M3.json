@@ -1,0 +1,37 @@
+{
+  "request": "63bbec173d974c9e27df9a8de9adb16194a60eb868266308e25731d14097dde7",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "It toggles a time reference on the currently selected packet. Subsequent packets display the time elapsed since the last time reference. [D448]",
+    "finished": true,
+    "usage": {
+      "input": 1438,
+      "output": 33,
+      "total": 1471,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1603000,
+    "ms": 1389,
+    "attempts": [
+      {
+        "id": "4662a625c5ac49748f3dc9d9f26bf183",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1438,
+          "output": 33,
+          "total": 1471,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12174000,
+        "nanousd": 1603000,
+        "ms": 1376
+      }
+    ],
+    "request": "63bbec173d974c9e27df9a8de9adb16194a60eb868266308e25731d14097dde7"
+  }
+}

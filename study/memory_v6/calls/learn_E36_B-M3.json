@@ -1,0 +1,37 @@
+{
+  "request": "8dc5e0f59445c4350ea3678c786796edb1e34c3424db9dc5a49266a595111cdc",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "The Selected packet option includes only the selected packet when exporting or printing. [D384]",
+    "finished": true,
+    "usage": {
+      "input": 1301,
+      "output": 22,
+      "total": 1323,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1411000,
+    "ms": 1785,
+    "attempts": [
+      {
+        "id": "b54f0ed5500c424ea51af0ddc47de2f4",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1301,
+          "output": 22,
+          "total": 1323,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11866000,
+        "nanousd": 1411000,
+        "ms": 1761
+      }
+    ],
+    "request": "8dc5e0f59445c4350ea3678c786796edb1e34c3424db9dc5a49266a595111cdc"
+  }
+}

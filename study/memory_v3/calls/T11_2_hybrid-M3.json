@@ -1,0 +1,37 @@
+{
+  "request": "e323dfedee00d84c60f29f30e62e4bd4116b5f2a487aabf0ffbd5597177ceaa7",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Clicking Cancel in Wireshark’s Capture Options dialog applies your changes rather than discarding them [D310]. It closes the dialog rather than leaving it open [D310].",
+    "finished": true,
+    "usage": {
+      "input": 1582,
+      "output": 40,
+      "total": 1622,
+      "cached": 1271,
+      "reasoning": 0
+    },
+    "nanousd": 4596400,
+    "ms": 2007,
+    "attempts": [
+      {
+        "id": "c698020c7c7d428dbfb5061e87a0d57f",
+        "stage": "settle",
+        "label": "memory_v3",
+        "status": "ok",
+        "usage": {
+          "input": 1582,
+          "output": 40,
+          "total": 1622,
+          "cached": 1271,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -111363600,
+        "nanousd": 4596400,
+        "ms": 1996
+      }
+    ],
+    "request": "e323dfedee00d84c60f29f30e62e4bd4116b5f2a487aabf0ffbd5597177ceaa7"
+  }
+}

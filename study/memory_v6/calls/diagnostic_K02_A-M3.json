@@ -1,0 +1,37 @@
+{
+  "request": "6d8c86d38b53c2aadbbcd85407c05adbc1c8e25ff4040562a21c65ecfd5f4c34",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "In packet details, Left Arrow closes the selected tree item if it is open. If it is already closed, Left Arrow jumps to its parent node. [D168]",
+    "finished": true,
+    "usage": {
+      "input": 1438,
+      "output": 38,
+      "total": 1476,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1628000,
+    "ms": 1581,
+    "attempts": [
+      {
+        "id": "f21f0ea547e04ed68da774b6e8000ff6",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1438,
+          "output": 38,
+          "total": 1476,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12319000,
+        "nanousd": 1628000,
+        "ms": 1550
+      }
+    ],
+    "request": "6d8c86d38b53c2aadbbcd85407c05adbc1c8e25ff4040562a21c65ecfd5f4c34"
+  }
+}

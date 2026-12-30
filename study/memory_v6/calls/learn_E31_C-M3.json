@@ -1,0 +1,37 @@
+{
+  "request": "b4bd8fdf8433018e51ac4ef8dfd6649da161ece77627a0edb2dcea0eeb6a463c",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Applying a display filter to a large capture file can take quite a long time. [D259] The guide also notes that working with large files can be slow in general. [D325]",
+    "finished": true,
+    "usage": {
+      "input": 1444,
+      "output": 43,
+      "total": 1487,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1659000,
+    "ms": 2026,
+    "attempts": [
+      {
+        "id": "9232cb938fe0438182ccb20c981a3657",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1444,
+          "output": 43,
+          "total": 1487,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12349000,
+        "nanousd": 1659000,
+        "ms": 2005
+      }
+    ],
+    "request": "b4bd8fdf8433018e51ac4ef8dfd6649da161ece77627a0edb2dcea0eeb6a463c"
+  }
+}

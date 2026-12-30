@@ -1,0 +1,37 @@
+{
+  "request": "667d4f303b32ed0dab026efa69429e0b1f5a6d3ceb9000efb2f731e771b1b640",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Dropping one file onto Wireshark’s main window replaces the existing capture. Dropping several files makes Wireshark try to merge their packets chronologically into a newly created temporary file [D359].",
+    "finished": true,
+    "usage": {
+      "input": 1608,
+      "output": 45,
+      "total": 1653,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1833000,
+    "ms": 2520,
+    "attempts": [
+      {
+        "id": "0ef2be62bec1409c9821029a45cca164",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1608,
+          "output": 45,
+          "total": 1653,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12820000,
+        "nanousd": 1833000,
+        "ms": 2509
+      }
+    ],
+    "request": "667d4f303b32ed0dab026efa69429e0b1f5a6d3ceb9000efb2f731e771b1b640"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "f85a6acbcdcf9d8399597c7de195cd8e774525cb082aefe126b8f3956aeb638f",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Shift all packets: Enter the relative time offset in hours, minutes, and seconds; it applies to every packet’s timestamp. [D453]\n\nCopy as a Hex Stream: Copies packet bytes to the clipboard as an unpunctuated list of hexadecimal digits. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 1409,
+      "output": 60,
+      "total": 1469,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1709000,
+    "ms": 1972,
+    "attempts": [
+      {
+        "id": "e7d1cc15ca964f228f9c87b5285033de",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1409,
+          "output": 60,
+          "total": 1469,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12068000,
+        "nanousd": 1709000,
+        "ms": 1946
+      }
+    ],
+    "request": "f85a6acbcdcf9d8399597c7de195cd8e774525cb082aefe126b8f3956aeb638f"
+  }
+}

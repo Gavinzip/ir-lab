@@ -1,0 +1,37 @@
+{
+  "request": "84a7e66c74e63ab3818aea82da229d3c7d096c34ee2b946eb5fe3c44ea22f1b6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The cited excerpt supports both the resizable text areas and the default capture file name.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1400,
+      "output": 33,
+      "total": 1433,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1565000,
+    "ms": 1747,
+    "attempts": [
+      {
+        "id": "ef1a21a83612470c99ed74f72207b782",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1400,
+          "output": 33,
+          "total": 1433,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12004000,
+        "nanousd": 1565000,
+        "ms": 1731
+      }
+    ],
+    "request": "84a7e66c74e63ab3818aea82da229d3c7d096c34ee2b946eb5fe3c44ea22f1b6"
+  }
+}

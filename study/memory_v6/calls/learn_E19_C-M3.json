@@ -1,0 +1,37 @@
+{
+  "request": "876c30e25af06de0eb2586875a92bc81a2d8202cd4a7f1f8173114852dda59d9",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Align Center center-aligns the values in the chosen column. [D398]",
+    "finished": true,
+    "usage": {
+      "input": 959,
+      "output": 20,
+      "total": 979,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1059000,
+    "ms": 1283,
+    "attempts": [
+      {
+        "id": "70e4fb39d763483f8318aee0f95b3b59",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 959,
+          "output": 20,
+          "total": 979,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10697000,
+        "nanousd": 1059000,
+        "ms": 1261
+      }
+    ],
+    "request": "876c30e25af06de0eb2586875a92bc81a2d8202cd4a7f1f8173114852dda59d9"
+  }
+}

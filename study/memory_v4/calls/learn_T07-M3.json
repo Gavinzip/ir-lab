@@ -1,0 +1,37 @@
+{
+  "request": "4357c69620271e9593a1a6e91d234c4d67591adf8354f6a5fbe850c599fe7485",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Print uses your default printer [D379]. Cancel closes the dialog without printing [D379].",
+    "finished": true,
+    "usage": {
+      "input": 1350,
+      "output": 23,
+      "total": 1373,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1465000,
+    "ms": 1323,
+    "attempts": [
+      {
+        "id": "621e4d534e244230bbbcbaf31976ddae",
+        "stage": "settle",
+        "label": "curve_v4",
+        "status": "ok",
+        "usage": {
+          "input": 1350,
+          "output": 23,
+          "total": 1373,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11994000,
+        "nanousd": 1465000,
+        "ms": 1313
+      }
+    ],
+    "request": "4357c69620271e9593a1a6e91d234c4d67591adf8354f6a5fbe850c599fe7485"
+  }
+}

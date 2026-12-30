@@ -1,0 +1,37 @@
+{
+  "request": "04918a83b633c0f812057a72c07cf344c9d3959c7378cb54a8060af39b942525",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states what the pane displays and where the packet is selected; the cited excerpt supports both.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1400,
+      "output": 37,
+      "total": 1437,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1585000,
+    "ms": 1621,
+    "attempts": [
+      {
+        "id": "c0284b7647a44aa09e5841a7cff5e6a6",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 1400,
+          "output": 37,
+          "total": 1437,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -11997000,
+        "nanousd": 1585000,
+        "ms": 1571
+      }
+    ],
+    "request": "04918a83b633c0f812057a72c07cf344c9d3959c7378cb54a8060af39b942525"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "b8cde5b2acbd3cf5fc27c80eb6f61da1f0490ace5b79693d5f5b68c3b7db868c",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Both options replace or append to the current display filter string based on the selected field and submenu choice [D217] [D398].\n\nPrepare as Filter changes the filter string but does not apply it, leaving filtering unchanged until manually applied [D217].\n\nApply as Filter changes the filter string and applies it immediately, updating the displayed packets [D217] [D398].",
+    "finished": true,
+    "usage": {
+      "input": 1670,
+      "output": 78,
+      "total": 1748,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 16480000,
+    "ms": 2901,
+    "attempts": [
+      {
+        "id": "4774111f2da7425793015a02bc20d1be",
+        "stage": "settle",
+        "label": "retrieval_trial",
+        "status": "ok",
+        "usage": {
+          "input": 1670,
+          "output": 78,
+          "total": 1748,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -100928000,
+        "nanousd": 16480000,
+        "ms": 2893
+      }
+    ],
+    "request": "b8cde5b2acbd3cf5fc27c80eb6f61da1f0490ace5b79693d5f5b68c3b7db868c"
+  }
+}

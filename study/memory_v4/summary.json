@@ -1,0 +1,923 @@
+{
+  "cost": {
+    "calls": 1046,
+    "attempts": 1046,
+    "nanousd": 906440250,
+    "input": 1413786,
+    "output": 35347,
+    "total": 1449133,
+    "reasoning": 7408,
+    "cached": 720085,
+    "failures": 0
+  },
+  "expenses": {
+    "learn": {
+      "calls": 100,
+      "attempts": 100,
+      "failures": 0,
+      "nanousd": 163440000,
+      "input": 145505,
+      "output": 3587,
+      "total": 149092,
+      "cached": 0,
+      "reasoning": 158
+    },
+    "judge": {
+      "calls": 254,
+      "attempts": 254,
+      "failures": 0,
+      "nanousd": 331872000,
+      "input": 290007,
+      "output": 8373,
+      "total": 298380,
+      "cached": 0,
+      "reasoning": 216
+    },
+    "reflect": {
+      "calls": 12,
+      "attempts": 12,
+      "failures": 0,
+      "nanousd": 9264000,
+      "input": 6744,
+      "output": 504,
+      "total": 7248,
+      "cached": 0,
+      "reasoning": 130
+    },
+    "gate": {
+      "calls": 104,
+      "attempts": 104,
+      "failures": 0,
+      "nanousd": 117596250,
+      "input": 147732,
+      "output": 4078,
+      "total": 151810,
+      "cached": 53185,
+      "reasoning": 72
+    },
+    "curve": {
+      "calls": 480,
+      "attempts": 480,
+      "failures": 0,
+      "nanousd": 201095850,
+      "input": 684388,
+      "output": 16011,
+      "total": 700399,
+      "cached": 592997,
+      "reasoning": 6145
+    },
+    "final": {
+      "calls": 96,
+      "attempts": 96,
+      "failures": 0,
+      "nanousd": 83172150,
+      "input": 139410,
+      "output": 2794,
+      "total": 142204,
+      "cached": 73903,
+      "reasoning": 687
+    }
+  },
+  "results": {
+    "curve0": {
+      "arms": {
+        "A": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34752,
+          "nanousd": 15469150
+        },
+        "B": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 4,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34839,
+          "nanousd": 14194800
+        },
+        "C": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34754,
+          "nanousd": 16787300
+        },
+        "D": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34699,
+          "nanousd": 16507550
+        }
+      },
+      "changes": {
+        "AB": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 4,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AC": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 0,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 0,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "CD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 0,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "BD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 4,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        }
+      }
+    },
+    "curve10": {
+      "arms": {
+        "A": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34814,
+          "nanousd": 7271900
+        },
+        "B": {
+          "correct": 13,
+          "grounded": 9,
+          "refusal": 4,
+          "memory": 4,
+          "missing": 11,
+          "invalid": 0,
+          "by_round": [
+            4,
+            5
+          ],
+          "complete": 10,
+          "tokens": 34901,
+          "nanousd": 7182200
+        },
+        "C": {
+          "correct": 13,
+          "grounded": 9,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 11,
+          "invalid": 0,
+          "by_round": [
+            5,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35382,
+          "nanousd": 18759000
+        },
+        "D": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35404,
+          "nanousd": 17022200
+        }
+      },
+      "changes": {
+        "AB": {
+          "wins": [
+            "W05_2"
+          ],
+          "losses": [],
+          "ties": 19,
+          "changed_inputs": 4,
+          "changed_score_same_input": [
+            "W05_2"
+          ],
+          "net_by_round": [
+            0,
+            1
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AC": {
+          "wins": [
+            "W05_1"
+          ],
+          "losses": [],
+          "ties": 19,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            1,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "CD": {
+          "wins": [],
+          "losses": [
+            "W05_1"
+          ],
+          "ties": 19,
+          "changed_inputs": 0,
+          "changed_score_same_input": [
+            "W05_1"
+          ],
+          "net_by_round": [
+            -1,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "BD": {
+          "wins": [],
+          "losses": [
+            "W05_2"
+          ],
+          "ties": 19,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        }
+      }
+    },
+    "curve25": {
+      "arms": {
+        "A": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34775,
+          "nanousd": 7076900
+        },
+        "B": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 4,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34793,
+          "nanousd": 6642200
+        },
+        "C": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35300,
+          "nanousd": 6652600
+        },
+        "D": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35396,
+          "nanousd": 7132600
+        }
+      },
+      "changes": {
+        "AB": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 4,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AC": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "CD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 0,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "BD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        }
+      }
+    },
+    "curve50": {
+      "arms": {
+        "A": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34722,
+          "nanousd": 6811900
+        },
+        "B": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 4,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34821,
+          "nanousd": 6782200
+        },
+        "C": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35320,
+          "nanousd": 6752600
+        },
+        "D": {
+          "correct": 10,
+          "grounded": 6,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 14,
+          "invalid": 0,
+          "by_round": [
+            3,
+            3
+          ],
+          "complete": 8,
+          "tokens": 35125,
+          "nanousd": 7813700
+        }
+      },
+      "changes": {
+        "AB": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 4,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AC": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AD": {
+          "wins": [],
+          "losses": [
+            "W04_1",
+            "W04_2"
+          ],
+          "ties": 18,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            -1,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "CD": {
+          "wins": [],
+          "losses": [
+            "W04_1",
+            "W04_2"
+          ],
+          "ties": 18,
+          "changed_inputs": 2,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            -1,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "BD": {
+          "wins": [],
+          "losses": [
+            "W04_1",
+            "W04_2"
+          ],
+          "ties": 18,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            -1,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        }
+      }
+    },
+    "curve100": {
+      "arms": {
+        "A": {
+          "correct": 13,
+          "grounded": 9,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 11,
+          "invalid": 0,
+          "by_round": [
+            4,
+            5
+          ],
+          "complete": 10,
+          "tokens": 34888,
+          "nanousd": 7641900
+        },
+        "B": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 4,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 34888,
+          "nanousd": 7117200
+        },
+        "C": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35393,
+          "nanousd": 7117600
+        },
+        "D": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 24,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 10,
+          "tokens": 35433,
+          "nanousd": 10360350
+        }
+      },
+      "changes": {
+        "AB": {
+          "wins": [],
+          "losses": [
+            "W05_2"
+          ],
+          "ties": 19,
+          "changed_inputs": 4,
+          "changed_score_same_input": [
+            "W05_2"
+          ],
+          "net_by_round": [
+            0,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AC": {
+          "wins": [],
+          "losses": [
+            "W05_2"
+          ],
+          "ties": 19,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AD": {
+          "wins": [],
+          "losses": [
+            "W05_2"
+          ],
+          "ties": 19,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            -1
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "CD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 4,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "BD": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        }
+      }
+    },
+    "final100": {
+      "arms": {
+        "A": {
+          "correct": 16,
+          "grounded": 12,
+          "refusal": 4,
+          "memory": 0,
+          "missing": 8,
+          "invalid": 0,
+          "by_round": [
+            6,
+            6
+          ],
+          "complete": 14,
+          "tokens": 35160,
+          "nanousd": 20271750
+        },
+        "B": {
+          "correct": 16,
+          "grounded": 12,
+          "refusal": 4,
+          "memory": 8,
+          "missing": 8,
+          "invalid": 0,
+          "by_round": [
+            6,
+            6
+          ],
+          "complete": 14,
+          "tokens": 35376,
+          "nanousd": 21871750
+        },
+        "C": {
+          "correct": 16,
+          "grounded": 12,
+          "refusal": 4,
+          "memory": 22,
+          "missing": 8,
+          "invalid": 0,
+          "by_round": [
+            6,
+            6
+          ],
+          "complete": 14,
+          "tokens": 35782,
+          "nanousd": 21159800
+        },
+        "D": {
+          "correct": 12,
+          "grounded": 8,
+          "refusal": 4,
+          "memory": 22,
+          "missing": 12,
+          "invalid": 0,
+          "by_round": [
+            4,
+            4
+          ],
+          "complete": 12,
+          "tokens": 35886,
+          "nanousd": 19868850
+        }
+      },
+      "changes": {
+        "AB": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 8,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AC": {
+          "wins": [],
+          "losses": [],
+          "ties": 20,
+          "changed_inputs": 18,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            0,
+            0
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "AD": {
+          "wins": [],
+          "losses": [
+            "Z09_1",
+            "Z10_1",
+            "Z09_2",
+            "Z10_2"
+          ],
+          "ties": 16,
+          "changed_inputs": 18,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            -2,
+            -2
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "CD": {
+          "wins": [],
+          "losses": [
+            "Z09_1",
+            "Z10_1",
+            "Z09_2",
+            "Z10_2"
+          ],
+          "ties": 16,
+          "changed_inputs": 8,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            -2,
+            -2
+          ],
+          "repeated": [],
+          "passes": false
+        },
+        "BD": {
+          "wins": [],
+          "losses": [
+            "Z09_1",
+            "Z10_1",
+            "Z09_2",
+            "Z10_2"
+          ],
+          "ties": 16,
+          "changed_inputs": 20,
+          "changed_score_same_input": [],
+          "net_by_round": [
+            -2,
+            -2
+          ],
+          "repeated": [],
+          "passes": false
+        }
+      }
+    }
+  },
+  "gaps": [
+    0,
+    0,
+    0,
+    -2,
+    -1
+  ],
+  "nondecreasing": false,
+  "stable": false,
+  "observations": 780
+}

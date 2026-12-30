@@ -1,0 +1,37 @@
+{
+  "request": "c70d228ccf99f14be7754521fa92e0c17285d926a9e52c1b152cd9c60012fece",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Show Field Values: Displays the current value for each field on the packet diagram. [D398]\n\nRecent: Lets you select from a list of recently applied filters. [D259]",
+    "finished": true,
+    "usage": {
+      "input": 1526,
+      "output": 41,
+      "total": 1567,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1731000,
+    "ms": 1866,
+    "attempts": [
+      {
+        "id": "014ad29c81c24cdfa6ce5447244ee6b6",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1526,
+          "output": 41,
+          "total": 1567,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -12431000,
+        "nanousd": 1731000,
+        "ms": 1833
+      }
+    ],
+    "request": "c70d228ccf99f14be7754521fa92e0c17285d926a9e52c1b152cd9c60012fece"
+  }
+}

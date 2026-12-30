@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% from "reader.html" import annotated,trail %}
+{% block title %}學習前後對照 · {{case}}{% endblock %}
+{% block content %}
+<section class="duet">
+ <div class="duet-cap"><span>V6　/　TERRA　 ·　歷史實答</span><a href="{{url_for('orbit',q=after.row.question,n=stage)}}#route">檢查選法與近例 ↗</a></div>
+ <h1>學習前後，差在哪裡<span>？</span></h1>
+ <div class="dials">
+ {% for name,options,current in [('練習題數',steps,stage),('實答輪次',[1,2],turn)] %}
+ <div><b>{{name}}</b>{% for k in options %}<a href="{{url_for('growth',case=case,stage=k if name=='練習題數' else stage,round=k if name=='實答輪次' else turn)}}" {% if k==current %}aria-current="true"{% endif %}>{{k}}</a>{% endfor %}</div>
+ {% endfor %}
+ </div>
+ <nav class="samples" aria-label="十二道固定測試題">
+ {% for id,delta in changes.items() %}<a class="delta{{delta}}" href="{{url_for('growth',case=id,stage=stage,round=turn)}}" {% if id==case %}aria-current="true"{% endif %}>{{id}} <b>{{'↑' if delta>0 else '↓' if delta<0 else '–'}}</b></a>{% endfor %}
+ </nav>
+ <p class="tally">本輪答對變化　↑ 改善 {{changes.values()|select('eq',1)|list|length}}　↓ 退步 {{changes.values()|select('eq',-1)|list|length}}　– 持平 {{changes.values()|select('eq',0)|list|length}}　·　含兩題拒答，AI 初判</p>
+ <h2 lang="en">{{after.row.question}}</h2>
+ <div class="duo">
+ {% for side in [before,after] %}{% set r=side.row %}
+ <article class="record">
+  <header><b>{{'練習前' if loop.first else '練習後'}} · {{side.stage}} 題</b><span>{{side.arm}}　{{labels[side.arm]}}</span></header>
+  <div><strong>{{'正確拒答' if r.correct and r.grounded is none else '答對且有據' if r.correct and r.grounded else '未答對' if not r.correct else '已答對'}}</strong>
+  <p lang="en">{{annotated(r.answer,side.docs)}}</p>
+  <details><summary>當次摘錄與評語</summary><p>{{r.note}}</p>
+  {% for d in side.docs if d.excerpt %}<p><a data-read href="{{source_link(d,r.answer if r.cited else r.question)}}">{{d.id}} ↗</a>　{{d.excerpt}}</p>{% endfor %}</details></div>
+ </article>
+ {% endfor %}
+ </div>
+ <section class="checks">
+ <h3>當時的摘錄有包含這句嗎？</h3>
+ {% if targets %}
+ <div class="anchor-row"><small>參考原文 · 點選定位</small><small>練習前</small><small>練習後</small></div>
+ {% for t in targets %}{% set i=loop.index0 %}
+ <div class="anchor-row {{'changed' if before.flags[i]!=after.flags[i]}}">
+ <a lang="en" data-read href="{{source_link(t,'',exact=true)}}"><b>{{t.id}}</b> {{t.excerpt}} ↗</a>
+ {% for side in [before,after] %}<span>{{'✓ 有' if side.flags[i] else '缺句'}}</span>{% endfor %}
+ </div>
+ {% endfor %}
+ <p>比對指定文件中的原句。缺句仍可能有其他說法支持回答，這裡只查字面，不替回答評分。</p>
+ {% else %}<p>這題沒有可查證的參考原文，預期模型應拒答。</p>{% endif %}
+ </section>
+ {% set r=after.row %}
+ {{trail([('檢索',after.arm~' · '~labels[after.arm],after.docs|map(attribute='id')|join('　'),true),
+ ('技能','比較異同' if r.skill and r.skill.endswith('comparison') else '一般回答' if r.skill else '未載入',r.skill or '未載入技能',r.skill),
+ ('近例',r.decision.neighbors|length|string~' 題',r.memory or '沒有可用近例',r.memory),
+ ('生成','Terra 實答','第 '~turn~' 輪，已保存的自動組 D 回答。',true),
+ ('引用',r.cited|length|string~' 篇',r.cited|join('、') or '本次沒有引用。',r.cited)],'練習後的處理紀錄')}}
+ <p class="tally">同一題、同一輪、自動組 D。調整的是檢索策略，模型權重不變。兩次生成也可能有隨機差異。</p>
+</section>
+{% endblock %}

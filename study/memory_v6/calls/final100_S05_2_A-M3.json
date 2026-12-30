@@ -1,0 +1,37 @@
+{
+  "request": "0d160810165012892a32a771ba512d5f6526dbb8b786abd3f02e313bb61f5dea",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "For a saved display filter, OK saves the filter settings and closes the dialog; Cancel closes it without saving changes [D418].\n\nSimilarly, clicking OK in the Display Filter Macros window saves macro modifications [D423].",
+    "finished": true,
+    "usage": {
+      "input": 1591,
+      "output": 48,
+      "total": 1639,
+      "cached": 1588,
+      "reasoning": 0
+    },
+    "nanousd": 322400,
+    "ms": 1812,
+    "attempts": [
+      {
+        "id": "c14b2b8d908a4bed81e8ea0b8cff894f",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1591,
+          "output": 48,
+          "total": 1639,
+          "cached": 1588,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -14261600,
+        "nanousd": 322400,
+        "ms": 1790
+      }
+    ],
+    "request": "0d160810165012892a32a771ba512d5f6526dbb8b786abd3f02e313bb61f5dea"
+  }
+}

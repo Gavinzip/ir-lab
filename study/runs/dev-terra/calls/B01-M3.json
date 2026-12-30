@@ -1,0 +1,37 @@
+{
+  "request": "538929ed387669c21697d9ee7a671e0f7c25bf219c3448854d855eb075ad2f4b",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "Gerald Combs converted the guide from DocBook/XML to AsciiDoc. [D029]",
+    "finished": true,
+    "usage": {
+      "input": 1315,
+      "output": 24,
+      "total": 1339,
+      "cached": 1312,
+      "reasoning": 0
+    },
+    "nanousd": 188600,
+    "ms": 1323,
+    "attempts": [
+      {
+        "id": "7f0c3e21797c4bfda8885751ec81849e",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1315,
+          "output": 24,
+          "total": 1339,
+          "cached": 1312,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -13140400,
+        "nanousd": 188600,
+        "ms": 1321
+      }
+    ],
+    "request": "538929ed387669c21697d9ee7a671e0f7c25bf219c3448854d855eb075ad2f4b"
+  }
+}

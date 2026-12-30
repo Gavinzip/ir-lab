@@ -1,0 +1,37 @@
+{
+  "request": "129b61ce6d9b6b5a9c742d04a21e9faaf78937525fd403e1b71a57980404add6",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately states the Cancel button’s effect, directly supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 1142,
+      "output": 33,
+      "total": 1175,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1307000,
+    "ms": 1479,
+    "attempts": [
+      {
+        "id": "e2318524b306460b8638e64394c1b349",
+        "stage": "settle",
+        "label": "curve_v6",
+        "status": "ok",
+        "usage": {
+          "input": 1142,
+          "output": 33,
+          "total": 1175,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10878000,
+        "nanousd": 1307000,
+        "ms": 1455
+      }
+    ],
+    "request": "129b61ce6d9b6b5a9c742d04a21e9faaf78937525fd403e1b71a57980404add6"
+  }
+}

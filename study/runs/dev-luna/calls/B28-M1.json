@@ -1,0 +1,37 @@
+{
+  "request": "b7bd0b296533b89af9b70b2c111aebda6e59846f7fa2de4ae7ab241f47fb5b8d",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "A menu item is greyed out when its action isn’t available in the current context. For example, Wireshark’s Save As may be disabled if there’s no capture data open to save, or if the current capture state doesn’t allow saving.",
+    "finished": true,
+    "usage": {
+      "input": 60,
+      "output": 148,
+      "total": 208,
+      "cached": 0,
+      "reasoning": 91
+    },
+    "nanousd": 80000,
+    "ms": 1525,
+    "attempts": [
+      {
+        "id": "6f03c9c78fb94d91a0e27be4970aaea1",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 60,
+          "output": 148,
+          "total": 208,
+          "cached": 0,
+          "reasoning": 91
+        },
+        "held": 0,
+        "delta": -674800,
+        "nanousd": 80000,
+        "ms": 1521
+      }
+    ],
+    "request": "b7bd0b296533b89af9b70b2c111aebda6e59846f7fa2de4ae7ab241f47fb5b8d"
+  }
+}

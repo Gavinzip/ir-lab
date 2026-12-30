@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% block title %}{{ '記憶練習' if learning else '文件問答' }}{% endblock %}
+{% macro csrf() %}<input type="hidden" name="csrf" value="{{ session.csrf }}">{% endmacro %}
+{% macro cost(r) %}{{ r.usage.input }} 輸入 ＋ {{ r.usage.output }} 輸出 · {{ r.usage.total }} tokens · {{ r.ms }} ms · US$ {{ '%.6f'|format(r.nanousd/1000000000) }}{% endmacro %}
+{% from "picker.html" import picker %}
+{% block content %}
+{% from 'reader.html' import annotated,trail %}
+
+{% from 'lab_macros.html' import citations,history_card %}
+<section class="search-hero is-compact {{'practice' if learning}}">
+  <div><p class="eyebrow">IR LAB　／　{{ 'PRACTICE' if learning else 'QUESTION ANSWERING' }}</p>
+    <h1>{{ '記憶練習' if learning else '文件問答' }}</h1>
+    <p class="hero-description">{{ '送出問題、核對回答，再決定是否收錄策略。練習與正式實驗分開。' if learning else '先看前五篇的摘錄，或直接提問。可在來源中核對引用。' }}</p>
+  </div>
+  <div class="index-stat"><span>{{ '練習記憶' if learning else '索引文件' }}</span><strong>{{ (rows|length|string ~ ' / 3') if learning else index_size() }}</strong><small>{{ model or 'TF-IDF · 本機檢索' }}</small></div>
+  <form class="search-form" id="ask-form" method="post" action="{{ request.path }}">
+    {{ csrf() }}
+    {% if not learning %}<div class="switch"><a href="/" data-route="home">關鍵字搜尋</a><strong>文件問答</strong></div>{% endif %}
+    <div class="search-bar">
+      <label class="sr-only" for="question">英文問題</label>
+      <textarea rows="2" required maxlength="512" id="question" name="q" placeholder="What does the Wireshark statusbar show?">{{ q }}</textarea>
+      <button type="submit" name="action" value="inspect">只看檢索</button>
+    </div>
+    <div class="search-controls">
+      {% if not learning %}{{picker('method','method','回答方式',method or 'M2',[
+        ('M2','檢索與技能','M2 · 只依這次取得的證據回答'),
+        ('M3','加入凍結記憶','M3 · 同時查找已保存的策略')])}}{% else %}<b>M3　練習記憶</b>{% endif %}
+      <button class="study-button" type="submit" name="action" value="ask" {% if missing %}disabled{% endif %}>送出 GPT 問答</button>
+      <span role="status" id="pending">{{ missing or '送出問答會使用 API 額度，請勿輸入個資。' }}</span>
+      {% if missing %}<a href="{{'#frozen' if learning else url_for('qa.results')+'#official'}}">{{'查看正式記憶' if learning else '查看歷史回答'}}</a>{% endif %}
+    </div>
+  </form>
+  <div class="examples">試填問題 {% for label,example in examples %}<a href="{{ url_for(request.endpoint,q=example) }}">{{ label }}</a>{% endfor %}</div>
+</section>
+<section class="qa-body lab-width">
+{% if not learning and elapsed is none and not error %}
+<div class="actions"><h2>從一份有引用的回答開始</h2><a href="{{url_for('skills')}}">試試技能路由</a></div>
+{{history_card(study_records()[0])}}
+{% endif %}
+<div id="current-query">
+{% if error %}<p role="alert">{{error}}</p>{% endif %}
+{% if notice %}<p>{{notice}}</p>{% endif %}
+{% if elapsed is not none %}
+<article id="answer" class="paper">
+<p class="eyebrow">{{'練習區最近一次回答' if learning and result else '本次 GPT 回答' if result else '本機檢索　·　不使用 API'}}</p>
+{% set validation=({'valid':'編號有效','invalid':'未通過','abstain':'拒答'}).get(result.validation,'待查') if result else '未檢查' %}
+{% set why={'default':'一般規則','no_documents':'沒有文件','explicit':'觸發詞','paired':'成對比較','transition':'前後比較','alternatives':'選項比較'}.get(rule,rule) %}
+{{trail([('檢索',docs|length|string~' 篇',docs|map(attribute='id')|join('　') or '索引沒有命中。',true),
+('技能','比較異同' if skill and skill.endswith('comparison') else '一般回答' if skill else '未載入',(skill or '沒有載入技能')~' · '~why~' '~(signal or ''),skill),
+('記憶',lesson.id if lesson else '未命中' if method=='M3' and docs else '未使用',(lesson.source~' · '~lesson.lesson) if lesson else 'M2 不搜尋記憶。' if method=='M2' else '沒有相符的可用策略。',lesson),
+('生成','已回應' if result else '未完成' if error else '未呼叫',cost(result) if result else '這次請求沒有可用的模型回答。' if error else '本機檢索只查文件與適用策略，未呼叫模型。',result),
+('引用',validation,'只檢查文件編號及格式，語意仍要閱讀原文。' if result else '沒有生成回答，跳過引用檢查。',result)],'問答處理紀錄')}}
+<p lang="en" class="asked">{{q}}</p>
+<p class="eyebrow">{{ method }}　／　檢索 {{ docs|length }} 篇 · {{ elapsed }} ms</p>
+{% if not docs %}<h2>找不到相符文件</h2><p>沒有載入技能或策略。請換個英文關鍵字再試。</p>
+{% elif not result %}<h2>檢索結果</h2><p>以下是本機檢索的摘錄。展開文件編號可核對原文。</p>
+{% elif result.validation=='invalid' %}<h2>回答未通過檢查</h2><p>引用或長度不符規則，已隱藏回答。</p>
+{% elif result.validation=='abstain' %}<h2>目前的摘錄不足以回答</h2>
+{% else %}<h2>回答</h2><p class="answer-text" lang="en">{{annotated(result.text,docs)}}</p>
+<p>文件編號已核對。請展開引文確認語意。{% for id in result.cited %} <a class="source-jump" href="#{{id}}">{{id}}</a>{% endfor %}</p>{% endif %}
+{% if result %}<p class="study-meta">{{result.model}} · {{cost(result)}} · 驗證 {{result.validation}}</p>{% endif %}
+<p>技能　<b>{{skill or 'none'}}</b> · {{{'default':'一般規則','no_documents':'沒有文件','explicit':'觸發詞','paired':'成對比較','transition':'前後比較','alternatives':'選項比較'}.get(rule,rule)}}{% if signal %}「{{signal}}」{% endif %}</p>
+<p>記憶　{% if lesson %}<b>{{lesson.id}} · 來自 {{lesson.source}}</b>　{{lesson.lesson}}{% else %}本次未使用策略{% endif %}</p>
+</article>
+{% if docs %}<h2>檢索來源</h2>{% endif %}
+{% for d in docs %}
+<details class="qa-source" id="{{d.id}}">
+<summary><b>{{d.id}}</b>　{{d.title}} {% if result and d.id in result.cited %}<strong>已引用</strong>{% endif %} <span class="study-meta"> · {{'%.4f'|format(d.score)}}</span></summary>
+<p lang="en">{{d.excerpt}}</p>
+<a data-read href="{{source_link(d,result.text if result and d.id in result.cited else q)}}">定位索引原文</a>　<a href="{{d.url}}" target="_blank" rel="noopener noreferrer">原始網站</a>
+</details>
+{% endfor %}
+{% endif %}
+{% if learning %}
+<h2>練習進度</h2>
+<ol class="flow steps">{% for label,done in [('送出問答',result),('評分與反思',result and log and log.get('update')),('審查策略',result and log and log.get('decision')),('換題重用',result and lesson)] %}<li><small class="{{'done' if done}}">0{{loop.index}}　{{'已完成' if done else '未完成'}}</small>{{label}}</li>{% endfor %}</ol>
+<p class="hint">只更新此瀏覽器的練習記憶。換題前請先完成本題評分，換題會取代上一份回答。</p>
+{% if log and result %}
+<form method="post" class="study-review">{{csrf()}}<input type="hidden" name="id" value="{{log.id}}">
+{% if not log.get('update') %}
+<fieldset class="rating"><legend>核對答案</legend>{% for value,label in [('1','正確'),('0','錯誤')] %}<label><input type="radio" name="score" value="{{value}}" required>{{label}}</label>{% endfor %}</fieldset>
+<label>給模型的回饋<textarea name="feedback" rows="2" required maxlength="400" placeholder="指出哪個主張缺少證據，請勿填入個資"></textarea></label>
+<button class="study-button" name="action" value="reflect" {% if missing %}disabled{% endif %}>儲存評分並反思一次</button>
+{% else %}
+<p>評分 {{log.score}} · {{log.feedback}}</p><p>{{log.get('update').text}}</p><small>{{cost(log.get('update'))}}</small>
+{% if log.decision %}<p>處理結果　{{log.decision|join(' · ')}}</p>
+{% else %}<p>確認策略可以跨題使用且不含答案。程式會再次檢查格式、重複及容量。</p>
+<button class="study-button" name="action" value="approve">檢查並收錄</button> <button class="study-button" name="action" value="skip">略過</button>{% endif %}
+{% endif %}</form>
+{% else %}<p>送出一次 GPT 問答後，才能依原文評分、提出策略並用下一題檢驗。</p>{% endif %}
+{% endif %}
+</div>
+{% if learning %}
+<h2>這次練習的策略</h2>
+{% for row in rows %}<p><b>{{row.id}} · {{row.source}}</b>　{{row.keywords|join('、')}}</p><p>{{row.lesson}}</p>{% else %}<p>從空記憶開始，目前還沒有策略。</p>{% endfor %}
+<form method="post">{{csrf()}}<button class="study-button" name="action" value="new">另開空白練習</button></form>
+{% endif %}
+{% if learning %}
+{% set steps=study_records() %}
+<section class="paper memory-log" id="frozen"><p class="eyebrow">正式記憶　/　凍結回放</p>
+<h2>四次反思，留下哪些策略？</h2><a href="{{url_for('compare',q='H03',source='state')}}#trace">追蹤 A01 的策略如何進入 H03</a><p class="hint">這裡只讀取正式紀錄，和上方練習分開。點題號查看三種回答。命中代表選到策略，適用才表示策略符合題意。</p>
+{% for r in steps %}<a class="timeline" href="{{url_for('qa.results')}}#row-{{r.id}}"><b>{{r.id}}</b>
+{% if r.get('update') %}<span>{{'收錄' if r.decision.action=='ADD' else '略過'}} · {{'格式或安全檢查未通過' if r.decision.reason=='unsafe_or_invalid' else r.decision.reason}}</span><small>{{r.get('update').usage.total}} tokens</small>
+{% elif r.answers.M3.lesson %}<span>命中 {{r.answers.M3.lesson.id}}</span><small>{{'適用' if r.evaluation.scores.M3.relevant else '不適用'}}</small>
+{% else %}<span>沒有命中</span><small>已凍結</small>{% endif %}</a>
+{% if r.get('decision') and r.decision.action=='ADD' %}<blockquote>{{r.get('update').text|lesson_text}}</blockquote>{% endif %}
+{% endfor %}
+</section>
+{% endif %}
+{{citations(tests)}}
+</section><script src="{{url_for('static',filename='study.js')}}" defer></script>
+{% endblock %}

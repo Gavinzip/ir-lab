@@ -1,0 +1,37 @@
+{
+  "request": "9f26ca367f0e65e24ef6a2a5145ec7d56510f85c1c35ecdb4129833d08bdc4b5",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Right-click in the Packet Diagram pane.",
+    "finished": true,
+    "usage": {
+      "input": 59,
+      "output": 12,
+      "total": 71,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 952000,
+    "ms": 1729,
+    "attempts": [
+      {
+        "id": "e52e66717b3a4c4db01ac5cd90c430c4",
+        "stage": "settle",
+        "label": "independent",
+        "status": "ok",
+        "usage": {
+          "input": 59,
+          "output": 12,
+          "total": 71,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -59544000,
+        "nanousd": 952000,
+        "ms": 1722
+      }
+    ],
+    "request": "9f26ca367f0e65e24ef6a2a5145ec7d56510f85c1c35ecdb4129833d08bdc4b5"
+  }
+}

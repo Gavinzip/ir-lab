@@ -1,0 +1,37 @@
+{
+  "request": "248be841df7e5b697a82d8f7300a5cefd1d0fdf2e43cb9bb9e53d50bc76f804f",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "New versions are usually released every four to six weeks. [D147]",
+    "finished": true,
+    "usage": {
+      "input": 1429,
+      "output": 19,
+      "total": 1448,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 152400,
+    "ms": 534,
+    "attempts": [
+      {
+        "id": "6ca9f2518750439187ce9aef738d3709",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 1429,
+          "output": 19,
+          "total": 1448,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -1227400,
+        "nanousd": 152400,
+        "ms": 532
+      }
+    ],
+    "request": "248be841df7e5b697a82d8f7300a5cefd1d0fdf2e43cb9bb9e53d50bc76f804f"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "1ae5ca3caa2c2d8f3007e560620cb0ead9f592b2040d66d2ad61f67309a73bb0",
+  "result": {
+    "model": "gpt-6-luna",
+    "text": "Up and down arrows move the focused flow through the flow list; left and right arrows switch focus between panes.",
+    "finished": true,
+    "usage": {
+      "input": 64,
+      "output": 276,
+      "total": 340,
+      "cached": 0,
+      "reasoning": 248
+    },
+    "nanousd": 144400,
+    "ms": 2143,
+    "attempts": [
+      {
+        "id": "527a4cb4b5df43ba8ab9ac83848a6a2b",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 64,
+          "output": 276,
+          "total": 340,
+          "cached": 0,
+          "reasoning": 248
+        },
+        "held": 0,
+        "delta": -613700,
+        "nanousd": 144400,
+        "ms": 2139
+      }
+    ],
+    "request": "1ae5ca3caa2c2d8f3007e560620cb0ead9f592b2040d66d2ad61f67309a73bb0"
+  }
+}

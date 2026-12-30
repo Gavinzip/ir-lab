@@ -1,0 +1,37 @@
+{
+  "request": "e1bd72c2136b6a20075ecd75c6d6fbdc43f78cb52d7da06a3dffda925524ccae",
+  "result": {
+    "model": "gpt-6.1-terra",
+    "text": "{\"correct\":1,\"supported\":1,\"note\":\"The answer accurately specifies the pinned-row strip, the menu selection, and its effect, all supported by the cited excerpt.\"}",
+    "finished": true,
+    "usage": {
+      "input": 960,
+      "output": 40,
+      "total": 1000,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1160000,
+    "ms": 1763,
+    "attempts": [
+      {
+        "id": "f46045284bf44491a4410a8f69b5e579",
+        "stage": "settle",
+        "label": "curve_v5",
+        "status": "ok",
+        "usage": {
+          "input": 960,
+          "output": 40,
+          "total": 1000,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -10546000,
+        "nanousd": 1160000,
+        "ms": 1692
+      }
+    ],
+    "request": "e1bd72c2136b6a20075ecd75c6d6fbdc43f78cb52d7da06a3dffda925524ccae"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request": "9afb32d917e538647788e1efa78b7338f6b291388d15f6ef54ac310a2d8705e1",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "Clear resets the current display filter and clears the edit area [D259]. Apply sets the current value in the edit area as the new display filter [D259].",
+    "finished": true,
+    "usage": {
+      "input": 1554,
+      "output": 37,
+      "total": 1591,
+      "cached": 1239,
+      "reasoning": 0
+    },
+    "nanousd": 4495600,
+    "ms": 1987,
+    "attempts": [
+      {
+        "id": "a8e3801a60a14470b079bfb47e3b4fde",
+        "stage": "settle",
+        "label": "official",
+        "status": "ok",
+        "usage": {
+          "input": 1554,
+          "output": 37,
+          "total": 1591,
+          "cached": 1239,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -110064400,
+        "nanousd": 4495600,
+        "ms": 1977
+      }
+    ],
+    "request": "9afb32d917e538647788e1efa78b7338f6b291388d15f6ef54ac310a2d8705e1"
+  }
+}

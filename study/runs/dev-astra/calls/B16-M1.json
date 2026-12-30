@@ -1,0 +1,37 @@
+{
+  "request": "c4e496bd909f433fe0b4484b01b5d7cf04efdeb69e7951c0f3e3f9d0b5551065",
+  "result": {
+    "model": "gpt-6.3-astra",
+    "text": "The Find Packet toolbar appears below the display filter toolbar and above the packet list pane.",
+    "finished": true,
+    "usage": {
+      "input": 55,
+      "output": 21,
+      "total": 76,
+      "cached": 0,
+      "reasoning": 0
+    },
+    "nanousd": 1280000,
+    "ms": 1616,
+    "attempts": [
+      {
+        "id": "3413cea7e4f1498ab4ec7f5cdd50b3b7",
+        "stage": "settle",
+        "label": "dev",
+        "status": "ok",
+        "usage": {
+          "input": 55,
+          "output": 21,
+          "total": 76,
+          "cached": 0,
+          "reasoning": 0
+        },
+        "held": 0,
+        "delta": -59072000,
+        "nanousd": 1280000,
+        "ms": 1613
+      }
+    ],
+    "request": "c4e496bd909f433fe0b4484b01b5d7cf04efdeb69e7951c0f3e3f9d0b5551065"
+  }
+}
